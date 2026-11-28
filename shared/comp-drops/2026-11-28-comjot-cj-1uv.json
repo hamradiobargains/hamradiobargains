@@ -1,0 +1,52 @@
+{
+  "model": "ComJot CJ-1UV (comps titled CJ-1)",
+  "slug": "comjot-cj-1uv",
+  "searched_at": "2026-11-28T18:54:24-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-11-28 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. 4 kept (solid), median 440.00, low 265.00, high 475.00. 1 Best-offer-accepted sale dropped (137695866376 $399.99). 0 parts-only, 0 Read Description. IDENTITY NOTE: no sold listing on page 1 is titled \"CJ-1UV\"; all four are titled \"CJ-1\" (dual band Android DMR). Whether CJ-1 and CJ-1UV are the same radio is not confirmed from the data - treat as UNCERTAIN.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785779",
+    "site": "qth",
+    "ask": 275,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 450,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287543751494",
+      "source": "ebay",
+      "notes": "fixed price; shipping 8.07; \"Comjot CJ-1 Dual Band Android DMR Open Source Amat...\"",
+      "flags": []
+    },
+    {
+      "price": 475,
+      "sold_date": "2026-11-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/227570069710",
+      "source": "ebay",
+      "notes": "fixed price; shipping 4.80; \"ComJoT CJ-1 New\"",
+      "flags": []
+    },
+    {
+      "price": 265,
+      "sold_date": "2026-11-21",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/880117678654",
+      "source": "ebay",
+      "notes": "auction final bid; free shipping; \"ComJot CJ-1 Lightly Used. 2 meter and 70 centimete...\"",
+      "flags": []
+    },
+    {
+      "price": 430,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287573777448",
+      "source": "ebay",
+      "notes": "auction final bid; shipping 10.03; \"Comjot CJ-1\"",
+      "flags": []
+    }
+  ]
+}
