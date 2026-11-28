@@ -1,0 +1,34 @@
+{
+  "model": "Icom IC-910H",
+  "slug": "icom-ic-910h",
+  "searched_at": "2026-11-28T18:01:57-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-910h', page 1. Thin: only 2 sold units; rest of page 1 was accessories (SM-30 mics, manuals, LCD replacement, crystals, CAT cables, PTT box, handle), left out. Dropped 0 best-offer-accepted, 0 parts-only. No outliers. Ledger entry ICOM IC-910H was stale (latest 2026-06-11).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/940129958442",
+    "site": "ebay",
+    "ask": 980.0,
+    "shipping": 20.8
+  },
+  "comps": [
+    {
+      "price": 999.0,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117542581563",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '+ Original Box Manual Mic'. Shipping +$19.57.",
+      "flags": []
+    },
+    {
+      "price": 1008.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206602502477",
+      "source": "ebay",
+      "notes": "Auction, 21 bids. Title 'ICOM IC-910H' only. Shipping +$30.33.",
+      "flags": []
+    }
+  ]
+}
