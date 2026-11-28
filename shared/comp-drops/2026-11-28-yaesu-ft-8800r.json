@@ -1,0 +1,101 @@
+{
+  "model": "Yaesu FT-8800R",
+  "slug": "yaesu-ft-8800r",
+  "searched_at": "2026-11-28T18:01:57-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-8800r', page 1: 9 kept. Dropped 3 best-offer-accepted ($375, $99.99, $84.99; the latter two also parts/untested) and 1 parts-only ($102.50 'PARTS/REPAIR, UNTESTED!'). Excluded 2 sales titled 'Yaesu FT-8800' without the R ($199.99 each) — identity not certain. Accessories left out. No outliers. 307254268087 and 307254270566 share a title and sold date (a third listing with the same title sold 2026-11-02 as best-offer-accepted, dropped). Ledger entry YAESU FT-8800R was stale (latest 2026-09-25).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/227637214258",
+    "site": "ebay",
+    "ask": 295.0,
+    "shipping": 18.04
+  },
+  "comps": [
+    {
+      "price": 250.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880066455656",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Shipping +$11.18.",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960201876457",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'LOOKS ALMOST UNUSED ... MIC., DC CORD, BRACKET'. Shipping +$20.00.",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900094397066",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$24.20.",
+      "flags": []
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307254268087",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Title: 'with Microphone, Power Cable, Mounting Bracket'. Same title and date as 307254270566. Free shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307254270566",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Same title and date as 307254268087. Shipping +$19.54.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336846640163",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'with mic'. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287270715303",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820101532106",
+      "source": "ebay",
+      "notes": "Buy It Now. Title '1pcs Yaesu FT-8800R vehicle-mounted radio'. Shipping +$100.00.",
+      "flags": []
+    },
+    {
+      "price": 259.0,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168686307340",
+      "source": "ebay",
+      "notes": "Auction, 10 bids. Shipping +$9.29.",
+      "flags": []
+    }
+  ]
+}
