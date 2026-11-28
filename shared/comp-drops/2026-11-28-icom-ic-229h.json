@@ -1,0 +1,61 @@
+{
+  "model": "Icom IC-229H",
+  "slug": "icom-ic-229h",
+  "searched_at": "2026-11-28T18:01:57-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-229h', page 1: 5 kept. Dropped 1 best-offer-accepted ($99.95), 0 parts-only. Left out HM-228 mic. OUTLIER: $25 auction vs ~$95 for the rest.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/128222540489",
+    "site": "ebay",
+    "ask": 78.0,
+    "shipping": 9.5
+  },
+  "comps": [
+    {
+      "price": 87.98,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336844791510",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Title: '+ Mic (works well)'. Shipping +$6.60.",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880002109930",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '+ Mic (works well)'. Shipping +$17.21.",
+      "flags": []
+    },
+    {
+      "price": 25.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860000388069",
+      "source": "ebay",
+      "notes": "OUTLIER: $25 vs ~$95 for the rest. Auction, 1 bid. Title 'w/ Mic'. Shipping +$10.47.",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-09-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327353801461",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Title 'WORKS WELL'. Shipping +$14.20.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-09-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336766570949",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Title 'Icom Ic 229h VHF HAM Radio 2m BAND'. Shipping +$10.49.",
+      "flags": []
+    }
+  ]
+}
