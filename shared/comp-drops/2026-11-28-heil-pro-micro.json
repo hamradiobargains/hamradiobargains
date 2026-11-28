@@ -1,0 +1,34 @@
+{
+  "model": "Heil Pro-Micro headset (with Yaesu adapter)",
+  "slug": "heil-pro-micro",
+  "searched_at": "2026-11-28T18:54:24-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-11-28 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. 2 kept (thin), median 75.20, low 65.00, high 85.41. 0 Best-offer-accepted, 0 parts-only, 0 Read Description among the two Pro-Micro sales. THIN (2). IDENTITY NOTE: ad says only \"Heil Pro-Micro For Yaesu Rigs with ad-1-ym adapter\" and does not say single- vs dual-sided; both Pro-Micro variants are shown; the two comps are Icom-wired (PMD-iC / PMS-iC) headsets and the ad is a Yaesu-wired one with an AD-1-YM adapter. Other Heil Pro Set / Pro 7 / Pro Set Elite headsets on page 1 are different models and were not used. Ledger entry HEIL PRO-MICRO DUAL-SIDED HEADSET (count 1, $65, 2026-10-04) is the same dual-sided sale.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785769",
+    "site": "qth",
+    "ask": 125,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 65,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800725327791",
+      "source": "ebay",
+      "notes": "fixed price; shipping 8.53; title \"Heil Sound Pro-Micro Dual-Sided Ham Radio Headset PMD-iC...\" (Icom-wired version as titled)",
+      "flags": []
+    },
+    {
+      "price": 85.41,
+      "sold_date": "2026-09-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168649579583",
+      "source": "ebay",
+      "notes": "fixed price; shipping 9.99; title \"Heil Sound Pro-Micro Single-Side Ham Radio Headset PMS-iC with...\" (Icom-wired version as titled)",
+      "flags": []
+    }
+  ]
+}
