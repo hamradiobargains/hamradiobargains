@@ -1,0 +1,22 @@
+{
+  "model": "Drake R-4C",
+  "slug": "drake-r-4c",
+  "searched_at": "2026-11-28T18:54:24-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "Extras sweep 2026-11-28 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. ledger comps used, eBay sold search skipped - median 490.65, count 5, ledger date 2026-11-10 - ledger hit - individual sales behind the median are not auditable from this file. Ledger covers the R-4C receiver alone; the ad is a four-unit station set (R-4C / T-4XC / MS-4 / AC-4) with a 500-cycle CW filter, so the ledger median is for the receiver only",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785766",
+    "site": "qth",
+    "ask": 550,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 490.65,
+    "low": 210.37,
+    "high": 520,
+    "count": 5,
+    "date": "2026-11-10"
+  }
+}
