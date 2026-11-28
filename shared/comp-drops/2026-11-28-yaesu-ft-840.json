@@ -1,0 +1,108 @@
+{
+  "model": "Yaesu FT-840",
+  "slug": "yaesu-ft-840",
+  "searched_at": "2026-11-28T18:01:57-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-840', page 1: 10 kept. Dropped 0 best-offer-accepted, 1 parts-only ($44.99 'For Parts Scrap Not Working'). Left out service manual ($20) and front plate ($90.75). No outliers. 407321951893 and 128100772645 share the trigger listing's exact title ('EXTRA NICE!!'; seller not checked) but both sold, so recorded as separate sales; same for 336792502708 / 178457051170. Ledger entry YAESU FT-840 was stale (latest 2026-10-08).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/128222477281",
+    "site": "ebay",
+    "ask": 529.99,
+    "shipping": 26.52
+  },
+  "comps": [
+    {
+      "price": 399.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940106451148",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Shipping +$41.44.",
+      "flags": []
+    },
+    {
+      "price": 295.0,
+      "sold_date": "2026-11-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267842839944",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Shipping +$14.85.",
+      "flags": []
+    },
+    {
+      "price": 489.99,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407321951893",
+      "source": "ebay",
+      "notes": "Buy It Now. Title 'EXTRA NICE!!'. Shipping +$26.52.",
+      "flags": []
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377631712193",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: 'Vintage 1994 ... w Box Manual Works'. Shipping +$22.52.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257815586401",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not accepted offer). Title includes Mic, Manual, Power Leads. Shipping +$9.01.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336792502708",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '+ MH-1 Mic + Box + DC Cable (very nice)'. Shipping +$30.55.",
+      "flags": []
+    },
+    {
+      "price": 541.38,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366713671338",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'General Coverage TX Mod'. Shipping +$85.00.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 449.99,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128100772645",
+      "source": "ebay",
+      "notes": "Buy It Now. Title 'EXTRA NICE!!'. Shipping +$26.62.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237000473156",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$45.00.",
+      "flags": []
+    },
+    {
+      "price": 580.0,
+      "sold_date": "2026-09-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178457051170",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '+ MH-1 Mic + Box + DC Cable (very nice)'. Shipping +$42.50.",
+      "flags": []
+    }
+  ]
+}
