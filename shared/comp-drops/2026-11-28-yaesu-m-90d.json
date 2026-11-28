@@ -1,0 +1,97 @@
+{
+  "model": "Yaesu M-90D",
+  "slug": "yaesu-m-90d",
+  "searched_at": "2026-11-28T18:54:24-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-11-28 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. 9 kept (solid), median 178.76, low 50.00, high 204.00. 0 Best-offer-accepted, 0 parts-only, 0 Read Description. Excluded as accessory: dust cover 176356994464 $34.00 Oct 15. 66 other page-1 results were non-matching titles or cables/adapters.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785743",
+    "site": "qth",
+    "ask": 145,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 50,
+      "sold_date": "2026-11-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/880113071581",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" not marked accepted; shipping 8.68; OUTLIER: below 0.5x the median of the other kept comps",
+      "flags": []
+    },
+    {
+      "price": 204,
+      "sold_date": "2026-11-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/126121484148",
+      "source": "ebay",
+      "notes": "fixed price; shipping 9.63",
+      "flags": []
+    },
+    {
+      "price": 179,
+      "sold_date": "2026-11-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/237061456527",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" not marked accepted; shipping 15.00",
+      "flags": []
+    },
+    {
+      "price": 130,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198739632119",
+      "source": "ebay",
+      "notes": "auction final bid; shipping free (0.00)",
+      "flags": []
+    },
+    {
+      "price": 183.38,
+      "sold_date": "2026-10-20",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/137106384108",
+      "source": "ebay",
+      "notes": "fixed price; shipping 36.00",
+      "flags": []
+    },
+    {
+      "price": 83,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117449579288",
+      "source": "ebay",
+      "notes": "auction final bid; shipping 21.13; OUTLIER: below 0.5x the median of the other kept comps",
+      "flags": []
+    },
+    {
+      "price": 184,
+      "sold_date": "2026-10-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/267124528871",
+      "source": "ebay",
+      "notes": "fixed price; shipping free (0.00)",
+      "flags": []
+    },
+    {
+      "price": 115,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267787652245",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" not marked accepted; shipping free (0.00)",
+      "flags": []
+    },
+    {
+      "price": 178.76,
+      "sold_date": "2026-09-11",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/167612266016",
+      "source": "ebay",
+      "notes": "fixed price; shipping 40.00",
+      "flags": []
+    }
+  ]
+}
