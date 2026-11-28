@@ -1,0 +1,61 @@
+{
+  "model": "Hy-Gain/CDE Ham IV rotator (ad titled \"H4\")",
+  "slug": "hy-gain-ham-iv",
+  "searched_at": "2026-11-28T18:54:24-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-11-28 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. 5 kept (solid), median 379.99, low 180.00, high 550.00. 1 Best-offer-accepted sale dropped (407302374419 $430.49 Oct 22, open box). Excluded as non-unit: control units/controllers only (227581889971, 236933782009, 377643305844, 298612108088, 820163183693, 178454219914, 125802254589), plugs/connectors/caps (388292472707, 125551528490, 388358954409, 388178913938, 388179091411, 287347903604), multi-rotator parts lot 145333847687. No parts-only rotators or Read Description in the kept set. IDENTITY NOTE: the ad says \"CDE/Hy-Gain H4\"; the ledger carries \"HY-GAIN HAM IV (AD TITLED H4)\". Treated as the Ham IV by the ad-title convention - not confirmed from the ad. Ad includes control unit and manual; refurbished with new G25 ball bearings.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785760",
+    "site": "qth",
+    "ask": 325,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 499.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188941340822",
+      "source": "ebay",
+      "notes": "fixed price; shipping 44.87; complete rotator, title \"Hy-Gain HAM IV 4 Antenna Rotor Rotator C...\"",
+      "flags": []
+    },
+    {
+      "price": 340,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940046834415",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" not marked accepted; shipping 49.95; \"Hy-Gain HAM IV Rotator System TailTwister Direction Contro...\" (title as shown, truncated)",
+      "flags": []
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287639787734",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" not marked accepted; shipping 49.95; \"Hy-Gain HAM IV Antenna Rotator System W/ Direction Control\"",
+      "flags": []
+    },
+    {
+      "price": 379.99,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128112892677",
+      "source": "ebay",
+      "notes": "fixed price; shipping 31.38; \"Hy-Gain HAM IV ROTOR ROTATOR\"",
+      "flags": []
+    },
+    {
+      "price": 180,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287688154777",
+      "source": "ebay",
+      "notes": "OUTLIER: price is below 0.5x the median of the other kept comps; title only \"Hy-Gain HAM-IV Lot 0046\", contents unclear (may be a partial unit); fixed price, \"or Best Offer\" not marked accepted; shipping 39.95",
+      "flags": []
+    }
+  ]
+}
