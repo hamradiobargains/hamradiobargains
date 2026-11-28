@@ -1,0 +1,36 @@
+{
+  "model": "Yaesu FT-707",
+  "slug": "yaesu-ft-707",
+  "searched_at": "2026-11-28T18:54:24-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-11-28 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. 2 kept (thin), median 349.69, low 220.00, high 479.39. 1 \"Read Description\" sale dropped (206660341643 $195.00 Nov 3, \"Powers up / Read (Description)\", free shipping). 0 Best-offer-accepted, 0 parts-only on the unit. Excluded non-unit: capacitor kit 276674060177, power cord 327448651306, display board 236962682017, crystal 236936405505. Comps are the FT-707 radio alone; the ad is a set (radio + AM + CW filter + hand mike + tuner + power supply).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785793",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 220,
+      "sold_date": "2026-09-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227508243659",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" not marked accepted; shipping 29.55; title \"Ft-707 YAESU Transceiver\"",
+      "flags": []
+    },
+    {
+      "price": 479.39,
+      "sold_date": "2026-09-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398345258931",
+      "source": "ebay",
+      "notes": "fixed price; free shipping; seller in Japan, includes import fees; title \"YAESU FT-707 HF Transceiver 100W Overhauled Serviced Excellent Working\"",
+      "flags": [
+        "modified"
+      ]
+    }
+  ]
+}
