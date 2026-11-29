@@ -1,0 +1,207 @@
+{
+  "run": "extras",
+  "run_date": "2026-11-28",
+  "ran_at": "2026-11-28T18:54:24-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-11-28, run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-11-27-extras.json, ran_at 2026-11-27T19:02:00-05:00): 2026-11-28-eham.json (05:53; no extras list, eHam not opened by this run), 2026-11-28-qth.json (14:53:04; extras list used), 2026-11-28-ebay.json (17:52:41; no 'Extra plausible candidates not comped' list, 'Seen but over cap' items not queued). Previous CARRIED OVER (14, at the front): 1785802, 1785786, 1785766, 1785760, 1785761, 1785793, 1785777, 1785775, 1785769, 1785787, 1785779, 1785747, 1785772, 1785743. No previous BACKLOG CARRY. Named extra from Leo (stored task prompt): QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 (Leo's ruling), filed under 'Yaesu FT-991' never FT-991A; ad GONE (QTH: no longer in our system); one FT-991 sold search run (5 kept, median 720.00; ledger already had YAESU FT-991 count 4 median 748.33 dated 2026-11-11); FT-991 comps only; URL already in dropped-urls.json so not re-appended. Queue: 14 carry-overs + 1 named + 51 fresh QTH extras (11-28 drop; none were already in dropped-urls) = 66. Worked 18 (live 17, gone 1: 1783910). Comped 18: 15 eBay sold searches (Yaesu FT-991 [serves gone ad 1783910], E.F. Johnson KW Matchbox, Palstar LA-1K, Hy-Gain Ham IV, Hy-Gain Ham II, Yaesu FT-707, Alinco DM-330MV, MyAntennas EFHW-4010-1K-Plus, Heil Pro-Micro, Radioddity QT80, ComJot CJ-1 / CJ-1UV, HA8DU DU1500T, FlexRadio Aurora AU-520M, Yaesu M-90D, Ameritron AL-811H) plus 3 ledger hits (Drake R-4C for 1785766; Elecraft K3/100 for 1785894; Elecraft P3 for 1785893). eBay sold searches used 15 of 15; cap reached on the AL-811H search. Solid (3+): FT-991 (5), Ham IV (5), Ham II (5), DM-330MV (18), QT80 (3), CJ-1 (4), M-90D (9), AL-811H (9); thin: KW Matchbox (1), LA-1K (1), FT-707 (2), EFHW-4010-1K-Plus (1), Heil Pro-Micro (2); zero usable: DU1500T, Aurora AU-520M. Skipped: none. Cross-posts: none identified (K2JSB lists both 1785894 K3 and 1785893 P3, different items). Outliers (kept, flagged in comp files): Alinco DM-330MV itms 267823112849 $230.00, 407113853432 $70.00, 387316846911 $251.89; Yaesu M-90D itms 880113071581 $50.00 and 117449579288 $83.00; Hy-Gain Ham IV itm 287688154777 $180.00 ('Lot 0046', contents unclear). UNCERTAIN: 1785760 'H4' and 1785761 'H2' model identity (searched as Ham IV / Ham II); 1785779 comps are titled CJ-1 not CJ-1UV; 1785769 Heil Pro-Micro single vs dual-sided not stated; 1785802 is the Nye-branded KW Matchbox without SWR coupler (comps are E.F. Johnson KW units); 1785766 ledger hit covers the R-4C only, ad is a four-unit set. Price change: 1785769 now $125 (was $135 on 11-27). Model-identity notes: KW Matchbox kept separate from 250-23 / 250W Matchbox; Hy-Gain Ham IV and Ham II kept separate; FT-991 kept separate from FT-991A and FT-991M; DM-330MV kept separate from DM-330MVT; EFHW-4010-1K-Plus kept separate from EFHW-4010-1kW-ICAS. Dropped-sale counts and item numbers are in each comp file's notes. Browser: Leo's Chrome; eBay signed in (searches loaded as Leo), no challenge or CAPTCHA at any point; eHam not opened. QTH ads read via same-tab requests ~4.5 s apart. Timestamps -05:00 (EST). CARRIED OVER (48): 1785853, 1785811, 1785810, 1785814, 1785839, 1785825, 1785914, 1785849, 1785832, 1785833, 1785873, 1785908, 1785854, 1785806, 1785884, 1785887, 1785838, 1785837, 1785847, 1785829, 1785813, 1785817, 1785866, 1785823, 1785902, 1785920, 1785864, 1785898, 1785879, 1785892, 1785816, 1785818, 1785822, 1785842, 1785807, 1785871, 1785808, 1785921, 1785891, 1785916, 1780233, 1780702, 1775150, 1782582, 1785836, 1785826, 1785876, 1785855. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (treated as original FT-991 per Leo)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system). Price from the named-extra instruction: $600 firm (ad text not readable). comps: yaesu-ft-991, 5 kept, median 720.00 (fresh sold search; FT-991 only)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785802",
+      "site": "qth",
+      "title": "Nye Viking KW Matchbox",
+      "price": 239,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Rare, good condition Nye version of the EF Johnson KW Matchbox. No swr meter coupler unfortunately. 80 meter dipole with open wire feedline in the photo included for free. Asking $239 OBO.\" Shipping not stated (0 recorded). comps: ef-johnson-kw-matchbox, 1 kept (thin), median 199.00",
+      "work_flag": "No swr meter coupler unfortunately.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785786",
+      "site": "qth",
+      "title": "Palstar LA-1K",
+      "price": 2500,
+      "shipping": 75,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Palstar La-1K in like new condition, 1kw amplifier. Scratch, blemish and smoke free. Lightly used and then stored as a backup amplifier after purchasing a Mercury Lux. 120v and 240v power cords, original box and printed manual.\" $2,500 plus $75 shipping via Paypal, Zelle, Venmo or local pickup in Beaufort SC. comps: palstar-la-1k, 1 kept (thin), median 2600.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785766",
+      "site": "qth",
+      "title": "Drake R-4C / T-4XC / MS-4 / AC-4 station set",
+      "price": 550,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Near perfect physically and fully functional. All switches and controls cleaned and De-Ox-It. Tested on-air. R-4C has 500-cycle CW Filter. Includes original Manuals and four non-original Switching Cables. No OSC Cables. Third owner, second owner never upgraded so these units sat in a closet for 35 yrs.\" $550 plus shipping (amount not stated; 0 recorded). comps: ledger hit (Drake R-4C receiver only, median 490.65, count 5, 2026-11-10); ad is a four-unit set",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785760",
+      "site": "qth",
+      "title": "CDE/Hy-Gain \"H4\" rotator",
+      "price": 325,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Nice CDE/Hy-Gain H4 rotator - recent service & refurbished, excellent condition like NEW, brand-new G25 ball bearings, fresh premium low-temp lube, terminal strip w/SS screws, all hardware is included, with control unit and operation user manual.\" Sell for $325 + ship (amount not stated; 0 recorded). comps: hy-gain-ham-iv, 5 kept, median 379.99 (model identity H4 = Ham IV is UNCERTAIN)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785761",
+      "site": "qth",
+      "title": "CDE/Hy-Gain \"H2\" rotator",
+      "price": 225,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. Same wording as the H4 ad: \"recent service & refurbished, excellent condition like NEW, brand-new G25 ball bearings ... with control unit and operation user manual.\" Sell for $225 + ship (amount not stated; 0 recorded). comps: hy-gain-ham-ii, 5 kept, median 316.00 (model identity H2 = Ham II is UNCERTAIN)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785793",
+      "site": "qth",
+      "title": "Yaesu FT-707 set",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Complete Yaesu 707 set. Radio with AM, CW filter and hand mike. Antenna tuner. Power Supply. Works perfect full power.\" Asking $600 plus shipping (amount not stated; 0 recorded). comps: yaesu-ft-707, 2 kept (thin), median 349.70 (radio alone; ad is a set)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785777",
+      "site": "qth",
+      "title": "Alinco DM-330MV power supply",
+      "price": 115,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"32 amp power supply in very good condition, has not been around tobacco smoke.\" $115 shipped in CONUS. Payment by Zelle only. comps: alinco-dm-330mv, 18 kept, median 147.48, 3 outliers",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785775",
+      "site": "qth",
+      "title": "MyAntennas EFHW-4010-1K-Plus",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Antenna with Pole mounting kit. Brand new in box. Currently retails for $229.95 plus $21.95 shipping.\" Will sell for $200 shipped CONUS. Paypal G&S only. comps: myantennas-efhw-4010-1k-plus, 1 kept (thin), median 234.99",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785769",
+      "site": "qth",
+      "title": "Heil Pro-Micro for Yaesu rigs with AD-1-YM adapter",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Asking for $125.00 shipped lower 48. In very good condition and produces great audio. Have the Heil box it came in.\" (price now $125; was $135 on 2026-11-27; ad shows Last Edited 11/28/26). comps: heil-pro-micro, 2 kept (thin), median 75.21; single vs dual-sided not stated (UNCERTAIN)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785787",
+      "site": "qth",
+      "title": "Radioddity QT80 10 meter radio",
+      "price": 230,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"LIKE NEW, IN BOX WITH ALL ACCESSORIES. IMPULSE BUY AT DAYTON IN SPRING. $230.00 SHIPPED.\" Postal/bank money orders for payment. comps: radioddity-qt80, 3 kept, median 259.95",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785779",
+      "site": "qth",
+      "title": "ComJot CJ-1UV Android DMR dual-band HT",
+      "price": 275,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Runs Android 14 on top of a real dual-band DMR transceiver ... original box, HT, rubber duck antenna, printed user guide, and two batteries. It is in excellent working and cosmetic condition.\" $275 OBO shipped CONUS; prefers PayPal F&F. comps: comjot-cj-1uv, 4 kept, median 440.00 (comps titled CJ-1, identity UNCERTAIN)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785747",
+      "site": "qth",
+      "title": "HA8DU DU1500T 2 kW antenna tuner",
+      "price": 525,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"As new 2 KW HA8DU DU1500T Antenna Tuner. Both boxes, manual. It works as it should as I tried it and decided to go smaller as far as desk space.\" Ship/insure within CONUS for $525.00, price firm, no trades; Paypal + 3%, check or postal money order. comps: ha8du-du1500t, 0 kept (no sold results on page 1)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785772",
+      "site": "qth",
+      "title": "FlexRadio Aurora AU-520M",
+      "price": 8500,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"Like new Aurora 520M I purchased new this past June. It works as designed and looks like new. Original box, mic and cables.\" $8,500 shipped lower 48 or pickup near Dover OH; would consider a trade deal plus cash for an 8600M. comps: flexradio-aurora-au-520m, 0 kept (no sold results on page 1)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785743",
+      "site": "qth",
+      "title": "Yaesu M-90D desk microphone",
+      "price": 145,
+      "shipping": 0,
+      "found_at": "2026-11-27",
+      "condition_notes": "live. \"EXCELLENT CONDITION BUT NO ORIGINAL BOX. CAN BE USED WITH EITHER RJ-45 MIC PLUG OR 8 PIN MIC PLUG. 145 SHIPPED.\" comps: yaesu-m-90d, 9 kept, median 178.76, 2 outliers",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785894",
+      "site": "qth",
+      "title": "Elecraft K3/100F with options",
+      "price": 1900,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. \"Just purchased a Elecraft K4, so my K3/100F s/n 8180 is excess to my needs. It is in excellent condition. Has following installed: KAT3-F, KTCX03-1-F, KBPF3, KXV3A, K3SSKT-F, KDVR3, 400HZ, 1.8K, 2.8K, 6K, 13K filters, Protective Front/ side Rails.\" Comes with power cord, protective cover, Nifty Guide, manuals. Asking $1900 / or reasonable offer (pickup or you ship). comps: ledger hit (Elecraft K3/100, median 1199.49, count 16, 2026-11-09). Cross-ad: seller K2JSB also lists the P3 (1785893)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785893",
+      "site": "qth",
+      "title": "Elecraft P3 panadapter loaded",
+      "price": 900,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. \"Elecraft P3 s/n 1912 with Protective Front/ Side Rails installed in excellent condition with both options installed: P3SVGA & TXMON w/ 2KW TX Sensor. Comes with Protective Cover, Nifty Guide, and Manuals. Asking $900 / or you reasonable offer (pickup or you ship).\" comps: ledger hit (Elecraft P3, median 549.99, count 11, 2026-11-15)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785830",
+      "site": "qth",
+      "title": "Ameritron AL-811H amplifier",
+      "price": 750,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. \"FS: EXCELLENT AMERITRON 811H AMPLIFIER. Fully working Ameritron Model AL-811H. I am only second owner and always treated well. Extra clean. Cabinet cover removed for photo, but in nice condition - no dents or scratches. New Filter Capacitor string with 500VDC, 105C instead of 450VDC, 85C units. Runs well with about 40 watts from my Drake TR-4C. Has easy 600 watts CW out into my KW Dummy load. Tunes up nicely. Metering works perfectly and has LED lighting. For either 120 or 240 VAC Line; Wired for 120 now. Prefer local sale to avoid shipping problems.\" $750.00 cash or USPS MO's; can possibly do Zelle. comps: ameritron-al-811h, 9 kept, median 899.99",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
