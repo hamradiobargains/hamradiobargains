@@ -1,0 +1,89 @@
+{
+  "model": "Kenwood TS-570S",
+  "slug": "kenwood-ts-570s",
+  "searched_at": "2026-11-29T14:58:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold, page 1 (query 'Kenwood TS-570S'). 7 kept. Dropped 5 best-offer-accepted (137919341007, 137919357650, 267804602997, 398371936564, 237069588933). Dropped 0 parts-only. Excluded 2 TS-570SG sales as a different model (880050644275 'TS-570S G' $450; 227580271413 'TS-570S(G)' $499) and accessories/manuals/filters. Several kept comps look like relists of the same unit (flagged possible_duplicate).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785968",
+    "site": "qth",
+    "ask": 500.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 450.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287329670036",
+      "source": "ebay",
+      "notes": "Title: AM/FM, LCD, w/ SignaLink USB & cable. Fixed price 'or Best Offer' (not accepted). +$52.03 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 580.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267828323913",
+      "source": "ebay",
+      "notes": "Title: with mic and power cable, very nice. Fixed price 'or Best Offer' (not accepted). +$38.65 delivery. possible relist of the same unit: identical title on 267828323913 / 267804602997 / 267803536259",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860051546538",
+      "source": "ebay",
+      "notes": "Title: + mic + power cable, S.N. 90400169. +$3.85 delivery.",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137840319047",
+      "source": "ebay",
+      "notes": "Title: HF 6M all mode, tested working. Free delivery. identical 'Tested Working' title also on 137919341007, 137919357650, 398371936564 (all dropped as best-offer-accepted)",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 580.0,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267803536259",
+      "source": "ebay",
+      "notes": "Title: with mic and power cable, very nice. Fixed price 'or Best Offer' (not accepted). +$38.65 delivery. possible relist of the same unit: identical title on 267828323913 / 267804602997 / 267803536259",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 495.5,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128096532214",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: with Heil mic and SP-23 speaker. +$49.00 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-09-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318782595379",
+      "source": "ebay",
+      "notes": "Title: + mic + power cable. Fixed price 'or Best Offer' (not accepted). +$3.85 delivery.",
+      "flags": []
+    }
+  ]
+}
