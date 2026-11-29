@@ -1,0 +1,34 @@
+{
+  "model": "Icom IC-7800",
+  "slug": "icom-ic-7800",
+  "searched_at": "2026-11-29T14:57:20-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold, page 1 (query 'Icom IC-7800'). 2 kept - thin. Dropped 0 best-offer-accepted, 0 parts-only. Excluded accessories (HM-36 mics, cables, manual, SP-34 speaker).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785959",
+    "site": "qth",
+    "ask": 3500.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 3799.95,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377643253575",
+      "source": "ebay",
+      "notes": "Title: excellent, fully working, full output. Fixed price 'or Best Offer' (not accepted). +$119.95 delivery.",
+      "flags": []
+    },
+    {
+      "price": 5600.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128065324448",
+      "source": "ebay",
+      "notes": "Title: working. Fixed price 'or Best Offer' (not accepted). +$310.00 delivery.",
+      "flags": []
+    }
+  ]
+}
