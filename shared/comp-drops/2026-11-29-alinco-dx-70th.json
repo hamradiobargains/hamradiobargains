@@ -1,0 +1,47 @@
+{
+  "model": "Alinco DX-70TH",
+  "slug": "alinco-dx-70th",
+  "searched_at": "2026-11-29T17:59:01-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (5 results before fewer-words section). Ledger miss: ledger has only 'ALINCO DX-70' (a different model name, count 1). Kept 3, but two look like the same unit sold/relisted (possible_duplicate), so effectively thin. Dropped 1 best-offer-accepted (198786103917, also Parts Only), dropped 1 parts-only (960137764223). No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/880162850423",
+    "site": "ebay",
+    "ask": 300.0,
+    "shipping": 25.12
+  },
+  "comps": [
+    {
+      "price": 375.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860082575969",
+      "source": "ebay",
+      "notes": "Buy It Now; +$19.22 shipping; with microphone; same title/price/date as itm 860037199520",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860037199520",
+      "source": "ebay",
+      "notes": "Buy It Now; +$19.22 shipping; with microphone; same title/price/date as itm 860082575969",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-10-10",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/960043317951",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); +$37.65 shipping",
+      "flags": []
+    }
+  ]
+}
