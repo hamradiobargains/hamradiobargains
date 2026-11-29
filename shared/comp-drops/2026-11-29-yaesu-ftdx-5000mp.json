@@ -1,0 +1,72 @@
+{
+  "model": "Yaesu FTDX-5000MP",
+  "slug": "yaesu-ftdx-5000mp",
+  "searched_at": "2026-11-29T14:56:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold, page 1 (query 'Yaesu FTDX5000MP'). 6 kept. Dropped 1 parts-only (336828041694, Oct 6, $2,025, Parts Only - card also showed best offer accepted). Excluded 2 FTDX5000MP Limited sales as a different model (206481360086 $3,105 Sep 27; 237082048003 $1,700 Sep 21, Parts Only) and 6 accessories/boards/covers. OUTLIER: $3,400 (Sep 4) vs ~$2,000 median of the other kept comps.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785926",
+    "site": "qth",
+    "ask": 2000.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 2185.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267832766736",
+      "source": "ebay",
+      "notes": "Title: works all bands, full output. Fixed price 'or Best Offer' (not accepted). +$128.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 2000.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800886414087",
+      "source": "ebay",
+      "notes": "Title: w/ SM-5000 station monitor. Fixed price 'or Best Offer' (not accepted). +$78.84 delivery.",
+      "flags": []
+    },
+    {
+      "price": 2000.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800802882002",
+      "source": "ebay",
+      "notes": "Title: ftdx5000mp sm5000. Fixed price 'or Best Offer' (not accepted). +$75.76 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1935.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960075702840",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Title: outstanding condition. +$222.77 delivery.",
+      "flags": []
+    },
+    {
+      "price": 3000.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206564199819",
+      "source": "ebay",
+      "notes": "Title: + mic (very nice). +$209.34 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 3400.0,
+      "sold_date": "2026-09-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/389087440544",
+      "source": "ebay",
+      "notes": "OUTLIER: $3,400 vs ~$2,000 median of the other kept comps. Title: HF 200W with SM-5000. +$239.45 delivery.",
+      "flags": []
+    }
+  ]
+}
