@@ -1,0 +1,101 @@
+{
+  "model": "MFJ-993B",
+  "slug": "mfj-993b",
+  "searched_at": "2026-11-29T17:59:01-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (15 results before fewer-words section). Ledger miss: MFJ-993B latest date 2026-10-09 is older than 30 days. Kept 9. Dropped 2 best-offer-accepted (960196462843, 198702810596), dropped 1 parts-only (336853108717, damaged). Left out power supply, connector and manual. Outliers: 0. Note: a second new MFJ-993B listing was seen over cap (itm 137973835240, $199 + $9.42 ship).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/267858299688",
+    "site": "ebay",
+    "ask": 149.99,
+    "shipping": 17.0
+  },
+  "comps": [
+    {
+      "price": 212.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860142286128",
+      "source": "ebay",
+      "notes": "Buy It Now; +$60.10 shipping; title says tested and working",
+      "flags": []
+    },
+    {
+      "price": 154.5,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880117274609",
+      "source": "ebay",
+      "notes": "auction, 10 bids; +$37.77 shipping",
+      "flags": []
+    },
+    {
+      "price": 239.95,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327460135914",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 249.95,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287725369708",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 259.99,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188980928166",
+      "source": "ebay",
+      "notes": "Buy It Now; +$14.99 shipping; title says no power adapter; same seller title as itm 188962495526",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147615919701",
+      "source": "ebay",
+      "notes": "auction, 1 bid; +$9.01 shipping",
+      "flags": []
+    },
+    {
+      "price": 189.59,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198662641181",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); free shipping; title says tested",
+      "flags": []
+    },
+    {
+      "price": 239.99,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188962495526",
+      "source": "ebay",
+      "notes": "Buy It Now; +$14.99 shipping; title says no power adapter; same seller title as itm 188980928166",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 131.23,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880126608037",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); +$44.20 shipping; title says tuner unit",
+      "flags": []
+    }
+  ]
+}
