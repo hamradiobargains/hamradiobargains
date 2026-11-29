@@ -1,0 +1,25 @@
+{
+  "model": "Alpha 8410",
+  "slug": "alpha-8410",
+  "searched_at": "2026-11-29T14:59:20-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold, page 1 (query 'Alpha 8410'). 1 kept - thin. Dropped 0 best-offer-accepted, 0 parts-only. Excluded a manual (best offer accepted) and unrelated 'Alpha' items (camera, backpack).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785923",
+    "site": "qth",
+    "ask": 3899.0,
+    "shipping": 150.0
+  },
+  "comps": [
+    {
+      "price": 3499.99,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188940026608",
+      "source": "ebay",
+      "notes": "Title: Alpha 8410 HF linear amplifier, Alpha RF Systems, legal limit. Free delivery.",
+      "flags": []
+    }
+  ]
+}
