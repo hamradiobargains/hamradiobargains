@@ -1,0 +1,47 @@
+{
+  "model": "Icom IC-2820H",
+  "slug": "icom-ic-2820h",
+  "searched_at": "2026-11-29T17:59:01-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (33 results before fewer-words section, mostly accessories). Ledger miss: no IC-2820H entry. Kept 3. Dropped 0 best-offer-accepted, 0 parts-only. Left out manuals, cables, brackets, mics, speakers. Outliers: 1 (the new-in-box unit with UT-123).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/147704055749",
+    "site": "ebay",
+    "ask": 350.0,
+    "shipping": 13.97
+  },
+  "comps": [
+    {
+      "price": 322.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/365433755309",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 579.99,
+      "sold_date": "2026-09-07",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307166735324",
+      "source": "ebay",
+      "notes": "OUTLIER: $579.99 vs ~$286 median for the rest; Buy It Now; +$10.76 shipping; new in box with UT-123 digital/GPS unit",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 250.0,
+      "sold_date": "2026-09-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407179798149",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); +$9.42 shipping; title says with everything and cage",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
