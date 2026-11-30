@@ -1,0 +1,262 @@
+{
+  "run": "extras",
+  "run_date": "2026-11-29",
+  "ran_at": "2026-11-29T18:46:29-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-11-29 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-11-28-extras.json, ran_at 2026-11-28T18:54:24-05:00): 2026-11-29-eham.json (05:52; zero candidates, no extras list), 2026-11-29-qth.json (14:52; extras list used), 2026-11-29-ebay.json (17:59; no 'Extra plausible candidates not comped' list - its 'Seen but over cap' items were not queued). 2026-11-28-eham.json was before the window. Previous CARRIED OVER (48, at the front): 1785853, 1785811, 1785810, 1785814, 1785839, 1785825, 1785914, 1785849, 1785832, 1785833, 1785873, 1785908, 1785854, 1785806, 1785884, 1785887, 1785838, 1785837, 1785847, 1785829, 1785813, 1785817, 1785866, 1785823, 1785902, 1785920, 1785864, 1785898, 1785879, 1785892, 1785816, 1785818, 1785822, 1785842, 1785807, 1785871, 1785808, 1785921, 1785891, 1785916, 1780233, 1780702, 1775150, 1782582, 1785836, 1785826, 1785876, 1785855. No previous BACKLOG CARRY. Named extra from Leo (stored task prompt): QTH 1783910 (Yaesu '991', $600 firm) treated as the ORIGINAL Yaesu FT-991 (Leo's ruling; never FT-991A). It was already worked in the 2026-11-28 extras sweep (ad GONE; FT-991 sold search filed then: 5 kept, median 720.00) and its URL is already in dropped-urls.json, so it was not re-queued and no new FT-991 search was spent; ledger YAESU FT-991 (count 4, median 748.33, 2026-11-11) is still within 30 days. Queue: 48 carry-overs + 25 fresh QTH extras from the 11-29 drop (none already in dropped-urls) = 73. Worked 23: live 19, gone 4 (1785839, 1785829, 1785823, 1785902). Of 23 triaged: 21 taken in queue order through 1785813, plus 1785823 and 1785902 (read for liveness after the search cap was fixed, found gone). Comped 19: 4 ledger hits (1785814 TS-450S, 1785825 IC-910H, 1785832 TS-870S, 1785806 FTdx10) + 15 eBay sold searches (FT-1000D, IC-756PRO, TS-570D, IC-746PRO, ALS-600S [first query 'ameritron als-600s' returned 0 results, re-queried 'ameritron als600s' also 0, counted as one search], TS-850, AT4K, AT5K, VL-1000, Ten-Tec Eagle, Jupiter, Paragon, IC-275H, Hermes Lite 2, LDG AT-600PRO). eBay sold searches used 15 of 15; cap reached on AT-600PRO. Solid (3+): IC-756PRO (4), TS-570D (5), IC-746PRO (4), TS-850 (5), VL-1000 (3). Thin: FT-1000D (1), AT4K (1), AT5K (1), Jupiter (2), Hermes Lite 2 (1), AT-600PRO (1). Zero usable: ALS-600S, Ten-Tec Eagle, Paragon (only Parts Only sales), IC-275H (only a best-offer-accepted sale). Skipped: none. Cross-posts: none identified (W8UAB lists several different items). Outliers (kept, flagged in comp files): IC-746PRO itm 287628569438 $760.00 ('Station Package'); TS-850 itm 278426922314 $700.00 (SAT). UNCERTAIN: 1785833 'sold as parts do to swappers' (meaning unclear) and S vs SAT identity; 1785838 'Paragon 2' vs searched Paragon (585); 1785849 ALS-600S ad marked PENDING and carries 'installed 12/10-meter upgrade' wording; 1785832 ad says TS-870 (matched to TS-870S ledger); 1785847 unbuilt kit, audio board status unknown; 1785853 'meter reads low on TX but has full output'. Seen but not comped because the search cap was reached (liveness read only, left in CARRIED OVER to be re-read next run): 1785817 (MFJ-4275MV, $215 + shipping), 1785866 (Yaesu FTM-100DR, $275 shipped), 1785920 (SteppIR SDA-100, $499 shipped), 1785864 (MFJ-1786 loop, $450 local), 1785898 (Icom AT-150, $125), 1785879 (Connect Systems CS800D PLUS, $300 shipped), 1785892 (Alinco DJ-W70, $70, 'Sold as is no return'). Method: QTH ads read via same-tab requests about 4.5 s apart in Leo's Chrome; eBay signed in as Leo, no challenge or CAPTCHA at any point; eHam not opened. found_at for carry-over listings = 2026-11-28 (date of the extras drop that carried them; original source drop not re-traced). Gone-ad prices are 0 because the price is not available. Comp titles were read from the eBay search-results page only (truncated). One raw.githubusercontent.com request hit a rate limit and was retried. Timestamps -05:00 (EST). CARRIED OVER (50): 1785817, 1785866, 1785920, 1785864, 1785898, 1785879, 1785892, 1785816, 1785818, 1785822, 1785842, 1785807, 1785871, 1785808, 1785921, 1785891, 1785916, 1780233, 1780702, 1775150, 1782582, 1785836, 1785826, 1785876, 1785855, 1785937, 1785942, 1785947, 1785948, 1785962, 1785964, 1785984, 1785987, 1785990, 1785992, 1785983, 1785970, 1785995, 1785996, 1785930, 1785981, 1785954, 1785946, 1785943, 1785985, 1785955, 1785960, 1785961, 1785993, 1785994. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785853",
+      "site": "qth",
+      "title": "Yaesu FT-1000D LOADED (RADIOHF)",
+      "price": 785,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"All D options are present. Rig is super clean and working properly. The meter reads low on TX but has full output.\" Radio, hand mic and AC cable. Local pickup; seller can deliver to two named hamfests. Add-ons: SP-5 speaker $85, MD-1 desk mic $70. comps: yaesu-ft-1000d, 1 kept, median 375.00 (thin)",
+      "work_flag": "The meter reads low on TX but has full output",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785811",
+      "site": "qth",
+      "title": "Icom IC-756 Pro w/accessories (RADIOHF)",
+      "price": 550,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"All functions work... The transceiver looks good. It comes from a no-smoking environment.\" Operators manual copy and hand mic included. $550 with shipping included to the upper 48 states, FedEx. comps: icom-ic-756pro, 4 kept, median 627.50",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785810",
+      "site": "qth",
+      "title": "Kenwood TS-570D Transceiver (RADIOHF)",
+      "price": 490,
+      "shipping": 42.5,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"looks and works great\". Comes with mic, manual and power cord. $490 plus shipping $42.50. comps: kenwood-ts-570d, 5 kept, median 499.99",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785814",
+      "site": "qth",
+      "title": "Kenwood TS-450S with ICOM power supply (RADIOHF)",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"Only issue is the memory battery. Everything else works great!\" ICOM power supply wired to plug in included. $350 plus shipping (amount not stated). ledger hit, median 365.49, count 6, ledger date 2026-11-08 (comps: kenwood-ts-450s)",
+      "work_flag": "Only issue is the memory battery.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785839",
+      "site": "qth",
+      "title": "(ad gone; title/price not available)",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "no longer live. QTH: ad no longer in our system. not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785825",
+      "site": "qth",
+      "title": "Icom IC-910H VHF/UHF/Satellite (RADIOVHF)",
+      "price": 525,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"Nice clean condition Shows some use but absolutely no abuse\". Radio, hand mic and DC cable. $525 plus shipping (amount not stated). ledger hit, median 862.5, count 6, ledger date 2026-11-26 (comps: icom-ic-910h)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785914",
+      "site": "qth",
+      "title": "Icom 746 PRO (RADIOHF)",
+      "price": 675,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"radio works great\". Hand mic, power cable, USB SignaLink and mini-din cable, original box, no manual. $675 plus ship (amount not stated). comps: icom-ic-746pro, 4 kept, median 510.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785849",
+      "site": "qth",
+      "title": "Ameritron ALS-600S (AMPHF)",
+      "price": 1450,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Ad starts \"* PENDING *\". Seller says the amp was bought from an estate \"I was told it was working. That was far from reality\", then repaired by Ham Radio Repair (several components incl. finals replaced, new VRF-150MP matched pair, cost $635), \"functioning like new\", outputs 600 W. Includes matching 50 V supply, ARI-500, cables, \"the installed 12/10-meter upgrade\", manuals and repair invoice. $1,450 plus shipping (amount not stated). not comped: zero usable sold comps found (comps: ameritron-als-600s, 0 kept)",
+      "work_flag": "Repaired amp (finals replaced); \"the installed 12/10-meter upgrade\" (modification wording, verbatim); ad marked \"* PENDING *\"",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785832",
+      "site": "qth",
+      "title": "Kenwood TS-870 (RADIOHF)",
+      "price": 660,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"IN EXCELLENT COND LESS THAN 30 HRS OF USE... INCL MIKE AND MANUAL...$660....WILL CONSIDER TRADE W CASH DIFFERENCE\". Shipping not stated. Model identity: ad says TS-870, matched to ledger TS-870S. ledger hit, median 677.77, count 5, ledger date 2026-11-16 (comps: kenwood-ts-870s)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785833",
+      "site": "qth",
+      "title": "kenwood ts850 with dsp 100 (RADIOHF)",
+      "price": 1275,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"I have a very nice ts850 with tuner and filters narrow ssb AND CW FILTERS DSP AS THE original bos $1275.00 plus shipping sold as parts do to swappers take zella postal money order will ship once it clears paypal if you pay shipping\". S vs SAT not stated beyond \"with tuner\". comps: kenwood-ts-850, 5 kept, median 500.00",
+      "work_flag": "UNCERTAIN: \"sold as parts do to swappers\" (verbatim; meaning unclear)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785873",
+      "site": "qth",
+      "title": "PALSTAR AT4K TUNER (ANTETUNE)",
+      "price": 675,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Ad: \"NO BOX\", \"$675 OBO + SHIPPING\", seller estimates shipping \"PROBABLY BE IN THE $100+ RANGE\", \"AD WILL DELETE WHEN SOLD\". comps: palstar-at4k, 1 kept, median 404.96 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785908",
+      "site": "qth",
+      "title": "Palstar AT5K (ANTETUNE)",
+      "price": 750,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Ad: \"$750 local pick up only\". comps: palstar-at5k, 1 kept, median 750.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785854",
+      "site": "qth",
+      "title": "Yaesu VL-1000 / VP-1000 Quadra 1kw HF Amp (AMPHF)",
+      "price": 1850,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"Super clean and guaranteed\". $1850 plus shipping (amount not stated); can deliver to two named hamfests. comps: yaesu-vl-1000, 3 kept, median 2600.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785806",
+      "site": "qth",
+      "title": "FTdx10 and mAT-200 Tuner for sale (RADIOHF)",
+      "price": 1350,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"Lightly used Yeasu FTdx10 for sale with mAT-200 antenna tuner. Comes with all manuals, cables, and a copy of Radio Today guide\". $1350 shipped to CONUS only. ledger hit, median 1042.49, count 14, ledger date 2026-10-31 (comps: yaesu-ftdx10)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785884",
+      "site": "qth",
+      "title": "Tentec Eagle w/707 mike and stand (RADIOHF)",
+      "price": 900,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"The Eagle works perfectly as it should.\" Includes power cord, Ten-Tec 707 desk mic/stand with original padded case, manual, original box. $900 shipped/insured. Cash only. not comped: zero usable sold comps found (comps: ten-tec-eagle, 0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785887",
+      "site": "qth",
+      "title": "Tentec Jupiter Blue Screen (RADIOHF)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"built in tuner/keyer with hand mike, power cord, manual... Great filters, display bright, all controls work properly, rx is excellent transmit 80-100+ watts on all bands\", firmware 1.33 b3. $600 shipped/insured. comps: ten-tec-jupiter, 2 kept, median 550.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785838",
+      "site": "qth",
+      "title": "Ten Tec Paragon 2 (RADIOHF)",
+      "price": 450,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"clean, working, made in the USA Ten Tec Paragon 2 HF Transceiver\" with power supply, desk microphone, 6.0/2.4/.25 filters. \"$450.00 for the set. Price is firm.\" Local sale only, will not ship. not comped: zero usable sold comps found (comps: ten-tec-paragon, 0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785837",
+      "site": "qth",
+      "title": "Icom IC275H 2M 100W all mode (RADIOVHF)",
+      "price": 375,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"clean, working all mode 2 meter base radio\". \"Price is firm\". Shipping not stated. not comped: zero usable sold comps found (comps: icom-ic-275h, 0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785847",
+      "site": "qth",
+      "title": "Hermes Lite 2 unbuilt kit (RADIOHF)",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: unbuilt Hermes Lite 2, three items (main logic board, N2ADR board, case kit), \"still new in the boxes\"; also includes audio board \"I am not sure the status of it\" (seller says N2ADR will repair them if needed). $350 shipped and insured. comps: hermes-lite-2, 1 kept, median 429.99 (thin)",
+      "work_flag": "UNCERTAIN: unbuilt kit; audio board status unknown (seller: \"I am not sure the status of it\")",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785829",
+      "site": "qth",
+      "title": "(ad gone; title/price not available)",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "no longer live. QTH: ad no longer in our system. not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785813",
+      "site": "qth",
+      "title": "LDG AT-600PRO AutoTuner (ANTETUNE)",
+      "price": 210,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller: \"Clean and guaranteed Shows signs of use but absolutely no abuse\". Tuner, DC cable and original box. $210 plus shipping (amount not stated). comps: ldg-at-600pro, 1 kept, median 295.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785823",
+      "site": "qth",
+      "title": "(ad gone; title/price not available)",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "no longer live. QTH: ad no longer in our system. not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785902",
+      "site": "qth",
+      "title": "(ad gone; title/price not available)",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "no longer live. QTH: ad no longer in our system. not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
