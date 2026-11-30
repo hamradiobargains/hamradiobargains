@@ -1,0 +1,52 @@
+{
+  "model": "Icom IC-756PRO",
+  "slug": "icom-ic-756pro",
+  "searched_at": "2026-11-29T18:57:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "4 kept, median 627.50. Dropped Best-offer-accepted (2): itm 840128903562 $450.00 (2026-11-17), itm 336756569984 $699.89 (2026-09-05). Dropped parts-only/not-tested (3): itm 336817543948 (2026-10-01, shown $280.00/$400, Parts Only), itm 860092861424 $350.00 and itm 860092691258 $300.00 (both 2026-10-28, titled 'Icom IC-756Pro 111 Not Tested', Parts Only; also PRO III by title). Read Description: 0. PRO II and PRO III kept separate and excluded. Ledger ICOM IC-756PRO (2026-10-17, count 5, median 530) older than 30 days, not used. Trigger ad says shipping included to upper 48 states (ship 0). Search: eBay sold+completed, sort ended-recently, page 1 only, signed in as Leo, no challenge. Titles/prices/dates read from the search-results page (titles truncated); item pages not opened. Search run in the 2026-11-29 evening extras sweep (searched_at = file write time).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785811",
+    "site": "qth",
+    "ask": 550,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 739,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820102916463",
+      "source": "ebay",
+      "notes": "ship 11.18; title: ICOM IC-756 Pro HF 50MHz Amate...",
+      "flags": []
+    },
+    {
+      "price": 725,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137759314544",
+      "source": "ebay",
+      "notes": "ship 27.11; title: Icom IC-756-PRO Transceiver...",
+      "flags": []
+    },
+    {
+      "price": 500,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820212068442",
+      "source": "ebay",
+      "notes": "ship 31.2; title: Icom IC-756PRO HF/50MHz Ham Ra...",
+      "flags": []
+    },
+    {
+      "price": 530,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188979696985",
+      "source": "ebay",
+      "notes": "ship 0; title: Icom IC-756 Pro HF 50MHz Amate...; auction, free shipping",
+      "flags": []
+    }
+  ]
+}
