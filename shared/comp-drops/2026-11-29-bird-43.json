@@ -1,0 +1,181 @@
+{
+  "model": "Bird 43",
+  "slug": "bird-43",
+  "searched_at": "2026-11-29T20:15:42-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold+completed search 'Bird 43 wattmeter', pages 1-2 (sales Nov 13-29 2026). From missed search shared/listing-drops/2026-11-28-missed-search.json, visitor typed 'bird model 43 wattmeter' (Leo confirmed Bird Model 43). Excluded: standalone elements/slugs and slug lots (e.g. 327466165263), QC connectors, line sections, replacement meter faces, peak kits sold alone; best-offer-accepted sales (135514069647, 117420551148, 407362651226). Meter-plus-extras sales kept with extras_included; new 43N at $757 kept with outlier flag.",
+  "comps": [
+    {
+      "price": 169.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-owned, Type N connectors",
+      "url": "https://www.ebay.com/itm/940114977940",
+      "source": "ebay",
+      "notes": "Fixed price; PL-259 adapters included",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 499.99,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-owned, looks mint",
+      "url": "https://www.ebay.com/itm/128208649342",
+      "source": "ebay",
+      "notes": "Auction, 1 bid; assortment of slugs and black case included",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/267855659951",
+      "source": "ebay",
+      "notes": "Fixed price; 3 slugs, Bird 8135 150W dummy load and Unidapt connector included",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 190.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-owned, works well",
+      "url": "https://www.ebay.com/itm/206725382974",
+      "source": "ebay",
+      "notes": "Fixed price",
+      "flags": []
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/198708877619",
+      "source": "ebay",
+      "notes": "Fixed price",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/960239674463",
+      "source": "ebay",
+      "notes": "Fixed price, free shipping",
+      "flags": []
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-owned, working",
+      "url": "https://www.ebay.com/itm/366348446263",
+      "source": "ebay",
+      "notes": "Fixed price",
+      "flags": []
+    },
+    {
+      "price": 140.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-owned, PR-90 peak board installed",
+      "url": "https://www.ebay.com/itm/307298207503",
+      "source": "ebay",
+      "notes": "Fixed price; aftermarket peak-reading board installed",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 219.99,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-owned, with 25W element",
+      "url": "https://www.ebay.com/itm/860002214270",
+      "source": "ebay",
+      "notes": "Fixed price",
+      "flags": []
+    },
+    {
+      "price": 180.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/336901058937",
+      "source": "ebay",
+      "notes": "Fixed price",
+      "flags": []
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/336887344660",
+      "source": "ebay",
+      "notes": "Fixed price; 4300-400 peak kit included",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 399.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-owned, perfect condition",
+      "url": "https://www.ebay.com/itm/198755974804",
+      "source": "ebay",
+      "notes": "Fixed price",
+      "flags": []
+    },
+    {
+      "price": 185.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/940112585869",
+      "source": "ebay",
+      "notes": "Fixed price",
+      "flags": []
+    },
+    {
+      "price": 553.0,
+      "sold_date": "2026-11-20",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/900102773292",
+      "source": "ebay",
+      "notes": "Auction, 1 bid; 8 elements, case, RF tap and CW/peak add-on included",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-owned, untested",
+      "url": "https://www.ebay.com/itm/407276894522",
+      "source": "ebay",
+      "notes": "Fixed price; sold untested",
+      "flags": [
+        "as_is"
+      ]
+    },
+    {
+      "price": 757.0,
+      "sold_date": "2026-11-18",
+      "condition": "New (43N)",
+      "url": "https://www.ebay.com/itm/390457103025",
+      "source": "ebay",
+      "notes": "Fixed price; new unit, far above the used cluster",
+      "flags": [
+        "outlier"
+      ]
+    },
+    {
+      "price": 289.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/920154022602",
+      "source": "ebay",
+      "notes": "Fixed price; 10kW slug included",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
