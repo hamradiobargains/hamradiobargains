@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+  MODEL PAGE TEMPLATE — Ham Radio Bargains
+  Working template for build_model_pages.py — do not hand-edit
+  per-model values; every dynamic value is a named token from the
+  TOKENS list below, written in double braces.
+
+  URL pattern: /models/icom-ic-7800/   e.g. /models/icom-ic-7300/
+
+  TOKENS (replaced at build time):
+    Icom IC-7800 icom-ic-7800 ICOM IC-7800 2026 3,800 2,300
+    5,600 3 November 23, 2026 What&#x27;s a Icom IC-7800 worth? Based on 3 recent sold listings, fair market value is ~$3,800 (range $2,300–$5,600). See price history, sold comps, and live below-market deals.
+    The IC-7800 was Icom&#x27;s flagship when it arrived in 2004, and it was built like one: two completely independent receivers in one very large box, each with its own preselector, DSP and audio path, 200 watts out on HF and 6 meters, an internal mains power supply, and a 7-inch colour display with a real-time spectrum scope. It is not a direct-sampling SDR. It is a double-conversion superhet with serious DSP at a low IF, which is exactly why some contesters still prefer it: the receiver manners are superb, the tracking digital preselector (DIGI-SEL) shrugs off strong nearby signals, and there are four antenna sockets plus a built-in tuner. Icom rated it at +40 dBm third-order intercept, and twenty years on a good one still feels like a flagship.
+
+The catch is that &quot;an IC-7800&quot; is not one radio. Early production had 15 kHz and 6 kHz roofing filters only; later and upgraded units added a 3 kHz roofing filter that noticeably improves close-in handling. Firmware 3.x (the PEP, Performance Enhancement Program) added the spectrum waterfall, mouse operation and in-radio remote operation. An early, un-upgraded radio is a lesser radio than a late one, and the price should say so. Ask for the serial number, the firmware version, and whether the 3 kHz filter is actually fitted, and verify all three on the radio&#x27;s own screens rather than taking the listing&#x27;s word for it.
+
+Buying used, treat it as the 20-year-old flagship it is. The display is CFL-backlit, not LED, so check it for dimming, unevenness and burn-in with the scope running. Test both receivers independently, all four antenna ports and the tuner, and insist on a sustained full-power test into a dummy load: there is a documented case of a unit blowing a final at 200 watts, being fitted with new finals and a driver, and still not transmitting, because the fault was further up the chain. A 7800 that &quot;receives fine, no TX&quot; is a bench job, not a cheap fix. It is also about 25 kg, so shipping one is a real cost and a real risk. At the current recorded median of $3,799.95, under about $2,850 is bargain territory, but on this model condition and upgrade status move the value more than the headline number does. <svg viewBox="0 0 620 280" width="100%" role="img" aria-label="Trailing 1-month median sold price trend">
+      <line x1="40" y1="230" x2="40" y2="40" stroke="#2c2c2e"/>
+      <line x1="40" y1="230" x2="600" y2="230" stroke="#2c2c2e"/>
+      <g font-size="11" fill="#9a9aa0" stroke="none">
+        <line x1="40" y1="230" x2="600" y2="230"/><text x="8" y="234">$4,174</text><line x1="40" y1="182" x2="600" y2="182"/><text x="8" y="186">$4,186</text><line x1="40" y1="135" x2="600" y2="135"/><text x="8" y="139">$4,199</text><line x1="40" y1="88" x2="600" y2="88"/><text x="8" y="92">$4,212</text><line x1="40" y1="40" x2="600" y2="40"/><text x="8" y="44">$4,224</text>
+      </g>
+      <g stroke="#2c2c2e" stroke-dasharray="3,4" fill="none">
+        <line x1="40" y1="230" x2="600" y2="230"/><line x1="40" y1="182" x2="600" y2="182"/><line x1="40" y1="135" x2="600" y2="135"/><line x1="40" y1="88" x2="600" y2="88"/><line x1="40" y1="40" x2="600" y2="40"/>
+      </g>
+      <polyline fill="none" stroke="#ff8c1a" stroke-width="3" points="40,135"/>
+      <g fill="#ff8c1a">
+        <circle cx="40" cy="135" r="4"/>
+      </g>
+      <g font-size="11" fill="#9a9aa0">
+        <text x="32" y="250">Sep</text>
+        <text x="570" y="250">Sep</text>
+        <text x="540" y="123" fill="#ff8c1a" font-weight="700">$4,199</text>
+      </g>
+    </svg> Median sold price per month, trailing 1 months. Roughly flat over the period. <tr><td>Nov 2026</td><td>Icom IC-7800</td><td>$3,800</td><td><span class="sold-tag">SOLD</span></td></tr>
+        <tr><td>Nov 2026</td><td>Icom IC-7800</td><td>$5,600</td><td><span class="sold-tag">SOLD</span></td></tr>
+        <tr><td>Mar 2025</td><td>Icom IC-7800</td><td>$2,300</td><td><span class="sold-tag">SOLD</span></td></tr>
+    <p class="fine">No live below-market deals on this model right now &mdash; the good ones sell fast. <a href="#deal-alerts">Get the daily digest</a> and you&rsquo;ll see the next one before anyone else.</p> <details open>
+      <summary>Why does my 7800 seem right on frequency on the lower bands but 40 Hz or so low on the high bands?</summary>
+      <p>That pattern points at the reference oscillator, not the band you are on: a small reference error is invisible on 80 meters and grows with frequency, so it shows up as tens of Hz on 10 meters and 6 meters. The rig is specified at under ±0.05 ppm after warm-up. Let it warm up fully, check it against WWV or another known-accurate carrier on the highest band you use, and run the manual&#x27;s frequency calibration procedure before condemning the oven-controlled oscillator. A radio that keeps drifting after warm-up, rather than sitting at a fixed offset, is a service item.</p>
+    </details>
+    <details>
+      <summary>My IC-7800 blew a final at 200 W, I replaced the finals and it died again with no transmit. Is the fault in the main unit or the power amplifier?</summary>
+      <p>In the documented case behind this question, replacing both final MOSFETs and then the driver did not restore transmit, and every PA test-point voltage read correctly. Isolating it took bench work with a spectrum analyser to separate the drive chain from the PA. The buying lesson: a no-transmit 7800 is not automatically a final swap, and a seller&#x27;s radio should prove itself with a sustained full-power dummy-load test.</p>
+    </details>
+    <details>
+      <summary>Has this IC-7800 had the hardware upgrades: the extra roofing filter, the upgraded receiver boards, and the PEP firmware with waterfall?</summary>
+      <p>It is the question that decides what an individual radio is worth, because upgraded units are advertised exactly that way. The upgrade path adds the 3 kHz roofing filter (QST&#x27;s 2007 retest showed the close-in improvement), the spectrum waterfall and audio scope, mouse control, and remote operation with the server inside the radio. Check the filter screen for the 3 kHz option and read the firmware version on the radio itself. An early 15/6 kHz, pre-3.0 unit should be priced as the lesser radio it is.</p>
+    </details> [
+    {
+      "@type": "Question",
+      "name": "Why does my 7800 seem right on frequency on the lower bands but 40 Hz or so low on the high bands?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That pattern points at the reference oscillator, not the band you are on: a small reference error is invisible on 80 meters and grows with frequency, so it shows up as tens of Hz on 10 meters and 6 meters. The rig is specified at under ±0.05 ppm after warm-up. Let it warm up fully, check it against WWV or another known-accurate carrier on the highest band you use, and run the manual's frequency calibration procedure before condemning the oven-controlled oscillator. A radio that keeps drifting after warm-up, rather than sitting at a fixed offset, is a service item."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My IC-7800 blew a final at 200 W, I replaced the finals and it died again with no transmit. Is the fault in the main unit or the power amplifier?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the documented case behind this question, replacing both final MOSFETs and then the driver did not restore transmit, and every PA test-point voltage read correctly. Isolating it took bench work with a spectrum analyser to separate the drive chain from the PA. The buying lesson: a no-transmit 7800 is not automatically a final swap, and a seller's radio should prove itself with a sustained full-power dummy-load test."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Has this IC-7800 had the hardware upgrades: the extra roofing filter, the upgraded receiver boards, and the PEP firmware with waterfall?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is the question that decides what an individual radio is worth, because upgraded units are advertised exactly that way. The upgrade path adds the 3 kHz roofing filter (QST's 2007 retest showed the close-in improvement), the spectrum waterfall and audio scope, mouse control, and remote operation with the server inside the radio. Check the filter screen for the 3 kHz option and read the firmware version on the radio itself. An early 15/6 kHz, pre-3.0 unit should be priced as the lesser radio it is."
+      }
+    }
+  ] <a href="/models/icom-ic-7000/">Icom IC-7000</a>
+    <a href="/models/icom-ic-703/">Icom IC-703+</a>
+    <a href="/models/icom-ic-706mkiig/">Icom IC-706MKIIG</a>
+    <a href="/models/icom-ic-7100/">Icom IC-7100</a>
+
+  Preview: python3 build_model_pages.py --demo   (renders IC-7300 sample)
+============================================================ -->
+
+<title>Icom IC-7800 Used Price (2026): Fair Value &amp; Live Deals | Ham Radio Bargains</title>
+<meta name="description" content="What&#x27;s a Icom IC-7800 worth? Based on 3 recent sold listings, fair market value is ~$3,800 (range $2,300–$5,600). See price history, sold comps, and live below-market deals.">
+<link rel="canonical" href="https://hamradiobargains.com/models/icom-ic-7800/">
+<meta property="og:title" content="Icom IC-7800 Used Price & Fair Market Value (2026)">
+<meta property="og:description" content="What&#x27;s a Icom IC-7800 worth? Based on 3 recent sold listings, fair market value is ~$3,800 (range $2,300–$5,600). See price history, sold comps, and live below-market deals.">
+<meta property="og:type" content="article">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Icom IC-7800",
+  "brand": { "@type": "Brand", "name": "Icom" },
+  "model": "IC-7800",
+  "category": "Amateur Radio Transceiver",
+  "description": "What&#x27;s a Icom IC-7800 worth? Based on 3 recent sold listings, fair market value is ~$3,800 (range $2,300–$5,600). See price history, sold comps, and live below-market deals.",
+  "offers": {
+    "@type": "AggregateOffer",
+    "lowPrice": 2300,
+    "highPrice": 5600,
+    "priceCurrency": "USD",
+    "offerCount": "3"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does my 7800 seem right on frequency on the lower bands but 40 Hz or so low on the high bands?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That pattern points at the reference oscillator, not the band you are on: a small reference error is invisible on 80 meters and grows with frequency, so it shows up as tens of Hz on 10 meters and 6 meters. The rig is specified at under ±0.05 ppm after warm-up. Let it warm up fully, check it against WWV or another known-accurate carrier on the highest band you use, and run the manual's frequency calibration procedure before condemning the oven-controlled oscillator. A radio that keeps drifting after warm-up, rather than sitting at a fixed offset, is a service item."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My IC-7800 blew a final at 200 W, I replaced the finals and it died again with no transmit. Is the fault in the main unit or the power amplifier?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the documented case behind this question, replacing both final MOSFETs and then the driver did not restore transmit, and every PA test-point voltage read correctly. Isolating it took bench work with a spectrum analyser to separate the drive chain from the PA. The buying lesson: a no-transmit 7800 is not automatically a final swap, and a seller's radio should prove itself with a sustained full-power dummy-load test."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Has this IC-7800 had the hardware upgrades: the extra roofing filter, the upgraded receiver boards, and the PEP firmware with waterfall?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is the question that decides what an individual radio is worth, because upgraded units are advertised exactly that way. The upgrade path adds the 3 kHz roofing filter (QST's 2007 retest showed the close-in improvement), the spectrum waterfall and audio scope, mouse control, and remote operation with the server inside the radio. Check the filter screen for the 3 kHz option and read the firmware version on the radio itself. An early 15/6 kHz, pre-3.0 unit should be priced as the lesser radio it is."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #121212; --card: #1c1c1e; --text: #f2f2f2; --muted: #9a9aa0;
+    --accent: #ff8c1a; --accent-dim: rgba(255,140,26,.14);
+    --border: #2c2c2e; --green: #3ddc84;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text);
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         line-height: 1.6; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; }
+  header.site { display: flex; align-items: center; gap: 10px;
+                padding: 18px 20px; border-bottom: 1px solid var(--border);
+                max-width: 900px; margin: 0 auto; }
+  header.site .logo { font-weight: 800; font-size: 1.15rem; }
+  header.site .logo span { color: var(--accent); }
+  nav.crumb { font-size: .85rem; color: var(--muted); margin: 22px 0 6px; }
+  nav.crumb a { color: var(--muted); text-decoration: none; }
+  nav.crumb a:hover { color: var(--accent); }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 18px; }
+
+  /* Quick-answer box — the featured-snippet target */
+  .answer-box { background: var(--card); border: 1px solid var(--border);
+                border-left: 4px solid var(--accent); border-radius: 10px;
+                padding: 20px 22px; margin-bottom: 30px; }
+  .answer-box .fmv { font-size: 2rem; font-weight: 800; color: var(--accent); }
+  .answer-box dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px;
+                   margin-top: 10px; font-size: .95rem; }
+  .answer-box dt { color: var(--muted); }
+  .answer-box .fine { font-size: .8rem; color: var(--muted); margin-top: 10px; }
+  /* Currency conversion (added 2026-11-22, Leo approved) — filled by the
+     FX script at the end of the body; stays hidden if rates can't load. */
+  .fxbox { border-top: 1px solid var(--border); margin-top: 12px; padding-top: 12px; }
+  .fxbox .fx { font-size: 1.15rem; font-weight: 700; }
+  .fxbox .fxrange { color: var(--muted); font-size: .92rem; margin-top: 2px; }
+  .fxbox .fxtier2 { color: var(--muted); margin-top: 2px; }
+  .fxbox .fxnote { color: var(--muted); font-size: .8rem; margin-top: 4px; }
+  span.fxrange { color: var(--muted); font-size: .85em; }
+
+  h2 { font-size: 1.3rem; margin: 38px 0 14px;
+       padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .chart-card, .table-card { background: var(--card); border: 1px solid var(--border);
+                             border-radius: 10px; padding: 18px; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: .8rem; text-transform: uppercase; }
+  tr:last-child td { border-bottom: none; }
+  .sold-tag { display: inline-block; background: var(--accent-dim); color: var(--accent);
+              font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 20px; }
+  .live-badge { display: inline-block; background: var(--accent); color: #fff;
+                font-size: .7rem; font-weight: 700; padding: 2px 8px; border-radius: 20px;
+                vertical-align: middle; }
+
+  .deals { display: grid; gap: 14px; }
+  .deals .fine { color: var(--muted); font-size: .95rem; }
+  .deal { background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+          padding: 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .deal .pct { background: var(--green); color: #06281a; font-weight: 800;
+               font-size: .85rem; padding: 4px 10px; border-radius: 20px; white-space: nowrap; }
+  .deal .name { font-weight: 700; }
+  .deal .price { font-size: 1.3rem; font-weight: 800; color: var(--accent); }
+  .deal a.btn { background: var(--accent); color: #1a1005; font-weight: 700;
+                padding: 10px 16px; border-radius: 8px; text-decoration: none; white-space: nowrap; }
+
+  .faq details { background: var(--card); border: 1px solid var(--border);
+                 border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq p { margin-top: 8px; color: #d8d8dc; font-size: .95rem; }
+
+  .alert-box { background: var(--accent-dim); border: 1px solid var(--accent);
+               border-radius: 10px; padding: 22px; margin-top: 38px; text-align: center; }
+  .alert-box h2 { border: none; margin: 0 0 8px; padding: 0; }
+  .alert-box p { color: #d8d8dc; font-size: .95rem; margin-bottom: 14px; }
+  .alert-box form { display: flex; gap: 10px; max-width: 440px; margin: 0 auto; }
+  .alert-box input { flex: 1; padding: 11px 14px; border-radius: 8px; border: 1px solid var(--border);
+                     background: var(--bg); color: var(--text); font-size: .95rem; }
+  .alert-box button { background: var(--accent); color: #1a1005; border: none;
+                      font-weight: 700; padding: 11px 20px; border-radius: 8px; cursor: pointer; }
+
+  .related { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .related a { background: var(--card); border: 1px solid var(--border); color: var(--text);
+               padding: 8px 14px; border-radius: 20px; text-decoration: none; font-size: .9rem; }
+  .related a:hover { border-color: var(--accent); color: var(--accent); }
+
+  footer { margin-top: 50px; padding-top: 20px; border-top: 1px solid var(--border);
+           color: var(--muted); font-size: .8rem; }
+  @media (max-width: 560px) {
+    .deal { flex-direction: column; align-items: flex-start; }
+    .alert-box form { flex-direction: column; }
+  }
+</style>
+<script data-goatcounter="https://hrb.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="logo">📻 Ham Radio <span>Bargains</span></div>
+</header>
+
+<div class="wrap">
+
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> &nbsp;›&nbsp; <a href="/models/">Price Check</a> &nbsp;›&nbsp; Icom IC-7800
+  </nav>
+
+  <h1>Icom IC-7800 Used Price &amp; Fair Market Value</h1>
+
+  <!-- 1. QUICK-ANSWER BOX -->
+  <section class="answer-box" aria-label="Fair market value summary">
+    <div class="fmv">~$3,800</div>
+    <dl>
+      <dt>Fair market value</dt><dd><strong>$3,800</strong> (median of recent sales)</dd>
+      <dt>Typical range</dt><dd>$2,300 – $5,600 <span class="fxrange" data-fx-range hidden></span></dd>
+      <dt>Based on</dt><dd>3 sold listings</dd>
+
+      <dt>Last updated</dt><dd>November 23, 2026</dd>
+    </dl>
+    <div class="fxbox" data-fx-fv="3799.95" data-fx-low="2300" data-fx-high="5600" hidden></div>
+    <p class="fine">Values are estimates from recent comparable sales — condition, accessories, and included extras vary. Always compare before buying.</p>
+  </section>
+
+  <!-- 1b. RIG CHECK (added 2026-10-12; rides the weekly rebuild) -->
+  <p style="border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin:18px 0;">Selling your Icom IC-7800? <a href="/rig-check/#icom-ic-7800" style="color:var(--accent);">Run its Rig Check &rarr;</a> Answer the questions a sharp buyer will ask and get a condition report for your listing — a fully answered report lets a truly nice radio demand a good price.</p>
+
+  <!-- 2. PRICE HISTORY -->
+  <h2>IC-7800 price history</h2>
+  <div class="chart-card">
+    <svg viewBox="0 0 620 280" width="100%" role="img" aria-label="Trailing 1-month median sold price trend">
+      <line x1="40" y1="230" x2="40" y2="40" stroke="#2c2c2e"/>
+      <line x1="40" y1="230" x2="600" y2="230" stroke="#2c2c2e"/>
+      <g font-size="11" fill="#9a9aa0" stroke="none">
+        <line x1="40" y1="230" x2="600" y2="230"/><text x="8" y="234">$4,174</text><line x1="40" y1="182" x2="600" y2="182"/><text x="8" y="186">$4,186</text><line x1="40" y1="135" x2="600" y2="135"/><text x="8" y="139">$4,199</text><line x1="40" y1="88" x2="600" y2="88"/><text x="8" y="92">$4,212</text><line x1="40" y1="40" x2="600" y2="40"/><text x="8" y="44">$4,224</text>
+      </g>
+      <g stroke="#2c2c2e" stroke-dasharray="3,4" fill="none">
+        <line x1="40" y1="230" x2="600" y2="230"/><line x1="40" y1="182" x2="600" y2="182"/><line x1="40" y1="135" x2="600" y2="135"/><line x1="40" y1="88" x2="600" y2="88"/><line x1="40" y1="40" x2="600" y2="40"/>
+      </g>
+      <polyline fill="none" stroke="#ff8c1a" stroke-width="3" points="40,135"/>
+      <g fill="#ff8c1a">
+        <circle cx="40" cy="135" r="4"/>
+      </g>
+      <g font-size="11" fill="#9a9aa0">
+        <text x="32" y="250">Sep</text>
+        <text x="570" y="250">Sep</text>
+        <text x="540" y="123" fill="#ff8c1a" font-weight="700">$4,199</text>
+      </g>
+    </svg>
+    <p style="color:var(--muted);font-size:.85rem;margin-top:8px;">Median sold price per month, trailing 1 months. Roughly flat over the period.</p>
+  </div>
+
+  <!-- 2b. LIVE MARKET TREND (auto-updated daily from /comps.json; hidden when no data) -->
+  <section class="chart-card" id="market-trend" data-comp-key="ICOM IC-7800" hidden
+           aria-label="Live market trend" style="margin-top:18px;">
+    <h2 style="margin:0 0 10px;border:0;padding:0;">IC-7800 market trend <span class="live-badge">live</span></h2>
+    <p id="mt-summary" style="margin:0 0 10px;"></p>
+    <svg id="mt-chart" viewBox="0 0 320 90" width="100%" role="img"
+         aria-label="Sold-price median trend"></svg>
+    <p class="fine" style="margin-top:8px;">Based on classifieds listings marked SOLD — asking prices sellers marked as sold, not confirmed sale prices. Refreshed daily from our deal-scan comp checks.</p>
+  </section>
+
+  <!-- 3. SOLD COMPS -->
+  <h2>Recent sold listings</h2>
+  <div class="table-card">
+    <table>
+      <thead><tr><th>Date sold</th><th>Item</th><th>Price</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Nov 2026</td><td>Icom IC-7800</td><td>$3,800</td><td><span class="sold-tag">SOLD</span></td></tr>
+        <tr><td>Nov 2026</td><td>Icom IC-7800</td><td>$5,600</td><td><span class="sold-tag">SOLD</span></td></tr>
+        <tr><td>Mar 2025</td><td>Icom IC-7800</td><td>$2,300</td><td><span class="sold-tag">SOLD</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 4. LIVE DEALS -->
+  <h2>Live IC-7800 deals</h2>
+  <div class="deals">
+    <p class="fine">No live below-market deals on this model right now &mdash; the good ones sell fast. <a href="#deal-alerts">Get the daily digest</a> and you&rsquo;ll see the next one before anyone else.</p>
+  </div>
+
+  <!-- 5. MODEL OVERVIEW (hand-written per model in overviews.csv — never auto-generated) -->
+  <h2>About the Icom IC-7800</h2>
+  <p>The IC-7800 was Icom&#x27;s flagship when it arrived in 2004, and it was built like one: two completely independent receivers in one very large box, each with its own preselector, DSP and audio path, 200 watts out on HF and 6 meters, an internal mains power supply, and a 7-inch colour display with a real-time spectrum scope. It is not a direct-sampling SDR. It is a double-conversion superhet with serious DSP at a low IF, which is exactly why some contesters still prefer it: the receiver manners are superb, the tracking digital preselector (DIGI-SEL) shrugs off strong nearby signals, and there are four antenna sockets plus a built-in tuner. Icom rated it at +40 dBm third-order intercept, and twenty years on a good one still feels like a flagship.
+
+The catch is that &quot;an IC-7800&quot; is not one radio. Early production had 15 kHz and 6 kHz roofing filters only; later and upgraded units added a 3 kHz roofing filter that noticeably improves close-in handling. Firmware 3.x (the PEP, Performance Enhancement Program) added the spectrum waterfall, mouse operation and in-radio remote operation. An early, un-upgraded radio is a lesser radio than a late one, and the price should say so. Ask for the serial number, the firmware version, and whether the 3 kHz filter is actually fitted, and verify all three on the radio&#x27;s own screens rather than taking the listing&#x27;s word for it.
+
+Buying used, treat it as the 20-year-old flagship it is. The display is CFL-backlit, not LED, so check it for dimming, unevenness and burn-in with the scope running. Test both receivers independently, all four antenna ports and the tuner, and insist on a sustained full-power test into a dummy load: there is a documented case of a unit blowing a final at 200 watts, being fitted with new finals and a driver, and still not transmitting, because the fault was further up the chain. A 7800 that &quot;receives fine, no TX&quot; is a bench job, not a cheap fix. It is also about 25 kg, so shipping one is a real cost and a real risk. At the current recorded median of $3,799.95, under about $2,850 is bargain territory, but on this model condition and upgrade status move the value more than the headline number does.</p>
+
+  <!-- 6. FAQ -->
+  <h2>Common questions</h2>
+  <div class="faq">
+    <details open>
+      <summary>Why does my 7800 seem right on frequency on the lower bands but 40 Hz or so low on the high bands?</summary>
+      <p>That pattern points at the reference oscillator, not the band you are on: a small reference error is invisible on 80 meters and grows with frequency, so it shows up as tens of Hz on 10 meters and 6 meters. The rig is specified at under ±0.05 ppm after warm-up. Let it warm up fully, check it against WWV or another known-accurate carrier on the highest band you use, and run the manual&#x27;s frequency calibration procedure before condemning the oven-controlled oscillator. A radio that keeps drifting after warm-up, rather than sitting at a fixed offset, is a service item.</p>
+    </details>
+    <details>
+      <summary>My IC-7800 blew a final at 200 W, I replaced the finals and it died again with no transmit. Is the fault in the main unit or the power amplifier?</summary>
+      <p>In the documented case behind this question, replacing both final MOSFETs and then the driver did not restore transmit, and every PA test-point voltage read correctly. Isolating it took bench work with a spectrum analyser to separate the drive chain from the PA. The buying lesson: a no-transmit 7800 is not automatically a final swap, and a seller&#x27;s radio should prove itself with a sustained full-power dummy-load test.</p>
+    </details>
+    <details>
+      <summary>Has this IC-7800 had the hardware upgrades: the extra roofing filter, the upgraded receiver boards, and the PEP firmware with waterfall?</summary>
+      <p>It is the question that decides what an individual radio is worth, because upgraded units are advertised exactly that way. The upgrade path adds the 3 kHz roofing filter (QST&#x27;s 2007 retest showed the close-in improvement), the spectrum waterfall and audio scope, mouse control, and remote operation with the server inside the radio. Check the filter screen for the 3 kHz option and read the firmware version on the radio itself. An early 15/6 kHz, pre-3.0 unit should be priced as the lesser radio it is.</p>
+    </details>
+  </div>
+
+  <!-- 7. MODEL-SPECIFIC ALERT -->
+  <!-- Wired to the site's Mailchimp list (same signup as the homepage). Submitting
+       opens Mailchimp's confirmation in a new tab. Note: this joins the general
+       daily digest — per-model-only emails would need extra Mailchimp setup. -->
+  <div class="alert-box" id="deal-alerts">
+    <h2>Get IC-7800 deal alerts</h2>
+    <p>Join the daily digest — one email a day when new below-market bargains are posted, including the Icom IC-7800. No spam, unsubscribe anytime.</p>
+    <form action="https://aol.us10.list-manage.com/subscribe/post?u=441753dd20abb2aaec7030997&amp;id=e37bef4cda&amp;f_id=001851e4f0" method="post" target="_blank" novalidate>
+      <input type="email" name="EMAIL" placeholder="you@example.com" required aria-label="Email address">
+      <div hidden><input type="hidden" name="tags" value="14572049"></div>
+      <div aria-hidden="true" style="position:absolute; left:-5000px;">
+        <input type="text" name="b_441753dd20abb2aaec7030997_e37bef4cda" tabindex="-1" value="">
+      </div>
+      <button type="submit">Notify Me</button>
+    </form>
+  </div>
+
+  <!-- 8. RELATED MODELS -->
+  <h2>Other Icom equipment</h2>
+  <div class="related">
+    <a href="/models/icom-ic-7000/">Icom IC-7000</a>
+    <a href="/models/icom-ic-703/">Icom IC-703+</a>
+    <a href="/models/icom-ic-706mkiig/">Icom IC-706MKIIG</a>
+    <a href="/models/icom-ic-7100/">Icom IC-7100</a>
+  </div>
+
+  <footer>
+    <p>"% below market" is an estimate based on recent comparable sale prices — condition, included accessories, and current prices can vary. Always compare before buying. Deals are spotted and tracked for the ham radio community.</p>
+    <p style="margin-top:8px;">© 2026 Ham Radio Bargains</p>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var box = document.getElementById('market-trend');
+  if (!box) return;
+  var key = box.getAttribute('data-comp-key');
+  if (!key) return;
+  fetch('/comps.json', { cache: 'no-store' }).then(function (r) {
+    return r.ok ? r.json() : null;
+  }).then(function (d) {
+    if (!d || !d.models || !d.models[key]) return;
+    var m = d.models[key], h = m.history || [];
+    if (!h.length) return;
+    var L = m.latest;
+    var fmt = function (n) { return '$' + Number(n).toLocaleString('en-US'); };
+    document.getElementById('mt-summary').innerHTML =
+      'Median of <strong>' + L.count + '</strong> logged sold listings: <strong>' + fmt(L.median) +
+      '</strong> <span style="color:var(--muted)">(range ' + fmt(L.low) + ' &ndash; ' + fmt(L.high) +
+      ' &middot; as of ' + L.date + ')</span>';
+    var W = 320, H = 90, P = 10;
+    var vals = h.map(function (p) { return p.median; });
+    var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals);
+    if (mx === mn) { mx = mn + 1; }
+    var X = function (i) { return P + (W - 2 * P) * (h.length === 1 ? 0.5 : i / (h.length - 1)); };
+    var Y = function (v) { return H - P - (H - 2 * P) * (v - mn) / (mx - mn); };
+    var pts = h.map(function (p, i) {
+      return X(i).toFixed(1) + ',' + Y(p.median).toFixed(1);
+    }).join(' ');
+    var dots = h.map(function (p, i) {
+      return '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(p.median).toFixed(1) +
+             '" r="3.5" style="fill:var(--accent)"><title>' + p.date + ': ' + fmt(p.median) +
+             ' (n=' + p.count + ')</title></circle>';
+    }).join('');
+    document.getElementById('mt-chart').innerHTML =
+      '<polyline points="' + pts + '" fill="none" stroke-width="2.5" style="stroke:var(--accent)"/>' + dots;
+    box.hidden = false;
+  }).catch(function () { /* offline or missing file: leave the section hidden */ });
+})();
+</script>
+<script>
+/* Currency conversion — display only (Leo approved 2026-11-22). USD is
+   always the primary figure and the only one the 25% math uses; these
+   lines convert the US fair value at today's rates for overseas readers
+   and stay hidden if the rates feed can't be reached. */
+(function () {
+  var boxes = document.querySelectorAll('[data-fx-fv]');
+  if (!boxes.length) return;
+  fetch('https://open.er-api.com/v6/latest/USD')
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (!d || d.result !== 'success' || !d.rates) return;
+      var R = d.rates;
+      var p = (d.time_last_update_utc || '').split(' ');
+      var when = p.length >= 4 ? (p[2] + ' ' + p[1] + ', ' + p[3]) : '';
+      function jpy(v) { var x = v * R.JPY; var y = x >= 10000 ? Math.round(x / 100) * 100 : Math.round(x / 10) * 10; return '\u00a5' + y.toLocaleString('en-US'); }
+      function cur(v, s, r) { return s + Math.round(v * r).toLocaleString('en-US'); }
+      function line(v) { return '\u2248 ' + jpy(v) + ' \u00b7 ' + cur(v, '\u20ac', R.EUR) + ' \u00b7 ' + cur(v, '\u00a3', R.GBP); }
+      function rng(lo, hi) { return jpy(lo) + '\u2013' + jpy(hi) + ' \u00b7 ' + cur(lo, '\u20ac', R.EUR) + '\u2013' + cur(hi, '\u20ac', R.EUR) + ' \u00b7 ' + cur(lo, '\u00a3', R.GBP) + '\u2013' + cur(hi, '\u00a3', R.GBP); }
+      boxes.forEach(function (b) {
+        var fv = parseFloat(b.getAttribute('data-fx-fv'));
+        var lo = parseFloat(b.getAttribute('data-fx-low'));
+        var hi = parseFloat(b.getAttribute('data-fx-high'));
+        if (!isFinite(fv)) return;
+        var html = '<div class="fx">' + line(fv) + '</div>';
+        if (isFinite(lo) && isFinite(hi)) html += '<div class="fxrange">Range \u2248 ' + rng(lo, hi) + '</div>';
+        html += '<div class="fxtier2">\u2248 ' + cur(fv, 'A$', R.AUD) + ' \u00b7 ' + cur(fv, 'C$', R.CAD) + '</div>';
+        html += '<div class="fxnote">US fair value converted at exchange rates of ' + when + ' \u2014 your local market may differ. All prices on this page are US dollars.</div>';
+        b.innerHTML = html;
+        b.hidden = false;
+        var sec = b.closest('section');
+        var rs = sec ? sec.querySelector('[data-fx-range]') : null;
+        if (rs && isFinite(lo) && isFinite(hi)) { rs.textContent = '(\u2248 ' + rng(lo, hi) + ')'; rs.hidden = false; }
+      });
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
