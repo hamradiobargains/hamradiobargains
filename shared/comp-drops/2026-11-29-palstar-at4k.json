@@ -1,0 +1,25 @@
+{
+  "model": "Palstar AT4K",
+  "slug": "palstar-at4k",
+  "searched_at": "2026-11-29T18:57:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "1 kept, THIN, median 404.96. Page had 1 sold result. Best-offer-accepted dropped: 0. Parts-only: 0. Read Description: 0. Ledger PALSTAR AT4K (2026-08-09, count 2) older than 30 days, not used. Trigger ad: $675 OBO + shipping (seller estimate $100+), no box. Search: eBay sold+completed, sort ended-recently, page 1 only, signed in as Leo, no challenge. Titles/prices/dates read from the search-results page (titles truncated); item pages not opened. Search run in the 2026-11-29 evening extras sweep (searched_at = file write time).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785873",
+    "site": "qth",
+    "ask": 675,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 404.96,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377643321585",
+      "source": "ebay",
+      "notes": "ship 47.95; title: PALSTAR AT4K Antenna Tuner Ear...; page showed $404.96 and $449.95; first (sold) price recorded",
+      "flags": []
+    }
+  ]
+}
