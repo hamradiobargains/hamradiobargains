@@ -1,0 +1,54 @@
+{
+  "model": "Icom IC-746PRO",
+  "slug": "icom-ic-746pro",
+  "searched_at": "2026-11-29T18:57:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "4 kept, median 510.00 (outlier itm 287628569438 $760.00 'Station Package', kept and flagged). Dropped Best-offer-accepted (1): itm 327335031806 $625.00 (2026-09-12). Dropped parts-only (2): itm 800803236834 (2026-10-16, shown $450.00/$600, Parts Only), itm 117397267394 $800.00 (2026-09-08, Parts Only, also best offer accepted, with SP-21 + PS). Read Description: 0. Ad ask $675 plus unspecified shipping (SignaLink included). Ledger ICOM IC-746PRO (2026-10-10) older than 30 days; ICOM IC-746 ledger is a different radio. Search: eBay sold+completed, sort ended-recently, page 1 only, signed in as Leo, no challenge. Titles/prices/dates read from the search-results page (titles truncated); item pages not opened. Search run in the 2026-11-29 evening extras sweep (searched_at = file write time).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785914",
+    "site": "qth",
+    "ask": 675,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 450,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880093300423",
+      "source": "ebay",
+      "notes": "ship 19.9; title: ICOM IC-746PRO - all mode, all...",
+      "flags": []
+    },
+    {
+      "price": 569.99,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168787985961",
+      "source": "ebay",
+      "notes": "ship 0; title: ICOM IC-746 Pro HF/VHF Transce...; page showed $569.99 and $599.99; first (sold) price recorded",
+      "flags": []
+    },
+    {
+      "price": 426,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298722157365",
+      "source": "ebay",
+      "notes": "ship 41.69; title: Icom IC-746 Pro HF/VHF Transce...; auction",
+      "flags": []
+    },
+    {
+      "price": 760,
+      "sold_date": "2026-10-10",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287628569438",
+      "source": "ebay",
+      "notes": "ship 289.99; title: Icom HF/VHF Station Package -...; OUTLIER: 1.69x median of the other kept comps (450.00); titled \"Station Package\" so likely bundle; auction",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
