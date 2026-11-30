@@ -1,0 +1,108 @@
+{
+  "run": "eham",
+  "run_date": "2026-11-30",
+  "ran_at": "2026-11-30T05:56:57-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). Two eHam page loads (classifieds pages 1-2), no individual ads opened, no challenge. Window since 2026-11-29T05:52:22-05:00 (last drop newest ad 629789). Ads 629806-629812 are dated 2026-11-28 but were not on page 1 at the last run, so treated as newly public and covered. Page 2 ends at 629806; any newly public ads 629790-629805 would be on page 3+, not scanned (page cap). Skipped non-candidates: coax switches (Alpha Delta DELTA-2B, DXE RR8-HP/RCS-10L), Bird slugs, Portable Zero rails, Hy-Gain RBD-5 kit, Retekess SWL radio, PC memory, WANTED ads; Ten-Tec Scout 555 (629819) marked Sold. eHam comp searches paused per instructions; comps via ledger (4 hits) and eBay sold (5 searches, signed in, no challenge).",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629827",
+      "site": "eham",
+      "title": "Leixen VV-898",
+      "price": 50.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "2m/70cm dual band mobile, 10W/4W. Seller: 'Excellent condition', was in work truck, DTMF mic, power cable with Anderson connectors included, NO hanging bracket. Asking $50 or reasonable offer plus shipping (WA).",
+      "work_flag": "NO hanging bracket",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629823",
+      "site": "eham",
+      "title": "Drake AC4 power supply",
+      "price": 95.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: 'Drake AC4 power supply upgraded.' $95 plus shipping. No other condition details.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629821",
+      "site": "eham",
+      "title": "Yaesu FT-891 HF Transceiver/YSK-891 Separation Kit",
+      "price": 675.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: excellent condition 9/10, used infrequently, non-smoking. Includes YSK-891 separation kit, hand mic, manuals, DC cord, MMB-82 bracket, original inner box. $675 shipped CONUS.",
+      "work_flag": "All Sales FINAL – no returns.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629820",
+      "site": "eham",
+      "title": "Yaesu FT-991A HF/VHF/UHF",
+      "price": 975.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: 9/10, used infrequently indoors, non-smoking. Includes hand mic, manual, DC cord, RT Systems software license (Mac) + USB cable, original inner box. $975 shipped CONUS.",
+      "work_flag": "All Sales FINAL – no returns.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629817",
+      "site": "eham",
+      "title": "Ten-Tec Corsair 560",
+      "price": 250.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: 70-75W output; internal speaker not working; case scratched especially top; all but one optional filter slot filled; notch control scratchy; 'could use some cleaning'. Includes powerpole power cable. $250 shipped, open to offers/trades.",
+      "work_flag": "Internal speaker is not working currently; Notch does have some scratchiness; could use some cleaning",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629813",
+      "site": "eham",
+      "title": "Alpha 8410 Legal Limit HF Amp",
+      "price": 3800.0,
+      "shipping": 150.0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: pristine, 1500W key down, factory retrofit (DC brushless axial fan + board upgrade), works flawlessly, perfect cosmetic condition. $3800 + $150 shipped CONUS or local pickup.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629812",
+      "site": "eham",
+      "title": "FOR SALE: Icom IC-7300MK2",
+      "price": 1225.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: bought new Feb 2026, under warranty, excellent condition, MARS mod done, all original accessories plus SD card. $1,225 includes UPS ground + insurance.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629811",
+      "site": "eham",
+      "title": "FS HA8DU DU1500T Antenna Tuner 2 KW",
+      "price": 525.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: as new, both boxes and manual, tested working. $525 shipped/insured CONUS, price firm.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629807",
+      "site": "eham",
+      "title": "AnyTone AT-778UV Dualband Mobile Transceiver",
+      "price": 100.0,
+      "shipping": 0,
+      "found_at": "2026-11-30",
+      "condition_notes": "Seller: like new in retail box, used very little, includes programming cable. $100 shipped.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
