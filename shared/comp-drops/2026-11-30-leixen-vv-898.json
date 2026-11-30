@@ -1,0 +1,43 @@
+{
+  "model": "Leixen VV-898",
+  "slug": "leixen-vv-898",
+  "searched_at": "2026-11-30T05:56:57-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "3 comps. Excluded VV-898S (25W, different model — 4 sales), microphones, programming cables, and an antenna. dropped 0 best-offer-accepted, 0 parts-only. Two comps share an identical title/price/shipping (128121472175, 128052867687) — possibly the same seller; not flagged as duplicate since both show as separate sales.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629827",
+    "site": "eham",
+    "ask": 50.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 42.0,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227562064911",
+      "source": "ebay",
+      "notes": "10W; Buy It Now; +$10.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 42.5,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128121472175",
+      "source": "ebay",
+      "notes": "Buy It Now; +$10.00 shipping; same title/price/shipping as 128052867687",
+      "flags": []
+    },
+    {
+      "price": 42.5,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128052867687",
+      "source": "ebay",
+      "notes": "Buy It Now; +$10.00 shipping; same title/price/shipping as 128121472175",
+      "flags": []
+    }
+  ]
+}
