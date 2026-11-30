@@ -2608,7 +2608,12 @@
                   cx.fillStyle = 'hsla(' + hue + ', 100%, 55%, ' + alpha + ')';
                   cx.fillRect((lon + 180) * 2, (90 - coords[i][1]) * 2, 2, 2);
                 }
-                auroraLayer.addLayer(L.imageOverlay(cv.toDataURL('image/png'), [[-90, -180], [90, 180]], { opacity: 0.6, interactive: false }));
+                var soft = document.createElement('canvas');
+                soft.width = 720; soft.height = 360;
+                var scx = soft.getContext('2d');
+                try { scx.filter = 'blur(3px)'; } catch (e) { /* older engines draw it sharp */ }
+                scx.drawImage(cv, 0, 0);
+                auroraLayer.addLayer(L.imageOverlay(soft.toDataURL('image/png'), [[-90, -180], [90, 180]], { opacity: 0.6, interactive: false }));
                 if (!showZones) zoneStatus('Aurora on: NOAA\'s forecast for ' + (auroraData['Forecast Time'] || 'the next half hour') + ' is drawn on the map.');
               } catch (e) { /* a failed paint leaves the map as it was */ }
             }
