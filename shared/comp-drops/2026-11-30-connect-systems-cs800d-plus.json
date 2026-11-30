@@ -1,0 +1,25 @@
+{
+  "model": "Connect Systems CS800D Plus",
+  "slug": "connect-systems-cs800d-plus",
+  "searched_at": "2026-11-30T18:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Connect Systems CS800D': 5 results in main section, 1 kept for the PLUS (thin). Not counted (different model, non-Plus CS800D): itm 327345584876 (2026-10-05, $229.00 + $35.00), itm 158371482904 (2026-10-07, $150.00 + $20.00, 'cs 800 D'). Dropped (BOA + Parts Only): itm 960242282810 (2026-11-29, $250.00 + $20.00, 'CS-800 D and CS PFD COMBO'). 1 BOA dropped, 1 parts-only dropped (same sale). Trigger ask $300 shipped CONTUS only. Kept 1, median 329.00, low 329.00, high 329.00. Thin (fewer than 3 comps).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785879",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 329,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327345599315",
+      "source": "ebay",
+      "notes": "shipping $35.00; title: CS800D PLUS Connect Systems Mobile Dual Band UHF/VHF DMR HAM, GMRS Rad... (truncated)",
+      "flags": []
+    }
+  ]
+}
