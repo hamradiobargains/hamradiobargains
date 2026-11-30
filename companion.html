@@ -262,6 +262,9 @@
         font-size:13.5px; font-weight:600; letter-spacing:.3px; text-transform:none; color:var(--text);
       }
       .map-toggles input{ accent-color:var(--accent); width:17px; height:17px; margin:0; cursor:pointer; }
+      .grid-label{ background:transparent; border:none; box-shadow:none; pointer-events:none; }
+      .grid-label-in{ display:block; transform:translate(-50%,-50%); color:#1c4e9c; font-weight:700; font-size:12.5px; letter-spacing:.4px; white-space:nowrap; text-shadow:0 0 3px #fff, 0 0 3px #fff, 0 0 4px #fff; }
+      .grid-label-in.sub{ font-size:11px; font-weight:600; }
       #hrbMap{ height:400px; border:1px solid var(--border); border-radius:8px; background:#0b0f11; }
       .leaflet-tooltip{ font-size:12px; line-height:1.4; }
       @media (max-width:560px){ #hrbMap{ height:300px; } }
@@ -616,7 +619,7 @@
 
       <section class="card map-card" id="mapCard" aria-label="Live map">
         <h2>Live map</h2>
-        <p class="sub">Your station, the station you are working, and the great-circle path between you. The yellow pins are the POTA activators on the air right now; click one to work it, same as the list above. Tick DX spots and the orange pins are the latest DX cluster spots, worked the same way. Tick Satellites and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint. Tick Lightning and the yellow dots are strikes from the last 30 minutes.</p>
+        <p class="sub">Your station, the station you are working, and the great-circle path between you. The yellow pins are the POTA activators on the air right now; click one to work it, same as the list above. Tick DX spots and the orange pins are the latest DX cluster spots, worked the same way. Tick Satellites and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint. Tick Lightning and the yellow dots are strikes from the last 30 minutes. Tick Grid squares and the map draws the Maidenhead grid, the squares hams trade on FT8 and chase for awards, with finer squares and their names as you zoom in.</p>
         <div class="map-toggles">
           <label><input type="checkbox" id="mapPinsToggle" checked /> POTA pins</label>
           <label><input type="checkbox" id="mapSessionToggle" /> Session paths</label>
@@ -624,6 +627,7 @@
           <label><input type="checkbox" id="mapDxToggle" /> DX spots</label>
           <label><input type="checkbox" id="mapSatToggle" /> Satellites</label>
           <label><input type="checkbox" id="mapBoltToggle" checked /> Lightning</label>
+          <label><input type="checkbox" id="mapGridToggle" /> Grid squares</label>
         </div>
         <div id="hrbMap" aria-label="Map of your station, your contacts, and the paths between them"></div>
       </section>
@@ -2331,6 +2335,7 @@
             var contactLayer = L.layerGroup().addTo(map);
             var stationLayer = L.layerGroup().addTo(map);
             var boltLayer = L.layerGroup().addTo(map);
+            var gridLayer = L.layerGroup().addTo(map);
             var contactPt = null;
             var showPins = !$('mapPinsToggle') || $('mapPinsToggle').checked !== false;
             var showSession = !!($('mapSessionToggle') && $('mapSessionToggle').checked === true);
@@ -2338,6 +2343,7 @@
             var showDx = !!($('mapDxToggle') && $('mapDxToggle').checked === true);
             var showSat = !!($('mapSatToggle') && $('mapSatToggle').checked === true);
             var showBolts = !$('mapBoltToggle') || $('mapBoltToggle').checked !== false;
+            var showGrid = !!($('mapGridToggle') && $('mapGridToggle').checked === true);
 
             function drawStation() {
               stationLayer.clearLayers();
@@ -2426,6 +2432,67 @@
                     pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()) + ' UTC', TIP);
                   boltLayer.addLayer(m);
                 })(boltMapList[i]);
+              }
+            }
+            /* Maidenhead grid overlay: field, square and subsquare lines
+               with locator labels, finer as you zoom. Cell names come from
+               integer cell indices, so they always agree with latLonToGrid. */
+            function gridSquareName(i, j) {
+              return String.fromCharCode(65 + Math.floor(i / 10)) + String.fromCharCode(65 + Math.floor(j / 10)) + (i % 10) + '' + (j % 10);
+            }
+            function drawGrid() {
+              gridLayer.clearLayers();
+              if (!showGrid || !map.getBounds || !map.getZoom) return;
+              var b = map.getBounds(), z = map.getZoom();
+              var w = b.getWest(), e = b.getEast(), s = Math.max(b.getSouth(), -85), n = Math.min(b.getNorth(), 85);
+              if (e < w) e += 360;
+              var FIELD = { color: '#1c4e9c', weight: 1.6, opacity: 0.6 };
+              var SQ = { color: '#1c4e9c', weight: 1, opacity: 0.45 };
+              var SUB = { color: '#1c4e9c', weight: 0.6, opacity: 0.3 };
+              function vline(lon, o) { gridLayer.addLayer(L.polyline([[s, lon], [n, lon]], o)); }
+              function hline(lat, o) { gridLayer.addLayer(L.polyline([[lat, w], [lat, e]], o)); }
+              function lines(stepLon, stepLat, o) {
+                var k0 = Math.ceil((w + 180) / stepLon - 1e-9), k1 = Math.floor((e + 180) / stepLon + 1e-9);
+                for (var k = k0; k <= k1; k++) vline(k * stepLon - 180, o);
+                var j0 = Math.ceil((s + 90) / stepLat - 1e-9), j1 = Math.floor((n + 90) / stepLat + 1e-9);
+                for (var j = j0; j <= j1; j++) hline(j * stepLat - 90, o);
+              }
+              function label(lat, lon, text, sub) {
+                if (!L.marker || !L.divIcon) return;
+                gridLayer.addLayer(L.marker([lat, lon], {
+                  icon: L.divIcon({ className: 'grid-label', html: '<span class="grid-label-in' + (sub ? ' sub' : '') + '">' + text + '</span>', iconSize: null }),
+                  interactive: false, keyboard: false
+                }));
+              }
+              function cellLabels(stepLon, stepLat, nameFn, sub) {
+                var i0 = Math.floor((w + 180) / stepLon), i1 = Math.floor((e + 180) / stepLon);
+                var j0 = Math.floor((s + 90) / stepLat), j1 = Math.floor((n + 90) / stepLat);
+                if ((i1 - i0 + 1) * (j1 - j0 + 1) > 240) return;
+                for (var i = i0; i <= i1; i++) for (var j = j0; j <= j1; j++) {
+                  var clon = i * stepLon - 180 + stepLon / 2, clat = j * stepLat - 90 + stepLat / 2;
+                  if (clon < w || clon > e || clat < s || clat > n) continue;
+                  label(clat, clon > 180 ? clon - 360 : clon, nameFn(i, j), sub);
+                }
+              }
+              function fieldName(i, j) { return String.fromCharCode(65 + i) + String.fromCharCode(65 + j); }
+              if (z <= 4) {
+                lines(20, 10, FIELD);
+                cellLabels(20, 10, fieldName, false);
+              } else if (z === 5) {
+                lines(2, 1, SQ); lines(20, 10, FIELD);
+                cellLabels(20, 10, fieldName, false);
+              } else if (z <= 8) {
+                lines(2, 1, SQ); lines(20, 10, FIELD);
+                cellLabels(2, 1, gridSquareName, false);
+              } else if (z <= 10) {
+                lines(2 / 24, 1 / 24, SUB); lines(2, 1, SQ); lines(20, 10, FIELD);
+                cellLabels(2, 1, gridSquareName, false);
+              } else {
+                lines(2 / 24, 1 / 24, SUB); lines(2, 1, SQ);
+                cellLabels(2 / 24, 1 / 24, function (i, j) {
+                  return gridSquareName(Math.floor(i / 24), Math.floor(j / 24)) +
+                    String.fromCharCode(97 + (i % 24)) + String.fromCharCode(97 + (j % 24));
+                }, true);
               }
             }
             function drawSats() {
@@ -2551,6 +2618,11 @@
               showBolts = $('mapBoltToggle').checked === true;
               drawBolts();
             });
+            if ($('mapGridToggle')) $('mapGridToggle').addEventListener('change', function () {
+              showGrid = $('mapGridToggle').checked === true;
+              drawGrid();
+            });
+            if (map.on) map.on('moveend', function () { drawGrid(); });
             MAP = {
               contact: function (lat, lon, label) {
                 var la = parseFloat(lat), lo = parseFloat(lon);
@@ -2578,6 +2650,7 @@
             drawDx();
             drawSats();
             drawBolts();
+            drawGrid();
             if (showDx) dxSetEnabled(true);
             if (showSat) satSetEnabled(true);
             setInterval(drawGray, 60000);
