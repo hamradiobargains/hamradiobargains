@@ -1,0 +1,34 @@
+{
+  "model": "Ten-Tec Jupiter (538)",
+  "slug": "ten-tec-jupiter",
+  "searched_at": "2026-11-29T18:57:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "2 kept, THIN, median 550.00. Dropped Best-offer-accepted (1): itm 317760341388 $799.00 (2026-09-13, 'Black Face Green Screen'). Excluded as accessory: three Ten-Tec 302 keypad sales. Trigger ad is the Blue Screen version, $600 shipped/insured; comps do not say screen color. Matches ledger TEN-TEC JUPITER (2026-10-21, count 2, median 550) which is older than 30 days and count<3. Search: eBay sold+completed, sort ended-recently, page 1 only, signed in as Leo, no challenge. Titles/prices/dates read from the search-results page (titles truncated); item pages not opened. Search run in the 2026-11-29 evening extras sweep (searched_at = file write time).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785887",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 500,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117474711773",
+      "source": "ebay",
+      "notes": "ship 60.0; title: ten tec jupiter...",
+      "flags": []
+    },
+    {
+      "price": 600,
+      "sold_date": "2026-09-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178462714705",
+      "source": "ebay",
+      "notes": "ship 48.5; title: Ten-Tec 538 Jupiter Ham Radio...",
+      "flags": []
+    }
+  ]
+}
