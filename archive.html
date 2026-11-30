@@ -413,6 +413,20 @@ console.error(e);
 
 // Shared tokenizer: split on non-alphanumerics AND on letter<->digit
 // transitions, so "ts480", "ts-480" and "TS 480" all tokenize identically.
+// Known brand misspellings, corrected before matching (added 2026-11-30):
+// visitors typed "xiaegu"/"xiagu" for Xiegu and "yeasu" for Yaesu and got a
+// missed search for models the book already covers. Explicit list only, no
+// fuzzy matching; extend it when a missed search proves another one.
+const BRAND_FIX = { xiaegu: 'xiegu', xiagu: 'xiegu', xeigu: 'xiegu', yeasu: 'yaesu' };
+function fixBrandQuery(kw) {
+return kw.replace(/[a-z]+/gi, w => {
+const lw = w.toLowerCase();
+if (BRAND_FIX[lw]) return BRAND_FIX[lw];
+for (const bad in BRAND_FIX) if (lw.startsWith(bad) && lw.length > bad.length) return BRAND_FIX[bad] + lw.slice(bad.length);
+return w;
+});
+}
+
 const tok = s => s.toLowerCase().split(/[^a-z0-9]+|(?<=[a-z])(?=[0-9])|(?<=[0-9])(?=[a-z])/).filter(Boolean);
 
 function matchesKeyword(item, kw) {
@@ -671,9 +685,10 @@ window.goatcounter.count({ path: 'checker-search/' + kw.replace(/[^a-z0-9]+/g, '
 }
 } catch (e) {}
 
-const matches = allDeals.filter(d => matchesKeyword(d.item, kw));
-const compMatches = (compModels || []).filter(m => matchesKeyword(m.key, kw));
-const kwToks = tok(kw);
+const kwF = fixBrandQuery(kw);
+const matches = allDeals.filter(d => matchesKeyword(d.item, kw) || matchesKeyword(d.item, kwF));
+const compMatches = (compModels || []).filter(m => matchesKeyword(m.key, kw) || matchesKeyword(m.key, kwF));
+const kwToks = tok(kwF);
 
 // Current recorded sales lead \u2014 but only a comp entry built on 3+
 // sales is solid enough to headline. The archive's numbers are the fair
