@@ -1,0 +1,63 @@
+{
+  "model": "Kenwood TS-570D",
+  "slug": "kenwood-ts-570d",
+  "searched_at": "2026-11-29T18:57:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "5 kept, median 499.99. Dropped Best-offer-accepted (2): itm 298667013333 $439.95 and itm 278378966573 $575.00 (both 2026-09-18). Dropped parts-only (2): itm 327406559212 $367.00 (2026-10-22, auction, Parts Only, ship 31.79), itm 188934017206 $351.96 (2026-09-22, auction, Parts Only). Read Description: 0. TS-570S and TS-570DG/DSG kept separate and excluded. Ledger KENWOOD TS-570D (2026-10-09) older than 30 days, not used. Search: eBay sold+completed, sort ended-recently, page 1 only, signed in as Leo, no challenge. Titles/prices/dates read from the search-results page (titles truncated); item pages not opened. Search run in the 2026-11-29 evening extras sweep (searched_at = file write time).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785810",
+    "site": "qth",
+    "ask": 490,
+    "shipping": 42.5
+  },
+  "comps": [
+    {
+      "price": 400,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198700168899",
+      "source": "ebay",
+      "notes": "ship 0; title: Kenwood TS-570D HF Radio Trans...; auction",
+      "flags": []
+    },
+    {
+      "price": 405,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198671323460",
+      "source": "ebay",
+      "notes": "ship 22.61; title: Kenwood TS-570D HF Radio Trans...; auction",
+      "flags": []
+    },
+    {
+      "price": 600,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227491381614",
+      "source": "ebay",
+      "notes": "ship 0; title: Kenwood TS-570D with Kenwood D...; title says \"with Kenwood D...\" (truncated), extras unclear",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 499.99,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188983705251",
+      "source": "ebay",
+      "notes": "ship 75.6; title: Kenwood TS-570D HF Transceiver...",
+      "flags": []
+    },
+    {
+      "price": 585,
+      "sold_date": "2026-09-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407122489473",
+      "source": "ebay",
+      "notes": "ship 0; title: Kenwood TS-570D HF Amateur Rad...",
+      "flags": []
+    }
+  ]
+}
