@@ -2601,7 +2601,10 @@
                 var coords = auroraData.coordinates || [];
                 for (var i = 0; i < coords.length; i++) {
                   var v = coords[i][2];
-                  if (v < 2) continue;
+                  /* OVATION sprinkles 1-3% model noise along the equator
+                     (lat -1/0 rows, most longitudes); under 5% is not a
+                     visible aurora anyway, so it never gets painted. */
+                  if (v < 5) continue;
                   var lon = coords[i][0] > 180 ? coords[i][0] - 360 : coords[i][0];
                   var hue = 120 - Math.min(120, v * 1.2);
                   var alpha = Math.min(0.85, 0.15 + v / 70);
