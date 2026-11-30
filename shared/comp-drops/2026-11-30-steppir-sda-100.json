@@ -1,0 +1,25 @@
+{
+  "model": "SteppIR SDA-100",
+  "slug": "steppir-sda-100",
+  "searched_at": "2026-11-30T18:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'SteppIR SDA-100': 3 results, 1 kept (thin). Dropped parts-only: itm 178526568640 (2026-09-25, $249.99 + $23.87, condition label Parts Only, title 'SteppIR SDA-100 Ham Radio Antenna Rotator Controller C...'), itm 820020671074 (2026-09-04, $149.99 + $12.28, 'For Parts Powers On READ'). 0 BOA, 0 Read Description. Trigger ask $499 shipped CONUS. Kept 1, median 300.00, low 300.00, high 300.00. Thin (fewer than 3 comps).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785920",
+    "site": "qth",
+    "ask": 499,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 300,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178457051169",
+      "source": "ebay",
+      "notes": "shipping $29.50; title: SteppIR SDA-100 Ham Radio Antenna Rotator Controller (nice condition)",
+      "flags": []
+    }
+  ]
+}
