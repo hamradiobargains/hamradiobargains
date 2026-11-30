@@ -1,0 +1,56 @@
+{
+  "model": "Yaesu FTM-100DR",
+  "slug": "yaesu-ftm-100dr",
+  "searched_at": "2026-11-30T18:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu FTM-100DR': 37 results in main section, mostly mics/cables (excluded as accessories). 4 kept. Dropped: 1 parts-only (itm 117392595443, sold 2026-09-11, $279.00 + $12.62, title 'Works but Speaker...', condition label Parts Only). 0 BOA, 0 Read Description. Not counted for model separation: itm 257825450610 (2026-11-03, $325.00, 'FTM-100D' with optional FVS-2 voice module - identity vs DR not certain) and itm 920064332374 (2026-10-23, $285.00, title 'FTM-100DR/DE' - mixed model title). Also seen: itm 334779395141 FTM-400 MARS/CAP modification file, $39 (not a unit). itm 168852184559 and 960075618979 look like the same seller's repeated listing (possible duplicate). Kept 4, median 289.99, low 249.99, high 300.00.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785866",
+    "site": "qth",
+    "ask": 275,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 289.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168852184559",
+      "source": "ebay",
+      "notes": "shipping $16.99; title: Yaesu FTM-100DR Dual Band C4FM Digital Transceiver 144/430MHz, Box + Manual (title truncated on results page)",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 300,
+      "sold_date": "2026-11-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/880083612316",
+      "source": "ebay",
+      "notes": "shipping $37.94; title: Yaesu FTM-100DR Ham Radio Dual-Band Transceiver (US version, unused)",
+      "flags": []
+    },
+    {
+      "price": 289.99,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960075618979",
+      "source": "ebay",
+      "notes": "shipping $16.99; same title and price as itm 168852184559 (likely same seller relisting)",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-09-26",
+      "condition": "Open Box (condition label not captured; title says Open Box Unused Complete)",
+      "url": "https://www.ebay.com/itm/178530293298",
+      "source": "ebay",
+      "notes": "shipping $8.08; title: Yaesu FTM-100DR C4FM FM Dual Band Mobile Radio Open Box Unused Complete SCU-20 ... (truncated)",
+      "flags": []
+    }
+  ]
+}
