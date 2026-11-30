@@ -1,0 +1,25 @@
+{
+  "model": "Icom IC-765",
+  "slug": "icom-ic-765",
+  "searched_at": "2026-11-30T17:57:49-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1: kept 1 — thin. Dropped 2 best-offer-accepted (366707175006, 227537441298), dropped 2 parts-only (117516615608, 117510281428). Boards, knobs, filters, manuals and other parts excluded.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/137976400392",
+    "site": "ebay",
+    "ask": 749.95,
+    "shipping": 96.4
+  },
+  "comps": [
+    {
+      "price": 700.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206671540634",
+      "source": "ebay",
+      "notes": "Buy It Now. +$76.72 shipping. Title: \"(very nice)\".",
+      "flags": []
+    }
+  ]
+}
