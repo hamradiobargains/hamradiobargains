@@ -1,0 +1,81 @@
+{
+  "model": "Drake R-4B",
+  "slug": "drake-r-4b",
+  "searched_at": "2026-11-30T17:57:49-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1: kept 7 — solid set. Dropped 5 best-offer-accepted (227623307176, 366687916818, 366656823216, 147640164359, 237089306729), dropped 4 parts-only (227626428300, 840133107371, 366764531577, 307207369098). Excluded R-4C and R-4A (different models), B-line bundles with T-4XB, and parts/manuals/crystals. Outliers: none.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/377690634437",
+    "site": "ebay",
+    "ask": 299.0,
+    "shipping": 39.69
+  },
+  "comps": [
+    {
+      "price": 185.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377681867246",
+      "source": "ebay",
+      "notes": "Fixed price or Best Offer (not accepted offer). +$96.39 shipping.",
+      "flags": []
+    },
+    {
+      "price": 179.95,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377631764052",
+      "source": "ebay",
+      "notes": "Auction, final bid. +$23.34 shipping.",
+      "flags": []
+    },
+    {
+      "price": 185.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820280763404",
+      "source": "ebay",
+      "notes": "Buy It Now. +$45.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 240.0,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257795715084",
+      "source": "ebay",
+      "notes": "Fixed price or Best Offer (not accepted offer). +$75.33 shipping. Includes Drake MS-4 speaker.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327422924260",
+      "source": "ebay",
+      "notes": "Buy It Now. +$39.99 shipping. Title: \"WORKS\".",
+      "flags": []
+    },
+    {
+      "price": 215.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206587012211",
+      "source": "ebay",
+      "notes": "Fixed price or Best Offer (not accepted offer). +$34.54 shipping. With manual.",
+      "flags": []
+    },
+    {
+      "price": 219.99,
+      "sold_date": "2026-09-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327338883583",
+      "source": "ebay",
+      "notes": "Buy It Now. +$39.99 shipping. Title: \"WORKS\".",
+      "flags": []
+    }
+  ]
+}
