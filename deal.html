@@ -170,6 +170,7 @@ async src="//gc.zgo.at/count.js"></script>
 
 <div id="content">
 <div class="card">
+<div id="sold-banner" style="display:none;margin:0 0 14px;padding:12px 14px;background:#402626;border:1px solid #8a4a4a;border-radius:8px;color:#f3c1c1;font-size:15px;font-weight:600;"></div>
 <div class="item-title" id="item-title"></div>
 <div class="item-date" id="item-date"></div>
 <div class="badge" id="item-badge"></div>
@@ -201,6 +202,16 @@ async src="//gc.zgo.at/count.js"></script>
 </div>
 
 <a class="listing-btn" id="go-to-listing" href="#" target="_blank" rel="noopener noreferrer">Go to Listing &rarr;</a>
+
+<div id="sold-paths" style="display:none;">
+<div class="card" style="margin-top:16px;">
+<div class="section-title">Where to go instead</div>
+<p style="margin:0;line-height:1.55;">Deals that clear our around-25% rule move fast, most are gone in days. Here's how to catch the next one:</p>
+<a class="listing-btn" href="./" style="margin-top:14px;">See today's deals &rarr;</a>
+<a class="listing-btn" href="/deal-alerts/" style="margin-top:10px;">Get deal alerts &rarr;</a>
+<a class="listing-btn" href="/models/" style="margin-top:10px;">Browse the model library &rarr;</a>
+</div>
+</div>
 
 <p class="disclaimer">"% below market" and the comparison figures above are estimates based on recent comparable sale prices — condition, included accessories, and current prices can vary. Always compare before buying.</p>
 </div>
@@ -292,7 +303,7 @@ compLow: d.compLow == null ? '' : String(d.compLow),
 compHigh: d.compHigh == null ? '' : String(d.compHigh),
 workFlag: '',
 secondLook: '',
-notes: d.notes || ''
+notes: d.notes || d.note || ''
 };
 }
 function adaptTech(d) {
@@ -309,7 +320,7 @@ compLow: '',
 compHigh: '',
 workFlag: d.work_flag || '',
 secondLook: '',
-notes: ''
+notes: d.notes || d.note || ''
 };
 }
 function adaptSecond(d) {
@@ -373,9 +384,17 @@ err.style.display = 'block';
 err.innerHTML = msg + '<br><br><a class="back-link" href="./" style="display:inline-block;">&larr; Back to all deals</a>';
 }
 
-function render(deal) {
+function render(deal, soldRec) {
 document.getElementById('status').style.display = 'none';
 document.getElementById('content').style.display = 'block';
+
+const banner = document.getElementById('sold-banner');
+if (soldRec) {
+banner.style.display = 'block';
+banner.textContent = 'SOLD. This one was marked sold on ' + (longDate(soldRec.soldDate) || soldRec.soldDate) + '. The figures below are the record of the deal while it was live.';
+} else {
+banner.style.display = 'none';
+}
 
 document.getElementById('item-title').textContent = deal.item;
 document.getElementById('item-date').textContent = deal.date ? `Flagged ${deal.date}` : '';
@@ -434,8 +453,8 @@ compBody.innerHTML = `
 <div class="lbl">Median price</div>
 </div>
 </div>
-<p class="comp-note">This listing was compared against ${compCount} recent comparable sales of similar equipment. Its asking price is ${deal.pctBelow || 'significantly'} below the median of those sales.</p>
-<p class="seller-note">We've done the math on pricing, but we haven't checked out the seller — that part's on you, the same as it would be anywhere else online. Take a look at their feedback and history before you buy.</p>
+<p class="comp-note">This listing was compared against ${compCount} recent comparable sales of similar equipment. Its asking price ${soldRec ? 'was' : 'is'} ${deal.pctBelow || 'significantly'} below the median of those sales.</p>
+${soldRec ? '<p class="seller-note">This one is gone. The math above is the record of what it was listed at against real recorded sales, which is the same check every deal on the board gets.</p>' : '<p class="seller-note">We\'ve done the math on pricing, but we haven\'t checked out the seller — that part\'s on you, the same as it would be anywhere else online. Take a look at their feedback and history before you buy.</p>'}
 `;
 } else {
 compCard.style.display = 'none';
@@ -450,7 +469,11 @@ notesCard.style.display = 'none';
 }
 
 const link = document.getElementById('go-to-listing');
-if (deal.link) {
+const soldPaths = document.getElementById('sold-paths');
+if (soldRec) {
+link.style.display = 'none';
+soldPaths.style.display = 'block';
+} else if (deal.link) {
 link.href = deal.link;
 } else {
 link.style.display = 'none';
@@ -515,7 +538,12 @@ if (!match) {
 showStory(linkParam);
 return;
 }
-render(match);
+// A deal can be sold while it is still in a live feed (sold listings stay
+// on the board for 7 days). Check the sold record before rendering so a
+// sold card never presents as a live deal.
+fetch('sold.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
+.then(sold => render(match, sold[linkParam] || null))
+.catch(() => render(match, null));
 })
 .catch(e => showError(e.message || 'Something went wrong loading this deal.'));
 }
