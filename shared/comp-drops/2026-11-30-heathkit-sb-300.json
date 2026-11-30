@@ -1,0 +1,36 @@
+{
+  "model": "Heathkit SB-300",
+  "slug": "heathkit-sb-300",
+  "searched_at": "2026-11-30T17:57:49-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1: kept 2 — thin. Dropped 1 best-offer-accepted (147605342950, also parts-only/untested), dropped 2 parts-only (407266317848, 178440566406 'frozen controls'). Accessories, LMO, cords, kits, converter excluded. Outliers flagged: $260.00 (only 2 comps, so the outlier test is weak).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/227640218592",
+    "site": "ebay",
+    "ask": 325.0,
+    "shipping": 17.66
+  },
+  "comps": [
+    {
+      "price": 260.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168784425136",
+      "source": "ebay",
+      "notes": "OUTLIER: $260.00 vs ~$150.00 median for the rest. Buy It Now. +$31.42 shipping. Title: \"CW, SSB, AM filters - Very good condit[ion]\".",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366704612016",
+      "source": "ebay",
+      "notes": "Fixed price or Best Offer (not accepted offer). Shipping not shown.",
+      "flags": []
+    }
+  ]
+}
