@@ -622,7 +622,7 @@
 
       <section class="card map-card" id="mapCard" aria-label="Live map">
         <h2>Live map</h2>
-        <p class="sub">Your station, the station you are working, and the great-circle path between you. The yellow pins are the POTA activators on the air right now; click one to work it, same as the list above. Tick DX spots and the orange pins are the latest DX cluster spots, worked the same way. Tick Satellites and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint. Tick Lightning and the yellow dots are strikes from the last 30 minutes. Tick Grid squares and the map draws the Maidenhead grid, the squares hams trade on FT8 and chase for awards, with finer squares and their names as you zoom in. Tick Zones, or just pick CQ or ITU beside it, and the map outlines that zone system and numbers each zone, the zones contests and awards are scored by. Zone boundaries from HB9HIL's open data. Tick Aurora and the map shades NOAA's aurora forecast for the next half hour, where the northern and southern lights are likely to show.</p>
+        <p class="sub">Your station, the station you are working, and the great-circle path between you. The yellow pins are the POTA activators on the air right now; click one to work it, same as the list above. Tick DX spots and the orange pins are the latest DX cluster spots, worked the same way. Tick Satellites and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint. Tick Lightning and the yellow dots are strikes from the last 30 minutes. Tick Grid squares and the map draws the Maidenhead grid, the squares hams trade on FT8 and chase for awards, with finer squares and their names as you zoom in. Tick Zones, or just pick CQ or ITU beside it, and the map outlines that zone system and numbers each zone, the zones contests and awards are scored by. Zone boundaries from HB9HIL's open data. Tick Aurora and the map shades NOAA's aurora forecast for the next half hour, where the northern and southern lights are likely to show. Tick Moon and the map marks the spot where the moon is directly overhead, shades the half of the earth where the moon is up, and hovering its marker tells the distance, how much of it is lit, and where it sits in your own sky, the numbers moonbounce operators steer by.</p>
         <div class="map-toggles">
           <label><input type="checkbox" id="mapPinsToggle" checked /> POTA pins</label>
           <label><input type="checkbox" id="mapSessionToggle" /> Session paths</label>
@@ -637,6 +637,7 @@
             <label><input type="radio" name="zoneKind" id="zoneKindItu" /> ITU</label>
           </span>
           <label><input type="checkbox" id="mapAuroraToggle" /> Aurora</label>
+          <label><input type="checkbox" id="mapMoonToggle" /> Moon</label>
         </div>
         <div class="zone-status" id="zoneStatus" aria-live="polite"></div>
         <div id="hrbMap" aria-label="Map of your station, your contacts, and the paths between them"></div>
@@ -2323,6 +2324,82 @@
           pts.push([pole, -180]);
           return pts;
         }
+
+        // Where the moon is, right now: geocentric ecliptic position by
+        // the standard low-precision lunar series (Schlyter's method,
+        // good to a few arcminutes, plenty for a map footprint), with
+        // the major perturbation terms, its distance, the lit fraction
+        // from the sun-moon elongation, and the sublunar point (the
+        // spot where the moon stands straight overhead). Pure function.
+        function moonPosition(date) {
+          var rad = Math.PI / 180;
+          var d = date.valueOf() / 86400000 - 0.5 + 2440588 - 2451545; // days since J2000.0
+          function rev(x) { return x - Math.floor(x / 360) * 360; }
+          var N = rev(125.1228 - 0.0529538083 * d);        // longitude of ascending node
+          var w = rev(318.0634 + 0.1643573223 * d);        // argument of perigee
+          var M = rev(115.3654 + 13.0649929509 * d);       // moon mean anomaly
+          var Ms = rev(356.0470 + 0.9856002585 * d);       // sun mean anomaly
+          var D = rev(297.8502 + 12.1907491202 * d);       // mean elongation
+          var F = rev(93.2721 + 13.0654577020 * d);        // argument of latitude
+          var inc = 5.1454 * rad, e = 0.0549, a = 60.2666; // Earth radii
+          var Mr = M * rad;
+          var E0 = M + (180 / Math.PI) * e * Math.sin(Mr) * (1 + e * Math.cos(Mr));
+          var E1 = E0 - (E0 - (180 / Math.PI) * e * Math.sin(E0 * rad) - M) / (1 - e * Math.cos(E0 * rad));
+          var Er = E1 * rad;
+          var xv = a * (Math.cos(Er) - e), yv = a * Math.sqrt(1 - e * e) * Math.sin(Er);
+          var v = Math.atan2(yv, xv), r = Math.sqrt(xv * xv + yv * yv);
+          var vw = v / rad + w;
+          var Nr = N * rad, vr = vw * rad;
+          var xh = r * (Math.cos(Nr) * Math.cos(vr) - Math.sin(Nr) * Math.sin(vr) * Math.cos(inc));
+          var yh = r * (Math.sin(Nr) * Math.cos(vr) + Math.cos(Nr) * Math.sin(vr) * Math.cos(inc));
+          var zh = r * (Math.sin(vr) * Math.sin(inc));
+          var lon = rev(Math.atan2(yh, xh) / rad), lat = Math.atan2(zh, Math.sqrt(xh * xh + yh * yh)) / rad;
+          var Dr = D * rad, Fr = F * rad, Msr = Ms * rad;
+          lon += -1.274 * Math.sin(Mr - 2 * Dr) + 0.658 * Math.sin(2 * Dr) - 0.186 * Math.sin(Msr)
+               - 0.059 * Math.sin(2 * Mr - 2 * Dr) - 0.057 * Math.sin(Mr - 2 * Dr + Msr)
+               + 0.053 * Math.sin(Mr + 2 * Dr) + 0.046 * Math.sin(2 * Dr - Msr)
+               + 0.041 * Math.sin(Mr - Msr) - 0.035 * Math.sin(Dr) - 0.031 * Math.sin(Mr + Msr)
+               - 0.015 * Math.sin(2 * Fr - 2 * Dr) + 0.011 * Math.sin(Mr - 4 * Dr);
+          lat += -0.173 * Math.sin(Fr - 2 * Dr) - 0.055 * Math.sin(Mr - Fr - 2 * Dr)
+               - 0.046 * Math.sin(Mr + Fr - 2 * Dr) + 0.033 * Math.sin(Fr + 2 * Dr)
+               + 0.017 * Math.sin(2 * Mr + Fr);
+          r += -0.58 * Math.cos(Mr - 2 * Dr) - 0.46 * Math.cos(2 * Dr);
+          var lonR = lon * rad, latR = lat * rad;
+          var xe = r * Math.cos(lonR) * Math.cos(latR);
+          var ye = r * Math.sin(lonR) * Math.cos(latR);
+          var ze = r * Math.sin(latR);
+          var obl = (23.4393 - 3.563e-7 * d) * rad;
+          var yeq = ye * Math.cos(obl) - ze * Math.sin(obl);
+          var zeq = ye * Math.sin(obl) + ze * Math.cos(obl);
+          var ra = Math.atan2(yeq, xe) / rad;              // degrees
+          var dec = Math.atan2(zeq, Math.sqrt(xe * xe + yeq * yeq)) / rad;
+          var gmst = 280.16 + 360.9856235 * d;             // degrees, as in sunPosition
+          var subLon = gcWrapLon(-(gmst - ra));
+          // The sun's ecliptic longitude, same approximation as sunPosition
+          var Msun = rad * (357.5291 + 0.98560028 * d);
+          var sunLon = (Msun + rad * (1.9148 * Math.sin(Msun) + 0.02 * Math.sin(2 * Msun) + 0.0003 * Math.sin(3 * Msun)) + rad * 102.9372 + Math.PI) / rad;
+          var cosElong = Math.cos(latR) * Math.cos((lon - sunLon) * rad);
+          var illum = (1 - cosElong) / 2;
+          return { dec: dec, ra: ra, gmst: gmst, subLat: dec, subLon: subLon, distKm: r * 6378.14, illum: illum };
+        }
+        // The moon-up half of the earth as a polygon: the boundary runs
+        // at 90 degrees from the sublunar point (same construction as
+        // graylinePolygon), closed around the pole on the moon's side.
+        function moonlightPolygon(date) {
+          var moon = moonPosition(date);
+          var tanDec = Math.tan(moon.dec * Math.PI / 180);
+          var pts = [];
+          for (var lon = -180; lon <= 180; lon += 3) {
+            var h = (lon - moon.subLon) * Math.PI / 180;
+            var lat = Math.atan(-Math.cos(h) / tanDec) * 180 / Math.PI;
+            if (isNaN(lat)) lat = 0;
+            pts.push([lat, lon]);
+          }
+          var pole = moon.dec > 0 ? 90 : -90;
+          pts.push([pole, 180]);
+          pts.push([pole, -180]);
+          return pts;
+        }
         (function initMap() {
           var card = $('mapCard');
           if (!window.L || !card || !$('hrbMap')) {
@@ -2348,6 +2425,7 @@
             var gridLayer = L.layerGroup().addTo(map);
             var zoneLayer = L.layerGroup().addTo(map);
             var auroraLayer = L.layerGroup().addTo(map);
+            var moonLayer = L.layerGroup().addTo(map);
             var contactPt = null;
             var showPins = !$('mapPinsToggle') || $('mapPinsToggle').checked !== false;
             var showSession = !!($('mapSessionToggle') && $('mapSessionToggle').checked === true);
@@ -2364,6 +2442,7 @@
             var auroraData = null;
             var auroraFetchedAt = 0;
             var auroraLoading = false;
+            var showMoon = !!($('mapMoonToggle') && $('mapMoonToggle').checked === true);
 
             function drawStation() {
               stationLayer.clearLayers();
@@ -2620,6 +2699,34 @@
                 if (!showZones) zoneStatus('Aurora on: NOAA\'s forecast for ' + (auroraData['Forecast Time'] || 'the next half hour') + ' is drawn on the map.');
               } catch (e) { /* a failed paint leaves the map as it was */ }
             }
+            // The moon layer: the sublunar point, the moon-up half of
+            // the earth shaded pale, and a hover readout with the EME
+            // numbers (distance, lit fraction, azimuth and elevation
+            // from your own station). Pure math, no feed to fail.
+            function drawMoon() {
+              moonLayer.clearLayers();
+              if (!showMoon) return;
+              var now = new Date();
+              var moon = moonPosition(now);
+              moonLayer.addLayer(L.polygon(moonlightPolygon(now), {
+                stroke: false, fillColor: '#dfe8ff', fillOpacity: 0.10, interactive: false
+              }));
+              var rad = Math.PI / 180;
+              var H = (moon.gmst + ORIGIN.lon - moon.ra) * rad;
+              var phi = ORIGIN.lat * rad, decR = moon.dec * rad;
+              var alt = Math.asin(Math.sin(decR) * Math.sin(phi) + Math.cos(decR) * Math.cos(phi) * Math.cos(H)) / rad;
+              var az = (Math.atan2(Math.sin(H), Math.cos(H) * Math.sin(phi) - Math.tan(decR) * Math.cos(phi)) / rad + 180) % 360;
+              var dist = Math.round(moon.distKm).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+              var tip = '<strong>The Moon</strong><br>' + dist + ' km away &middot; ' + Math.round(moon.illum * 100) + '% lit<br>' +
+                (alt >= 0
+                  ? 'From your station: azimuth ' + Math.round(az) + '&deg;, elevation ' + Math.round(alt) + '&deg;'
+                  : 'Below your horizon right now');
+              var dot = L.circleMarker([moon.subLat, moon.subLon], {
+                radius: 7, color: '#0f1417', weight: 1.5, fillColor: '#f4f1de', fillOpacity: 0.95
+              });
+              dot.bindTooltip(tip, TIP);
+              moonLayer.addLayer(dot);
+            }
             function drawSats() {
               satLayer.clearLayers();
               if (!showSat || !window.satellite || !satRecs.length) return;
@@ -2766,6 +2873,10 @@
               if (!showAurora && !showZones) zoneStatus('');
               drawAurora();
             });
+            if ($('mapMoonToggle')) $('mapMoonToggle').addEventListener('change', function () {
+              showMoon = $('mapMoonToggle').checked === true;
+              drawMoon();
+            });
             MAP = {
               contact: function (lat, lon, label) {
                 var la = parseFloat(lat), lo = parseFloat(lon);
@@ -2775,6 +2886,7 @@
               },
               stationMoved: function () {
                 drawStation();
+                drawMoon();
                 drawContact(false);
                 drawSession();
                 for (var i = 0; i < satRecs.length; i++) { satRecs[i].pass = null; satRecs[i].passDone = false; }
@@ -2796,11 +2908,13 @@
             drawGrid();
             drawZones();
             drawAurora();
+            drawMoon();
             if (showDx) dxSetEnabled(true);
             if (showSat) satSetEnabled(true);
             setInterval(drawGray, 60000);
             setInterval(drawBolts, 30000);
             setInterval(drawAurora, 60000);
+            setInterval(drawMoon, 60000);
             gc('companion-map');
           } catch (e) {
             MAP = null;
