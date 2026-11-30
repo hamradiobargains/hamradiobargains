@@ -1,0 +1,45 @@
+{
+  "model": "Elecraft K2",
+  "slug": "elecraft-k2",
+  "searched_at": "2026-11-30T17:57:49-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1: kept 3 plain K2 / K2 10W units. Trigger listing does not say 10W or K2/100 — model identity is the base K2; K2/100 and 'K2 100W' sales (880096613668, 117499363539, 137359885946, 178298300245) excluded as a different model. Dropped 0 best-offer-accepted K2 units (1 BOA was a K2 100W bundle, already excluded; 1 BOA was an upgrade-kit lot). Dropped 2 parts-only (267810929344 'Sold As is Untested' body, 336778193241 'FOR PARTS NOT WORKING'). Parts, decoders, amps, brochures excluded. Outliers flagged: $1550.00. Note: comp 287731332656 has the same title format as the trigger seller's listing; seller not verified.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/137976401962",
+    "site": "ebay",
+    "ask": 799.0,
+    "shipping": 33.81
+  },
+  "comps": [
+    {
+      "price": 825.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287731332656",
+      "source": "ebay",
+      "notes": "Auction, final bid. +$39.00 shipping. Title: \"Amateur Radio Transceiver. Elecraft K2\" (power version not stated).",
+      "flags": []
+    },
+    {
+      "price": 1550.0,
+      "sold_date": "2026-10-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/267805888306",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,550.00 vs ~$912.50 median for the rest. Auction, final bid. +$9.42 shipping. Title: \"Elecraft K2 10W\"; eBay condition Brand New.",
+      "flags": []
+    },
+    {
+      "price": 999.99,
+      "sold_date": "2026-09-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147547185035",
+      "source": "ebay",
+      "notes": "Buy It Now. Free shipping. Title: \"K2 10W ... + Manual (many options\".",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
