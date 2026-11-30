@@ -1,0 +1,83 @@
+{
+  "model": "Drake AC-4",
+  "slug": "drake-ac-4",
+  "searched_at": "2026-11-30T05:56:57-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "dropped 5 best-offer-accepted (AC-4 units). dropped 3 parts-only (AC-4 units). Excluded MS-4 speaker + AC-4 power supply combos (10, different item), station bundles, rebuild/recap kits, feet, cables, manuals, brochure, and non-Drake items. Listing says 'upgraded' — 3 of the kept comps are rebuilt/upgraded units. OUTLIERS flagged: $240.00 (198766814477), $249.95 (327299802330).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629823",
+    "site": "eham",
+    "ask": 95.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 160.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800944581094",
+      "source": "ebay",
+      "notes": "Title: tested good; or Best Offer (not accepted); +$31.20 shipping",
+      "flags": []
+    },
+    {
+      "price": 240.0,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198766814477",
+      "source": "ebay",
+      "notes": "OUTLIER: $240.00 vs ~$155.00 median of the rest; Rebuilt in 2020 with Harbach boards; Buy It Now (struck-through $300); +$47.32 shipping",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 249.95,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327299802330",
+      "source": "ebay",
+      "notes": "OUTLIER: $249.95 vs ~$155.00 median of the rest; AC-4R upgrade kit installed; Buy It Now; +$24.00 shipping",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 219.99,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128158007541",
+      "source": "ebay",
+      "notes": "Title: REBUILT; Buy It Now",
+      "flags": []
+    },
+    {
+      "price": 145.0,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366755736473",
+      "source": "ebay",
+      "notes": "In box; or Best Offer (not accepted); +$24.34 shipping",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307179324545",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted); +$21.99 shipping",
+      "flags": []
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-09-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198622601548",
+      "source": "ebay",
+      "notes": "Title: 'Good'; Buy It Now; +$20.00 shipping",
+      "flags": []
+    }
+  ]
+}
