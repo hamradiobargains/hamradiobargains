@@ -1,0 +1,65 @@
+{
+  "model": "Kenwood TS-850 (S / SAT)",
+  "slug": "kenwood-ts-850",
+  "searched_at": "2026-11-29T18:57:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "5 kept, median 500.00. UNCERTAIN: TS-850S vs TS-850SAT identity - trigger ad says 'ts850 with tuner' (title 'ts850with dsp 100'), so comps are the TS-850 family searched as 'kenwood ts-850' with S and SAT pooled; flagged option_installed where the title shows tuner/SAT. Dropped Best-offer-accepted (2): itm 178506312748 $525.00 (2026-10-02), itm 336811188956 $595.00 (2026-09-26, SAT). Dropped parts-only (4): itm 336899082767 $289.00 (2026-11-22, auction), itm 237099201840 $298.00 (2026-10-05, auction, TS 850 AT), itm 188953377473 $299.00 (2026-09-20), itm 117388923163 $525.00 (2026-09-03, also best offer accepted). Excluded as accessory: itm 267301122735 'TS-850S/AT CAR UNIT'. Read Description: 0. Ledger KENWOOD TS-850 / TS-850S older than 30 days, not used. Search: eBay sold+completed, sort ended-recently, page 1 only, signed in as Leo, no challenge. Titles/prices/dates read from the search-results page (titles truncated); item pages not opened. Search run in the 2026-11-29 evening extras sweep (searched_at = file write time).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785833",
+    "site": "qth",
+    "ask": 1275,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 327,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237148820210",
+      "source": "ebay",
+      "notes": "ship 69.49; title: Kenwood TS 850 With Automatic...; auction; title suggests built-in automatic tuner",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 500,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237101109313",
+      "source": "ebay",
+      "notes": "ship 65.0; title: KENWOOD TS 850 HF TRANSCEIVER...",
+      "flags": []
+    },
+    {
+      "price": 700,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278426922314",
+      "source": "ebay",
+      "notes": "ship 0; title: Kenwood TS-850sat Transciever...; OUTLIER: 1.63x median of the other kept comps (430); SAT = built-in tuner",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 360,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327355457501",
+      "source": "ebay",
+      "notes": "ship 0; title: kenwood ts-850s transceiver...; auction",
+      "flags": []
+    },
+    {
+      "price": 510,
+      "sold_date": "2026-09-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307169206728",
+      "source": "ebay",
+      "notes": "ship 20.27; title: Kenwood TS-850S HF 100W All Mo...; auction",
+      "flags": []
+    }
+  ]
+}
