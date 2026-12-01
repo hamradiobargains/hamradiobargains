@@ -1,0 +1,88 @@
+{
+  "model": "Kenwood TM-231",
+  "slug": "kenwood-tm-231",
+  "searched_at": "2026-11-30T18:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Kenwood TM-231': 12 results in main section, 8 kept; all sold titles say TM-231A (the 2 m mobile; the ad says TM-231 - treated as the same radio, flagged for Archie). Dropped: 3 sales that were both Best offer accepted AND Parts Only (itm 137890234468 2026-11-13 $65.00 + $8.00 'Parts/Repair'; itm 267831227067 2026-11-05 $39.95 + $14.20 'Japan *READ*'; itm 158377425431 2026-11-03 $30.00 + $20.00) - 3 BOA, 3 parts-only (same sales). 1 further result under $25 not reviewed (accessory-priced). Trigger ask $100 plus shipping USA only. Kept 8, median 72.50, low 48.00, high 149.99. OUTLIERS (kept, flagged): itm 920062398472 $89.99 vs others' median 59.99; itm 177680906398 $149.99 vs others' median 59.99; itm 198699541429 $90.00 vs others' median 59.99.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785807",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 85,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198713275344",
+      "source": "ebay",
+      "notes": "shipping $8.88; title: Kenwood TM-231A 2M Mobile Transceiver, With Mic and manual. Bench Tested",
+      "flags": []
+    },
+    {
+      "price": 48,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257782262859",
+      "source": "ebay",
+      "notes": "shipping $15.00; title: Kenwood TM-231A Ham 2M 144Mhz FM Transceiver",
+      "flags": []
+    },
+    {
+      "price": 89.99,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920062398472",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median (59.99) of the other kept comps. shipping $14.85; title: Nice Kenwood TM-231A VHF-FM 2-Meter Band Ham Radio Mobile Transceiver TM231A",
+      "flags": []
+    },
+    {
+      "price": 59.95,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860113025913",
+      "source": "ebay",
+      "notes": "shipping $15.95; title: Kenwood TM-231A Ham 2M 144Mhz - 148 FM Transceiver Japan with Mic Works Tested",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/177680906398",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median (59.99) of the other kept comps. shipping $19.99; title: Vintage Kenwood TM-231A Ham 2M 144Mhz FM Transceiver Radio Complete In Box MINT",
+      "flags": []
+    },
+    {
+      "price": 90,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198699541429",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median (59.99) of the other kept comps. shipping $8.42; title: Kenwood TM-231A 2M Mobile Transceiver, With Mic, Good, VIDEO",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206602972537",
+      "source": "ebay",
+      "notes": "shipping $30.00; title: KENWOOD TM-231A 2 METER 144 MHz AMATEUR RADIO TRANSCEIVER USED WORKING",
+      "flags": []
+    },
+    {
+      "price": 59.99,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820150932681",
+      "source": "ebay",
+      "notes": "shipping $7.10; title: Kenwood TM-231A Ham 2M 144Mhz FM Transceiver",
+      "flags": []
+    }
+  ]
+}
