@@ -1,0 +1,67 @@
+{
+  "model": "Yaesu FTM-100DR",
+  "slug": "yaesu-ftm-100dr",
+  "searched_at": "2026-12-01T17:59:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss: 'YAESU FTM-100DR' count 2 (< 3). Trigger is titled 'FTM-100DR/DE' (US vs. European variant not stated). 5 kept. Dropped 1 parts-only, 0 best-offer-accepted. Excluded 1 'FTM-100D' unit with FVS-2 ($325, 257825450610) because the title does not say DR, plus mics, cables and other accessories. No outliers. 2 damon1642000 sales flagged possible_duplicate.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840183206557",
+    "site": "ebay",
+    "ask": 350.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 289.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168852184559",
+      "source": "ebay",
+      "notes": "Buy It Now; Box & Manual; +$16.99 delivery; same seller (damon1642000) and identical title as 960075618979 sold 2026-11-09",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-11-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/880083612316",
+      "source": "ebay",
+      "notes": "Buy It Now; 'US version, unused'; +$37.94 delivery",
+      "flags": []
+    },
+    {
+      "price": 289.99,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960075618979",
+      "source": "ebay",
+      "notes": "Buy It Now; Box & Manual; +$16.99 delivery; same seller (damon1642000) and identical title as 168852184559 sold 2026-11-24",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 285.0,
+      "sold_date": "2026-10-23",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/920064332374",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); titled 'FTM-100DR/DE' like the trigger listing; +$18.51 delivery",
+      "flags": []
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-09-26",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178530293298",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); 'Open Box Unused Complete SCU-20' (includes SCU-20 programming cable); +$8.08 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
