@@ -1,0 +1,74 @@
+{
+  "model": "LDG AT-200 PRO II",
+  "slug": "ldg-at-200-pro-ii",
+  "searched_at": "2026-11-30T18:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'LDG AT-200 PRO II': 12 results in main section, 6 kept (comps shown in the page-1 list only for prices $80+; 3 lower-priced rows not itemised). Not counted (original AT-200Pro, 'NOT ProII'): itm 267812940507 (2026-10-25, $155.00 + $15.00), itm 327391785343 (2026-10-24, $175.00 + $8.42). Dropped BOA: itm 158227824644 (2026-10-01, $150.00 + $17.15) - 1 BOA dropped. 0 parts-only, 0 Read Description. 'option_installed' flag = title says it includes an interface cable. Sold date 2026-04-17 for itm 314868573387 is as shown by eBay (old). Trigger ask $300 pickup or actual shipping (nearly new, Yaesu interface cable included). Kept 6, median 217.00, low 179.99, high 364.95. OUTLIERS (kept, flagged): itm 314868573387 $339.99 vs others' median 215.00; itm 111802127471 $364.95 vs others' median 215.00.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785808",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 339.99,
+      "sold_date": "2026-04-17",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/314868573387",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median (215.00) of the other kept comps. shipping free; title: LDG Electronics AT-200PROII - Antenna Tuner, Automatic, Desktop, 250 watts",
+      "flags": []
+    },
+    {
+      "price": 215,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327391628688",
+      "source": "ebay",
+      "notes": "shipping $9.01; title: LDG Electronics AT-200PROII 200W autotuner with Icom interface cable",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 219,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327391865794",
+      "source": "ebay",
+      "notes": "shipping $8.42; title: LDG Electronics AT-200ProII autotuner with Icom interface cable",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 179.99,
+      "sold_date": "2026-10-10",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/137815425721",
+      "source": "ebay",
+      "notes": "shipping $9.99; title: LDG Electronics AT-200PROII 200W - Brand New out of box",
+      "flags": []
+    },
+    {
+      "price": 200,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137719010635",
+      "source": "ebay",
+      "notes": "shipping $11.96; title: LDG Electronics AT-200Pro II HF Automatic Ham Antenna Tuner, 5-250Watt",
+      "flags": []
+    },
+    {
+      "price": 364.95,
+      "sold_date": "2026-09-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/111802127471",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median (215.00) of the other kept comps. shipping free; title: LDG Electronics AT-200PROII 200W - Authorized USA LDG Dealer",
+      "flags": []
+    }
+  ]
+}
