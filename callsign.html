@@ -212,7 +212,20 @@
       .lic-red a{ color:#8c2b1a; }
       .lic-dark{ background:#40231d; border-color:#40231d; color:#f6e8e2; }
       .lic-dark a{ color:#ffd9a8; }
-(insert before the closing of the style block, after .lic-dark rules)
+.vanity-intro{ color:var(--muted); font-size:15px; margin:0 0 14px; }
+      .vanity-result{ display:none; margin-top:16px; padding:13px 15px; border-radius:8px; font-size:15.5px; line-height:1.55; border:1.5px solid var(--border); }
+      .vanity-result.show{ display:block; }
+      .vanity-result.vr-ok{ background:#17301d; border-color:#2f7a3d; color:#d9f2dd; }
+      .vanity-result.vr-wait{ background:#3a2f10; border-color:#c9a227; color:#f7e8bb; }
+      .vanity-result.vr-no{ background:#33201c; border-color:#b3402a; color:#f3d9d2; }
+      .vanity-caveat{ color:var(--muted); font-size:13.5px; margin:14px 0 0; }
+      .vanity-lists{ margin-top:22px; border-top:1px solid var(--border); padding-top:18px; }
+      .vanity-lists h3{ font-size:18px; margin:0 0 6px; }
+      .vanity-lists h4{ font-size:15px; margin:18px 0 8px; color:var(--text); }
+      .vanity-sub{ color:var(--muted); font-size:14px; margin:0; }
+      .call-list{ font-size:14.5px; line-height:2; letter-spacing:.4px; margin:0; }
+      .call-list span{ white-space:nowrap; }
+      .new-badge{ background:var(--accent); color:#171310; font-size:10.5px; font-weight:800; border-radius:4px; padding:1px 5px; margin-left:4px; letter-spacing:.6px; vertical-align:2px; }
       .qsl-sign{
         text-align:right;
         font-family:Georgia,"Times New Roman",serif;
@@ -316,7 +329,24 @@
         <p class="fineprint" id="finePrint">Buying or selling with this callsign? On <a href="https://hamradiobargains.com/rig-checked-classifieds/">Rig-Checked Classifieds</a>, every seller is verified by a postcard mailed to the address on this license &mdash; and every listing shows our fair value next to the ask in the <a href="https://hamradiobargains.com/archive.html">Price Checker</a>.</p>
       </div>
 
-(insert after the fineprint </p> that ends the qsl-wrap block, before <footer>)
+<div class="search-card" id="vanityCard">
+        <label for="vanityInput">Vanity callsign check: the short formats</label>
+        <p class="vanity-intro">The calls everybody wants are the short ones: 1x2 and 2x1. Type one in and get a plain answer: taken, counting down its grace period, or available.</p>
+        <div class="search-row">
+          <input id="vanityInput" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. K1ZZ" maxlength="6" />
+          <button type="button" id="vanityBtn">Check it</button>
+        </div>
+        <div class="vanity-result" id="vanityResult"></div>
+        <p class="vanity-caveat">Built from the FCC&rsquo;s own records, refreshed weekly. This file: <span id="vanityBuilt">&mdash;</span>. A call with a vanity application already pending can look free here; the FCC&rsquo;s system is the final word when you apply. Why we watch expiration dates at all: <a href="https://hamradiobargains.com/dont-lose-your-callsign/">Don&rsquo;t Lose Your Callsign</a>.</p>
+        <div class="vanity-lists" id="vanityLists" style="display:none;">
+          <h3>Available right now: <span id="availCount"></span> prized calls</h3>
+          <p class="vanity-sub">Every formerly held 1x2 and 2x1 call whose 2-year grace period has run out and that nobody has claimed since. Calls freed in the latest file are marked NEW.</p>
+          <h4>1x2 calls (<span id="c12"></span>)</h4>
+          <p class="call-list" id="list12"></p>
+          <h4>2x1 calls (<span id="c21"></span>)</h4>
+          <p class="call-list" id="list21"></p>
+        </div>
+      </div>
 
       <footer>
         US license details come from the FCC&rsquo;s public amateur radio records, served by Callook. Records for Canada, Australia, Germany and the Czech Republic come from HamDB; country, zone and reference-point data for all callsigns come from HamQTH&rsquo;s DXCC tables. Details can lag a new grant or renewal by a few days. Always compare before buying.<br /><br />
@@ -662,7 +692,6 @@
         if (param) lookup(param);
       })();
     </script>
-(insert before the goatcounter script tag at the end of body) ===
     <script>
       (function () {
         var RE12 = /^[KNW][0-9][A-Z]{2}$/;
