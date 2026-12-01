@@ -2654,7 +2654,14 @@
                 (function (zn) {
                   for (var zoff = -360; zoff <= 360; zoff += 360) {
                     for (var p = 0; p < zn.polys.length; p++) {
-                      var shifted = zoff === 0 ? zn.polys[p] : zn.polys[p].map(function (pt) { return [pt[0], pt[1] + zoff]; });
+                      // A stored polygon is a list of RINGS, each ring a list
+                      // of [lat, lon] points: the shift must map the points
+                      // inside every ring. (Mapping the rings themselves
+                      // produced invalid coordinates, Leaflet threw on the
+                      // first shifted polygon, and no zone ever drew.)
+                      var shifted = zoff === 0 ? zn.polys[p] : zn.polys[p].map(function (ring) {
+                        return ring.map(function (pt) { return [pt[0], pt[1] + zoff]; });
+                      });
                       var poly = L.polygon(shifted, style);
                       if (poly.bringToBack) poly.bringToBack();
                       poly.bindTooltip('<strong>' + (zoneKind === 'cq' ? 'CQ' : 'ITU') + ' Zone ' + zn.z + '</strong>', TIP);
