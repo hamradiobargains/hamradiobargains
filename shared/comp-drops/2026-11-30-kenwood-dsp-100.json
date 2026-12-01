@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood DSP-100",
+  "slug": "kenwood-dsp-100",
+  "searched_at": "2026-11-30T18:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Kenwood DSP-100': 1 result, 1 kept (thin, single sale, no other kept comp so no outlier test possible). 0 BOA, 0 parts-only, 0 Read Description. Trigger ask $350 shipped (relist, 'last buyer backed out'; recapped power supply; original box, manuals, power cord, 3 hookup cables). Kept 1, median 980.00, low 980.00, high 980.00. Thin (fewer than 3 comps).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785842",
+    "site": "qth",
+    "ask": 350,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 980,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117463213334",
+      "source": "ebay",
+      "notes": "shipping $5.78; title is only \"kenwood dsp 100\" (no detail, accessories or condition in title); price far above the ad ask - unverified what was included",
+      "flags": []
+    }
+  ]
+}
