@@ -203,6 +203,15 @@
       .qsl-dist .v{ font-weight:700; }
       .qsl-prev{ font-size:13.5px; color:var(--ink-soft); margin:14px 0 0; letter-spacing:.3px; }
       .qsl-prev strong{ color:var(--ink); letter-spacing:1px; }
+      .lic-banner{ display:none; font-size:14.5px; line-height:1.55; margin:16px 0 0; padding:12px 14px; border-radius:6px; border:1.5px solid; }
+      .lic-banner.show{ display:block; }
+      .lic-banner a{ font-weight:700; }
+      .lic-amber{ background:#fdf3d3; border-color:#c9a227; color:#5a4300; }
+      .lic-amber a{ color:#7a5b00; }
+      .lic-red{ background:#fbe7e2; border-color:#b3402a; color:#6e2317; }
+      .lic-red a{ color:#8c2b1a; }
+      .lic-dark{ background:#40231d; border-color:#40231d; color:#f6e8e2; }
+      .lic-dark a{ color:#ffd9a8; }
       .qsl-sign{
         text-align:right;
         font-family:Georgia,"Times New Roman",serif;
@@ -295,6 +304,7 @@
               <div class="qsl-cell"><span class="k">Licensed since</span><span class="v" id="qSince"></span></div>
               <div class="qsl-cell"><span class="k">Expires</span><span class="v" id="qExpires"></span></div>
             </div>
+            <p class="lic-banner" id="qLicBanner"></p>
             <p class="qsl-dist" id="qDist" style="display:none;"><span class="k" id="qDistK">From our home QTH</span><span class="v" id="qDistV"></span></p>
             <p class="qsl-dist" id="qBeam" style="display:none;"><span class="k">Beam headings</span><span class="v" id="qBeamV"></span></p>
             <p class="qsl-prev" id="qNote" style="display:none;"></p>
@@ -414,6 +424,49 @@
           } else { beamEl.style.display = 'none'; }
         }
 
+        function parseLicDate(s) {
+          s = String(s || '').trim();
+          var m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+          if (m) return new Date(+m[3], +m[1] - 1, +m[2]);
+          m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+          if (m) return new Date(+m[1], +m[2] - 1, +m[3]);
+          return null;
+        }
+        function fmtLicDate(d) {
+          return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+        }
+        function licenseBanner(call, expiryStr) {
+          var el = document.getElementById('qLicBanner');
+          el.className = 'lic-banner';
+          el.innerHTML = '';
+          var exp = parseLicDate(expiryStr);
+          if (!exp) return;
+          var now = new Date(); now.setHours(0, 0, 0, 0);
+          var days = Math.round((exp - now) / 86400000);
+          var grace = new Date(exp); grace.setFullYear(grace.getFullYear() + 2);
+          var guide = ' <a href="https://hamradiobargains.com/dont-lose-your-callsign/">How renewal and the grace period work</a>';
+          var state = null, html = '';
+          if (days < 0 && now > grace) {
+            state = 'forfeited';
+            html = '<strong>This license is gone.</strong> It expired ' + fmtLicDate(exp) + ' and its 2-year grace period ended ' + fmtLicDate(grace) + ', so the callsign is forfeited and anyone may apply for it as a vanity call. Getting back on the air means testing again.' + guide;
+            el.classList.add('lic-dark');
+          } else if (days < 0) {
+            state = 'grace';
+            html = '<strong>Expired ' + fmtLicDate(exp) + '.</strong> An expired license means no transmitting until it is renewed. The good news: this license is inside the FCC&rsquo;s 2-year grace period, so renewing by ' + fmtLicDate(grace) + ' keeps the callsign and the license class.' + guide;
+            el.classList.add('lic-red');
+          } else if (days <= 90) {
+            state = 'window';
+            html = '<strong>Renewal window open.</strong> This license expires ' + fmtLicDate(exp) + ', and the FCC lets you renew starting 90 days out, so it can be taken care of now.' + guide;
+            el.classList.add('lic-amber');
+          }
+          if (!state) return;
+          el.innerHTML = html;
+          el.classList.add('show');
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'license-warning/' + state, title: 'License warning', event: true });
+          }
+        }
+
         function renderResult(call, d) {
           var cur = d.current || {};
           var prev = d.previous || {};
@@ -429,6 +482,7 @@
           document.getElementById('qGrid').textContent = loc.gridsquare || '\u2014';
           document.getElementById('qSince').textContent = info.grantDate || '\u2014';
           document.getElementById('qExpires').textContent = info.expiryDate || '\u2014';
+          licenseBanner(cur.callsign || call, info.expiryDate);
 
           document.getElementById('qPhrase').textContent = 'License on file with the FCC for:';
           document.getElementById('qNote').style.display = 'none';
@@ -488,6 +542,7 @@
           document.getElementById('qGrid').textContent = (rec.grid && rec.grid !== 'NOT_FOUND') ? rec.grid : latLonToGrid(rec.lat, rec.lon);
           document.getElementById('qSince').textContent = '\u2014';
           document.getElementById('qExpires').textContent = rec.expires || '\u2014';
+          licenseBanner(rec.call || call, rec.expires);
           document.getElementById('qNote').style.display = 'none';
           setPrev(null);
           showGeo(rec.lat, rec.lon);
@@ -506,6 +561,7 @@
           document.getElementById('qGrid').textContent = latLonToGrid(ent.lat, ent.lon);
           document.getElementById('qSince').textContent = '\u2014';
           document.getElementById('qExpires').textContent = '\u2014';
+          licenseBanner(call, null);
           var note = document.getElementById('qNote');
           note.textContent = 'No free public register publishes this operator\u2019s name and address, so this card places the country from the callsign itself. Distance and beam headings are measured to ' + (ent.name || 'the entity') + '\u2019s reference point, not a home address.';
           note.style.display = '';
