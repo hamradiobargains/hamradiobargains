@@ -212,6 +212,7 @@
       .lic-red a{ color:#8c2b1a; }
       .lic-dark{ background:#40231d; border-color:#40231d; color:#f6e8e2; }
       .lic-dark a{ color:#ffd9a8; }
+(insert before the closing of the style block, after .lic-dark rules)
       .qsl-sign{
         text-align:right;
         font-family:Georgia,"Times New Roman",serif;
@@ -314,6 +315,8 @@
         </div>
         <p class="fineprint" id="finePrint">Buying or selling with this callsign? On <a href="https://hamradiobargains.com/rig-checked-classifieds/">Rig-Checked Classifieds</a>, every seller is verified by a postcard mailed to the address on this license &mdash; and every listing shows our fair value next to the ask in the <a href="https://hamradiobargains.com/archive.html">Price Checker</a>.</p>
       </div>
+
+(insert after the fineprint </p> that ends the qsl-wrap block, before <footer>)
 
       <footer>
         US license details come from the FCC&rsquo;s public amateur radio records, served by Callook. Records for Canada, Australia, Germany and the Czech Republic come from HamDB; country, zone and reference-point data for all callsigns come from HamQTH&rsquo;s DXCC tables. Details can lag a new grant or renewal by a few days. Always compare before buying.<br /><br />
@@ -657,6 +660,76 @@
 
         var param = new URLSearchParams(window.location.search).get('call');
         if (param) lookup(param);
+      })();
+    </script>
+(insert before the goatcounter script tag at the end of body) ===
+    <script>
+      (function () {
+        var RE12 = /^[KNW][0-9][A-Z]{2}$/;
+        var RE21 = /^(A[A-L]|K[A-Z]|N[A-Z]|W[A-Z])[0-9][A-Z]$/;
+        var BLOCKS = /^(AH|KH|NH|WH|KP|NP|WP|AL|KL|NL|WL)/;
+        var data = null;
+        function fmt(iso) {
+          var p = String(iso || '').split('-');
+          if (p.length !== 3) return iso;
+          return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+        }
+        function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+        function renderLists() {
+          if (!data) return;
+          var news = {};
+          (data.newThisWeek || []).forEach(function (c) { news[c] = 1; });
+          function chips(list) {
+            return list.map(function (c) {
+              return '<span>' + esc(c) + (news[c] ? '<span class="new-badge">NEW</span>' : '') + '</span>';
+            }).join(' &middot; ');
+          }
+          var l12 = data.avail.filter(function (c) { return RE12.test(c); });
+          var l21 = data.avail.filter(function (c) { return RE21.test(c); });
+          document.getElementById('availCount').textContent = data.avail.length;
+          document.getElementById('c12').textContent = l12.length;
+          document.getElementById('c21').textContent = l21.length;
+          document.getElementById('list12').innerHTML = chips(l12);
+          document.getElementById('list21').innerHTML = chips(l21);
+          document.getElementById('vanityBuilt').textContent = 'FCC file built ' + fmt(data.built) + ', our list generated ' + fmt(data.generated);
+          document.getElementById('vanityLists').style.display = '';
+        }
+        function check() {
+          var box = document.getElementById('vanityResult');
+          var call = String(document.getElementById('vanityInput').value || '').trim().toUpperCase();
+          document.getElementById('vanityInput').value = call;
+          box.className = 'vanity-result';
+          if (!data) { box.innerHTML = 'The vanity data is still loading. Give it a second and check again.'; box.classList.add('show'); return; }
+          if (!RE12.test(call) && !RE21.test(call)) {
+            box.innerHTML = '<strong>That is not a 1x2 or 2x1 call.</strong> This board tracks the short formats everybody hunts. For any other callsign, the lookup at the top of this page shows who holds it and when it expires.';
+            box.classList.add('show');
+            return;
+          }
+          var note = BLOCKS.test(call) ? ' Heads up: that prefix sits in a Pacific, Alaska, or Caribbean block, which carries its own eligibility rules.' : '';
+          if (data.held[call]) {
+            box.innerHTML = '<strong>Taken.</strong> ' + esc(call) + ' is licensed, and its current term runs to ' + fmt(data.held[call]) + '.' + note;
+            box.classList.add('vr-no', 'show');
+          } else if (data.grace[call]) {
+            box.innerHTML = '<strong>Not yet.</strong> ' + esc(call) + '&rsquo;s last license lapsed and it is in the 2-year grace period, which ends ' + fmt(data.grace[call]) + '. If it is not renewed, the call can be claimed from the day after.' + note;
+            box.classList.add('vr-wait', 'show');
+          } else if (data.avail.indexOf(call) !== -1) {
+            box.innerHTML = '<strong>Available now.</strong> ' + esc(call) + ' was held before, its grace period has run out, and nobody has claimed it in the FCC record.' + note;
+            box.classList.add('vr-ok', 'show');
+          } else {
+            box.innerHTML = '<strong>Available, as far as the record shows.</strong> The FCC database has no record of ' + esc(call) + ' ever being issued, which means it was never assigned or it predates the electronic records.' + note;
+            box.classList.add('vr-ok', 'show');
+          }
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'vanity-check/' + call.toLowerCase(), title: 'Vanity check', event: true });
+          }
+        }
+        document.getElementById('vanityBtn').addEventListener('click', check);
+        document.getElementById('vanityInput').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+        fetch('vanity.json').then(function (r) { if (!r.ok) throw new Error('bad'); return r.json(); })
+          .then(function (d) { data = d; renderLists(); })
+          .catch(function () {
+            document.getElementById('vanityBuilt').textContent = 'the weekly data file could not be loaded just now';
+          });
       })();
     </script>
 <script data-goatcounter="https://hrb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
