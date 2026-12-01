@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-01",
+  "ran_at": "2026-12-01T17:59:00-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, page 1 only; signed in as Leo, no challenges. Window since previous ebay run 2026-11-30T17:52:31-05:00; all picks show 'New Listing' and none are in dropped-urls. Seller rule: 9 checked, 9 passed. Cap reached at 8 candidates (3 ledger hits, 5 eBay sold searches). A 9th seller-checked item (Alinco DM-330MV power supply, https://www.ebay.com/itm/960262273975, $169.99 free ship, 99.6% (52140 ratings)) was left out to stay at the cap. work_flag 'Seller does not accept returns' set from each listing's returns policy (no-returns on a used radio). Not picked: Parts Only listings, accessories/dust covers/parts, MFJ-784B DSP filter (not a listed candidate category), TS-480 head-only and TS-480SAT parts/repair.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/237220742728",
+      "site": "ebay",
+      "title": "Kenwood TS-2000 HF/VHF/UHF/1200MHz All-Mode 100W Ham Transceiver, Gray",
+      "price": 850.0,
+      "shipping": 0,
+      "found_at": "2026-12-01",
+      "condition_notes": "Used. Item specifics: model/MPN TS-2000, bands HF/50/144/430/1200MHz (title and specifics list 1200MHz; listing does not say whether that is a UT-20 option or a TS-2000X). Free shipping; 30-day returns, seller pays.",
+      "work_flag": "",
+      "seller_feedback": "98.1% (987 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257881119330",
+      "site": "ebay",
+      "title": "Yaesu FT-710 AESS Black Ham Radio Transceiver w/ SP-40 Speaker & Microphone",
+      "price": 850.0,
+      "shipping": 51.49,
+      "found_at": "2026-12-01",
+      "condition_notes": "Used. Includes SP-40 speaker and microphone. Or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (528 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/307312999231",
+      "site": "ebay",
+      "title": "ICOM IC-746 HF/50/144 MHz All-Mode Transceiver 100W Tested",
+      "price": 499.0,
+      "shipping": 50.0,
+      "found_at": "2026-12-01",
+      "condition_notes": "Used. Title says Tested. Or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (2277 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237220548850",
+      "site": "ebay",
+      "title": "Kenwood TS-440S HF Ham Radio Transceiver w/ Auto Antenna Tuner, Silver",
+      "price": 320.0,
+      "shipping": 20.37,
+      "found_at": "2026-12-01",
+      "condition_notes": "Used. Has the automatic antenna tuner (effectively a TS-440S/AT). Item specifics model TS-440S.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "98.1% (987 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960262641795",
+      "site": "ebay",
+      "title": "AOR AR3000A Wideband Communications Receiver 0.1-2036MHz SSB Tested From Japan",
+      "price": 352.59,
+      "shipping": 62.0,
+      "found_at": "2026-12-01",
+      "condition_notes": "Used. Title says Tested; ships from Japan. Seller notes minor scratches and surface dirt on the exterior. Or Best Offer; 30-day returns, seller pays.",
+      "work_flag": "",
+      "seller_feedback": "100% (586 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920207059023",
+      "site": "ebay",
+      "title": "AEA Pakratt PK-232MBX Multi-Mode Data Controller Universal Ham Radio Powers On",
+      "price": 85.99,
+      "shipping": 15.99,
+      "found_at": "2026-12-01",
+      "condition_notes": "Used. Seller notes: comes with original box and wires, has some scratches. Or Best Offer; 30-day returns, buyer pays.",
+      "work_flag": "Powers On",
+      "seller_feedback": "99.7% (817 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/198838359775",
+      "site": "ebay",
+      "title": "KENWOOD TS-60S 50MHz 6m All Mode Transceiver MC-43S function Not Checked AS-IS",
+      "price": 399.88,
+      "shipping": 0,
+      "found_at": "2026-12-01",
+      "condition_notes": "Used. Ships free from Japan; includes MC-43S mic. Seller notes: untested for full operation, sold as-is. Or Best Offer; 60-day returns, seller pays.",
+      "work_flag": "function Not Checked AS-IS / Untested for full operation, sold as-is",
+      "seller_feedback": "100% (689 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840183206557",
+      "site": "ebay",
+      "title": "Yaesu FTM-100DR/DE C4FM FDMA/FM 144/430MHz Dual Band Transceiver @Immaculate@",
+      "price": 350.0,
+      "shipping": 0,
+      "found_at": "2026-12-01",
+      "condition_notes": "Open box. Seller notes: immaculate, as new, only used a couple of times. Title says 'FTM-100DR/DE' (US vs. European variant not stated); item specifics model 'Yaesu FTM-100'. Or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (1517 ratings)"
+    }
+  ]
+}
