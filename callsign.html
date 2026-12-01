@@ -330,10 +330,10 @@
       </div>
 
 <div class="search-card" id="vanityCard">
-        <label for="vanityInput">Vanity callsign check: the short formats</label>
-        <p class="vanity-intro">The calls everybody wants are the short ones: 1x2 and 2x1. Type one in and get a plain answer: taken, counting down its grace period, or available.</p>
+        <label for="vanityInput">Vanity callsign check</label>
+        <p class="vanity-intro">A vanity call is any call you choose for yourself: a short one, your first call, a family call that means something. Type any US callsign in and get a plain answer: taken, counting down its grace period, or available.</p>
         <div class="search-row">
-          <input id="vanityInput" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. K1ZZ" maxlength="6" />
+          <input id="vanityInput" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. WB2IHK" maxlength="6" />
           <button type="button" id="vanityBtn">Check it</button>
         </div>
         <div class="vanity-result" id="vanityResult"></div>
@@ -692,70 +692,104 @@
         if (param) lookup(param);
       })();
     </script>
-    <script>
+        <script>
       (function () {
+        var RE_ANY = /^(A[A-L]|K[A-Z]|N[A-Z]|W[A-Z]|[KNW])[0-9][A-Z]{1,3}$/;
+        var RE_1X1 = /^[KNW][0-9][A-Z]$/;
         var RE12 = /^[KNW][0-9][A-Z]{2}$/;
         var RE21 = /^(A[A-L]|K[A-Z]|N[A-Z]|W[A-Z])[0-9][A-Z]$/;
         var BLOCKS = /^(AH|KH|NH|WH|KP|NP|WP|AL|KL|NL|WL)/;
-        var data = null;
+        var prized = null;
+        var shards = {};
         function fmt(iso) {
           var p = String(iso || '').split('-');
           if (p.length !== 3) return iso;
           return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
         }
         function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+        function classLine(call) {
+          var m = call.match(/^([A-Z]+)([0-9])([A-Z]+)$/);
+          if (!m) return '';
+          var pre = m[1].length, suf = m[3].length;
+          if ((pre === 1 && suf === 2) || (pre === 2 && suf === 1)) return ' Claiming a call this short takes an Amateur Extra license.';
+          if (pre === 2 && suf === 2) {
+            return call.charAt(0) === 'A'
+              ? ' This format sits in an Extra class block, so claiming it takes an Amateur Extra license.'
+              : ' This format takes an Advanced or Amateur Extra license. Advanced is a grandfathered class, so for most hams that means Extra.';
+          }
+          if (pre === 1 && suf === 3) return ' This format is open to Technician class and up.';
+          if (pre === 2 && suf === 3) return ' This format is open to any license class.';
+          return '';
+        }
         function renderLists() {
-          if (!data) return;
+          if (!prized) return;
           var news = {};
-          (data.newThisWeek || []).forEach(function (c) { news[c] = 1; });
+          (prized.newThisWeek || []).forEach(function (c) { news[c] = 1; });
           function chips(list) {
             return list.map(function (c) {
               return '<span>' + esc(c) + (news[c] ? '<span class="new-badge">NEW</span>' : '') + '</span>';
             }).join(' &middot; ');
           }
-          var l12 = data.avail.filter(function (c) { return RE12.test(c); });
-          var l21 = data.avail.filter(function (c) { return RE21.test(c); });
-          document.getElementById('availCount').textContent = data.avail.length;
+          var l12 = prized.avail.filter(function (c) { return RE12.test(c); });
+          var l21 = prized.avail.filter(function (c) { return RE21.test(c); });
+          document.getElementById('availCount').textContent = prized.avail.length;
           document.getElementById('c12').textContent = l12.length;
           document.getElementById('c21').textContent = l21.length;
           document.getElementById('list12').innerHTML = chips(l12);
           document.getElementById('list21').innerHTML = chips(l21);
-          document.getElementById('vanityBuilt').textContent = 'FCC file built ' + fmt(data.built) + ', our list generated ' + fmt(data.generated);
+          document.getElementById('vanityBuilt').textContent = 'FCC file built ' + fmt(prized.built) + ', our list generated ' + fmt(prized.generated);
           document.getElementById('vanityLists').style.display = '';
+        }
+        function show(box, cls, html) {
+          box.innerHTML = html;
+          box.classList.add(cls, 'show');
+        }
+        function answer(box, call, data) {
+          var note = BLOCKS.test(call) ? ' Heads up: that prefix sits in a Pacific, Alaska, or Caribbean block, which carries its own eligibility rules.' : '';
+          if (data.held[call] !== undefined) {
+            var extra = '';
+            if (data.held[call]) {
+              extra = ' Its current term runs to ' + fmt(data.held[call]) + '.';
+              var exp = new Date(data.held[call] + 'T00:00:00');
+              var days = Math.round((exp - new Date()) / 86400000);
+              if (days >= 0 && days <= 90) extra += ' It is inside its 90-day renewal window, so expect it to be renewed.';
+            }
+            show(box, 'vr-no', '<strong>Taken.</strong> ' + esc(call) + ' is licensed.' + extra + note);
+          } else if (data.grace[call]) {
+            show(box, 'vr-wait', '<strong>Not yet.</strong> ' + esc(call) + '&rsquo;s last license lapsed and it is in the 2-year grace period, which ends ' + fmt(data.grace[call]) + '. If it is not renewed, anyone can claim it from the day after. One exception: the former holder, and close relatives of a former holder who has passed away, can claim it during the grace period.' + note);
+          } else if (data.avail.indexOf(call) !== -1) {
+            show(box, 'vr-ok', '<strong>Available now.</strong> ' + esc(call) + ' was held before, its grace period has run out, and nobody has claimed it in the FCC record.' + classLine(call) + note);
+          } else {
+            show(box, 'vr-ok', '<strong>Available, as far as the record shows.</strong> The FCC database has no record of ' + esc(call) + ' ever being issued, which means it was never assigned or it predates the electronic records.' + classLine(call) + note);
+          }
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'vanity-check/' + call.toLowerCase(), title: 'Vanity check', event: true });
+          }
         }
         function check() {
           var box = document.getElementById('vanityResult');
           var call = String(document.getElementById('vanityInput').value || '').trim().toUpperCase();
           document.getElementById('vanityInput').value = call;
           box.className = 'vanity-result';
-          if (!data) { box.innerHTML = 'The vanity data is still loading. Give it a second and check again.'; box.classList.add('show'); return; }
-          if (!RE12.test(call) && !RE21.test(call)) {
-            box.innerHTML = '<strong>That is not a 1x2 or 2x1 call.</strong> This board tracks the short formats everybody hunts. For any other callsign, the lookup at the top of this page shows who holds it and when it expires.';
-            box.classList.add('show');
+          if (RE_1X1.test(call)) {
+            show(box, 'vr-wait', '<strong>That is a special-event call.</strong> 1x1 callsigns like ' + esc(call) + ' are handed out for short events and contests, not through the vanity program, so there is nothing to claim.');
             return;
           }
-          var note = BLOCKS.test(call) ? ' Heads up: that prefix sits in a Pacific, Alaska, or Caribbean block, which carries its own eligibility rules.' : '';
-          if (data.held[call]) {
-            box.innerHTML = '<strong>Taken.</strong> ' + esc(call) + ' is licensed, and its current term runs to ' + fmt(data.held[call]) + '.' + note;
-            box.classList.add('vr-no', 'show');
-          } else if (data.grace[call]) {
-            box.innerHTML = '<strong>Not yet.</strong> ' + esc(call) + '&rsquo;s last license lapsed and it is in the 2-year grace period, which ends ' + fmt(data.grace[call]) + '. If it is not renewed, the call can be claimed from the day after.' + note;
-            box.classList.add('vr-wait', 'show');
-          } else if (data.avail.indexOf(call) !== -1) {
-            box.innerHTML = '<strong>Available now.</strong> ' + esc(call) + ' was held before, its grace period has run out, and nobody has claimed it in the FCC record.' + note;
-            box.classList.add('vr-ok', 'show');
-          } else {
-            box.innerHTML = '<strong>Available, as far as the record shows.</strong> The FCC database has no record of ' + esc(call) + ' ever being issued, which means it was never assigned or it predates the electronic records.' + note;
-            box.classList.add('vr-ok', 'show');
+          if (!RE_ANY.test(call)) {
+            show(box, 'vr-wait', '<strong>That does not look like a US amateur callsign.</strong> Calls run one or two letters, a digit, then one to three letters: K4LFC, WB2IHK, W1AW. Check the spelling and try again.');
+            return;
           }
-          if (window.goatcounter && window.goatcounter.count) {
-            window.goatcounter.count({ path: 'vanity-check/' + call.toLowerCase(), title: 'Vanity check', event: true });
-          }
+          var digit = call.match(/[0-9]/)[0];
+          if (shards[digit]) { answer(box, call, shards[digit]); return; }
+          show(box, 'vr-wait', 'Checking the FCC records for district ' + digit + '&hellip;');
+          fetch('vanity-' + digit + '.json').then(function (r) { if (!r.ok) throw new Error('bad'); return r.json(); })
+            .then(function (d) { shards[digit] = d; box.className = 'vanity-result'; answer(box, call, d); })
+            .catch(function () { show(box, 'vr-wait', 'The vanity data for that district could not be loaded just now. Try again in a moment.'); });
         }
         document.getElementById('vanityBtn').addEventListener('click', check);
         document.getElementById('vanityInput').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } });
         fetch('vanity.json').then(function (r) { if (!r.ok) throw new Error('bad'); return r.json(); })
-          .then(function (d) { data = d; renderLists(); })
+          .then(function (d) { prized = d; renderLists(); })
           .catch(function () {
             document.getElementById('vanityBuilt').textContent = 'the weekly data file could not be loaded just now';
           });
