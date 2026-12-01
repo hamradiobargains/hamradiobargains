@@ -526,7 +526,7 @@ function logMissedSearch(term) {
           alreadyLogged = !!(window.localStorage && localStorage.getItem(key) === today);
         } catch (e) {}
         if (alreadyLogged) return;
-        const url = 'https://formspree.io/f/xvkgylvb';
+        const url = 'https://submit-form.com/gW3mDIkF4';
         const body = new URLSearchParams({ type: 'missed_search', term: term, site: 'hamradiobargains' });
         fetch(url, { method: 'POST', mode: 'no-cors', body: body });
         try {
@@ -574,7 +574,7 @@ function logMissedSearch(term) {
           deal_alerts: document.getElementById('cc-alerts').checked ? 'yes' : 'no',
           site: 'hamradiobargains'
         });
-        fetch('https://formspree.io/f/xvkgylvb', { method: 'POST', mode: 'no-cors', body: body });
+        fetch('https://submit-form.com/gW3mDIkF4', { method: 'POST', mode: 'no-cors', body: body });
       } catch (err) {}
       ccSubmittedTerm = ccTerm;
       const done = document.getElementById('cc-done');
