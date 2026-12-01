@@ -1,0 +1,207 @@
+{
+  "run": "extras",
+  "run_date": "2026-11-30",
+  "ran_at": "2026-11-30T18:46:30-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-11-30 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-11-29-extras.json, ran_at 2026-11-29T18:46:29-05:00): 2026-11-30-eham.json (05:56; no extras list), 2026-11-30-qth.json (14:52; extras list used), 2026-11-30-ebay.json (17:52; no 'Extra plausible candidates not comped' list - its 'Seen but over cap' items were not queued). Previous CARRIED OVER (50, at the front): 1785817, 1785866, 1785920, 1785864, 1785898, 1785879, 1785892, 1785816, 1785818, 1785822, 1785842, 1785807, 1785871, 1785808, 1785921, 1785891, 1785916, 1780233, 1780702, 1775150, 1782582, 1785836, 1785826, 1785876, 1785855, 1785937, 1785942, 1785947, 1785948, 1785962, 1785964, 1785984, 1785987, 1785990, 1785992, 1785983, 1785970, 1785995, 1785996, 1785930, 1785981, 1785954, 1785946, 1785943, 1785985, 1785955, 1785960, 1785961, 1785993, 1785994. No previous BACKLOG CARRY. Named extra from Leo (stored task prompt): QTH 1783910 (Yaesu '991', $600 firm) treated as the ORIGINAL Yaesu FT-991 (Leo's ruling; never FT-991A). It was already worked in the 2026-11-28 extras sweep (ad GONE; FT-991 sold search filed then: 5 kept, median 720.00) and its URL is already in dropped-urls.json, so it was not re-queued and no new FT-991 search was spent (ledger YAESU FT-991, count 4, median 748.33, 2026-11-11, still within 30 days; judge against FT-991 figures only). Queue: 50 carry-overs + 16 fresh QTH extras from the 11-30 drop (none already in dropped-urls) = 66. Worked 18 in queue order through 1785921 (the 15 cap-limited models) plus 3 ads read earlier in the pass that proved gone (1785876, 1785855, 1785962): live 15, gone 3. eBay sold searches used 15 of 15 (cap reached on Flex 6400): MFJ-4275MV, Yaesu FTM-100DR, SteppIR SDA-100, MFJ-1786, Icom AT-150, Connect Systems CS800D, Alinco DJ-W70 [0 results; re-queried 'DJW70' also 0, counted as one], Heil Gold Elite, Ten-Tec 941 [first query 0 results; re-queried 'Ten-Tec 941', counted as one], Timewave DSP-9, Kenwood DSP-100, Kenwood TM-231, Radioddity HF-010, LDG AT-200 PRO II, Flex 6400 [first query 'FlexRadio Flex-6400' 0 results; re-queried 'Flex 6400', counted as one]. Ledger hits: 0 filed (every worked model was a ledger miss: count < 3 or older than 30 days). Solid (3+ kept): FTM-100DR (4), TM-231 (8), AT-200 PRO II (6). Thin: SDA-100 (1), AT-150 (2), CS800D Plus (1), Heil Gold Elite (1), DSP-9 (1), DSP-100 (1), HF-010 (1), Flex 6400 (2). Zero usable: MFJ-4275MV (only sale was best-offer-accepted), MFJ-1786 (only complete-loop sale was best-offer-accepted; others controller-only/untested/parts), DJ-W70 (0 results), Ten-Tec 941 (0 results). Outliers (kept, flagged in comp files): TM-231 itm 177680906398 $149.99 (complete in box MINT), itm 920062398472 $89.99 and itm 198699541429 $90.00 (both only fractionally above 1.5x the others' median of 59.99); AT-200 PRO II itm 314868573387 $339.99 and itm 111802127471 $364.95 (new-in-box dealer-type sales). Model-identity notes: TM-231 ad vs sold titles 'TM-231A' (treated as same, flagged); CS800D Plus ad vs non-Plus CS800D sales not counted; DSP-9 ad vs DSP-9+ sales not counted; AT-200 PRO II sales exclude original AT-200Pro; FTM-100D and 'FTM-100DR/DE' sales not counted for the DR; FLEX-6400M not counted. UNCERTAIN: none of the worked ads contains modification or needs-work wording; 1785842 DSP-100 is a relist ('last buyer backed out') with a recapped power supply, and its only eBay comp ($980, title 'kenwood dsp 100') is far above the ask with unknown contents. 1785892 and 1785879 carry no-return wording (work_flag). 1785871 'AD WILL DELETE WHEN SOLD'. Price changes vs the 11-28 drop: 1785817 $225 -> $215, 1785818 $115 -> $95, 1785822 $68 -> $60. Skipped: none. Cross-posts: none identified (W8UAB 1785817/1785818/1785822 and K1FIE 1785920/1785921 are different items). Method: QTH ads read via same-tab requests about 4.5 s apart in Leo's Chrome; eBay signed in as Leo, no challenge or CAPTCHA at any point; eHam not opened. found_at for carry-over listings = 2026-11-28 (date of the qth drop that named them), except 1785962 = 2026-11-29. Gone-ad prices are 0 because the price is not available. Comp titles were read from the eBay search-results page only (truncated; rows under a price floor of roughly $25-$80 per search were not itemised, accessories excluded). Seen live but NOT comped because the search cap was reached (liveness read only, left in CARRIED OVER, to be re-read next run): 1785891 (IC-7300 POTA/base station bundle, $1500; ledger ICOM IC-7300 count 57 / 2026-11-22 would be a hit), 1785916 (Down East Microwave transverters, $350), 1780233 (Icom IC-271A, $125), 1780702 (Yaesu FP-30b, $220), 1775150 (3 Tic Ring rotors with extras, $900), 1782582 (EV RE320 mic, $185), 1785836 (Icom 756 PRO III, asking 485.00 free ship; ledger hit candidate), 1785826 (Yaesu FTDX9000D, no price in text), 1785937 (Yaesu FTM-400XDR, $369), 1785942 (Yaesu FT8900R, $250/$275), 1785947 (Yaesu FT2DR + SCU-39, $200), 1785948 (Yaesu FT5D, no price in text). Timestamps -05:00 (EST). CARRIED OVER (48): 1785891, 1785916, 1780233, 1780702, 1775150, 1782582, 1785836, 1785826, 1785937, 1785942, 1785947, 1785948, 1785964, 1785984, 1785987, 1785990, 1785992, 1785983, 1785970, 1785995, 1785996, 1785930, 1785981, 1785954, 1785946, 1785943, 1785985, 1785955, 1785960, 1785961, 1785993, 1785994, 1786054, 1786037, 1786007, 1786044, 1786045, 1786011, 1786013, 1786021, 1786015, 1786029, 1785998, 1786028, 1786027, 1786020, 1786030, 1786003. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785817",
+      "site": "qth",
+      "title": "MFJ-4275MV 75Amp Switching Power Supply",
+      "price": 215,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"Nice clean and guaranteed\"; supply and AC cord; ships in the original box; $215 plus shipping (shipping amount not stated; price was $225 in the 11-28 drop, ad last edited 11/29/26). comps: mfj-4275mv, 0 kept (only sale was best-offer-accepted)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785866",
+      "site": "qth",
+      "title": "Yaesu FTM-100DR dual band Fusion",
+      "price": 275,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"DUAL BAND FUSION. COME WITH MIC POWER CORD AND MANUAL\"; $275 shipped; PayPal/Zelle/Venmo/check. comps: yaesu-ftm-100dr, 4 kept, median 289.99",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785920",
+      "site": "qth",
+      "title": "SteppIR SDA-100 Controller",
+      "price": 499,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"Fully tested and works as it should.\" $499 shipped CONUS. comps: steppir-sda-100, 1 kept, median 300.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785864",
+      "site": "qth",
+      "title": "MFJ-1786 Super Hi Q Loop antenna",
+      "price": 450,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"brand new without box. This is new from an SK estate and was never installed. Complete with brackets, controller and power supply. This is too large to ship so local pickup in Long Island NY.\" $450.00 local pickup only. comps: mfj-1786, 0 kept (only complete-loop sale was best-offer-accepted)",
+      "work_flag": "Local pickup only (Long Island NY); too large to ship per seller",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785898",
+      "site": "qth",
+      "title": "Icom AT-150 antenna tuner",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"Cleaning out storage. Very clean / great cosmetic condition. Icom AT-150 Tested working w/ manual (Transceiver PS in photo has been sold)\" $125 pickup or you ship (shipping not quoted). comps: icom-at-150, 2 kept, median 173.50 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785879",
+      "site": "qth",
+      "title": "Connect Systems CS800D PLUS mobile",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"I used briefly in my car ... It includes radio, power cord, mike, bracket optional firmware and software programming cables, remote head mount Cat cable to remote head ... Part 90 (commercial/gmrs) part 97 (ham) LEGAL mobile radio. Works as it should looks like new.\" $300 shipped CONUS only; USPS MO, bank MO or cashier's check, ships only after check clears. Seller cites 1300+ eBay feedback (km9e). comps: connect-systems-cs800d-plus, 1 kept, median 329.00 (thin)",
+      "work_flag": "\"No returns due to nefarious individuals who change out parts.\"",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785892",
+      "site": "qth",
+      "title": "Alinco DJ-W70 HT, brand new in box",
+      "price": 70,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"BRAND NEW. Still in the box. Paid $118.50. USA Sales and Shipping Only. $70 Shipped ... Sold as is no return.\" Payment USPS MO/check (ships when it clears) or Zelle/PayPal G and S +3%. comps: alinco-dj-w70, not comped: eBay sold search returned 0 results for both 'DJ-W70' and 'DJW70'",
+      "work_flag": "\"Sold as is no return.\"",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785816",
+      "site": "qth",
+      "title": "Heil Gold Elite microphone",
+      "price": 140,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"As new Heil Gold Elite dual element mic including box, manual, sticker, 2 wind screens and 2 mic clips.\" $140 shipped; CC-1-K Heil cable for Kenwood extra $25. comps: heil-gold-elite, 1 kept, median 120.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785818",
+      "site": "qth",
+      "title": "Ten-Tec Model 941 25Amp power supply",
+      "price": 95,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"Super clean condition and guaranteed\"; supply and AC cable; $95 plus shipping (price was $115 in the 11-28 drop; ad last edited 11/29/26). comps: ten-tec-941, not comped: 0 usable eBay sold results (0 for 'Ten-Tec 941 power supply'; 1 non-matching for 'Ten-Tec 941')",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785822",
+      "site": "qth",
+      "title": "Timewave DSP-9 NR/DSP",
+      "price": 60,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"Nice simple DSP upgrade for your non-DSP receiver ... Requires 12v cable or cube (not included)\" $60 plus shipping (price was $68 in the 11-28 drop; ad last edited 11/29/26). comps: timewave-dsp-9, 1 kept, median 49.99 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785842",
+      "site": "qth",
+      "title": "Kenwood DSP-100 digital signal processor",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"This is a Relist, last buyer backed out. Kenwood DSP-100. 'Digital Signal Processor'. Add DSP to your TS-850S with this one. I've Recapped the Power supply. Works Great.\" Original box and packing, all manuals, power cord, ALL three hookup cables. $350.00 shipped; postal money order payment. comps: kenwood-dsp-100, 1 kept, median 980.00 (thin; single sale titled only 'kenwood dsp 100')",
+      "work_flag": "Relist - \"last buyer backed out\"; \"I've Recapped the Power supply.\"",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785807",
+      "site": "qth",
+      "title": "Kenwood TM-231 2 meter FM mobile",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"Very good condition and working. Comes with kenwood hand mic, mobile bracket, DC cable, Manual, and original box\" $100.00 plus shipping, USA only; check or USPS money order. comps: kenwood-tm-231, 8 kept, median 72.50 (sold titles say TM-231A; 3 outliers flagged in the comp file)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785871",
+      "site": "qth",
+      "title": "Radioddity HF-010 portable HF antenna",
+      "price": 185,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"NEW - NEVER BEEN DEPLOYED\"; 10-band 80m-6m, hard carry case kit; \"$185 shipped US NOTE: STOCK PHOTO - ACTUAL PICTURE AVAILABLE\"; \"AD WILL DELETE WHEN SOLD\" (ad last edited 11/30/26). comps: radioddity-hf-010, 1 kept, median 298.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785808",
+      "site": "qth",
+      "title": "LDG AT-200 PRO II antenna tuner",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"nearly new, very light scuff the size of a dime on the top barely visible but it is what it is. Include power cord ( you supply the 12V supply )\"; also includes Yaesu interface cable; \"$300 pick up at my QTH or pay actual shipping. Will entertain hamfest pricing\"; contact first through QTH message system. comps: ldg-at-200-pro-ii, 6 kept, median 217.00 (2 outliers flagged in the comp file)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785921",
+      "site": "qth",
+      "title": "Flex 6400 with ATU",
+      "price": 1499,
+      "shipping": 47,
+      "found_at": "2026-11-28",
+      "condition_notes": "live. Seller words: \"in immaculate condition and has been tested for full power out Everything works exactly as it should.\" \"Just $1499 + $47 shipped UPS CONUS\". comps: flexradio-flex-6400, 2 kept, median 1499.97 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785876",
+      "site": "qth",
+      "title": "Palstar AT2KD",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "no longer live. QTH: ad number no longer in our system (price not available, recorded 0). not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785855",
+      "site": "qth",
+      "title": "National NC-270",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-11-28",
+      "condition_notes": "no longer live. QTH: ad number no longer in our system (price not available, recorded 0). not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785962",
+      "site": "qth",
+      "title": "Ten-Tec Scout 555 w/ 20m module",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-11-29",
+      "condition_notes": "no longer live. QTH: ad number no longer in our system (price not available, recorded 0; list-text ask was $250). not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
