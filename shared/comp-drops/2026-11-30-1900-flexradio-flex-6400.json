@@ -1,0 +1,34 @@
+{
+  "model": "FlexRadio FLEX-6400",
+  "slug": "flexradio-flex-6400",
+  "searched_at": "2026-11-30T18:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'FlexRadio Flex-6400' returned 0 results; re-queried 'Flex 6400' (counted as one search): 39 results in main section, 2 kept (thin; $500+ rows reviewed). Not counted (FLEX-6400M is a different radio): itm 336908265436 (2026-11-21, $2,150.00 + $122.00). Unrelated hit: Jabsco 6400 pump. 0 BOA, 0 parts-only. Trigger ask $1499 + $47 UPS CONUS (ad says 'Flex 6400 ATU'). Kept 2, median 1499.97, low 1200.00, high 1799.95. Thin (fewer than 3 comps). A comp drop for this model also exists today (2026-11-30-flexradio-flex-6400.json, from the 2026-11-30 QTH deal run); this file is the extras sweep's own separate search.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785921",
+    "site": "qth",
+    "ask": 1499,
+    "shipping": 47
+  },
+  "comps": [
+    {
+      "price": 1200,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398334155262",
+      "source": "ebay",
+      "notes": "shipping $32.95; title: FlexRadio 6400",
+      "flags": []
+    },
+    {
+      "price": 1799.95,
+      "sold_date": "2026-09-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327316076950",
+      "source": "ebay",
+      "notes": "shipping free; title: FlexRadio 6400 (Mint)",
+      "flags": []
+    }
+  ]
+}
