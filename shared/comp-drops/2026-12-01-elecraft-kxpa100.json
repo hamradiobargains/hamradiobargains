@@ -1,0 +1,36 @@
+{
+  "model": "Elecraft KXPA100",
+  "slug": "elecraft-kxpa100",
+  "searched_at": "2026-12-01T14:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (no KXPA100 entry). eBay sold page 1: 2 comps kept — thin. Dropped 1 parts-only (Parts Only, untested, $599.45). Dropped 0 best-offer-accepted. Excluded 1 accessory (USB CAT cable). No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786113",
+    "site": "qth",
+    "ask": 1299.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 1490.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940048410334",
+      "source": "ebay",
+      "notes": "Title: Perfect condition, SN 3799. Shipping shown +$14.55.",
+      "flags": []
+    },
+    {
+      "price": 1380.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377573319588",
+      "source": "ebay",
+      "notes": "Title says KXAT100 ATU option included. Shipping shown +$12.24.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
