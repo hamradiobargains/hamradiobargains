@@ -2408,7 +2408,14 @@
           }
           try {
             var L = window.L;
-            var map = L.map('hrbMap', { scrollWheelZoom: false });
+            // Zoom animation OFF on purpose: with it on, the map's drawing
+              // layer is temporarily stretched during a zoom and is supposed to
+              // snap back at the end; on a busy page that snap-back sometimes
+              // never lands, leaving the station pin ballooned and line widths
+              // fat until the next zoom (Leo's screenshot, 2026-11-30). With
+              // animation off, every zoom re-projects instantly and there is
+              // no stretched state to get stuck in.
+              var map = L.map('hrbMap', { scrollWheelZoom: false, zoomAnimation: false, markerZoomAnimation: false });
             L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
               attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012',
               maxZoom: 18
