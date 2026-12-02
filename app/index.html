@@ -208,7 +208,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 21 · Dec 2, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 22 · Dec 2, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -267,6 +267,10 @@ document.querySelectorAll("[data-door]").forEach(function(b){
 });
 
 function modelNames(){ return comps ? Object.keys(comps.models || {}) : []; }
+function historyNames(){ return comps ? Object.keys(comps.history_models || {}) : []; }
+var MONTHS3 = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function fmtMon(dstr){ var p = String(dstr || "").split("-"); if (p.length < 2) return String(dstr || ""); var mi = parseInt(p[1], 10) - 1; return (MONTHS3[mi] || p[1]) + " " + p[0]; }
+function fmtDay(dstr){ var p = String(dstr || "").split("-"); if (p.length < 3) return fmtMon(dstr); var mi = parseInt(p[1], 10) - 1; return (MONTHS3[mi] || p[1]) + " " + parseInt(p[2], 10) + ", " + p[0]; }
 var BRAND_FIX = { XIAEGU: "XIEGU", XIAGU: "XIEGU", XEIGU: "XIEGU", YEASU: "YAESU", ELCRAFT: "ELECRAFT", JST: "JRC" };
 function fixBrandTok(t){
   if (BRAND_FIX[t]) return BRAND_FIX[t];
@@ -289,7 +293,17 @@ function matchModels(q){
     var ca = (comps.models[a].latest || {}).count || 0, cb = (comps.models[b].latest || {}).count || 0;
     return cb - ca || a.localeCompare(b);
   });
-  return hits.slice(0, 8);
+  // Price-history models (2026-12-02) ride along after the current-figure
+  // models: picked, they open a price-history card, never a fair-value one.
+  var histHits = historyNames().filter(function(name){
+    var sn = squash(name);
+    return toks.every(function(t){ return sn.indexOf(t) >= 0; });
+  });
+  histHits.sort(function(a, b){
+    var ca = (comps.history_models[a] || {}).count || 0, cb = (comps.history_models[b] || {}).count || 0;
+    return cb - ca || a.localeCompare(b);
+  });
+  return hits.concat(histHits).slice(0, 8);
 }
 function wireSearch(inputId, sugId, onPick){
   var inp = document.getElementById(inputId), sug = document.getElementById(sugId);
@@ -297,7 +311,10 @@ function wireSearch(inputId, sugId, onPick){
     var hits = matchModels(inp.value);
     if (!hits.length){ sug.style.display = "none"; sug.innerHTML = ""; return; }
     sug.innerHTML = hits.map(function(name){
-      var L = comps.models[name].latest || {};
+      if (!comps.models[name] && comps.history_models && comps.history_models[name]){
+        return '<button type="button" data-m="' + esc(name) + '"><span>' + esc(name) + '</span><span class="fv">Price history</span></button>';
+      }
+      var L = (comps.models[name] || {}).latest || {};
       return '<button type="button" data-m="' + esc(name) + '"><span>' + esc(name) + '</span><span class="fv">' + money(L.median) + '</span></button>';
     }).join("");
     sug.style.display = "block";
@@ -363,6 +380,42 @@ function renderChecker(name){
     if (window.__syncHuntTags) window.__syncHuntTags();
     renderChecker(name); renderHunt();
   });
+}
+
+function openChecker(name){
+  if (comps && !comps.models[name] && comps.history_models && comps.history_models[name]) renderHistoryChecker(name);
+  else renderChecker(name);
+}
+
+// Price-history card (Leo's ruling, 2026-12-02): a model whose recorded
+// sales have all aged out of the fair-value window still answers, from
+// its recorded sales, labeled as price history. No fair-value wording,
+// no buy-right price and no asking-price verdict — those need a current
+// figure, and this model does not have one.
+function renderHistoryChecker(name){
+  var box = document.getElementById("chkResult");
+  var H = comps && comps.history_models && comps.history_models[name];
+  if (!H){ box.innerHTML = ""; return; }
+  var n = H.count || 0;
+  var html = '<div class="card">';
+  html += '<div class="klabel">PRICE HISTORY</div>';
+  html += '<div style="font-size:21px;font-weight:700;margin-top:6px">' + esc(name) + '</div>';
+  html += '<div class="bigfv">' + money(H.median) + '</div>';
+  html += '<div class="statrow">';
+  html += '<div class="stat"><span class="klabel">RECORDED SALES</span><b>' + (n || "—") + '</b></div>';
+  if (n >= 2) html += '<div class="stat"><span class="klabel">SALE RANGE</span><b>' + money(H.low) + "–" + money(H.high) + '</b></div>';
+  if (n === 1) html += '<div class="stat"><span class="klabel">SALE DATE</span><b>' + fmtDay(H.newest) + '</b></div>';
+  else if (n >= 2) html += '<div class="stat"><span class="klabel">SALES SPAN</span><b>' + fmtMon(H.oldest) + " – " + fmtMon(H.newest) + '</b></div>';
+  html += '</div>';
+  if (n >= 3){
+    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">Price history — the big figure is the median of the recorded sales we logged for this model (' + fmtMon(H.oldest) + ' – ' + fmtMon(H.newest) + '). None of them is recent enough for us to publish a current figure, so treat this as history, not a live price.</p>';
+  } else if (n === 2){
+    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">Price history — only 2 recorded sales so far: ' + money(H.low) + ' and ' + money(H.high) + ' (' + fmtMon(H.oldest) + ' – ' + fmtMon(H.newest) + '), and neither is recent enough for us to publish a current figure. Treat this as a rough guide from history, not a live price.</p>';
+  } else {
+    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">Price history — only 1 recorded sale so far: ' + money(H.low) + ' (' + fmtDay(H.newest) + '), not recent enough for us to publish a current figure. Treat this as history, not a live price.</p>';
+  }
+  html += '</div>';
+  box.innerHTML = html;
 }
 
 function renderHunt(){
@@ -474,8 +527,8 @@ function load(){
   var failed = false;
   getJSON("/comps.json").then(function(d){
     comps = d; renderModels(); renderHunt();
-    wireSearch("homeSearch", "homeSuggest", function(name){ document.getElementById("chkSearch").value = name; showTab("checker"); renderChecker(name); });
-    wireSearch("chkSearch", "chkSuggest", function(name){ renderChecker(name); });
+    wireSearch("homeSearch", "homeSuggest", function(name){ document.getElementById("chkSearch").value = name; showTab("checker"); openChecker(name); });
+    wireSearch("chkSearch", "chkSuggest", function(name){ openChecker(name); });
   }).catch(function(){ failed = true; });
   fetch("/sitemap.xml").then(function(r){ return r.text(); }).then(function(txt){
     var re = /\/models\/([a-z0-9\-]+)\//g, m;

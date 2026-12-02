@@ -306,6 +306,7 @@ const ARCHIVE_GID = "230246201";
 
 let allDeals = [];
 let compModels = null;
+let historyModels = [];
 
 function parseCsv(text) {
 const rows = [];
@@ -360,8 +361,17 @@ if (m && m.latest && m.latest.median !== null && m.latest.median !== undefined) 
 compModels.push({ key: k, latest: m.latest });
 }
 });
+historyModels = [];
+const hist = (data && data.history_models) || {};
+Object.keys(hist).forEach(k => {
+const h = hist[k];
+if (h && h.median !== null && h.median !== undefined) {
+historyModels.push({ key: k, hist: h });
+}
+});
 } catch (e) {
 compModels = [];
+historyModels = [];
 console.error(e);
 }
 }
@@ -662,6 +672,64 @@ if (m.latest.count < 3 && !(archiveDeals && archiveDeals.length)) { var fxT = do
 document.getElementById('result-note').textContent = note;
 }
 
+    // Price-history result (Leo's ruling, 2026-12-02): a model whose
+    // recorded sales have all aged out of the current fair-value window
+    // still answers, from its recorded sales, labeled as price history.
+    // Rendered through the same result card as every other answer, but
+    // the words "fair value" never appear on it, and the currency
+    // converter (which converts a fair value) stays hidden.
+    function showHistoryResult(m) {
+const pseudo = [{
+compMedian: m.hist.median,
+compCount: m.hist.count,
+compLow: m.hist.low,
+compHigh: m.hist.high
+}];
+showResult(pseudo, m.key);
+const n = m.hist.count;
+document.getElementById('result-query-label').textContent = 'Price history for';
+let note;
+if (n >= 3) {
+document.getElementById('result-range-label').textContent = 'Price range';
+document.getElementById('result-median-label').textContent = 'Median price';
+note = 'Price history \u2014 the recorded sales we logged for this model run ' + fmtMonth(m.hist.oldest) + ' \u2013 ' + fmtMonth(m.hist.newest) + ', and none of them is recent enough for us to publish a current figure. Treat the numbers above as history, not a live price.';
+} else if (n === 2) {
+document.getElementById('result-range-label').textContent = 'The two recorded sales';
+document.getElementById('result-median-label').textContent = 'Midpoint';
+note = 'Price history \u2014 only 2 recorded sales so far: ' + fmtMoney(m.hist.low) + ' and ' + fmtMoney(m.hist.high) + ' (' + fmtMonth(m.hist.oldest) + ' \u2013 ' + fmtMonth(m.hist.newest) + '), and neither is recent enough for us to publish a current figure. Treat this as a rough guide from history, not a live price.';
+} else {
+document.getElementById('result-range-label').textContent = 'Recorded sale';
+document.getElementById('result-median-label').textContent = 'Only sale recorded';
+note = 'Price history \u2014 only 1 recorded sale so far: ' + fmtMoney(m.hist.low) + ' (' + fmtDate(m.hist.newest) + '), not recent enough for us to publish a current figure. Treat this as history, not a live price.';
+}
+document.getElementById('result-note').textContent = note;
+var fxH = document.getElementById('result-fx');
+if (fxH) { fxH.setAttribute('data-fx-fv', ''); fxH.hidden = true; fxH.innerHTML = ''; }
+}
+
+    // "Which model did you mean?" buttons over price-history models; the
+    // same pattern as showCompDisambig, but the buttons open history cards.
+    function showHistoryDisambig(list) {
+const names = list.map(m => m.key).sort();
+document.getElementById('disambig-text').textContent =
+'\u201C' + document.getElementById('f-keyword').value.trim() + '\u201D matches ' + names.length + ' models \u2014 which one did you mean?';
+const btns = document.getElementById('disambig-buttons');
+btns.innerHTML = '';
+names.forEach(name => {
+const m = list.find(x => x.key === name);
+const b = document.createElement('button');
+b.type = 'button';
+b.className = 'disambig-btn';
+b.textContent = name + ' (' + m.hist.count + ' sales)';
+b.addEventListener('click', () => { showHistoryResult(m); });
+btns.appendChild(b);
+});
+document.getElementById('prompt').style.display = 'none';
+document.getElementById('no-results').style.display = 'none';
+document.getElementById('result-card').style.display = 'none';
+document.getElementById('disambig').style.display = 'block';
+}
+
     function runSearch() {
 const kw = document.getElementById('f-keyword').value.trim().toLowerCase();
 const promptEl = document.getElementById('prompt');
@@ -712,6 +780,18 @@ return;
 }
 if (compMatches.length > 1) {
 showCompDisambig(compMatches, matches, kwToks);
+return;
+}
+// Last resort (2026-12-02): a price-history model answers only when
+// nothing else did — no current comp entry and no archive deal matched,
+// which is exactly the case that used to land on the no-results panel.
+const histMatches = (historyModels || []).filter(m => matchesKeyword(m.key, kw) || matchesKeyword(m.key, kwF));
+if (histMatches.length === 1) {
+showHistoryResult(histMatches[0]);
+return;
+}
+if (histMatches.length > 1) {
+showHistoryDisambig(histMatches);
 return;
 }
 promptEl.style.display = 'none';
