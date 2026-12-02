@@ -417,7 +417,7 @@ console.error(e);
 // visitors typed "xiaegu"/"xiagu" for Xiegu and "yeasu" for Yaesu and got a
 // missed search for models the book already covers. Explicit list only, no
 // fuzzy matching; extend it when a missed search proves another one.
-const BRAND_FIX = { xiaegu: 'xiegu', xiagu: 'xiegu', xeigu: 'xiegu', yeasu: 'yaesu' };
+const BRAND_FIX = { xiaegu: 'xiegu', xiagu: 'xiegu', xeigu: 'xiegu', yeasu: 'yaesu', elcraft: 'elecraft' };
 function fixBrandQuery(kw) {
 return kw.replace(/[a-z]+/gi, w => {
 const lw = w.toLowerCase();
