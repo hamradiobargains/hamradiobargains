@@ -1,0 +1,83 @@
+{
+  "model": "Retevis RT95",
+  "slug": "retevis-rt95",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Retevis RT95': 13 results on page 1. 7 kept (solid). Dropped: 1 best-offer-accepted (267777216615 $89.69, two radios, Sep 6). Excluded: RT95+RT85 handheld combo 336875639103 ($130.00) and accessories (remote head, bracket, cup holder, cable).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785946",
+    "site": "qth",
+    "ask": 85,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 145,
+      "sold_date": "2026-11-07",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/800698572602",
+      "source": "ebay",
+      "notes": "free shipping; title: Retevis RT95 Mobile Ham Radio, Dual Band Mobile Radio, Chirp, WITH ANTENA",
+      "flags": []
+    },
+    {
+      "price": 100,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940057750102",
+      "source": "ebay",
+      "notes": "shipping $11.96; title: Retevis RT95 Ham Radio, Dual Band, Prg Cable Included, Dual Band Antenna In...",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 95,
+      "sold_date": "2026-10-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/188830993918",
+      "source": "ebay",
+      "notes": "shipping $8.58; title: Retevis RT95 Dual Band 200CH UHF VHF Ham Mobile Radio Transceiver",
+      "flags": []
+    },
+    {
+      "price": 50,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336837056323",
+      "source": "ebay",
+      "notes": "OUTLIER: 50.00 is below 0.5x the median of the other kept comps (105.99); shipping $8.22; title: Working Retevis RT95 Dual Band Analog Desktop Two-Way Radio, 25W, Black",
+      "flags": []
+    },
+    {
+      "price": 120,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377515977601",
+      "source": "ebay",
+      "notes": "shipping $9.42; title: Retevis RT95 Dual Band VHF/UHF 25W Mobile Radio w/ Mic Mount Midland Speaker...",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 93.5,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377496067241",
+      "source": "ebay",
+      "notes": "shipping $15.70; 17 bids (auction)",
+      "flags": []
+    },
+    {
+      "price": 111.98,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318879033364",
+      "source": "ebay",
+      "notes": "shipping not shown in results row; title: Retevis RT95 Dual Band Transceiver Amateur Radio Working Excellent Condition",
+      "flags": []
+    }
+  ]
+}
