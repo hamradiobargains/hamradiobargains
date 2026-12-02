@@ -1,0 +1,72 @@
+{
+  "model": "Kenwood TS-50S",
+  "slug": "kenwood-ts-50s",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Kenwood TS-50S': 26 results on page 1. 6 kept (solid); wide spread. Parts/not-working dropped: 800788191557 $174.49 (Oct 19, 3 bids, Parts), 800677656443 $399.60 (Sep 24, Parts), 128037309463 $199.99 (Sep 5, TECH SPECIAL), 137704069889 $125.00 (Sep 5, 'Parts Not Working'). No best-offer-accepted TS-50S radios on page 1. Excluded: boards, batteries, microphone, TCXO. Trigger ad 1786007 is a TS-50 with matching AT-50 tuner and hand mic, $600 shipped; comps are radio only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786007",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 329.95,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377633642707",
+      "source": "ebay",
+      "notes": "shipping $24.95; title: Kenwood HF Transceiver TS-50S w/Mic Power Cable /OT",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 815,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880012449440",
+      "source": "ebay",
+      "notes": "OUTLIER: 815.00 is above 1.5x the median of the other kept comps (350.00); shipping $26.22; title: Kenwood TS-50s HF Transceiver in Excellent Condition",
+      "flags": []
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-11-03",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/237145620811",
+      "source": "ebay",
+      "notes": "OUTLIER: 550.00 is above 1.5x the median of the other kept comps (350.00); shipping $57.19; title: Kenwood TS-50s HF Transceiver IN BOX Open Box, $550.00 or Best Offer (not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117486839636",
+      "source": "ebay",
+      "notes": "free shipping; title: Kenwood TS-50S All mode HF works great looks fair",
+      "flags": []
+    },
+    {
+      "price": 469,
+      "sold_date": "2026-10-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/377578410447",
+      "source": "ebay",
+      "notes": "free shipping; 15 bids (auction); title: Brand New Kenwood TS-50S HF All Mode Transceiver",
+      "flags": []
+    },
+    {
+      "price": 177.5,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188890229729",
+      "source": "ebay",
+      "notes": "OUTLIER: 177.50 is below 0.5x the median of the other kept comps (469.00); shipping $75.00; 18 bids (auction); title: Kenwood TS-50S transceiver",
+      "flags": []
+    }
+  ]
+}
