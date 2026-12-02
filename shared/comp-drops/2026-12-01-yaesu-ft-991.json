@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). ledger comps used, eBay sold search skipped — median 748.33, count 4, ledger date 2026-11-11 — ledger hit — individual sales behind the median are not auditable from this file. Ledger key: YAESU FT-991. Named extra from Leo (stored task prompt): QTH 1783910, Yaesu \"991\", $600 firm, treated as the ORIGINAL Yaesu FT-991 (Leo's ruling); filed under Yaesu FT-991, never FT-991A. Ad is GONE (QTH: \"The ad number you specified, 1783910, is no longer in our system\"), so trigger_listing ask 600 is the figure from the task prompt and shipping 0 is unknown. No new FT-991 sold search was run this sweep: the ledger entry is a hit (20 days old) and the 2026-11-28 sweep already filed an FT-991 sold search (5 kept, median 720.00, comp drop 2026-11-28-yaesu-ft-991.json); the 15-search cap was then fully used by the queued carry-overs. Judge against FT-991 figures only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 748.33,
+    "low": 586,
+    "high": 782.13,
+    "count": 4,
+    "date": "2026-11-11"
+  }
+}
