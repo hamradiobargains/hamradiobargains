@@ -1,0 +1,112 @@
+{
+  "model": "Yaesu FT-710 AESS",
+  "slug": "yaesu-ft-710-aess",
+  "searched_at": "2026-12-02T05:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (YAESU FT-710 AESS latest 2026-10-18, older than 30 days). eBay sold search 'Yaesu FT-710 AESS', page 1, 21 results; 10 kept. dropped 6 best-offer-accepted (one of them also Parts Only); dropped 1 parts-only (same item as one best-offer-accepted). Excluded 3 FT-710 Field units (different model), 1 'Yaesu FT-710' with no AESS/Field designation (identity uncertain), 1 carry-handle accessory. Several kept comps are Japan-sourced units with high shipping (noted per comp). No outliers.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629845",
+    "site": "eham",
+    "ask": 795.0,
+    "shipping": 49.5
+  },
+  "comps": [
+    {
+      "price": 893.79,
+      "sold_date": "2026-12-01",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/237183368246",
+      "source": "ebay",
+      "notes": "Title: FT-710 AESS 100W HF/50MHz All Mode SDR Amateur Radio Base Transceiver. Located in Japan; +$135.00 shipping incl. import fees.",
+      "flags": []
+    },
+    {
+      "price": 878.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117523524529",
+      "source": "ebay",
+      "notes": "Title: Yaesu FT-710AESS 100 Watt Deluxe SDR DSP HF and 6M Transceiver. +$22.84 shipping.",
+      "flags": []
+    },
+    {
+      "price": 939.99,
+      "sold_date": "2026-11-12",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/205029673522",
+      "source": "ebay",
+      "notes": "Title: FT-710 AESS w/SP-40 ... NEW JAPAN. +$300.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 1061.22,
+      "sold_date": "2026-10-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/206031683452",
+      "source": "ebay",
+      "notes": "Title: Yaesu 710 FT AESS 100W HF 6m SDR 50MHz Ham Radio Transceiver w/ SP-40 Speaker. +$198.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 939.0,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/306893765286",
+      "source": "ebay",
+      "notes": "Title: FT-710 AESS ... W/SP-40 JAPAN. +$170.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 894.79,
+      "sold_date": "2026-10-18",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/407274782416",
+      "source": "ebay",
+      "notes": "Title: NEW FT-710 AESS w/SP-40 ... from JAPAN. +$111.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 936.0,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168731036314",
+      "source": "ebay",
+      "notes": "Title: Yaesu FT-710 AESS HF/50MHz 100W SDR Transceiver, Lightly Used. +$21.40 shipping. Identical title/shipping to 168686397798 (sold 2026-09-20) — possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 915.0,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168686397798",
+      "source": "ebay",
+      "notes": "Title: Yaesu FT-710 AESS HF/50MHz 100W SDR Transceiver, Lightly Used. +$21.40 shipping. Identical title/shipping to 168731036314 (sold 2026-10-04) — possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1207.24,
+      "sold_date": "2026-09-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/136758521637",
+      "source": "ebay",
+      "notes": "Title: FT-710 AESS w/SP-40 100W HF Ham Monitoring JP 100V w/NTI-200 Step-Unit (Japanese 100V version, includes NTI-200 step unit). +$234.00 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 850.02,
+      "sold_date": "2026-09-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257671330696",
+      "source": "ebay",
+      "notes": "Title: Yaesu FT-710 AESS HF/50MHz 100W SDR Transceiver. +$96.39 shipping.",
+      "flags": []
+    }
+  ]
+}
