@@ -1,0 +1,88 @@
+{
+  "model": "Motorola XPR5550e UHF 450-512",
+  "slug": "motorola-xpr5550e",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Motorola XPR5550e': 136 results (98 mention 5550). Only titles that state UHF 450-512 / AAM28TRN were counted (20 rows) to match trigger ad 1785954 (AAM28TRN9RA1AN, UHF 450-512 MHz); VHF and UHF 403-470 XPR5550e sales were NOT counted (different band variants, kept separate). 8 kept (solid). Dropped: 6 best-offer-accepted (227638621338 $284.00, 137215923361 $497.45, 407258019923 $499.00, 307154429344 $375.00, 188944536030 $180.00 [Parts], 237059610705 $275.00). Excluded: Base Station kits with desk mic and power supply (880021803619 $200.00, 227553511773 $295.00, 227512645951 $295.00), remote-head kit 227499587469 ($419.99), and non-'e' XPR5550 sales 377558557314 and 377458264960 ($250.00 each). Titles read to ~75 characters.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785954",
+    "site": "qth",
+    "ask": 335,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 324.99,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168855477728",
+      "source": "ebay",
+      "notes": "free shipping; title: Motorola XPR 5550e UHF 450-512 MHz 40W MOTOTRBO Mobile Radio AES OTAR Base...",
+      "flags": []
+    },
+    {
+      "price": 540,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128024525069",
+      "source": "ebay",
+      "notes": "OUTLIER: 540.00 is above 1.5x the median of the other kept comps (299.99); free shipping; title: Motorola Mobile XPR5550e UHF 450-512 MHz 1000ch 40W Capable",
+      "flags": []
+    },
+    {
+      "price": 637.43,
+      "sold_date": "2026-11-09",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/366364187988",
+      "source": "ebay",
+      "notes": "OUTLIER: 637.43 is above 1.5x the median of the other kept comps (299.99); free shipping; title: MOTOROLA XPR5550e UHF 2-Way Radio AAM28TRN9RA1AN NEW Ships Fast",
+      "flags": []
+    },
+    {
+      "price": 265,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257831343817",
+      "source": "ebay",
+      "notes": "free shipping; title: Motorola Mobile XPR5550e AAM28TRN9WA1AN UHF 450-512 Mhz 1000ch w/SEC-1212",
+      "flags": []
+    },
+    {
+      "price": 200,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307240734872",
+      "source": "ebay",
+      "notes": "free shipping; title: XPR 5550e AAM28TRN9KA1AN UHF 450-512 MHz 40W Mobile Radio w/ Mic",
+      "flags": []
+    },
+    {
+      "price": 289.99,
+      "sold_date": "2026-10-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257797521014",
+      "source": "ebay",
+      "notes": "shipping $15.00; title: XPR 5550e AAM28TRN9WA1AN UHF 450-512MHz 40W GPS Mobile Radio w/ Mic",
+      "flags": []
+    },
+    {
+      "price": 300,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267793871746",
+      "source": "ebay",
+      "notes": "free shipping; title: Motorola Mobile XPR5550e AAM28TRN9WA1AN UHF 450-512 Mhz 1000ch 40W Capable",
+      "flags": []
+    },
+    {
+      "price": 299.99,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398425341726",
+      "source": "ebay",
+      "notes": "shipping $15.00; title: MOTOROLA XPR5550e UHF 450-512MHz 40w mobile radio AAM28TRN9WA1AN w/MIC, SEC...",
+      "flags": []
+    }
+  ]
+}
