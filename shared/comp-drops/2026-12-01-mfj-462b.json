@@ -1,0 +1,45 @@
+{
+  "model": "MFJ-462B",
+  "slug": "mfj-462b",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'MFJ-462B': 5 results on page 1. 3 kept (solid at 3, wide spread). Dropped: 1 best-offer-accepted (188974888728 $115.99, Oct 1). Not-tested dropped: 820329592753 $125.00 (Nov 17, title 'NOT TESTED', condition Parts). Trigger ad 1785996 is untested ('I do not use it and have not used it').",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785996",
+    "site": "qth",
+    "ask": 120,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 124.98,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800652626173",
+      "source": "ebay",
+      "notes": "OUTLIER: 124.98 is above 1.5x the median of the other kept comps (50.74); free shipping; title: MFJ-462B ... + AC Adapter",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227363634891",
+      "source": "ebay",
+      "notes": "shipping $17.99; title: MFJ-462B Multi-Reader Ham Radio - WORKS",
+      "flags": []
+    },
+    {
+      "price": 21.5,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189033760028",
+      "source": "ebay",
+      "notes": "OUTLIER: 21.50 is below 0.5x the median of the other kept comps (102.48); shipping $14.95; reason not shown; title: VTG MFJ HAM Amateur Radio Morse Code Model MFJ-462B Multi-Reader Digital Decoder",
+      "flags": []
+    }
+  ]
+}
