@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-7300",
+  "slug": "icom-ic-7300",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). ledger comps used, eBay sold search skipped — median 795.00, count 57, ledger date 2026-11-22 — ledger hit — individual sales behind the median are not auditable from this file. Ledger key: ICOM IC-7300. Trigger ad 1785891 is a bundle (IC-7300 not mk-II plus battery, LDG tuner, meter, Rigrunner, headphones, case, DX Commander antenna); the ledger comp is for the IC-7300 radio alone. Ad shipping 75 = optional 'ship or meet within 150 mile radius of Indpls for extra $75'.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785891",
+    "site": "qth",
+    "ask": 1500,
+    "shipping": 75
+  },
+  "comps": [],
+  "ledger": {
+    "median": 795,
+    "low": 550,
+    "high": 1500,
+    "count": 57,
+    "date": "2026-11-22"
+  }
+}
