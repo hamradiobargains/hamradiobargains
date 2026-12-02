@@ -174,7 +174,7 @@
       empty = document.getElementById('empty'),
       cards = Array.prototype.slice.call(grid.children);
   var squash = function (s) { return s.replace(/[^a-z0-9]/g, ''); };
-  var BRAND_FIX = { xiaegu: 'xiegu', xiagu: 'xiegu', xeigu: 'xiegu', yeasu: 'yaesu', elcraft: 'elecraft' };
+  var BRAND_FIX = { xiaegu: 'xiegu', xiagu: 'xiegu', xeigu: 'xiegu', yeasu: 'yaesu', elcraft: 'elecraft', jst: 'jrc' };
   var fixTok = function (w) {
     if (BRAND_FIX[w]) return BRAND_FIX[w];
     for (var b in BRAND_FIX) if (w.indexOf(b) === 0 && w.length > b.length) return BRAND_FIX[b] + w.slice(b.length);
