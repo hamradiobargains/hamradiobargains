@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-02",
+  "ran_at": "2026-12-02T18:00:30-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, page 1 only; signed in as Leo, no challenges. Window since previous ebay run 2026-12-01T17:59:00-05:00; browse page shows no listing times, so the window was taken as the top of the newly-listed page. None of the picks are in dropped-urls. Seller rule: 10 checked, 9 passed, 1 failed (Yaesu FL-2100B https://www.ebay.com/itm/336926721553, seller has 2 ratings - skipped). Yaesu FT-80C (https://www.ebay.com/itm/128229794315, $109) had already sold by the time its page was opened - not dropped. 8 candidates (cap): 3 ledger hits (Icom IC-718, Kenwood TS-50S, Yaesu FT-840), 5 eBay sold searches (Icom IC-91AD, MFJ-4230MV, MFJ-1278B, Icom IC-751, Kenwood R-5000). Not picked: Parts Only listings, accessories/parts, lots, FT-8900R minus control head, TS-50S/AT-50/PS-40 kit bundle, Alpha PA-99, IC-T7H needing battery, and lower items on the page once the cap was reached.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/307315105244",
+      "site": "ebay",
+      "title": "Icom IC-91AD VHF/UHF Digital Transceiver D-Star Radio",
+      "price": 175.0,
+      "shipping": 15.0,
+      "found_at": "2026-12-02",
+      "condition_notes": "Used. Listed or Best Offer. Seller: purchased and used only a couple of times, 1 scratch on the screen, reset to factory defaults, belt clip bag unopened. 30-day returns, buyer pays return shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (2176 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960266223602",
+      "site": "ebay",
+      "title": "MFJ 4230MV 30 Amp Switching Power Supply - Used, No Cable or Power Cord",
+      "price": 70.0,
+      "shipping": 14.95,
+      "found_at": "2026-12-02",
+      "condition_notes": "Used. Listed or Best Offer. No DC cable or power cord; glue-strip residue on top. Seller: in the box for several years and has not been tested; selling as is, no returns accepted.",
+      "work_flag": "has not been tested; Selling as is ...no returns accepted",
+      "seller_feedback": "100% (2251 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147710417323",
+      "site": "ebay",
+      "title": "MFJ-1278B Multi-Mode Data Controller Multi-Gray Level Modem Ham Radio",
+      "price": 60.0,
+      "shipping": 0,
+      "found_at": "2026-12-02",
+      "condition_notes": "Used. Free shipping. Seller notes: good pre-owned condition with normal cosmetic wear; power-on tested successfully using a universal (adapter; note truncated on page). 30-day returns, buyer pays return shipping.",
+      "work_flag": "Power-on tested successfully",
+      "seller_feedback": "99.7% (5056 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920210799476",
+      "site": "ebay",
+      "title": "ICOM IC-718 HF All Band Ham Radio Transceiver",
+      "price": 650.0,
+      "shipping": 27.34,
+      "found_at": "2026-12-02",
+      "condition_notes": "New. Listed or Best Offer. Seller: black, with manual and accessories box; never used, still in plastic. Seller does not accept returns.",
+      "work_flag": "",
+      "seller_feedback": "100% (87 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/117554442324",
+      "site": "ebay",
+      "title": "Kenwood TS-50s HF Transceiver IN BOX",
+      "price": 350.0,
+      "shipping": 15.0,
+      "found_at": "2026-12-02",
+      "condition_notes": "Used. Seller: comes from working environment; original box, microphone, paperwork and extra fuses; some dust and previous signs of use. Not stated as tested. Seller does not accept returns.",
+      "work_flag": "Comes from working environment; Seller does not accept returns",
+      "seller_feedback": "100% (2283 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237222989762",
+      "site": "ebay",
+      "title": "Yaesu FT-840 HF Ham Radio Transceiver SSB/CW/AM/FM LCD Auto-Scan, Black",
+      "price": 350.0,
+      "shipping": 15.14,
+      "found_at": "2026-12-02",
+      "condition_notes": "Used. Seller: good working condition, radio only. 30-day returns, seller pays return shipping.",
+      "work_flag": "",
+      "seller_feedback": "98.1% (987 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/117554388788",
+      "site": "ebay",
+      "title": "ICOM IC-751 Transceiver W/ Original Mic",
+      "price": 299.99,
+      "shipping": 30.0,
+      "found_at": "2026-12-02",
+      "condition_notes": "Used. Seller: comes from working environment; OEM Icom microphone included; no power cable included. Not stated as tested. Seller does not accept returns.",
+      "work_flag": "Comes from working environment; Seller does not accept returns",
+      "seller_feedback": "100% (2283 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267861431459",
+      "site": "ebay",
+      "title": "Kenwood R-5000 Communications Receiver",
+      "price": 565.0,
+      "shipping": 19.63,
+      "found_at": "2026-12-02",
+      "condition_notes": "Used. Listed or Best Offer. Seller: excellent overall condition, no issues; professionally serviced (PLL/VCO potting fault repaired, PS filter cap and regulator thermal compound replaced, alignment checks listed); optional YK-88A1 AM filter installed; aftermarket DC jack added; includes bound manual copy and power cord. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (3168 ratings)"
+    }
+  ]
+}
