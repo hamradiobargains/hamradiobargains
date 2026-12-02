@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TS-950SDX",
+  "slug": "kenwood-ts-950sdx",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Kenwood TS-950SDX': 8 results on page 1. 1 kept (thin). Dropped: 1 best-offer-accepted parts sale (377588084835 $574.95, Nov 1, 'INOP TECH SPECIAL Parts only') and RM-1 keyboard 158164456232 ($65.00, best offer accepted). Excluded: manual, cable, transistor, knob, brochure. Trigger ad 1785961 states 'about 1600$US', 7 MHz band RX only / no transmit, so its comp is a working unit.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785961",
+    "site": "qth",
+    "ask": 1600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1917.99,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128026051037",
+      "source": "ebay",
+      "notes": "shipping $500.00; title: Kenwood TRIO TS-950SDX Digital HF Transciever Ham Radio 100W 1.8-29MHz Work...",
+      "flags": []
+    }
+  ]
+}
