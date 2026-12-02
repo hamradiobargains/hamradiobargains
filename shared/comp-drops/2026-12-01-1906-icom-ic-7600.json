@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-7600",
+  "slug": "icom-ic-7600",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). ledger comps used, eBay sold search skipped — median 1147.50, count 4, ledger date 2026-11-13 — ledger hit — individual sales behind the median are not auditable from this file. Ledger key: ICOM IC-7600. Trigger ad 1786054 was queued as an extra from the 2026-11-30 QTH drop; a deal run already wrote a 2026-12-01 icom-ic-7600 comp drop, so this file carries a time prefix.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786054",
+    "site": "qth",
+    "ask": 1500,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 1147.5,
+    "low": 1000,
+    "high": 1300,
+    "count": 4,
+    "date": "2026-11-13"
+  }
+}
