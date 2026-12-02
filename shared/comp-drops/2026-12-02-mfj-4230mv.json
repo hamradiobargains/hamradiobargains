@@ -1,0 +1,88 @@
+{
+  "model": "MFJ-4230MV",
+  "slug": "mfj-4230mv",
+  "searched_at": "2026-12-02T18:00:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'mfj 4230mv', page 1, matching-fewer-words section ignored. 8 kept. Dropped 2 best-offer-accepted (307185903617, 287566172199); dropped 0 parts-only. Left out 2 MFJ-4230MVP sales (different model, Powerpole version) and a Yaesu FT-991 bundle where the 4230MV was a minor part (also best-offer-accepted). OUTLIERS: 800805548515 $36.01 auction vs ~$90; 318833987539 $149.99 brand new vs ~$90.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/960266223602",
+    "site": "ebay",
+    "ask": 70.0,
+    "shipping": 14.95
+  },
+  "comps": [
+    {
+      "price": 85.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237156165542",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$16.60.",
+      "flags": []
+    },
+    {
+      "price": 89.95,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366803039724",
+      "source": "ebay",
+      "notes": "Title: 'Tested, Working!'. Listed or Best Offer, not marked best-offer-accepted. Shipping +$8.14.",
+      "flags": []
+    },
+    {
+      "price": 36.01,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800805548515",
+      "source": "ebay",
+      "notes": "OUTLIER: $36.01 vs ~$90 median for the rest. Auction, 5 bids. Shipping +$15.00.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-10-21",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/128145460115",
+      "source": "ebay",
+      "notes": "Listed or Best Offer, not marked best-offer-accepted. Shipping +$10.23.",
+      "flags": []
+    },
+    {
+      "price": 80.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237120986156",
+      "source": "ebay",
+      "notes": "Title: 'WORKS'. Buy It Now. Shipping +$14.20.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198625056204",
+      "source": "ebay",
+      "notes": "Title: 'Lightly Used'. Listed or Best Offer, not marked best-offer-accepted. Shipping +$20.28.",
+      "flags": []
+    },
+    {
+      "price": 120.0,
+      "sold_date": "2026-09-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117410603240",
+      "source": "ebay",
+      "notes": "Listed or Best Offer, not marked best-offer-accepted. Shipping +$8.42.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-09-10",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/318833987539",
+      "source": "ebay",
+      "notes": "OUTLIER: $149.99 (brand new) vs ~$90 for the rest. Title says NEW. Buy It Now. Shipping +$9.42.",
+      "flags": []
+    }
+  ]
+}
