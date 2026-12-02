@@ -1,0 +1,222 @@
+{
+  "model": "Yaesu FT-8900R",
+  "slug": "yaesu-ft-8900r",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Yaesu FT-8900R': 92 results on page 1 (many accessories). 22 kept (solid). Dropped: 3 best-offer-accepted sales (920080827448 $350.00 Oct 30, titled 'Read DESC'; 287644503241 $175.00 Oct 13, box only; 820125048691 $455.00 Sep 24). Parts-only/not-working dropped: 227590561797 $125.00 (Nov 1, Parts), 960012919057 $177.50 (Oct 11, 1 bid, Parts), 940040988660 $60.00 (Oct 25, untested). Excluded: 10-pack mic lot 365289898930 and accessories, manuals, cables. Trigger ad 1785942 says 'MARS CAP modified'; comps are not modified-specific. Titles read to ~70 characters.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785942",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 25
+  },
+  "comps": [
+    {
+      "price": 445,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940023788305",
+      "source": "ebay",
+      "notes": "shipping $27.49",
+      "flags": []
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840157029700",
+      "source": "ebay",
+      "notes": "shipping $20.00; title: LOOKS ALMOST UNUSED, with mic, DC cord",
+      "flags": []
+    },
+    {
+      "price": 295,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137944736796",
+      "source": "ebay",
+      "notes": "shipping $11.64",
+      "flags": []
+    },
+    {
+      "price": 279.99,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168871141027",
+      "source": "ebay",
+      "notes": "shipping $19.99",
+      "flags": []
+    },
+    {
+      "price": 429.95,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257839224652",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 276,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117511573941",
+      "source": "ebay",
+      "notes": "shipping $33.91; 16 bids (auction)",
+      "flags": []
+    },
+    {
+      "price": 374.99,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880088363417",
+      "source": "ebay",
+      "notes": "shipping $19.97",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840090260345",
+      "source": "ebay",
+      "notes": "shipping $16.99; 12 bids (auction); w/ separation kit, programming software",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377447261458",
+      "source": "ebay",
+      "notes": "free shipping; title: FT-8900 29/50/144/430MHz Quad-Band Transceiver + Mic + Power Cable",
+      "flags": []
+    },
+    {
+      "price": 365.49,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227567634881",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 295,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307250780851",
+      "source": "ebay",
+      "notes": "free shipping; 1 bid (auction)",
+      "flags": []
+    },
+    {
+      "price": 886,
+      "sold_date": "2026-10-28",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/227485168510",
+      "source": "ebay",
+      "notes": "OUTLIER: 886.00 is above 1.5x the median of the other kept comps (374.99); free shipping; 'new for Yaesu FT-8900R' listing",
+      "flags": []
+    },
+    {
+      "price": 419.99,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278384123173",
+      "source": "ebay",
+      "notes": "shipping $10.99",
+      "flags": []
+    },
+    {
+      "price": 450,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178404727151",
+      "source": "ebay",
+      "notes": "shipping $19.50; with box",
+      "flags": []
+    },
+    {
+      "price": 395,
+      "sold_date": "2026-10-18",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/298741108799",
+      "source": "ebay",
+      "notes": "shipping $15.00; title: NIB Open Box",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800773728282",
+      "source": "ebay",
+      "notes": "shipping $10.47",
+      "flags": []
+    },
+    {
+      "price": 319,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327389222804",
+      "source": "ebay",
+      "notes": "shipping $17.15; title: No Mic",
+      "flags": []
+    },
+    {
+      "price": 375,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158344912907",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 499.95,
+      "sold_date": "2026-09-24",
+      "condition": "Not Specified",
+      "url": "https://www.ebay.com/itm/327342144900",
+      "source": "ebay",
+      "notes": "free shipping; title: In Box, Separation Kit",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-09-18",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/377501068806",
+      "source": "ebay",
+      "notes": "shipping $9.95; title: Open Box",
+      "flags": []
+    },
+    {
+      "price": 445,
+      "sold_date": "2026-09-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327348359319",
+      "source": "ebay",
+      "notes": "shipping $18.18; title: + Separation Kit + EXTRAS",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 499.95,
+      "sold_date": "2026-09-13",
+      "condition": "Not Specified",
+      "url": "https://www.ebay.com/itm/168654657639",
+      "source": "ebay",
+      "notes": "shipping $18.65; title: In Box, Separation Kit",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
