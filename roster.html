@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Amateur Radio Operators by ZIP Code and State — Ham Roster | Ham Radio Bargains</title>
+    <meta name="description" content="Find every licensed ham radio operator in a ZIP code or state: callsign, name, town, license class and expiry, straight from the FCC's public records and refreshed weekly. Free, no sign-up." />
+    <meta property="og:title" content="Every Ham in Your ZIP Code or State" />
+    <meta property="og:description" content="A free roster of licensed amateur radio operators by ZIP code and state, built from the FCC's own records and refreshed weekly." />
+    <meta property="og:type" content="website" />
+    <style>
+      :root{
+        --bg:#0f1417;
+        --card-bg:#171e23;
+        --border:#2a343a;
+        --text:#e8edf0;
+        --muted:#8fa1a8;
+        --accent:#ff8c3b;
+      }
+      *{ box-sizing:border-box; }
+      html,body{ margin:0; padding:0; }
+      body{
+        background:var(--bg);
+        color:var(--text);
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+        line-height:1.55;
+        -webkit-font-smoothing:antialiased;
+      }
+      a{ color:var(--accent); text-decoration:none; }
+      a:hover{ text-decoration:underline; }
+
+      .wrap{ max-width:880px; margin:0 auto; padding:28px 20px 40px; }
+
+      /* ---------- Header (site shell) ---------- */
+      .back-link{ display:inline-block; font-size:14px; color:var(--muted); padding:8px 0; min-height:36px; }
+      .back-link:hover{ color:var(--accent); text-decoration:none; }
+      .site-header{ text-align:center; padding:10px 0 6px; }
+      .logo{ font-size:26px; font-weight:800; letter-spacing:.2px; color:var(--text); }
+      .logo .accent{ color:var(--accent); }
+      .site-header h1{ font-size:32px; margin:18px 0 8px; font-weight:800; letter-spacing:.2px; }
+      .intro{ color:var(--muted); font-size:16px; margin:0 auto; max-width:640px; }
+
+      /* ---------- Search card ---------- */
+      .search-card{
+        background:var(--card-bg);
+        border:1px solid var(--border);
+        border-radius:10px;
+        padding:24px 28px;
+        margin-top:28px;
+      }
+      .search-card label{
+        display:block;
+        font-size:12px;
+        font-weight:700;
+        letter-spacing:1.6px;
+        text-transform:uppercase;
+        color:var(--muted);
+        margin-bottom:10px;
+      }
+      .search-row{ display:flex; gap:10px; }
+      .search-row input, .search-row select{
+        flex:1 1 auto;
+        min-width:0;
+        background:var(--bg);
+        border:1px solid var(--border);
+        border-radius:8px;
+        color:var(--text);
+        font-size:18px;
+        font-weight:600;
+        padding:11px 14px;
+        min-height:48px;
+        outline:none;
+      }
+      .search-row input{ letter-spacing:2px; }
+      .search-row input::placeholder{ color:var(--muted); font-weight:400; letter-spacing:.5px; font-size:16px; }
+      .search-row input:focus, .search-row select:focus{ border-color:var(--accent); box-shadow:0 0 0 3px rgba(255,140,59,.18); }
+      .search-row button{
+        flex:0 0 auto;
+        background:var(--accent);
+        color:#171310;
+        border:none;
+        border-radius:8px;
+        font-size:16px;
+        font-weight:700;
+        padding:11px 20px;
+        min-height:48px;
+        cursor:pointer;
+      }
+      .search-row button:hover{ filter:brightness(1.07); }
+      .search-row button:disabled{ opacity:.55; cursor:default; }
+      .hint{ color:var(--muted); font-size:13.5px; margin:12px 0 0; }
+
+      /* ---------- Messages ---------- */
+      .message{
+        display:none;
+        background:var(--card-bg);
+        border:1px solid var(--border);
+        border-radius:10px;
+        padding:20px 24px;
+        margin-top:20px;
+        font-size:15.5px;
+      }
+      .message.show{ display:block; }
+
+      /* ---------- Results ---------- */
+      .results{ display:none; margin-top:26px; }
+      .results.show{ display:block; }
+      .results h2{ font-size:24px; margin:0 0 4px; font-weight:800; }
+      .asof{ color:var(--muted); font-size:14px; margin:0 0 14px; }
+      .class-chips{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
+      .chip{
+        background:var(--card-bg);
+        border:1px solid var(--border);
+        border-radius:999px;
+        padding:5px 12px;
+        font-size:13.5px;
+        color:var(--muted);
+      }
+      .chip strong{ color:var(--text); }
+      .grace-line{
+        background:#3a2f10;
+        border:1px solid #c9a227;
+        color:#f7e8bb;
+        border-radius:8px;
+        padding:11px 15px;
+        font-size:14.5px;
+        margin:0 0 16px;
+      }
+      .roster-table{ width:100%; border-collapse:collapse; font-size:15px; }
+      .roster-table th{
+        text-align:left;
+        font-size:11.5px;
+        font-weight:700;
+        letter-spacing:1.4px;
+        text-transform:uppercase;
+        color:var(--muted);
+        padding:8px 10px;
+        border-bottom:1.5px solid var(--border);
+      }
+      .roster-table td{
+        padding:8px 10px;
+        border-bottom:1px solid var(--border);
+        vertical-align:top;
+      }
+      .roster-table tr:nth-child(even) td{ background:rgba(255,255,255,.02); }
+      .roster-table .call{ font-weight:800; letter-spacing:.6px; white-space:nowrap; }
+      .roster-table .exp{ white-space:nowrap; color:var(--muted); }
+      .more-row{ text-align:center; margin-top:16px; }
+      .more-row button{
+        background:var(--card-bg);
+        color:var(--text);
+        border:1px solid var(--border);
+        border-radius:8px;
+        font-size:15px;
+        font-weight:700;
+        padding:11px 22px;
+        min-height:48px;
+        cursor:pointer;
+      }
+      .more-row button:hover{ border-color:var(--accent); color:var(--accent); }
+      .shown-note{ color:var(--muted); font-size:13.5px; text-align:center; margin-top:10px; }
+
+      /* ---------- Caveats / fine print ---------- */
+      .fineprint{ color:var(--muted); font-size:14.5px; margin:22px 2px 0; }
+      .fineprint strong{ color:var(--text); }
+
+      /* ---------- Footer ---------- */
+      footer{
+        text-align:center;
+        color:var(--muted);
+        font-size:13.5px;
+        margin-top:38px;
+        padding-top:20px;
+        border-top:1px solid var(--border);
+      }
+
+      @media (max-width:560px){
+        .wrap{ padding:20px 14px 32px; }
+        .search-card{ padding:20px; }
+        .search-row{ flex-direction:column; }
+        .search-row button{ width:100%; }
+        .site-header h1{ font-size:27px; }
+        .logo{ font-size:23px; }
+        .roster-table{ font-size:14px; }
+        .roster-table th, .roster-table td{ padding:7px 6px; }
+        .roster-table .exp{ display:none; }
+        .roster-table th.exp-h{ display:none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <a class="back-link" href="https://hamradiobargains.com/">&larr; Back to live deals</a>
+
+      <header class="site-header">
+        <div class="logo">Ham Radio <span class="accent">Bargains</span></div>
+        <h1>Every Ham in Your ZIP Code or State</h1>
+        <p class="intro">Curious who else is on the air around you? Type in a ZIP code or pick a state and see every licensed amateur radio operator there: callsign, name, town, license class, and when the license expires. The list comes straight from the FCC&rsquo;s public records, refreshed every week, and the dates are read off the records themselves. A license sitting in its grace period does not count as active here, because on the air, it isn&rsquo;t.</p>
+      </header>
+
+      <form class="search-card" id="zipForm" novalidate>
+        <label for="zipInput">ZIP code</label>
+        <div class="search-row">
+          <input id="zipInput" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="e.g. 27217" maxlength="5" />
+          <button type="submit" id="zipBtn">Find hams</button>
+        </div>
+        <p class="hint">Five-digit US ZIP code. Try 27217: Burlington, North Carolina, our home turf.</p>
+      </form>
+
+      <form class="search-card" id="stateForm" novalidate>
+        <label for="stateSelect">Or pick a state</label>
+        <div class="search-row">
+          <select id="stateSelect"></select>
+          <button type="submit" id="stateBtn">Show the state</button>
+        </div>
+        <p class="hint" id="stateHint">Loading this week&rsquo;s counts&hellip;</p>
+      </form>
+
+      <div class="message" id="message" role="status" aria-live="polite"></div>
+
+      <section class="results" id="results" aria-live="polite">
+        <h2 id="resTitle"></h2>
+        <p class="asof" id="resAsof"></p>
+        <div class="class-chips" id="resChips"></div>
+        <p class="grace-line" id="resGrace" style="display:none;"></p>
+        <table class="roster-table">
+          <thead>
+            <tr><th>Callsign</th><th>Name</th><th>City</th><th>ZIP</th><th>Class</th><th class="exp-h">Expires</th></tr>
+          </thead>
+          <tbody id="resBody"></tbody>
+        </table>
+        <div class="more-row" id="moreRow" style="display:none;">
+          <button type="button" id="moreBtn">Show more</button>
+          <p class="shown-note" id="shownNote"></p>
+        </div>
+      </section>
+
+      <p class="fineprint"><strong>How to read this list.</strong> It is a weekly snapshot of the FCC&rsquo;s public amateur radio records, not a live feed: a renewal granted after the latest file waits for the next refresh. Whether a license counts as active is decided by the dates on its record, never by the FCC&rsquo;s status label, which can lag reality by years. A license in its 2-year grace period has lapsed and is not counted as active, though its holder can still renew it. A pending application is not visible in these records, so always treat the FCC as the final word: you can <a href="https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp" target="_blank" rel="noopener">verify any callsign in the FCC&rsquo;s own ULS license search</a>. Names and towns are shown exactly as filed with the FCC, typos and all. Worried about an expiration date, yours or a neighbor&rsquo;s? <a href="https://hamradiobargains.com/dont-lose-your-callsign/">Don&rsquo;t Lose Your Callsign</a> explains the 90-day renewal window and the 2-year grace period in plain English.</p>
+
+      <footer>
+        US license details come from the FCC&rsquo;s public amateur radio records, the same records behind our <a href="https://hamradiobargains.com/callsign.html">callsign lookup</a> and vanity callsign check. This roster is free for the community, like everything else here.<br /><br />
+        73, Elmer
+      </footer>
+    </div>
+
+    <script id="roster-logic">
+"use strict";
+/* Pure data logic for the roster page: no DOM access in this block, so it
+   can be exercised directly against the staged data files. */
+const RosterLogic = (() => {
+  const PAGE_SIZE = 400;
+  const NO_CLASS = "No class on file";
+
+  function byClass(rows) {
+    const m = {};
+    for (const r of rows) {
+      const k = r[4] || NO_CLASS;
+      m[k] = (m[k] || 0) + 1;
+    }
+    return m;
+  }
+
+  /* z3data: parsed roster-z3-<ddd>.json. Returns the ZIP's active rows,
+     its grace count, and whether the ZIP appears in this week's file. */
+  function zipResult(z3data, zip) {
+    const rows = (z3data.rows || []).filter((r) => r[3] === zip);
+    const z = (z3data.zips || {})[zip];
+    return {
+      zip: zip,
+      rows: rows,
+      active: rows.length,
+      grace: z ? z[1] : 0,
+      known: !!z,
+      byClass: byClass(rows),
+    };
+  }
+
+  /* sdata: parsed roster-state-<ST>.json. */
+  function stateResult(sdata) {
+    return {
+      state: sdata.state,
+      rows: sdata.rows || [],
+      active: sdata.active,
+      grace: sdata.grace,
+      byClass: sdata.byClass || byClass(sdata.rows || []),
+    };
+  }
+
+  return { PAGE_SIZE, NO_CLASS, byClass, zipResult, stateResult };
+})();
+    </script>
+
+    <script>
+"use strict";
+(function () {
+  const DATA = "roster-data/";
+  const $ = (id) => document.getElementById(id);
+  const msg = $("message"), results = $("results");
+  let indexData = null;
+  let current = null;   // {title, rows}
+  let shown = 0;
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+  function fmtDate(iso) {
+    if (!iso) return "";
+    const p = iso.split("-");
+    return p.length === 3 ? p[1] + "/" + p[2] + "/" + p[0] : iso;
+  }
+  function showMsg(html) {
+    results.classList.remove("show");
+    msg.innerHTML = html;
+    msg.classList.add("show");
+  }
+  function hideMsg() { msg.classList.remove("show"); msg.innerHTML = ""; }
+
+  async function fetchJson(path) {
+    const r = await fetch(path, { cache: "no-cache" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r.json();
+  }
+
+  function renderChips(byClassMap, active) {
+    const order = ["Technician", "General", "Amateur Extra", "Advanced",
+                   "Novice", "Technician Plus", RosterLogic.NO_CLASS];
+    const keys = Object.keys(byClassMap).sort((a, b) => {
+      const ia = order.indexOf(a), ib = order.indexOf(b);
+      return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    });
+    let html = '<span class="chip"><strong>' + active.toLocaleString() +
+               "</strong>&nbsp;active</span>";
+    for (const k of keys) {
+      html += '<span class="chip">' + esc(k) + "&nbsp;<strong>" +
+              byClassMap[k].toLocaleString() + "</strong></span>";
+    }
+    $("resChips").innerHTML = html;
+  }
+
+  function renderMore() {
+    const rows = current.rows;
+    const next = Math.min(shown + RosterLogic.PAGE_SIZE, rows.length);
+    let html = "";
+    for (let i = shown; i < next; i++) {
+      const r = rows[i];
+      html += "<tr><td class=\"call\">" + esc(r[0]) + "</td><td>" + esc(r[1]) +
+              "</td><td>" + esc(r[2]) + "</td><td>" + esc(r[3]) + "</td><td>" +
+              esc(r[4] || RosterLogic.NO_CLASS) + "</td><td class=\"exp\">" +
+              esc(fmtDate(r[5])) + "</td></tr>";
+    }
+    $("resBody").insertAdjacentHTML("beforeend", html);
+    shown = next;
+    const more = shown < rows.length;
+    $("moreRow").style.display = more ? "" : "none";
+    $("shownNote").textContent = more
+      ? "Showing " + shown.toLocaleString() + " of " + rows.length.toLocaleString()
+      : "";
+  }
+
+  function renderResult(title, res, placeLabel) {
+    hideMsg();
+    current = { title: title, rows: res.rows };
+    shown = 0;
+    $("resBody").innerHTML = "";
+    $("resTitle").textContent = title;
+    $("resAsof").textContent = "FCC records as of " +
+      (indexData ? fmtDate(indexData.built) : "") +
+      ". Active licenses only, decided by the dates on each record.";
+    renderChips(res.byClass, res.active);
+    const g = $("resGrace");
+    if (res.grace > 0) {
+      g.style.display = "";
+      g.textContent = "Plus " + res.grace.toLocaleString() +
+        (res.grace === 1 ? " license" : " licenses") + " in " + placeLabel +
+        " in the 2-year grace period right now: lapsed, still renewable, and not counted above. " +
+        "That is exactly the spot where a callsign quietly dies.";
+    } else {
+      g.style.display = "none";
+    }
+    results.classList.add("show");
+    renderMore();
+    results.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  async function loadIndex() {
+    try {
+      indexData = await fetchJson(DATA + "roster-index.json");
+      const sel = $("stateSelect");
+      const names = { AL:"Alabama", AK:"Alaska", AZ:"Arizona", AR:"Arkansas", CA:"California",
+        CO:"Colorado", CT:"Connecticut", DE:"Delaware", FL:"Florida", GA:"Georgia", HI:"Hawaii",
+        ID:"Idaho", IL:"Illinois", IN:"Indiana", IA:"Iowa", KS:"Kansas", KY:"Kentucky",
+        LA:"Louisiana", ME:"Maine", MD:"Maryland", MA:"Massachusetts", MI:"Michigan",
+        MN:"Minnesota", MS:"Mississippi", MO:"Missouri", MT:"Montana", NE:"Nebraska",
+        NV:"Nevada", NH:"New Hampshire", NJ:"New Jersey", NM:"New Mexico", NY:"New York",
+        NC:"North Carolina", ND:"North Dakota", OH:"Ohio", OK:"Oklahoma", OR:"Oregon",
+        PA:"Pennsylvania", RI:"Rhode Island", SC:"South Carolina", SD:"South Dakota",
+        TN:"Tennessee", TX:"Texas", UT:"Utah", VT:"Vermont", VA:"Virginia", WA:"Washington",
+        WV:"West Virginia", WI:"Wisconsin", WY:"Wyoming", DC:"District of Columbia",
+        AS:"American Samoa", GU:"Guam", MP:"Northern Mariana Islands", PR:"Puerto Rico",
+        VI:"US Virgin Islands", UM:"US Minor Outlying Islands",
+        AE:"Armed Forces Europe", AP:"Armed Forces Pacific", AA:"Armed Forces Americas" };
+      const sts = Object.keys(indexData.states).sort((a, b) =>
+        (names[a] || a).localeCompare(names[b] || b));
+      sel.innerHTML = sts.map((st) =>
+        '<option value="' + st + '">' + esc(names[st] || st) + " (" +
+        indexData.states[st].active.toLocaleString() + " active)</option>").join("");
+      if (indexData.states.NC) sel.value = "NC";
+      $("stateHint").textContent = indexData.totalActive.toLocaleString() +
+        " active amateur licenses in this week's FCC file, as of " +
+        fmtDate(indexData.built) + ".";
+    } catch (e) {
+      $("stateHint").textContent = "This week's state counts could not be loaded.";
+    }
+  }
+
+  $("zipForm").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const zip = $("zipInput").value.trim();
+    if (!/^\d{5}$/.test(zip)) {
+      showMsg("<strong>That is not a five-digit ZIP code.</strong> Type the ZIP and try again, for example 27217.");
+      return;
+    }
+    const btn = $("zipBtn");
+    btn.disabled = true;
+    try {
+      if (!indexData) await loadIndex();
+      const z3 = await fetchJson(DATA + "roster-z3-" + zip.slice(0, 3) + ".json");
+      const res = RosterLogic.zipResult(z3, zip);
+      if (!res.known || res.active === 0) {
+        showMsg("<strong>No active licenses in ZIP " + esc(zip) +
+          "</strong> in the FCC file as of " + (indexData ? fmtDate(indexData.built) : "this week") +
+          ". This roster lists active licenses only; a ham there whose license lapsed into its grace period would not appear.");
+        return;
+      }
+      renderResult("Hams in ZIP " + zip, res, "ZIP " + zip);
+    } catch (e) {
+      showMsg("<strong>No active licenses found for that ZIP</strong> in this week's FCC file. If the ZIP is new or mostly rural, there may simply be no licensed hams in it yet.");
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  $("stateForm").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const st = $("stateSelect").value;
+    if (!st) return;
+    const btn = $("stateBtn");
+    btn.disabled = true;
+    try {
+      if (!indexData) await loadIndex();
+      const sd = await fetchJson(DATA + "roster-state-" + st + ".json");
+      const res = RosterLogic.stateResult(sd);
+      renderResult("Hams in " + st, res, st);
+    } catch (e) {
+      showMsg("<strong>That state could not be loaded.</strong> Try again in a moment.");
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  $("moreBtn").addEventListener("click", renderMore);
+  loadIndex();
+})();
+    </script>
+  </body>
+</html>
