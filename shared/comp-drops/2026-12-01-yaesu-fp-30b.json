@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu FP-30B",
+  "slug": "yaesu-fp-30b",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Yaesu FP-30B': 3 results on page 1. 1 kept (thin). Excluded as radio bundles: FT-897D with FP-30B 237066701374 ($1,099.95, Oct 1) and FT-897D with FP-30B 147554360453 ($975.00, Sep 15). Ad 1780702 is the FP-30B power supply (FT-897 AC supply), $220 shipped.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1780702",
+    "site": "qth",
+    "ask": 220,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 329,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137791462672",
+      "source": "ebay",
+      "notes": "shipping $6.60; title: Yaesu FP-30B Built-in AC Power Supply For Yaesu FT-897 tested and works",
+      "flags": []
+    }
+  ]
+}
