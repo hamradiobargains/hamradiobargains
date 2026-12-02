@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FT-5D",
+  "slug": "yaesu-ft-5d",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). ledger comps used, eBay sold search skipped — median 305.00, count 17, ledger date 2026-11-04 — ledger hit — individual sales behind the median are not auditable from this file. Ledger key: YAESU FT-5D. Ad says 'FT5D'; ledger has separate keys 'YAESU FT5D' (count 35, 2026-10-25, median 320.00), 'YAESU FT5DR' and 'YAESU FT-5DR' - only the FT-5D key is within 30 days and was used.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785948",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 305,
+    "low": 175,
+    "high": 391.8,
+    "count": 17,
+    "date": "2026-11-04"
+  }
+}
