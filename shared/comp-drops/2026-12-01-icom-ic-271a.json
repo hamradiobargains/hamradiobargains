@@ -1,0 +1,25 @@
+{
+  "model": "Icom IC-271A",
+  "slug": "icom-ic-271a",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Icom IC-271A': 5 results on page 1. 1 kept (thin). Dropped: 1 best-offer-accepted sale (267750553795, $375.00, Sep 10 2026). Not counted: capacitor kit 174789483296, power cable 335764626498, power switch 117149577365 and the fewer-words rows (other models). Trigger ad 1780233 wording: 'Suspect failing capacitors will need cap kit you can buy on eBay'.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1780233",
+    "site": "qth",
+    "ask": 125,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 80,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168855300678",
+      "source": "ebay",
+      "notes": "free shipping; title: ICOM IC271A - 144MHz ALL MODE Transceiver with Mic; Buy It Now",
+      "flags": []
+    }
+  ]
+}
