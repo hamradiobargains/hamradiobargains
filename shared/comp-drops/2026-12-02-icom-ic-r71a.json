@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-R71A",
+  "slug": "icom-ic-r71a",
+  "searched_at": "2026-12-02T05:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 225.0, count 9, ledger date 2026-11-21 — ledger hit — individual sales behind the median are not auditable from this file.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629835",
+    "site": "eham",
+    "ask": 399.0,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 225.0,
+    "low": 150.0,
+    "high": 399.95,
+    "count": 9,
+    "date": "2026-11-21"
+  }
+}
