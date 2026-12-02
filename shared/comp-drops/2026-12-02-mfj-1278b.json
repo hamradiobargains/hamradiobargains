@@ -1,0 +1,67 @@
+{
+  "model": "MFJ-1278B",
+  "slug": "mfj-1278b",
+  "searched_at": "2026-12-02T18:00:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'mfj 1278b', page 1, matching-fewer-words section ignored. 5 kept; prices widely scattered. Dropped 0 best-offer-accepted and 0 parts-only among MFJ-1278B sales. Left out 7 sales of the plain MFJ-1278 (different model; among them 1 best-offer-accepted and 1 parts-only). OUTLIERS: 206521542408 $119 open box, 147485317830 $99.99 with MFJ-44 and software, 298627044202 $39.99 - each vs a median of ~$60-85 for the rest. 3 of 5 comps include extras.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/147710417323",
+    "site": "ebay",
+    "ask": 60.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 69.99,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227404114931",
+      "source": "ebay",
+      "notes": "Title: 'Vintage MFJ-1278B ... - WORK' (title cut off by eBay). Buy It Now. Shipping +$19.99.",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206628919329",
+      "source": "ebay",
+      "notes": "Title: 'w/RARE MFJ-780 DSP'. Buy It Now (was $99.99). Shipping +$6.98.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 119.0,
+      "sold_date": "2026-09-24",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/206521542408",
+      "source": "ebay",
+      "notes": "OUTLIER: $119 vs ~$60 median of the rest (open box). Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147485317830",
+      "source": "ebay",
+      "notes": "OUTLIER: $99.99 vs ~$60 median of the rest (includes MFJ-44 and software). Title: 'MFJ-44 Scope Tuning Adaptor, Software' included. Buy It Now. Shipping +$19.32.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 39.99,
+      "sold_date": "2026-09-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298627044202",
+      "source": "ebay",
+      "notes": "OUTLIER: $39.99 vs ~$85 median of the rest. Title: 'w/ Adapter'. Buy It Now. Shipping +$15.00.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
