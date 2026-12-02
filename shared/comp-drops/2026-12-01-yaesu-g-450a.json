@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu G-450A",
+  "slug": "yaesu-g-450a",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Yaesu G-450A': 25 results on page 1. 1 kept (thin) - only full-rotator sale. Trigger ad 1785984 is rotor + control box + connectors + clamps, new never used. Not counted (controller only): 407180858276 $132.95, 158317983501 $114.99, 137760843625 $89.00, 178465523553 $90.00, 198495936143 $90.00, 117385003820 $75.00, 287603664453 $46.00, 178462260479 $50.00, 336859191269 $22.50. Dropped: 2 best-offer-accepted (407317996678 $62.95 parts; 178513551593 $90.00); parts/for-parts: 137553530777 $49.99 (parts/repair), 137341394688 $225.00 (rotator and controller, 'works but FOR PARTS'). G-450ADC (DC version) sales not counted.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785984",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 295,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840075368882",
+      "source": "ebay",
+      "notes": "shipping $24.45; 3 bids (auction); title: Yaesu G-450A Antenna Rotator",
+      "flags": []
+    }
+  ]
+}
