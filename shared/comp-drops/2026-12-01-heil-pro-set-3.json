@@ -1,0 +1,61 @@
+{
+  "model": "Heil Pro Set 3",
+  "slug": "heil-pro-set-3",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Heil Pro Set 3': 7 results on page 1. 5 kept. Dropped: 1 best-offer-accepted (117535419543 $79.99, Nov 25). Excluded: ear pads 254787976056. Two brand-new sales are outliers (above 1.5x the used median); trigger ad 1785970 is LIKE NEW, bought less than a year ago.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785970",
+    "site": "qth",
+    "ask": 95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 74.99,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377265666564",
+      "source": "ebay",
+      "notes": "shipping $9.00; title: Vintage Heil Sound Pro Set 3 Stereo Headphones Wired PhaseOutSwitch",
+      "flags": []
+    },
+    {
+      "price": 129,
+      "sold_date": "2026-11-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/185187454123",
+      "source": "ebay",
+      "notes": "OUTLIER: 129.00 is above 1.5x the median of the other kept comps (74.98); free shipping; title: Heil Sound Pro Set 3 Closed Back Studio Headphones",
+      "flags": []
+    },
+    {
+      "price": 69.99,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206584587693",
+      "source": "ebay",
+      "notes": "shipping $6.98",
+      "flags": []
+    },
+    {
+      "price": 129.95,
+      "sold_date": "2026-09-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/128077892402",
+      "source": "ebay",
+      "notes": "OUTLIER: 129.95 is above 1.5x the median of the other kept comps (74.98); free shipping; title: Heil Sound Pro Set 3 Stereo Studio Headphones with Phase Reversal Switch",
+      "flags": []
+    },
+    {
+      "price": 74.97,
+      "sold_date": "2026-09-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800568384147",
+      "source": "ebay",
+      "notes": "shipping $10.00; title: Vintage Heil Sound Pro Set 3 Stereo Headphones Wired Over Ear USA Made",
+      "flags": []
+    }
+  ]
+}
