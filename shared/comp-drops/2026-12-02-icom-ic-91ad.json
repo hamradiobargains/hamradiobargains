@@ -1,0 +1,65 @@
+{
+  "model": "Icom IC-91AD",
+  "slug": "icom-ic-91ad",
+  "searched_at": "2026-12-02T18:00:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-91ad', page 1, matching-fewer-words section ignored. 5 kept. Dropped 2 best-offer-accepted (940137580834, 198671081397); dropped 0 parts-only. Left out batteries, AC/car adapters, antennas and cables for the IC-91AD. OUTLIER: 147627895899 $299.99 (open box, 'NEW') vs ~$165 median of the rest. 940132250135 flagged possible_duplicate (same seller/title as best-offer-accepted 940137580834, same day).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/307315105244",
+    "site": "ebay",
+    "ask": 175.0,
+    "shipping": 15.0
+  },
+  "comps": [
+    {
+      "price": 115.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940132250135",
+      "source": "ebay",
+      "notes": "Title: 'Icom IC-91AD dstar and analog HT W/ New Battery'. Shipping +$7.53. Same seller and title as 940137580834, which sold the same day as best-offer-accepted (dropped).",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 179.99,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/388657028016",
+      "source": "ebay",
+      "notes": "Title: 'Device Only'. Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 299.99,
+      "sold_date": "2026-10-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/147627895899",
+      "source": "ebay",
+      "notes": "OUTLIER: $299.99 (open box, 'NEW') vs ~$165 median for the rest. Title: 'NEW Icom IC-91AD ...'. Listed or Best Offer, not marked best-offer-accepted. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178546367836",
+      "source": "ebay",
+      "notes": "Title: 'W/ Charger & Battery'. Buy It Now. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 198.5,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278356875353",
+      "source": "ebay",
+      "notes": "Auction, 19 bids. Shipping +$12.55.",
+      "flags": []
+    }
+  ]
+}
