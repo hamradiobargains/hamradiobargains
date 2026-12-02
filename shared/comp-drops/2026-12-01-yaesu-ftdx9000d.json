@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu FTDX9000D",
+  "slug": "yaesu-ftdx9000d",
+  "searched_at": "2026-12-01T19:06:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-01 (comps gathered only, no judgment). searched_at is the file-build time, not the individual search time. eBay sold search 'Yaesu FTDX9000D': 2 results on page 1. 1 kept (thin). Excluded: FTDX-9000D dust cover 324290619798 ($42.00). Fewer-words rows (e.g. 'FTdx9000' 336884448072 $900.00) not counted. Trigger ad 1785826: 'asking 4,500 shipped', 'sorry no boxes', comes with new Yaesu MD-200 desk mic and manual.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785826",
+    "site": "qth",
+    "ask": 4500,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 4999.99,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840091588972",
+      "source": "ebay",
+      "notes": "shipping $289.76; title: Yaesu FTDX-9000D Elite Class HF Transceiver Icom Kenwood Elecraft Flex ...",
+      "flags": []
+    }
+  ]
+}
