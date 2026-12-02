@@ -1,0 +1,112 @@
+{
+  "model": "Kenwood R-5000",
+  "slug": "kenwood-r-5000",
+  "searched_at": "2026-12-02T18:00:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood r-5000', page 1 (no matching-fewer-words section shown). 10 kept. Dropped 8 best-offer-accepted (287485599596, 880068030357, 940026855005, 298707480107, 227521519443, 137763443332, 128075921414, 237037704703) and 2 parts-only (198681034395; 237075947149, which was also best-offer-accepted). Left out VC-20 converters, YK-88A-1 filters, IC chips, capacitor kit, speaker, knob and manuals. OUTLIER: 800914479313 $209 auction vs ~$530. 800914479313 and 188977092748 flagged possible_duplicate (identical titles).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/267861431459",
+    "site": "ebay",
+    "ask": 565.0,
+    "shipping": 19.63
+  },
+  "comps": [
+    {
+      "price": 529.5,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198829537956",
+      "source": "ebay",
+      "notes": "Title: 'With Cables'. Listed or Best Offer, not marked best-offer-accepted. Shipping +$25.12.",
+      "flags": []
+    },
+    {
+      "price": 209.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800914479313",
+      "source": "ebay",
+      "notes": "OUTLIER: $209 vs ~$530 median for the rest. Auction, 2 bids. Shipping +$75.33. Identical title ('***CLASSIC DX MACHINE***') to 188977092748, which sold 2026-10-28 at $549.95 - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 599.99,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158112654628",
+      "source": "ebay",
+      "notes": "Title: 'Working Great'. Listed or Best Offer, not marked best-offer-accepted. Shipping +$54.04.",
+      "flags": []
+    },
+    {
+      "price": 549.95,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188977092748",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$41.55. Identical title ('***CLASSIC DX MACHINE***') to 800914479313, which sold 2026-11-16 at auction - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 333.19,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/127838135073",
+      "source": "ebay",
+      "notes": "Buy It Now (was $475.99). Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 549.95,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920029366555",
+      "source": "ebay",
+      "notes": "Title: '**FOR GREAT DXING WEAK SIGNALS**'. Buy It Now. Shipping +$41.55.",
+      "flags": []
+    },
+    {
+      "price": 424.9,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178539812441",
+      "source": "ebay",
+      "notes": "Title: 'Tested Used In Box!'. Buy It Now ($419.90 with coupon shown). Shipping +$25.55.",
+      "flags": []
+    },
+    {
+      "price": 370.0,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227542089015",
+      "source": "ebay",
+      "notes": "Auction, 4 bids. Shipping +$21.59.",
+      "flags": []
+    },
+    {
+      "price": 599.95,
+      "sold_date": "2026-09-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398025617090",
+      "source": "ebay",
+      "notes": "Title: 'With 2 OPTIONAL FILTERS'. Buy It Now. Shipping +$40.65.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 500.0,
+      "sold_date": "2026-09-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298487803494",
+      "source": "ebay",
+      "notes": "Title: 'with Cables'. Listed or Best Offer, not marked best-offer-accepted. Shipping +$49.72.",
+      "flags": []
+    }
+  ]
+}
