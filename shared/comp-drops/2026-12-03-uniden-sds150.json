@@ -1,0 +1,206 @@
+{
+  "model": "Uniden SDS150",
+  "slug": "uniden-sds150",
+  "searched_at": "2026-12-03T15:45:00Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue shared/listing-drops/2026-12-03-missed-search.json: visitors typed 'uniden 150' and 'uniden s150' (no likely_model filed). eBay sold search for 'uniden 150' surfaced the SDS150 handheld digital scanner as the dominant matching model; 's150' reads as SDS150 shorthand, so both entries were priced as the Uniden SDS150. eBay sold search 'uniden sds150', ~3 months (Sep 7-Dec 1, 2026). Excluded: 2 'Best offer accepted' SDS150 sales (Oct 30 $800 and $875 asks); ~20 accessory-only listings (mounts, stands, antennas, cables, cases, battery doors, manuals, SD cards); SDS100 and SDS200 sales (different models, not merged). Kept 20 complete-scanner sales; new/open-box and units with paid DMR/NXDN/ProVoice upgrades included and flagged/noted. $475 (Oct 11) flagged outlier; median 883.75 with it, 885 without.",
+  "comps": [
+    {
+      "price": 650,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/920207295975",
+      "source": "ebay",
+      "notes": "Fixed/OBO listing, sold at list; +$6.98 delivery",
+      "flags": []
+    },
+    {
+      "price": 875,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/267858428561",
+      "source": "ebay",
+      "notes": "Includes paid DMR upgrade; +$15 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 949.99,
+      "sold_date": "2026-11-27",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/227634484696",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery",
+      "flags": []
+    },
+    {
+      "price": 850,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-owned, great condition",
+      "url": "https://www.ebay.com/itm/366836416182",
+      "source": "ebay",
+      "notes": "Sold with extras; +$12.95 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 849.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/257869809171",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery",
+      "flags": []
+    },
+    {
+      "price": 882.5,
+      "sold_date": "2026-11-18",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/198791990108",
+      "source": "ebay",
+      "notes": "Fixed/OBO, sold at list; +$25 delivery",
+      "flags": []
+    },
+    {
+      "price": 699.95,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/147683324552",
+      "source": "ebay",
+      "notes": "Fixed/OBO, sold at list; free delivery",
+      "flags": []
+    },
+    {
+      "price": 950,
+      "sold_date": "2026-11-15",
+      "condition": "Brand new",
+      "url": "https://www.ebay.com/itm/920110040139",
+      "source": "ebay",
+      "notes": "Includes Remtronix antenna; Buy It Now; free delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1200,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/860128202818",
+      "source": "ebay",
+      "notes": "With all upgrades (DMR/NXDN/ProVoice); +$8.85 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 825,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/227580234549",
+      "source": "ebay",
+      "notes": "Includes cup holder mount; Buy It Now; free delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 885,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/257799869257",
+      "source": "ebay",
+      "notes": "Auction, 20 bids; +$20 delivery",
+      "flags": []
+    },
+    {
+      "price": 1199,
+      "sold_date": "2026-10-18",
+      "condition": "Brand new",
+      "url": "https://www.ebay.com/itm/327395465055",
+      "source": "ebay",
+      "notes": "Includes software; fixed/OBO, sold at list; free delivery",
+      "flags": []
+    },
+    {
+      "price": 475,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/237118523792",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery; far below the $650-$950 used cluster",
+      "flags": [
+        "outlier"
+      ]
+    },
+    {
+      "price": 675,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/189048376585",
+      "source": "ebay",
+      "notes": "Includes ProVoice/DMR/NXDN upgrades; +$9.01 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1282.49,
+      "sold_date": "2026-09-30",
+      "condition": "Brand new",
+      "url": "https://www.ebay.com/itm/398405615211",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery",
+      "flags": []
+    },
+    {
+      "price": 1310,
+      "sold_date": "2026-09-28",
+      "condition": "Brand new",
+      "url": "https://www.ebay.com/itm/307191989745",
+      "source": "ebay",
+      "notes": "Buy It Now; +$6.98 delivery",
+      "flags": []
+    },
+    {
+      "price": 899.99,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-owned, refurbished w/ 90-day warranty",
+      "url": "https://www.ebay.com/itm/128000504053",
+      "source": "ebay",
+      "notes": "Buy It Now; +$15.99 delivery",
+      "flags": []
+    },
+    {
+      "price": 1050,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-owned, used very little",
+      "url": "https://www.ebay.com/itm/168690922305",
+      "source": "ebay",
+      "notes": "All 3 upgrades (DMR, NXDN, ProVoice); +$6.98 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 820,
+      "sold_date": "2026-09-11",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/137698364136",
+      "source": "ebay",
+      "notes": "Auction, 15 bids; +$8.44 delivery",
+      "flags": []
+    },
+    {
+      "price": 1040,
+      "sold_date": "2026-09-07",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/237051975747",
+      "source": "ebay",
+      "notes": "Auction, 1 bid; +$15 delivery",
+      "flags": []
+    }
+  ]
+}
