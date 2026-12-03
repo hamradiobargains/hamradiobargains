@@ -1,0 +1,37 @@
+{
+  "model": "JRC NRD-525",
+  "slug": "jrc-nrd-525",
+  "searched_at": "2026-12-03T15:13:00Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed search shared/listing-drops/2026-12-02-missed-search.json, entry 5 (term 'jrc nrd-525', filed by Archie to hunt a current comp alongside the dated history). Re-run of eBay sold search 'JRC NRD-525' (10 exact results) later the same day as 2026-12-03-jrc-nrd-525.json; no new sales since, the same 3 comps re-confirmed and kept. Excluded: 128211580984 $299 'Power On, Untested' listed Parts Only; 287667088652 $283.49 non-functional parts/repair; 267707490074 $499.99 best offer accepted (true price unknown); accessories, not the receiver: 920087235255 CMH-530 RTTY board, 940030331064 CMH-532 RS-232C interface, 920005329656 CFH-36 filter board, 186868449408 CGA-131 loop board, 225819758718 extender boards. Other NRD models not merged.",
+  "comps": [
+    {
+      "price": 599.95,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-owned; listed as classic DX unit",
+      "url": "https://www.ebay.com/itm/407023616182",
+      "source": "ebay",
+      "notes": "Buy It Now; +$63.75 shipping charged",
+      "flags": []
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/267822731748",
+      "source": "ebay",
+      "notes": "Buy It Now; +$18.81 shipping charged",
+      "flags": []
+    },
+    {
+      "price": 425.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/267807286210",
+      "source": "ebay",
+      "notes": "Buy It Now; +$18.81 shipping charged; same seller and title as the Oct 26 sale, separate listing",
+      "flags": []
+    }
+  ]
+}
