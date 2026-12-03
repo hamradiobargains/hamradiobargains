@@ -1,0 +1,25 @@
+{
+  "model": "Ten-Tec T-Kit 1208",
+  "slug": "ten-tec-1208",
+  "searched_at": "2026-12-03T18:00:39-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin — 1 kept comp. Dropped 1 best-offer-accepted (307166083089, $59.95 shown, sold 2026-09-06); dropped 0 parts-only. Both sold listings carry the exact same title as the trigger listing ('...Tested Working') - may be the same seller's template or the same unit resold; not confirmable from the results page.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/860201368264",
+    "site": "ebay",
+    "ask": 89.0,
+    "shipping": 23.15
+  },
+  "comps": [
+    {
+      "price": 65.0,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206546404834",
+      "source": "ebay",
+      "notes": "fixed price; +$10.03 shipping; title: Tested Working",
+      "flags": []
+    }
+  ]
+}
