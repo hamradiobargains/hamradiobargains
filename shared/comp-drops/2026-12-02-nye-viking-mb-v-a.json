@@ -1,0 +1,43 @@
+{
+  "model": "Nye Viking MB-V-A",
+  "slug": "nye-viking-mb-v-a",
+  "searched_at": "2026-12-02T19:03:35-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'nye viking mb-v-a' page 1 (4 exact-term results; the rest was the 'fewer words' section, ignored). 3 kept - solid (3 comps). Dropped 1 parts-only: 800871791296 $150.00 (Parts Only, fixed price or Best Offer, 2026-11-03). 0 best-offer-accepted, 0 'Read Description'. MB-IV / Matchbox / RFM-004 monitor listings are other models, excluded. Ledger: NYE VIKING MB-V-A count 2 (2026-10-26) is a miss. No outliers. QTH ask $700 + buyer pays shipping; ad says the tuner was 'totally disassembled and sanded and painted', faceplates 'laser engraved lettering not painted', 'Meter adjustment pots labeled on back. Front power on off switch labeled. These were not done from factory. All screws match. Replaced as necessary.' (cosmetically refinished/modified, not original factory finish).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786074",
+    "site": "qth",
+    "ask": 700,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 349.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287707468776",
+      "source": "ebay",
+      "notes": "Title: NYE VIKING MB-V-A 3000 WATT ANTENNA TUNER TESTED WORKING. Buy It Now. Shipping shown $26.55.",
+      "flags": []
+    },
+    {
+      "price": 460.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198694315530",
+      "source": "ebay",
+      "notes": "Title: Nye Viking MB-V-A Ham Radio Matching Network Antenna Tuner (SN 30697, excellent). Buy It Now. Shipping shown $69.65.",
+      "flags": []
+    },
+    {
+      "price": 272.0,
+      "sold_date": "2026-09-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178445607098",
+      "source": "ebay",
+      "notes": "Title: U14165 Used NYE Viking MB-V-A Vintage 3000 Watt Antenna Tuner 160-11m. Auction final bid. Shipping shown $19.86.",
+      "flags": []
+    }
+  ]
+}
