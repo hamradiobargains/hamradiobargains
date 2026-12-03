@@ -1,0 +1,110 @@
+{
+  "model": "Xiegu G-106",
+  "slug": "xiegu-g106",
+  "searched_at": "2026-12-02T19:06:14-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'xiegu g106' page 1 (48 exact-term results; the later 'fewer words' rows, including a misspelled 'Xeigu G106 With DE 19 and Extras' $250.00 item 800856651925, were ignored). 10 kept - solid; median 194.95. Dropped 2 best-offer-accepted unit sales (298671467695 $260.59 2026-10-12; 307164999557 $200.00 2026-09-15; a BOA stand excluded). Dropped 2 parts-only: 327373204847 $136.49 (Parts, auction, 2026-10-01), 327373196365 $70.00 (Parts, 2026-09-26). Excluded accessories (mics, adapters, cables, keys, DE-19 units, stands, filters) and the NIB XIEGU G106C listing 227529306596 $225.00 (G106C treated as a different variant; kept separate). 0 'Read Description'. Ledger: XIEGU G106 count 14, 2026-10-26, median 194.97 is 37 days old - a miss. No outliers. QTH ask $255 shipped USA only is for a G-106 plus Z-Match tuner, 9:1 UNUN, 25 ft RG-174, 3 A supply etc.; ad says mic modified ('stock hand microphone with the microphone hole opening enlarged modification'), no box or manual.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786107",
+    "site": "qth",
+    "ask": 255,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 175.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940127031306",
+      "source": "ebay",
+      "notes": "Title begins: Used Xiegu G106 SDR HF Transceiver 5W QRP Radio + DE-19 Data Interface. Buy It Now. Shipping shown $11.96. Includes DE-19 data interface.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 263.0,
+      "sold_date": "2026-11-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/185559618528",
+      "source": "ebay",
+      "notes": "Title begins: Xiegu G106 SDR HF Transceiver 5W QRP Radio SSB CW AM WFM Support FT8 Data Mode. Fixed price or Best Offer (not marked accepted). Shipping shown free.",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-11-20",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287634556173",
+      "source": "ebay",
+      "notes": "Title begins: Open BX Xiegu G106 SDR HF Transceiver 5W QRP Radio SSB CW AM WFM Support FT8. Buy It Now. Shipping shown $15.85.",
+      "flags": []
+    },
+    {
+      "price": 189.95,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940023733940",
+      "source": "ebay",
+      "notes": "Title begins: Xiegu G106 HF QRP 5W portable transceiver - excellent condition with accessories. Buy It Now. Shipping shown $24.00.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-10-14",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/366718789663",
+      "source": "ebay",
+      "notes": "Title begins: Xiegu G106 SDR HF Transceiver Radio SSB CW AM WFM Support FT8 Data Mode - New. Auction final bid. Shipping shown $7.53.",
+      "flags": []
+    },
+    {
+      "price": 249.0,
+      "sold_date": "2026-10-08",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/275441317985",
+      "source": "ebay",
+      "notes": "Title begins: Xiegu G106 SDR HF Transceiver 5W QRP Radio SSB CW AM WFM Support FT8 Data Mode. Fixed price or Best Offer (not marked accepted). Shipping shown free.",
+      "flags": []
+    },
+    {
+      "price": 164.49,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336817461299",
+      "source": "ebay",
+      "notes": "Title begins: Xiegu G106 SDR HF Transceiver, 5W QRP Radio, SSB CW AM WFM, Support FT8. Auction final bid. Shipping shown $10.00.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206588275653",
+      "source": "ebay",
+      "notes": "Title begins: Xiegu G106 SDR HF Transceiver 5W QRP Radio SSB CW AM WFM Support FT8 Data Mode. Buy It Now. Shipping shown $8.42.",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-09-29",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/237070121763",
+      "source": "ebay",
+      "notes": "Title begins: Open BX Xiegu G106 SDR HF Transceiver 5W QRP Radio SSB CW AM WFM Support FT8. Buy It Now. Shipping shown $13.50.",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-09-16",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/318879884854",
+      "source": "ebay",
+      "notes": "Title begins: Open BX Xiegu G106 SDR HF Transceiver 5W QRP Radio SSB CW AM WFM Support FT8. Fixed price or Best Offer (not marked accepted). Shipping shown $6.47. Title says Open BX; condition shown Brand New.",
+      "flags": []
+    }
+  ]
+}
