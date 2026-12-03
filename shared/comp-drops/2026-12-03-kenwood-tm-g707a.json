@@ -1,0 +1,52 @@
+{
+  "model": "Kenwood TM-G707A",
+  "slug": "kenwood-tm-g707a",
+  "searched_at": "2026-12-03T18:00:39-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "4 kept comps. Dropped 0 best-offer-accepted, 0 parts-only. 1 OUTLIER flagged ($290 vs ~$189 for the rest). Ledger has 'KENWOOD TM-G707' (no A) - not treated as the same name, not used.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/860200972869",
+    "site": "ebay",
+    "ask": 205.0,
+    "shipping": 11.08
+  },
+  "comps": [
+    {
+      "price": 151.5,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860152600579",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer (not best-offer-accepted); +$8.32 shipping; title: Tested",
+      "flags": []
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840159779186",
+      "source": "ebay",
+      "notes": "fixed price; +$16.52 shipping; title: + Air Band RX Works Great",
+      "flags": []
+    },
+    {
+      "price": 189.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298728423064",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer (not best-offer-accepted); +$19.80 shipping; title: w Mic Pwr Cord Manual",
+      "flags": []
+    },
+    {
+      "price": 290.0,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198566002519",
+      "source": "ebay",
+      "notes": "OUTLIER: $290 vs ~$189 for the rest; fixed price; +$17.50 shipping; title: + Mic (nice)",
+      "flags": []
+    }
+  ]
+}
