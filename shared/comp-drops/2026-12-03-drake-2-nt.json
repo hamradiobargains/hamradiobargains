@@ -1,0 +1,28 @@
+{
+  "model": "Drake 2-NT",
+  "slug": "drake-2-nt",
+  "searched_at": "2026-12-03T15:18:27Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, visitor term 'drake 2-nt' (front_of_queue; filed to find a CURRENT in-window comp to sit alongside dated history). eBay sold/completed search 'drake 2-nt'. Kept 2 genuine sales of the working transmitter. Excluded: two 2-NT manuals (201535811594; 267816626022, also best offer accepted) - documents, not the item; three parts-only/as-is units (960052817741 $180 as-is; 237097729055 $194.95 parts-only + best offer accepted; Sep 7 2026 'Drake 2-NT Transmitterr' $195 parts-only + best offer accepted). Other Drake models in the results (2-B, 2-A, 2-C accessories, TC-2, CC-1, RV-75) not counted. Low confidence: only 2 comps.",
+  "comps": [
+    {
+      "price": 149,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned, described clean",
+      "url": "https://www.ebay.com/itm/189058080056",
+      "source": "ebay",
+      "notes": "Fixed price (listed with Best Offer option; sold at list, not best-offer-accepted). +$19.13 shipping.",
+      "flags": []
+    },
+    {
+      "price": 224.99,
+      "sold_date": "2026-09-13",
+      "condition": "Pre-Owned, very clean, tested and working",
+      "url": "https://www.ebay.com/itm/158283189244",
+      "source": "ebay",
+      "notes": "Fixed price (listed with Best Offer option; sold at list). +$25.03 shipping.",
+      "flags": []
+    }
+  ]
+}
