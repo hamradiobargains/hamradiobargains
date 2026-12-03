@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FTDX101D",
+  "slug": "yaesu-ftdx101d",
+  "searched_at": "2026-12-03T05:57:30-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 2375.0, count 12, ledger date 2026-11-23 — ledger hit — individual sales behind the median are not auditable from this file. (Ledger also has a separate 'YAESU FTDX-101D' entry: median 1699.0, count 3, date 2026-11-23; used the exact display-name match 'YAESU FTDX101D'. Second listing for this model this run; first is eham 629861.)",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629855",
+    "site": "eham",
+    "ask": 2699.0,
+    "shipping": 150
+  },
+  "comps": [],
+  "ledger": {
+    "median": 2375.0,
+    "low": 1300.0,
+    "high": 2999.0,
+    "count": 12,
+    "date": "2026-11-23"
+  }
+}
