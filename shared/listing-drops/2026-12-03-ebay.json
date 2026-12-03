@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-03",
+  "ran_at": "2026-12-03T18:00:39-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, page 1 only; signed in as Leo, no challenges. Window since previous ebay run 2026-12-02T18:00:30-05:00 (browse page shows no listing times; window taken as top of newly-listed page). None of the picks are in dropped-urls. Seller rule: 8 checked, 8 passed. 8 candidates (cap): 1 ledger hit (Icom IC-706), 7 eBay sold searches (IC-92AD, TS-790A, FTX-1 Field, TM-G707A, TM-281A, Ten-Tec 1208, Standard C130). Not picked: Parts Only listings (FT-891M, FC-20, FRG-7700/7000, TPL PA6-1FE, Omni D, Swan 400, S-120), CB/10m export gear, accessories/parts/knobs/manuals, generic LNAs/receivers, MFJ-5005 DF unit, WinRadio G303e, QRP Labs QCX-mini unbuilt multi-kit bundle, Watkins-Johnson receiver.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/960270435842",
+      "site": "ebay",
+      "title": "Icom IC-706 100W All Mode Radio Transceiver HF VHF HAM RADIO",
+      "price": 475.0,
+      "shipping": 9.69,
+      "found_at": "2026-12-03",
+      "condition_notes": "Used. Seller: good cosmetic condition, minor wear; powers on; 'I was able to receive with it in all modes'; 'I don't know how to test every single function'; comes with power pigtail, no handset (mic) included. Transmit not mentioned.",
+      "work_flag": "I don't know how to test every single function on this unit ... I was able to receive with it in all modes (transmit not mentioned); no handset included",
+      "seller_feedback": "100% (1636 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960270373335",
+      "site": "ebay",
+      "title": "Icom IC-92AD Dual Band D-STAR Handheld Radio HM-175GPS Mic & Charger",
+      "price": 279.96,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Used, or Best Offer. Consignment seller; includes HM-175GPS speaker mic, BC-177 desktop charger, AC adapter. Description makes no statement about testing or function.",
+      "work_flag": "",
+      "seller_feedback": "99.3% (3374 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/117555832576",
+      "site": "ebay",
+      "title": "KENWOOD TS-790A 144/430/1200 MHZ ALL MODE TRIBANDER WITH PS-430 KIT (G29031071)",
+      "price": 799.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Used, pawn/loan seller. Includes PS-430 power supply and manual, in box. Description: 'UNTESTED. GOOD CONDITION. LIGHT WEAR, SCRATCHES, & SMUDGES'. Description says 23 cm coverage only 'IF THE OPTIONAL UT-10 MODULE IS INSTALLED' - does not say whether it is installed.",
+      "work_flag": "UNTESTED",
+      "seller_feedback": "99.7% (33012 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/407408832254",
+      "site": "ebay",
+      "title": "Yaesu FTX-1 Field HF/VHF/UHF Tri-Band All-Mode 100W C4FM LCD",
+      "price": 800.0,
+      "shipping": 9.01,
+      "found_at": "2026-12-03",
+      "condition_notes": "Listed as New, or Best Offer; item specifics MPN 'FTX-1 Field', 3-year warranty claimed. Title says '100W' while model is FTX-1 Field - title/model mismatch, Archie/Leo should confirm which version it is. Generic description, no photos-of-box statement.",
+      "work_flag": "",
+      "seller_feedback": "100% (35 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860200972869",
+      "site": "ebay",
+      "title": "Kenwood TM-G707A Dual Band 144/440 MHz Mobile Ham Radio w Mic Powerpole Cord VHF",
+      "price": 205.0,
+      "shipping": 11.08,
+      "found_at": "2026-12-03",
+      "condition_notes": "Used, or Best Offer. Seller notes: 'Used, powers on. The display lights up bright and clear, with all segments showing.' Top cover 'could use a good cleaning'. Includes Kenwood hand mic and fused Powerpole DC cord. No transmit test mentioned.",
+      "work_flag": "Used, powers on (transmit/receive not stated as tested)",
+      "seller_feedback": "99.7% (325 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267862618566",
+      "site": "ebay",
+      "title": "Kenwood TM-281A 144MHz FM Ham Radio Transceiver 65Watt Mobile",
+      "price": 99.99,
+      "shipping": 29.75,
+      "found_at": "2026-12-03",
+      "condition_notes": "Used. Description only: 'Condition is Used.' No testing statement, no accessories listed.",
+      "work_flag": "",
+      "seller_feedback": "98.8% (10111 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860201368264",
+      "site": "ebay",
+      "title": "Ten-Tec T-Kit 1208 6 Meter Transverter 20m to 6m Tested Working",
+      "price": 89.0,
+      "shipping": 23.15,
+      "found_at": "2026-12-03",
+      "condition_notes": "Used, or Best Offer. Title: 'Tested Working'. Kit-built unit (T-Kit). Generic description.",
+      "work_flag": "",
+      "seller_feedback": "100% (8106 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128231633138",
+      "site": "ebay",
+      "title": "Standard C130 VHF Portable Ham Radio Transceiver Vintage",
+      "price": 99.99,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Used, or Best Offer. Seller: 'Tested and functional. Both batteries charge and power the radio. Radio functions. Does not include an antenna.'",
+      "work_flag": "Does not include an antenna",
+      "seller_feedback": "99.9% (26470 ratings)"
+    }
+  ]
+}
