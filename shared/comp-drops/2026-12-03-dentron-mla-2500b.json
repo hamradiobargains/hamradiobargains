@@ -1,0 +1,19 @@
+{
+  "model": "Dentron MLA-2500B",
+  "slug": "dentron-mla-2500b",
+  "searched_at": "2026-12-03T15:19:02Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, visitor term 'dentron mla-2500b' (front_of_queue; filed to find a CURRENT in-window comp to sit alongside dated history). eBay sold/completed search 'dentron mla-2500b'. Kept 1 genuine sale of a complete MLA-2500B amplifier. Excluded: Eimac 8875 tube only (406978157033, parts); RF antenna relay, cap retrofit kit, switch board, variable capacitor and instruction manual listings (324577654327, 154347259318, 188336528219, 186946661940, 192969831733 - parts/documents, not the amp); two MLA-2500 (non-B) units that were parts-only and best offer accepted (146480727387 220V untested for parts $760; 398382821206 parts-only $400) - also a different model suffix, not merged. Low confidence: only 1 comp.",
+  "comps": [
+    {
+      "price": 1500,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287594379277",
+      "source": "ebay",
+      "notes": "Buy It Now fixed price; +$96.26 shipping. Listed as HF linear amplifier 160-10m.",
+      "flags": []
+    }
+  ]
+}
