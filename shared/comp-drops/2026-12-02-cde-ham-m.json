@@ -1,0 +1,34 @@
+{
+  "model": "CDE Ham-M",
+  "slug": "cde-ham-m",
+  "searched_at": "2026-12-02T19:05:06-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'cde ham m rotor' page 1 (5 exact-term results). 2 kept - thin (rotor listings; titles do not say whether the control unit is included). Dropped 1 parts-only: 800667300012 $289.99 (Parts, 'UNTESTED PART...', fixed price or Best Offer, 2026-10-07). 0 best-offer-accepted rotor sales (one BOA Ham-M owner's manual and one BOA HAM-II controller excluded as accessories). Excluded accessories/other models: Ham-M/Ham-II motor cap $9.00, Tailtwister/HAM-IV bearings, HAM-IV owner's manual, HAM-II rotator+controller lot 287690885247 $340.00 (different model). 0 'Read Description'. Ledger: no CDE Ham-M entry. No outliers. QTH ad: CDE controller and Ham M rotor 'that I was told has been rebuilt', both 'VGC', $275 shipped CONUS (rotor + controller).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786106",
+    "site": "qth",
+    "ask": 275,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 160.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267841230640",
+      "source": "ebay",
+      "notes": "Title: CDE Cornell Dubilier HAM-M Series 5 Ham Radio Antenna Rotor Rotator. Buy It Now. Shipping shown $45.50.",
+      "flags": []
+    },
+    {
+      "price": 209.99,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366771767897",
+      "source": "ebay",
+      "notes": "Title: CDE Cornell Dubilier HAM-M Series 5 Ham Radio Antenna Rotor Rotator Vin(tage...). Fixed price or Best Offer (not marked accepted). Shipping shown $29.99.",
+      "flags": []
+    }
+  ]
+}
