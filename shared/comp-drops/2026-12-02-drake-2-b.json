@@ -1,0 +1,54 @@
+{
+  "model": "Drake 2-B",
+  "slug": "drake-2-b",
+  "searched_at": "2026-12-02T18:55:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'drake 2-b' page 1 (124 rows incl. accessories). 4 kept - solid-ish (4 comps). Dropped 9 best-offer-accepted rows (includes accessories such as 2-CS speakers; BOA 2-B receiver sales 287728187370 $327.75 [Parts Only] and a $245.67 [Parts Only] item). Dropped parts-only/as-is (non-BOA): 840134260603 $149.99 (Parts Only, 'Powers On AS IS'), 327406615940 $189.95 (Parts Only, bids), 287572189814 $229.99 (Parts Only, 'Powers On'), 307144360713 $318.54 (Parts Only, with Q multiplier, bids). Excluded accessories/manuals/brochures/kits/2-BQ speaker/2-AC calibrator/accessory bundle 366743640070 $149.00. Dropped 0 'Read Description'. 137686517158 title says 'Powers On Untested' (condition Pre-Owned, kept; notes only). Ledger entry DRAKE 2-B count 5 dated 2026-10-31 is 32 days old, so a ledger miss. QTH ask $400 plus shipping includes the 2-AQ speaker/Q-multiplier and 2-AC calibrator. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786045",
+    "site": "qth",
+    "ask": 400,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 259.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128135089920",
+      "source": "ebay",
+      "notes": "Title: DRAKE 2-B HF RECEIVER. Buy It Now. Shipping shown $26.81.",
+      "flags": []
+    },
+    {
+      "price": 299.95,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307177840369",
+      "source": "ebay",
+      "notes": "Title: Drake 2-B Vintage Amateur Radio Receiver - Very GC - Crystal Calibrator. Buy It Now. Shipping shown $28.15.",
+      "flags": []
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287546407484",
+      "source": "ebay",
+      "notes": "Title: R.L. Drake 2-B Ham Radio Receiver 2-AQ Speaker Q Multiplier. Buy It Now. Shipping shown $34.18. Includes 2-AQ speaker/Q-multiplier.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137686517158",
+      "source": "ebay",
+      "notes": "Title: Drake Miamisburg, Ohio Model 2-B Communication Receiver Powers On Untested. Buy It Now. Shipping shown $15.17.",
+      "flags": []
+    }
+  ]
+}
