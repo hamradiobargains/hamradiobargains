@@ -1,0 +1,28 @@
+{
+  "model": "Icom PS-85",
+  "slug": "icom-ps-85",
+  "searched_at": "2026-12-03T15:13:00Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed search shared/listing-drops/2026-12-02-missed-search.json, entry 3 (term 'icom ps-85', filed by Archie to hunt a current comp alongside the dated history). eBay sold search 'Icom PS-85' (6 exact results); 2 kept. Excluded: 267813927522 $12 PS-85 instruction manual only; 800320766056, 336765688168, 137335777418 6-pin-to-4-pin DC adapter cables (accessories). 'Fewer words' hits for PS-125, PS-126, IC-V85, IC-706MKIIG and bundles are other models and were not merged. Prior drop 2026-10-05-icom-ps-85.json holds eHam history 2002-2019 ($80-$225); both comps here are in that range.",
+  "comps": [
+    {
+      "price": 86.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-owned; 13.8V 20A switching supply",
+      "url": "https://www.ebay.com/itm/327416905652",
+      "source": "ebay",
+      "notes": "Auction, 3 bids; +$9.42 shipping charged",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/800784135165",
+      "source": "ebay",
+      "notes": "Auction, 1 bid; +$22.00 shipping charged",
+      "flags": []
+    }
+  ]
+}
