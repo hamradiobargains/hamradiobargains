@@ -1,0 +1,37 @@
+{
+  "model": "JRC NRD-525",
+  "slug": "jrc-nrd-525",
+  "searched_at": "2026-12-03T15:05:00Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed search shared/listing-drops/2026-12-02-missed-search.json, entries 0 and 1: visitors typed 'jst 525' and 'jst nrd 525' on the price checker. No JRC 'JST-525' exists (JST is JRC's transceiver prefix: JST-135/245); the 525 number and the 'nrd' in the second term point to the JRC NRD-525 communications receiver, priced here. eBay sold search 'JRC NRD-525' (11 exact results, page 1); 3 kept. Excluded: 128211580984 $299.00 'Power On, Untested' listed Parts Only; 287667088652 $283.49 non-functional parts/repair; 267707490074 $499.99 best offer accepted (true price unknown); accessories, not the receiver: 186688348963 DC power cord, 920087235255 CMH-530 RTTY board, CMH-532 RS-232C interface, CFH-36 filter board, CGA-131 loop board. 'Fewer words' hits for NRD-515, NRD-535/535D, NRD-545, NRD-91 and others are other models and were not merged. Prior NRD-525 drop 2026-10-07-jrc-nrd-525.json exists; all three comps here sold after it.",
+  "comps": [
+    {
+      "price": 599.95,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-owned; listed as classic DX unit",
+      "url": "https://www.ebay.com/itm/407023616182",
+      "source": "ebay",
+      "notes": "Buy It Now; +$63.75 shipping charged",
+      "flags": []
+    },
+    {
+      "price": 375.00,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/267822731748",
+      "source": "ebay",
+      "notes": "Buy It Now; +$18.81 shipping charged",
+      "flags": []
+    },
+    {
+      "price": 425.00,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/267807286210",
+      "source": "ebay",
+      "notes": "Buy It Now; +$18.81 shipping charged; same seller and title as the Oct 26 sale, separate listing",
+      "flags": []
+    }
+  ]
+}
