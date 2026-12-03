@@ -6,19 +6,28 @@
    "term": "jst 525",
    "searched_at": "2026-12-02T16:04:26-05:00",
    "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result.",
-   "priority": "front_of_queue"
+   "priority": "front_of_queue",
+   "status": "worked",
+   "worked_at": "2026-12-03",
+   "result": "2026-12-03-jrc-nrd-525.json, 3 comps (priced as JRC NRD-525; 'jst 525' names no real model)"
   },
   {
    "term": "jst nrd 525",
    "searched_at": "2026-12-02T16:04:34-05:00",
    "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result.",
-   "priority": "front_of_queue"
+   "priority": "front_of_queue",
+   "status": "worked",
+   "worked_at": "2026-12-03",
+   "result": "2026-12-03-jrc-nrd-525.json, 3 comps (priced as JRC NRD-525; same check as the 'jst 525' entry)"
   },
   {
    "term": "icom ic-745",
    "searched_at": "2026-12-02T18:52:47-05:00",
    "priority": "front_of_queue",
-   "note": "Filed by Archie at Leo's direction, Dec 2, 2026: this model now answers in the price checker with dated price history only (every recorded sale aged out of the current window). Hunt a CURRENT sold comp so a fresh in-window sale can sit alongside the dated history and Leo can see how the new comp ranks against the old. One current comp is the goal; more are welcome."
+   "note": "Filed by Archie at Leo's direction, Dec 2, 2026: this model now answers in the price checker with dated price history only (every recorded sale aged out of the current window). Hunt a CURRENT sold comp so a fresh in-window sale can sit alongside the dated history and Leo can see how the new comp ranks against the old. One current comp is the goal; more are welcome.",
+   "status": "worked",
+   "worked_at": "2026-12-03",
+   "result": "no comps found (no current comp: both working-unit sales Sep 2026 were best-offer-accepted; the rest parts-only or accessories)"
   },
   {
    "term": "icom ps-85",
