@@ -1,0 +1,241 @@
+{
+  "model": "Yaesu FT-891",
+  "slug": "yaesu-ft-891",
+  "searched_at": "2026-12-03T05:57:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-891', page 1 only (57 results, no fewer-words section). Kept 23 unit sales. Dropped 6 best-offer-accepted (840174012211, 147651827090, 287644500099, 198686025988, 407247856056, 318736282915). Dropped 2 parts-only (307296149111, 860096072102). Left out accessories (side rails, waterproof box, EQ, digimode interface, accessory bundle). OUTLIER: 327403636210 $1,124 vs ~$615 for the rest (new-in-box bundle with ATAS-120). 6 comps carry extras_included (tuners, separation kit, power supply, ATAS-120, extras); 1 modified (MARS mod); 2 possible_duplicate (identical titles). Ledger entry 'YAESU FT-891' was 31 days old (2026-11-02), so ledger miss.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629859",
+    "site": "eham",
+    "ask": 600.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 580.0,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327471161636",
+      "source": "ebay",
+      "notes": "Auction, 10 bids. Title: *Power Cord & Mic. +$14.20 shipping.",
+      "flags": []
+    },
+    {
+      "price": 610.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117529044127",
+      "source": "ebay",
+      "notes": "Auction, 9 bids. Title: MINT Very Lightly Used IN BOX. +$27.53 shipping.",
+      "flags": []
+    },
+    {
+      "price": 639.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840122918191",
+      "source": "ebay",
+      "notes": "Auction, 10 bids. Title: Mint Condition in Original Box. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 670.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128196598780",
+      "source": "ebay",
+      "notes": "Auction, 13 bids. Includes MFJ-939 auto tuner. +$20.00 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 525.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147685520483",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 809.95,
+      "sold_date": "2026-11-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/112151829541",
+      "source": "ebay",
+      "notes": "Buy It Now, dealer (gigaparts), shown $809.95 with $1,100.00 struck-through. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 669.99,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147670939167",
+      "source": "ebay",
+      "notes": "Auction, 12 bids. +$31.20 shipping.",
+      "flags": []
+    },
+    {
+      "price": 599.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327453299228",
+      "source": "ebay",
+      "notes": "Buy It Now. Includes YSK-891 separation kit. +$33.00 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 549.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940060048588",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Mars mod. +$26.68 shipping.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 610.0,
+      "sold_date": "2026-10-23",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/800802764014",
+      "source": "ebay",
+      "notes": "Auction, 17 bids. Title: New In The Box. +$40.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840038217653",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Includes power supply. +$25.00 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1124.0,
+      "sold_date": "2026-10-15",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/327403636210",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,124 vs ~$615 median for the rest. Fixed price (or Best Offer, not shown as accepted). Bundle with ATAS-120 auto antenna. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 620.0,
+      "sold_date": "2026-10-10",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/820125131559",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Title: Excellent Condition In Original Packaging NIB. +$75.33 shipping.",
+      "flags": []
+    },
+    {
+      "price": 645.0,
+      "sold_date": "2026-10-07",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/189020309663",
+      "source": "ebay",
+      "notes": "Auction, 5 bids. Title: NIB. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 675.0,
+      "sold_date": "2026-09-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/278378797828",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: New Open Box. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 699.99,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206577989843",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Includes LDG Z-100Plus auto tuner. +$7.51 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 525.0,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237080552665",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Great Condition — w/ rails. Free shipping. Identical title to item 257748541377 (sold 2026-09-17, different seller) — may be the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 580.0,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336792647645",
+      "source": "ebay",
+      "notes": "Auction, 4 bids. +$16.74 shipping.",
+      "flags": []
+    },
+    {
+      "price": 675.0,
+      "sold_date": "2026-09-18",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287584591656",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Title: Excellent Condition In Original Packaging. +$31.16 shipping.",
+      "flags": []
+    },
+    {
+      "price": 525.0,
+      "sold_date": "2026-09-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257748541377",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Title: Great Condition — w/ rails. Free shipping. Identical title to item 237080552665 (sold 2026-09-20, different seller) — may be the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 592.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267779936315",
+      "source": "ebay",
+      "notes": "Auction, 15 bids. Title: Mic Mount. +$15.63 shipping.",
+      "flags": []
+    },
+    {
+      "price": 575.0,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117409494324",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Used Excellent Condition. +$28.24 shipping.",
+      "flags": []
+    },
+    {
+      "price": 895.0,
+      "sold_date": "2026-09-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336752891795",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: With extras. SOTA/POTA ready. +$47.45 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
