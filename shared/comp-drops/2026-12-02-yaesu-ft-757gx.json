@@ -1,0 +1,36 @@
+{
+  "model": "Yaesu FT-757GX",
+  "slug": "yaesu-ft-757gx",
+  "searched_at": "2026-12-02T18:58:06-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-757gx' page 1 (43 rows). 2 kept - thin. Ledger: YAESU FT-757GX count 1 (2026-08-13) is a miss. FT-757GX II / GXII sales (287679379026 $445.95, 237127327166 $350.00) excluded as a different model. Dropped 4 best-offer-accepted rows (incl. parts-only 225971-tail $299.00, 445346-tail $200.00 and accessory $14.99; 101928-tail $400.00). Dropped parts/repair/non-working: 377634649260 $224.97 (Parts Or Repair Untested), 407260362716 $199.99 (Parts Only), 227575731520 $225.00 (title 'BUT No Receive!', non-working; treated as for-repair and dropped). Excluded accessories (AM filter, power supplies, fascia, relay box, manuals). 237163443273 is an auction final bid that includes the FP-757GX power supply. The QTH ask ($400 + shipping) is for the radio plus an unopened-box FP-757HD supply/external speaker. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786013",
+    "site": "qth",
+    "ask": 400,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 450.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237104350857",
+      "source": "ebay",
+      "notes": "Title: YAESU FT 757GX HF TRANSCEIVER LOOK. Buy It Now. Shipping shown $48.00.",
+      "flags": []
+    },
+    {
+      "price": 355.0,
+      "sold_date": "2026-11-14",
+      "condition": "",
+      "url": "https://www.ebay.com/itm/237163443273",
+      "source": "ebay",
+      "notes": "Title: YAESU FT-757GX HF TRANSCEIVER + FP-757GX POWER SUPPLY WORKING GOOD POWER OUT. Auction final bid. Shipping shown $26.47. Includes FP-757GX power supply.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
