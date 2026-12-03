@@ -1,0 +1,19 @@
+{
+  "model": "Kenwood TS-790A",
+  "slug": "kenwood-ts-790a",
+  "searched_at": "2026-12-03T10:33:44-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, visitor term \"kenwood ts-790a\" (front_of_queue; filed by Archie at Leo's direction - model had recorded sales but zero kept sales). eBay sold search \"kenwood ts-790a\" (signed in as Leo): 6 sold results above the fewer-words divider, 1 kept. Excluded: 198634694653 Sep 12 $600 best offer accepted (struck-through price, real sale price unknown); 355491798222 DC power cord (accessory); 267349765812 knobs and 267349714358 hardware lot (parts); 800740693757 manual. Prior drop 2026-10-25-kenwood-ts-790a.json comp 800573713379 (Aug 30, non-working) no longer shows in eBay's sold window, so not re-confirmed. TS-790 / TS-790S sales remain separate models, not merged. Low confidence (1 comp).",
+  "comps": [
+    {
+      "price": 408.02,
+      "sold_date": "2026-10-31",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/257815908102",
+      "source": "ebay",
+      "notes": "Auction, 10 bids; +$60.00 shipping. Listing condition Used (not parts/as-is).",
+      "flags": []
+    }
+  ]
+}

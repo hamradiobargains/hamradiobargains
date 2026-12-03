@@ -1,0 +1,37 @@
+{
+  "model": "Yaesu SP-9000",
+  "slug": "yaesu-sp-9000",
+  "searched_at": "2026-12-03T10:33:44-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, visitor term \"yaesu sp-9000\" (front_of_queue; filed by Archie at Leo's direction - model had recorded sales but zero kept sales). eBay sold search \"yaesu sp-9000\" (signed in as Leo), 5 sold results above the fewer-words divider; 3 kept. Excluded: 187917977696 Yaesu SP-767 speaker (other model, Oct 15 $199.99); 323806104232 SP-9000 dust cover (accessory, not the speaker, Sep 20 $42). No best-offer-accepted (no struck-through prices; item pages checked). Identity: the two Vertex Standard SP-9000 sales (336882278468 Nov 5 3:59 PM and 336882433995 Nov 5 5:19 PM) are same seller (fatherandsoncollectibles), same title, same $85, ~80 min apart; the earlier page says the seller relisted, so these may be one unit resold after a failed first sale rather than two units - both kept as distinct eBay sales but treat with care. Median of all 3 = $85; if the 3:59 PM sale is a duplicate unit, median of the remaining 2 = $167.50. The $250 Nov 30 sale (227637103963) is from a brand-new seller with no feedback (joined Nov 2026) who has since relisted. Low confidence overall.",
+  "comps": [
+    {
+      "price": 250.0,
+      "sold_date": "2026-11-30",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/227637103963",
+      "source": "ebay",
+      "notes": "Fixed price, sold at list. New seller (0 feedback, joined Nov 2026); seller has relisted the item or one like it.",
+      "flags": []
+    },
+    {
+      "price": 85.0,
+      "sold_date": "2026-11-05",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/336882433995",
+      "source": "ebay",
+      "notes": "Fixed price, sold at list; +$7.92 shipping. Listed as Vertex Standard SP-9000 for FT-9000. Same seller/title/price as 336882278468 sold 80 min earlier.",
+      "flags": []
+    },
+    {
+      "price": 85.0,
+      "sold_date": "2026-11-05",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/336882278468",
+      "source": "ebay",
+      "notes": "Fixed price, sold at list; +$7.92 shipping. Same seller relisted after this sale and 336882433995 sold 80 min later - possibly the same unit after a failed first sale.",
+      "flags": []
+    }
+  ]
+}

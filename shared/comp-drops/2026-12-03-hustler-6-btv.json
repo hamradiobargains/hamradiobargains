@@ -1,0 +1,28 @@
+{
+  "model": "Hustler 6-BTV",
+  "slug": "hustler-6-btv",
+  "searched_at": "2026-12-03T10:33:44-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, visitor term \"hustler 6-btv\" (front_of_queue; filed by Archie at Leo's direction - model had recorded sales but zero kept sales). eBay sold searches \"hustler 6-btv\" and \"hustler 6btv\" (signed in as Leo): 3 sold results above the fewer-words divider, 2 kept. Excluded: 206466149855 6-BTV/5-BTV/4-BTV tilt mount (accessory, Sep 17 $159); below divider 9471 spider assembly parts (parts). Both kept sales are NEW units at Buy It Now (retail-type listings), not used - priced as new, so they read as a new-condition ceiling rather than a used-market figure. Low confidence (2 comps).",
+  "comps": [
+    {
+      "price": 497.99,
+      "sold_date": "2026-12-02",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/128104769911",
+      "source": "ebay",
+      "notes": "Buy It Now, free shipping; retailer-style listing with product ratings (likely multi-quantity).",
+      "flags": []
+    },
+    {
+      "price": 445.0,
+      "sold_date": "2026-11-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/154894426162",
+      "source": "ebay",
+      "notes": "Buy It Now; +$75.72 shipping; listed as last one.",
+      "flags": []
+    }
+  ]
+}
