@@ -1,0 +1,43 @@
+{
+  "model": "Drake MN-7",
+  "slug": "drake-mn-7",
+  "searched_at": "2026-12-02T19:00:39-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'drake mn-7' page 1: 5 exact-term results; 3 kept - solid (3 comps; thin-end). Dropped 1 best-offer-accepted (366800740660 $150.00, 'Exceptional Condition - Tested', bid format). Excluded the Drake MN7 instruction manual (267830570812 $19.65) and sports-card/other unrelated MN-7 hits. 0 parts-only, 0 'Read Description'. Ledger: no DRAKE MN-7 entry. The same QTH ad (1786028) also offers a Johnson Standard Matchbox at $80 shipped (meter broken/cracked bezel, ad wording 'meter is broken/cracked bezel'); it was not searched separately. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786028",
+    "site": "qth",
+    "ask": 120,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 160.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800818884961",
+      "source": "ebay",
+      "notes": "Title: Vintage Drake MN7 Matching Network 1.8-30MHz w/Copy of Manual S/N 1156 USED. Fixed price or Best Offer (not marked accepted). Shipping shown $31.20.",
+      "flags": []
+    },
+    {
+      "price": 249.73,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227557196957",
+      "source": "ebay",
+      "notes": "Title: DRAKE MN-7 Matching Antenna Network. Fixed price or Best Offer (not marked accepted). Shipping shown $38.00.",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-09-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298646434260",
+      "source": "ebay",
+      "notes": "Title: Drake MN7 HF Antenna Matching Network 1.8-30Mhz 200 Watts. Fixed price or Best Offer (not marked accepted). Shipping shown $24.71.",
+      "flags": []
+    }
+  ]
+}
