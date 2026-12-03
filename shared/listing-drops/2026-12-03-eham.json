@@ -1,0 +1,119 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-03",
+  "ran_at": "2026-12-03T05:57:30-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). Two eHam page loads (classifieds page 1 and page 2), one at a time, ~25s+ apart, no challenge; individual ads not opened (full ad text shown on list pages). Window since 2026-12-02T05:53:07-05:00 (prior eham run; newest previously seen ad 629854). New public ads 629869-629855 on pages 1-2. Not shown on the public list and not opened: 629868, 629867, 629858. Skipped as non-candidates: ICOM V-8000 parts lot 629863 (board bad, head/bracket/mic only), AEA MM-3 Morse Machine 629856 (keyer, outside candidate categories). Candidate cap: 6 models got comps (3 ledger hits: IC-7300, ATAS-120A, FTDX101D [both 629861 and 629855]; 3 eBay sold searches: Flex-6600M, IC-756PRO II, FT-891; signed in as Leo, no challenge). 3 further candidates are in this drop without comps (ID-52A, M-100, MFJ-1272B). eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629869",
+      "site": "eham",
+      "title": "FS: Icom 7300 excellent",
+      "price": 650.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: excellent, looks and works like new; uncut full-length power cord, HM-219 mic, manual; double-boxed in Icom carton. $650 plus shipping (amount not stated). Zelle, check or money order. [comps: ledger]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629866",
+      "site": "eham",
+      "title": "for S/T Icom 1c-756pr0 ll",
+      "price": 725.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: Icom IC-756PRO II, second owner, used mostly on 20/40m; original box, manual, mic, power cable, laminated quick-reference chart; includes Icom PS-125 power supply (no box). Trade wanted (FT-991A / Xiegu G90) or sale $725 shipped CONUS. [comps: eBay]",
+      "work_flag": "No returns due to parts swappers!!!",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629865",
+      "site": "eham",
+      "title": "MFJ-1272B TNC/MIC INTERFACE",
+      "price": 50.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: MFJ-1272B from an SK estate, appears unused as new, with box and manual. $50 shipped continental USA. [not comped — candidate cap]",
+      "work_flag": "fro a SK estate, appears Unused as new",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629864",
+      "site": "eham",
+      "title": "Icom ID-52A $400.00",
+      "price": 400.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: Icom ID-52A with original box and charger, D-STAR. $400 shipped. Venmo, Zelle. [not comped — candidate cap]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629862",
+      "site": "eham",
+      "title": "Yaesu M-100 Microphone",
+      "price": 400.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: one-owner, about 1 year old, works fantastic, original box. $400 plus actual shipping (amount not stated), US only. [not comped — candidate cap]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629861",
+      "site": "eham",
+      "title": "YAESU FTdx101D",
+      "price": 2900.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: original owner, about one year old, maybe 2 hours of use, pristine, no issues; with unused Yaesu hand mic, power cord, manual, original box. $2800 picked up or $2900 shipped to US address. [comps: ledger]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629860",
+      "site": "eham",
+      "title": "ATAS 120A Mobile HF Antenna",
+      "price": 375.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: Yaesu ATAS-120A motorized mobile antenna, only 2 months old. $375 shipped anywhere in the US. [comps: ledger]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629859",
+      "site": "eham",
+      "title": "YAESU FT-891",
+      "price": 600.0,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: bought for HF mobile, plans changed; includes radio, Yaesu mic, power cord, manual, mounting bracket and box. $600 plus shipping (amount not stated), US only. [comps: eBay]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629857",
+      "site": "eham",
+      "title": "Flex 6600M with ATU",
+      "price": 2699.0,
+      "shipping": 87,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: personal backup radio, mint condition, SmartSDR+ paid through 7/2/2027; with license, mic, all original packaging and shipping carton. $2699 + $87 shipped CONUS. [comps: eBay — 0 sold results]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629855",
+      "site": "eham",
+      "title": "Yaesu FTDX 101D HF/6 Tranceiver",
+      "price": 2699.0,
+      "shipping": 150,
+      "found_at": "2026-12-03",
+      "condition_notes": "Seller: MINT, about 2 years old (bought Xmas 2024); original box and crate, packing, mic, connectors, fuses, map, manual, schematics, power cable; fully tested, works as it should. $2699 + $150 insured UPS shipping. [comps: ledger]",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
