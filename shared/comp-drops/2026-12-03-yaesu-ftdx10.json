@@ -1,0 +1,192 @@
+{
+  "model": "Yaesu FTDX10",
+  "slug": "yaesu-ftdx10",
+  "searched_at": "2026-12-03T14:57:02-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ftdx10', page 1 above 'Results matching fewer words'. 18 kept unit comps. Dropped 8 best-offer-accepted (168867995557, 128183924966, 206317940100, 188983705977, 820214526903, 128093269355, 137737020031, 137714378365). Dropped 0 parts-only. Left out accessories (filters, SCU-LAN10, cables, encoder/VR boards, handles). OUTLIER: 134998597724 at $1,698.88 (new JP 100V unit bundled with SP-30 and step-up transformer) vs ~$1,050 for the rest. Ledger miss: YAESU FTDX10 latest date 2026-10-31 is older than 30 days. Trigger listing includes the FH-2 keypad.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786283",
+    "site": "qth",
+    "ask": 1000.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 910.0,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336913237997",
+      "source": "ebay",
+      "notes": "auction, 1 bid; free delivery",
+      "flags": []
+    },
+    {
+      "price": 1268.0,
+      "sold_date": "2026-11-28",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/366290918202",
+      "source": "ebay",
+      "notes": "Buy It Now; +$260.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 1280.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206727979300",
+      "source": "ebay",
+      "notes": "Buy It Now; +$77.71 delivery; title: + Mic + Manual (US version, nice); same title/price/shipping as 198798082077",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1280.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198798082077",
+      "source": "ebay",
+      "notes": "Buy It Now; +$77.71 delivery; title: + Mic + Manual (US version, nice); same title/price/shipping as 206727979300",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 860.0,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267842089284",
+      "source": "ebay",
+      "notes": "auction, 3 bids; +$57.19 delivery",
+      "flags": []
+    },
+    {
+      "price": 975.0,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407363163125",
+      "source": "ebay",
+      "notes": "auction, 10 bids; +$39.95 delivery; title: Has MARS Mod",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 870.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117509791394",
+      "source": "ebay",
+      "notes": "auction, 13 bids; +$90.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 1298.0,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336877847278",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted offer); +$26.98 delivery; title: Immaculate Everything Included Plus Cover and Quick Guide Book",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 790.0,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800833666580",
+      "source": "ebay",
+      "notes": "auction, 15 bids; +$60.00 delivery; title: Very Nice, Works Great",
+      "flags": []
+    },
+    {
+      "price": 1356.92,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/135208970660",
+      "source": "ebay",
+      "notes": "Buy It Now; +$252.00 delivery; title: [Near Mint] ... All accessories JP ver (Japanese version)",
+      "flags": []
+    },
+    {
+      "price": 1302.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307230074564",
+      "source": "ebay",
+      "notes": "auction, 3 bids; +$19.67 delivery; title: With 250 Watt Amp And Ant Tuner. Complete Working Set",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 960.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336827694402",
+      "source": "ebay",
+      "notes": "auction, 4 bids; +$30.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 992.09,
+      "sold_date": "2026-10-06",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287616491228",
+      "source": "ebay",
+      "notes": "auction, 3 bids; +$17.84 delivery; title: LCD Screen-no issues",
+      "flags": []
+    },
+    {
+      "price": 1698.88,
+      "sold_date": "2026-10-02",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/134998597724",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,698.88 vs ~$1,050 median for the rest; Buy It Now; +$306.00 delivery; title: 100V JP w/SP-30 NTI-200 Step-Up/Down (Japanese 100V version with SP-30 speaker and transformer)",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1049.99,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800721982620",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted offer); +$207.00 delivery; title: w/Screen Protector Excellent",
+      "flags": []
+    },
+    {
+      "price": 1050.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278418242311",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted offer); +$50.00 delivery; title: Excellent, Fully Tested; same title as best-offer-accepted sale 128093269355 (dropped)",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1000.0,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307179157602",
+      "source": "ebay",
+      "notes": "auction, 26 bids; +$35.00 delivery; title: w/ Mic USB LCD",
+      "flags": []
+    },
+    {
+      "price": 1085.0,
+      "sold_date": "2026-09-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278346728771",
+      "source": "ebay",
+      "notes": "Buy It Now; +$48.00 delivery; title: EXCELLENT CONDITION",
+      "flags": []
+    }
+  ]
+}
