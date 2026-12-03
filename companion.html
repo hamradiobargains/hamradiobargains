@@ -411,7 +411,7 @@
         <p class="prop-foot">Strikes are located by the Blitzortung.org volunteer detector network: hams and weather folks running their own receivers, and each position reaches this page a few seconds after the strike. Tick Lightning on the map below to see the strikes themselves. It is a community feed, not an official safety service: if you can hear thunder, lightning is already close enough to matter, whatever this card says.</p>
       </section>
 
-      <section class="card pota-card" aria-label="Parks on the Air activators on the air now">
+      <section class="card pota-card" id="potaCard" aria-label="Parks on the Air activators on the air now">
         <div class="pota-head">
           <div>
             <h2>Activators on the air now</h2>
@@ -1763,6 +1763,18 @@
           if (idx === null || idx === undefined) return;
           potaWorkSpot(potaSpots[parseInt(idx, 10)]);
         });
+        /* The activator list follows the map's POTA pins tick box:
+           unticked hides the list (loading and the pins are untouched,
+           the map keeps its own listener on the same box). */
+        function syncPotaCard() {
+          var card = $('potaCard');
+          if (!card) return;
+          var toggle = $('mapPinsToggle');
+          var show = !toggle || toggle.checked !== false;
+          card.style.display = show ? '' : 'none';
+        }
+        if ($('mapPinsToggle')) $('mapPinsToggle').addEventListener('change', syncPotaCard);
+        syncPotaCard();
         refreshPota();
         setInterval(refreshPota, 60000);
 
