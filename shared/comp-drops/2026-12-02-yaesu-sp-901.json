@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu SP-901",
+  "slug": "yaesu-sp-901",
+  "searched_at": "2026-12-02T19:01:11-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu sp-901' page 1: 5 exact-term results; 1 kept - thin. Dropped 1 best-offer-accepted (187872671810 $61.70, 'FUNKY COLOURS'). Kept sale 326866219278 is from a UK-style dealer listing (title 'RADIO_TRADER_IR...') with $130.16 delivery shown, so all-in is far above hammer. The SP-901P (speaker with phone patch) sales are kept OUT as a different variant: 327074793610 $119.95 (2026-05-10), 277812194807 $99.95 (2026-11-27), 188867233944 $19.95 (2026-10-03, phone patch only). Ledger: no SP-901 entry. QTH ad: 'Excellent condition and sounds like brand new. Includes cable.' $95 shipped insured via UPS. No outliers (single comp).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786027",
+    "site": "qth",
+    "ask": 95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 195.24,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/326866219278",
+      "source": "ebay",
+      "notes": "Title: YAESU SP-901 EXTERNAL SPEAKER (dealer-style listing, UK-style title suffix). Buy It Now. Shipping shown $130.16.",
+      "flags": []
+    }
+  ]
+}
