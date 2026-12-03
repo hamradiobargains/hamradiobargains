@@ -1,0 +1,113 @@
+{
+  "model": "Icom IC-92AD",
+  "slug": "icom-ic-92ad",
+  "searched_at": "2026-12-03T18:00:39-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "9 kept comps (page 1). Dropped 1 best-offer-accepted (a BC-177 charger, not a unit); dropped 0 parts-only. Accessories (batteries, antennas, stands, chargers) excluded. Prices are bimodal: 4 OUTLIERS flagged ($105 low; $300, $325, $269.95 high - the high ones mostly include extras). Two pairs share identical titles and may be the same unit relisted (407328056036/820272036506; 860023917297/298027493273) - flagged possible_duplicate. Ledger entry ICOM IC-92AD was stale (2026-10-09).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/960270373335",
+    "site": "ebay",
+    "ask": 279.96,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 105.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940137576478",
+      "source": "ebay",
+      "notes": "OUTLIER: $105 vs ~$219 median for the rest; fixed price or Best Offer (not best-offer-accepted); +$7.53 shipping; title: W/ New Battery",
+      "flags": []
+    },
+    {
+      "price": 135.0,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940132397635",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer (not best-offer-accepted); +$7.53 shipping; title: With Replacement Antenna",
+      "flags": []
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/286711055998",
+      "source": "ebay",
+      "notes": "OUTLIER: $300 vs ~$175 median for the rest; fixed price; +$6.98 shipping; title: w/ BC-177 Stand",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 159.0,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407328056036",
+      "source": "ebay",
+      "notes": "fixed price; +$8.48 shipping; title: With D-Star and GPS Mike. Great Shape; same title as 820272036506 sold Oct 30 (auction) - possibly same unit relisted",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 261.78,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820272036506",
+      "source": "ebay",
+      "notes": "auction, 14 bids; +$6.98 shipping; title: With D-Star and GPS Mike. Great Shape; same title as 407328056036 sold Oct 31 - possibly same unit relisted",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257788966185",
+      "source": "ebay",
+      "notes": "OUTLIER: $325 vs ~$175 median for the rest; fixed price; +$8.42 shipping; title: with Programming Cable",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860023917297",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer (not best-offer-accepted); free shipping; title: In Working Condition; same title as 298027493273 sold Oct 1 - possibly same unit relisted",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 175.61,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298027493273",
+      "source": "ebay",
+      "notes": "fixed price; +$35.11 shipping; title: In Working Condition; same title as 860023917297 sold Oct 9 - possibly same unit relisted",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 269.95,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307137757293",
+      "source": "ebay",
+      "notes": "OUTLIER: $269.95 vs ~$175 median for the rest; fixed price; +$16.95 shipping; title: Charger & Extra Batteries",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
