@@ -1,0 +1,37 @@
+{
+  "model": "Alinco DM-330FX",
+  "slug": "alinco-dm-330fx",
+  "searched_at": "2026-12-03T10:20:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, term 'alinco dm-330fx' (front_of_queue; hunt a current comp to sit alongside dated history). eBay sold/completed search 'alinco dm-330fx' returned 4 exact results before 'Results matching fewer words'. Kept 3. Dropped 1 best-offer-accepted (117443762535, $105, 2026-10-05). Fewer-words section was DM-330MV listings — a different model, not merged. Median $129.00 (low $100, high $129.99).",
+  "comps": [
+    {
+      "price": 100.0,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307296110753",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Title: Noise Offset, Voltage Adjust. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 129.0,
+      "sold_date": "2026-10-09",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/860016600856",
+      "source": "ebay",
+      "notes": "Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 129.99,
+      "sold_date": "2026-09-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/397942237626",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Title: Tested Powers On. +$15.03 shipping.",
+      "flags": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "model": "Dentron MT-3000A",
+  "slug": "dentron-mt-3000a",
+  "searched_at": "2026-12-03T10:20:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, term 'dentron mt-3000a' (front_of_queue; model has recorded sales but zero kept — hunt a current clean comp). eBay sold/completed search 'dentron mt-3000a' returned 2 exact results before 'Results matching fewer words' (fewer-words section: MT-2000A, a different model, not merged). Kept 2; dropped 0 best-offer-accepted, 0 parts-only. THIN and wide spread: $599.99 (2026-10-31, new to the ledger) vs $175.50 (2026-09-06, re-confirmed from 2026-10-23 drop, still flagged possible_duplicate of 820044409745 which no longer shows in eBay's sold window). Listing page for 336640317804 showed no description or extras. With 2 comps there is no cluster to call either an outlier; median $387.75 is low-confidence.",
+  "comps": [
+    {
+      "price": 599.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336640317804",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Free shipping. Listing page shows no description/extras.",
+      "flags": []
+    },
+    {
+      "price": 175.5,
+      "sold_date": "2026-09-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820080951921",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). Title: Works Fine Rare. +$114.00 shipping. Same title/price as 820044409745 (sold 2026-08-30) — likely same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    }
+  ]
+}

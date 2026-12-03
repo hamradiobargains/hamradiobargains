@@ -1,0 +1,28 @@
+{
+  "model": "Icom AT-130",
+  "slug": "icom-at-130",
+  "searched_at": "2026-12-03T10:20:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue: shared/listing-drops/2026-12-02-missed-search.json, term 'icom at-130' (front_of_queue; model has recorded sales but zero kept — hunt a current clean comp). eBay sold/completed search 'icom at-130' returned 10 results. Kept 2 standalone AT-130 sales, both re-confirmations of the 2026-11-27 drop — no new clean sale found. Dropped 1 best-offer-accepted (336920032630, $150, 2026-12-02). Excluded bundles where the AT-130 is a minor part (IC-M710 w/ AT-130 307292268485 $355 auction and 860035543709 $500; IC-M802 w/ AT-130 117411867507 BOA; IC-M802 'f/ AT-130E'), control cables, and other models (AT-140 incl. a parts-only one, AT-120 bundle). 407176734342 now shows sold 2026-11-28 (the earlier drop recorded 2026-10-30) — likely a multi-quantity listing selling again; same listing ID so ledger dedupes. Spread is condition-driven (new $386.99 vs used $150); with 2 comps, median $268.50 is low-confidence.",
+  "comps": [
+    {
+      "price": 386.99,
+      "sold_date": "2026-11-28",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/407176734342",
+      "source": "ebay",
+      "notes": "Buy It Now, new. Free shipping. Earlier drop recorded a 2026-10-30 sale on this same listing ID.",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287639980415",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not shown as accepted). +$20.00 shipping.",
+      "flags": []
+    }
+  ]
+}
