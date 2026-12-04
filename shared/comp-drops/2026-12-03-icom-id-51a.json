@@ -1,0 +1,34 @@
+{
+  "model": "Icom ID-51A",
+  "slug": "icom-id-51a",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Icom ID-51A, page 1. 32 sold results; rows priced $100 or more were itemised, rows under $100 were accessories (batteries, chargers, cases, cables) seen in titles and were not itemised. 2 kept (thin, median 309.995 rounded 310.00). Held out as separate variants: ID-51A PLUS2 (items 206446348714, 940076778836, 178462317981), ID-51A Plus Anniversary / ID-51A Anniversary 50th (items 227596397387, 117519497031) and ID-50A (item 398402038508). No best-offer-accepted, parts-only or Read Description sales among the rows read. The ledger had ID-51A at count 2 (2026-10-27), so it was a miss. The QTH ad (1786141) says like new with battery, antenna, drop-in charger and hand mic, $230 shipped CONUS, PayPal only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786141",
+    "site": "qth",
+    "ask": 230,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 295,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327353809584",
+      "source": "ebay",
+      "notes": "Shipping +$12.00. Title says RED EXCELLENT CONDITION / BASE CHARGER.",
+      "flags": []
+    },
+    {
+      "price": 324.99,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178546091937",
+      "source": "ebay",
+      "notes": "Shipping +$13.50. Title begins: Icom ID-51A Digital D-STAR GPS Dual Band Handheld HT.",
+      "flags": []
+    }
+  ]
+}
