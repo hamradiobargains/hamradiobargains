@@ -1,0 +1,15 @@
+{
+  "model": "Icom ID-RP2000V",
+  "slug": "icom-id-rp2000v",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Icom ID-RP2000V, page 1 (sold, completed, newest first). 1 sold result in the exact-match section: item 287753419908, $450.00, sold 2026-11-24, ID-RP2000V + ID-RP2C controller, Best offer accepted, free delivery - DROPPED (1 best-offer-accepted dropped). 0 kept - no usable comps. ID-RP4000V (item 307186038511, $999.99, 2026-10-01, best offer accepted) is a different UHF model and was ignored. Results matching fewer words ignored. The QTH ad (1786129) sells the ID-RP2C controller with the ID-RP2000V, $900 including shipping to the lower 48, tested on the air, no returns due to part swappers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786129",
+    "site": "qth",
+    "ask": 900,
+    "shipping": 0
+  },
+  "comps": []
+}
