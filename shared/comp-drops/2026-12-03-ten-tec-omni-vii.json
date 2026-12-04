@@ -1,0 +1,27 @@
+{
+  "model": "Ten-Tec Omni VII",
+  "slug": "ten-tec-omni-vii",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Ten-Tec Omni VII, page 1. 22 sold results; rows priced $150 or more were itemised. 1 kept (thin). 1 best-offer-accepted dropped (item 960212106824, Ten-Tec 588 Omni VII, $999.00, 2026-11-22, +$23.45). Accessories excluded: TT-302 keypads (items 117493676432 $275.00, 128089854218 $285.00), 940 speaker/power supply (item 237131529739 $175.00), 238B tuner (item 237131530266 $275.00). Condition was not captured from the kept row. The ledger had Omni VII at count 1 (2026-09-29), the same sale. The QTH ad (1786240) says excellent condition, manual, power cable and custom cover, $800.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786240",
+    "site": "qth",
+    "ask": 800,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 795,
+      "sold_date": "2026-09-29",
+      "condition": "not captured from results row",
+      "url": "https://www.ebay.com/itm/117424811793",
+      "source": "ebay",
+      "notes": "Shipping +$25.27. Title: Ten Tec TenTec Omni VII 588AT HF Transceiver + Manual & Extras Works 100%.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
