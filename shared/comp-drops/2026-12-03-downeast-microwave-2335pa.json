@@ -1,0 +1,25 @@
+{
+  "model": "Downeast Microwave 2335PA",
+  "slug": "downeast-microwave-2335pa",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Downeast Microwave 2335PA, page 1. 1 sold result, kept (thin): the sale was $100.00, well under the $249 ask; the result row shows no condition detail beyond Pre-Owned. No best-offer-accepted, parts-only or Read Description sales. No ledger entry existed. The QTH ad (1786174) says 35W 23cm amp, 10W in, vented with heatsink, keyed by TX pin high, $249 shipped CONUS.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786174",
+    "site": "qth",
+    "ask": 249,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 100,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336921544674",
+      "source": "ebay",
+      "notes": "Shipping +$17.85. Title: Down East Microwave 2335PA.",
+      "flags": []
+    }
+  ]
+}
