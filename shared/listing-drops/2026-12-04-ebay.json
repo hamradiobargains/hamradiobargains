@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-04",
+  "ran_at": "2026-12-04T17:57:50-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, page 1 only (55 items); signed in as Leo, no challenges. Window since previous ebay run 2026-12-03T18:00:39-05:00 (browse page shows no listing times; window taken as top of newly-listed page). None of the picks are in dropped-urls. Seller rule: 9 checked, 8 passed, 1 skipped (Kenwood TS-830S 820437091015: seller has only 4 ratings). 8 candidates (cap): 2 ledger hits (Yaesu FT-450D, Nye Viking MB-V-A), 6 eBay sold searches (FLEX-6400, FT-897D, MFJ-998, IC-751A, IC-PW2, G106). Not picked: Parts Only lots (Ameritron/MFJ TNC lot, Heathkit lot, Ten-Tec 526 parts/repair), auctions (MFJ-949E, telegraph sounder), accessories/parts/crystals/cords/knobs/manuals, broadcast/commercial/marine/military gear, generic receivers, Tokyo Hy-Power HL-2.5KFX, Yaesu FT-90, Kenwood TM-733V (LED modified), Gonset G-77 (over cap). Item descriptions (seller iframe) were not read; condition notes come from the eBay condition label, item specifics and title.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/840192689161",
+      "site": "ebay",
+      "title": "FlexRadio Systems FLEX-6400 Signature Series SDR Transceiver",
+      "price": 1600.0,
+      "shipping": 19.44,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Used. No seller notes in item specifics; description not read.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (1440 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267863684273",
+      "site": "ebay",
+      "title": "YAESU FT-897D HF/50/144/430MHz All Mode Transceiver 100W",
+      "price": 700.0,
+      "shipping": 13.99,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Used. 30-day returns, seller pays return shipping. No seller notes in item specifics.",
+      "work_flag": "",
+      "seller_feedback": "97.7% (2806 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860204465664",
+      "site": "ebay",
+      "title": "Yaesu FT-450D HF/50 MHz 100W All Mode Transceiver Tested W/ Box Dynamic MH31 Mic",
+      "price": 495.0,
+      "shipping": 26.5,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Used. Title says tested, with box and MH-31 mic. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.7% (33848 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840192617987",
+      "site": "ebay",
+      "title": "MFJ 998 1500 watt Auto Antenna Tuner MFJ-998",
+      "price": 600.0,
+      "shipping": 139.86,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Used. Buy It Now or Best Offer. High shipping ($139.86).",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (60 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/117557059247",
+      "site": "ebay",
+      "title": "Icom IC-751A HF Ham Transceiver VOX Split RIT AM/FM/CW/SSB/RTTY",
+      "price": 299.0,
+      "shipping": 25.0,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Used. No seller notes in item specifics; description not read. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "98.6% (1766 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227647226687",
+      "site": "ebay",
+      "title": "Nye Viking MB-V-A High Power Antenna Tuner",
+      "price": 280.0,
+      "shipping": 51.49,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Used. No seller notes in item specifics.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (754 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/820436903372",
+      "site": "ebay",
+      "title": "[1KW Output] ICOM IC-PW2 HF/50MHz Linear Amplifier Amateur Radio",
+      "price": 6003.0,
+      "shipping": 95.0,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Used. Seller Notes: \"Please check the photos.\" Ships via eBay SpeedPAK Expedited. Item specifics: 1kW RF output on AC200V, 500W on AC100V. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns; seller notes: \"Please check the photos.\"",
+      "seller_feedback": "98.8% (1071 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840192574732",
+      "site": "ebay",
+      "title": "Xiegu G106 HF Portable Ham Radio Transceiver 5W QRP SSB CW AM with LCD Screen",
+      "price": 380.0,
+      "shipping": 8.42,
+      "found_at": "2026-12-04",
+      "condition_notes": "eBay condition: Open box. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (181 ratings)"
+    }
+  ]
+}
