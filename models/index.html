@@ -195,7 +195,7 @@
   // trigger). The explicit map is Leo's ruling for the "kenwood 599"
   // garble, filtered to models that actually have a page: TS-950S has none,
   // so only the TS-590SG is offered here.
-  var DYM_RULED = { kenwood599: ['KENWOOD TS-590SG', 'KENWOOD TS-950S'], '599': ['KENWOOD TS-590SG', 'KENWOOD TS-950S'], ts950sg: ['KENWOOD TS-590SG', 'KENWOOD TS-950S'], '950sg': ['KENWOOD TS-590SG', 'KENWOOD TS-950S'] };
+  var DYM_RULED = { '599': ['KENWOOD TS-590SG', 'KENWOOD TS-950S'], ts950sg: ['KENWOOD TS-590SG', 'KENWOOD TS-950S'], '950sg': ['KENWOOD TS-590SG', 'KENWOOD TS-950S'] };
   var DYM_DESCRIPTORS = { receiver: 1, transceiver: 1, radio: 1, mic: 1, microphone: 1, wattmeter: 1, tuner: 1, model: 1, antenna: 1, amp: 1, amplifier: 1, supply: 1, speaker: 1, mobile: 1, handheld: 1, base: 1, rig: 1, unit: 1, the: 1, a: 1, an: 1, for: 1 };
   var cardNames = cards.map(function (c) { return c.querySelector('a').textContent; });
   var dymDl = function (a, b) {
