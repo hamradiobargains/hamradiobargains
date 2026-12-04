@@ -1,0 +1,46 @@
+{
+ "model": "Kenwood R-599D",
+ "slug": "kenwood-r-599d",
+ "searched_at": "2026-12-04T15:44:00Z",
+ "searched_by": "claude",
+ "source": "ebay",
+ "notes": "From missed search shared/listing-drops/2026-12-03-missed-search.json (entry 2, front_of_queue); visitor typed 'kenwood 599' and no likely_model was filed. Identity call: 'kenwood 599' names a product line, not one model (R-599/R-599A/R-599D receivers, T-599/T-599A/T-599D transmitters, sold singly or as 'twins'). Priced the R-599D, the most-traded single unit in the results (4 genuine sales). Variants NOT merged: R-599A ($162.50, 2026-11-21, item 840128011873), R-599 no suffix ($209.56, 2026-09-14, item 237056188112), T-599D ($355.00 NOS w/ box + cable, 2026-11-28, item 880140394629; $225.00 w/ cable, 2026-10-16, item 287650573263), T-599A ($78.54, 2026-11-07, item 840078440598). Searches: eBay sold 'kenwood 599' (19 results) and 'kenwood r-599d' (8 results, no new R-599D sales). Excluded: twins sets (Sep 23 R-599D+T-599D untested as-is pair $112.60; Nov 15 twins set parts-only), parts-only units (R-599 Oct 17, T-599D Oct 17/Sep 21/Sep 20), YG-3395C CW filters and a dust cover (accessories), and an R-599 'Best offer accepted' sale (Sep 9, real price unknown).",
+ "comps": [
+  {
+   "price": 259.95,
+   "sold_date": "2026-12-01",
+   "condition": "Pre-Owned",
+   "url": "https://www.ebay.com/itm/880149778052",
+   "source": "ebay",
+   "notes": "Auction, 2 bids; +$36.30 shipping",
+   "flags": []
+  },
+  {
+   "price": 102.5,
+   "sold_date": "2026-11-02",
+   "condition": "Pre-Owned; lights and meter working",
+   "url": "https://www.ebay.com/itm/880053606538",
+   "source": "ebay",
+   "notes": "Auction, 8 bids; low end of the range but kept",
+   "flags": []
+  },
+  {
+   "price": 210.5,
+   "sold_date": "2026-10-24",
+   "condition": "Pre-Owned; tested working",
+   "url": "https://www.ebay.com/itm/840031103375",
+   "source": "ebay",
+   "notes": "Auction, 6 bids",
+   "flags": []
+  },
+  {
+   "price": 299.95,
+   "sold_date": "2026-10-11",
+   "condition": "Pre-Owned; listed as working",
+   "url": "https://www.ebay.com/itm/327347501676",
+   "source": "ebay",
+   "notes": "Fixed price (Buy It Now)",
+   "flags": []
+  }
+ ]
+}
