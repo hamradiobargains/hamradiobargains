@@ -1,0 +1,70 @@
+{
+  "model": "Drake MN-4",
+  "slug": "drake-mn-4",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Drake MN-4, page 1. 15 sold results: 6 kept (solid, median 187.495), 2 best-offer-accepted dropped (item 267799995582 $200.00 2026-10-16; item 185046856808 $249.99 2026-09-21, also parts-only), 3 parts-only dropped (item 128180230416 $109.00 2026-11-18 meter/SWR not working; item 257787766235 $85.00 2026-10-12; item 185046856808 $249.99 2026-09-21), none titled Read Description. Excluded as other models/items: MN-4C sales (items 128147730704 $125.00, 900047519295 $99.95 best offer accepted, 940015535831 $160.00 best offer accepted), MN-2700 (item 366739117075 $274.99), manual only (item 307151578588 $18.99). OUTLIERS kept and flagged: items 920118835134 ($49.99) and 147630115925 ($58.98), both below 0.5x the median of the other kept comps (189.99). Shipping was not shown on the result rows for items 920118835134 and 377627554885 (recorded as not shown). The ledger had MN-4 dated 2026-10-17 (older than 30 days), so it was a miss. The QTH ad (1786185) is an MN-4 for parts or repair, needs a new meter, works ok, as-is $75 shipped.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786185",
+    "site": "qth",
+    "ask": 75,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 49.99,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920118835134",
+      "source": "ebay",
+      "notes": "OUTLIER: below 0.5x the median of the other kept comps (189.99). Shipping not shown. Title: R.L. Drake Antenna tuner Model MN-4.",
+      "flags": []
+    },
+    {
+      "price": 185,
+      "sold_date": "2026-11-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377627554885",
+      "source": "ebay",
+      "notes": "Shipping not shown. Title: R.L. Drake MN-4 Matching Network Antenna Tuner.",
+      "flags": []
+    },
+    {
+      "price": 58.98,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147630115925",
+      "source": "ebay",
+      "notes": "OUTLIER: below 0.5x the median of the other kept comps (189.99). Shipping +$20.00. Title says No Reserve Start at only $49.95 (auction).",
+      "flags": []
+    },
+    {
+      "price": 250,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237071936768",
+      "source": "ebay",
+      "notes": "Shipping +$3.85.",
+      "flags": []
+    },
+    {
+      "price": 189.99,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227527522662",
+      "source": "ebay",
+      "notes": "Shipping +$19.99. Title says WORKS.",
+      "flags": []
+    },
+    {
+      "price": 195,
+      "sold_date": "2026-09-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267774703813",
+      "source": "ebay",
+      "notes": "Shipping +$18.65. Title says 30 Day Returns.",
+      "flags": []
+    }
+  ]
+}
