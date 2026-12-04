@@ -1,0 +1,132 @@
+{
+  "model": "Xiegu G106",
+  "slug": "xiegu-g106",
+  "searched_at": "2026-12-04T17:57:50-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"xiegu g106\", page 1, 47 results; accessories/cables/mics/adapters excluded; G106C (227529306596) excluded as a different model. 12 kept. Dropped 4 best-offer-accepted (206723167663, 298671467695, 307164999557, 117407280480) and 2 parts-only (327373204847, 327373196365). No outliers. Three \"Open BX ... L31\" sales from one seller title pattern - not flagged as duplicates (different dates/prices).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840192574732",
+    "site": "ebay",
+    "ask": 380.0,
+    "shipping": 8.42
+  },
+  "comps": [
+    {
+      "price": 175.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940127031306",
+      "source": "ebay",
+      "notes": "With DE-19 data interface; Buy It Now; +$11.96 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 263.0,
+      "sold_date": "2026-11-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/185559618528",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted); free delivery",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-11-20",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287634556173",
+      "source": "ebay",
+      "notes": "Title \"Open BX ... L31\"; Buy It Now; +$15.85 delivery",
+      "flags": []
+    },
+    {
+      "price": 189.95,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940023733940",
+      "source": "ebay",
+      "notes": "\"excellent condition with accessories\"; +$24.00 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-10-14",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/366718789663",
+      "source": "ebay",
+      "notes": "Auction, 22 bids; title says New Open Box; +$7.53 delivery",
+      "flags": []
+    },
+    {
+      "price": 260.0,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117453261040",
+      "source": "ebay",
+      "notes": "Auction, 17 bids; with ATU-10 tuner, mic, CW key; +$17.15 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 249.0,
+      "sold_date": "2026-10-08",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/275441317985",
+      "source": "ebay",
+      "notes": "Shown $249.00 (was $282.99); or Best Offer (not accepted); free delivery",
+      "flags": []
+    },
+    {
+      "price": 164.49,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336817461299",
+      "source": "ebay",
+      "notes": "Auction, 7 bids; +$10.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206588275653",
+      "source": "ebay",
+      "notes": "Shown $149.99 (was $199.99); Buy It Now; +$8.42 delivery",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-09-29",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/237070121763",
+      "source": "ebay",
+      "notes": "Title \"Open BX ... L31\" (same seller title pattern as 287634556173); Buy It Now; +$13.50 delivery",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-09-16",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/318879884854",
+      "source": "ebay",
+      "notes": "Title \"Open BX ... L31\"; or Best Offer (not accepted); +$6.47 delivery",
+      "flags": []
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237055850514",
+      "source": "ebay",
+      "notes": "With power supply; Buy It Now; +$11.55 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
