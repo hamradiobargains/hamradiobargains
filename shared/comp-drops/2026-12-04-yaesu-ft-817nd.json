@@ -1,0 +1,238 @@
+{
+  "model": "Yaesu FT-817ND",
+  "slug": "yaesu-ft-817nd",
+  "searched_at": "2026-12-04T05:55:46-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Trigger listing title reads 'FT-817nw' (not a real Yaesu suffix) — searched FT-817ND as the most likely model; identity NOT confirmed, Leo/Archie should verify before using these comps. eBay sold page 1: 40 exact results; 22 kept. Dropped 3 best-offer-accepted (800896759981, 287637693330, 318900478478); dropped 1 parts-only (128147518194); excluded 1 FT-817 (non-ND, also Parts Only, 287708145304); 13 accessories/cables/parts excluded. Many kept comps include tuners/accessories (flagged extras_included). Outliers: 840146175928 $1,247.00; 307268244810 $1,200.00; 198769699177 $1,300.00. Two kept comps look like the same unit relisted (168752978976 / 168751371614).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629875",
+    "site": "eham",
+    "ask": 850.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 800.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327491296775",
+      "source": "ebay",
+      "notes": "Buy It Now; +$9.01 shipping",
+      "flags": []
+    },
+    {
+      "price": 750.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407394994922",
+      "source": "ebay",
+      "notes": "or Best Offer (not marked accepted); title: with tuner and accessories; +$15.00 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 720.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840165847905",
+      "source": "ebay",
+      "notes": "or Best Offer (not marked accepted); w/ mic, manual, box; +$9.29 shipping",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860171338875",
+      "source": "ebay",
+      "notes": "or Best Offer (not marked accepted); includes LDG Z-817 auto tuner; +$24.65 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 750.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128211763096",
+      "source": "ebay",
+      "notes": "auction, 1 bid; with accessories; +$45.00 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 684.73,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/313936082565",
+      "source": "ebay",
+      "notes": "or Best Offer (not marked accepted); located in Japan, free shipping, includes import fees",
+      "flags": []
+    },
+    {
+      "price": 1247.0,
+      "sold_date": "2026-11-19",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/840146175928",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,247.00 vs median ~$760 for the rest; Buy It Now; w/ box and accessories; free shipping",
+      "flags": []
+    },
+    {
+      "price": 760.0,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206701880676",
+      "source": "ebay",
+      "notes": "or Best Offer (not marked accepted); includes LDG Z817 auto tuner; 'Used, Great Condition'; +$9.01 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1200.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307268244810",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,200.00 vs median ~$760 for the rest; auction, 22 bids; complete field kit with Elecraft T1, antenna, solar; +$65.74 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 760.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206655857134",
+      "source": "ebay",
+      "notes": "auction, 2 bids; 'Used, Working Condition'; +$75.33 shipping",
+      "flags": []
+    },
+    {
+      "price": 1300.0,
+      "sold_date": "2026-11-04",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/198769699177",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,300.00 vs median ~$760 for the rest; Buy It Now; US version, unused; +$45.72 shipping",
+      "flags": []
+    },
+    {
+      "price": 1014.59,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206510856846",
+      "source": "ebay",
+      "notes": "Buy It Now; w/ accessories; located in Japan, includes import fees; +$165.00 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 815.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940007355933",
+      "source": "ebay",
+      "notes": "auction, 49 bids; 'Used, Working Condition'; free shipping",
+      "flags": []
+    },
+    {
+      "price": 735.0,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237108197694",
+      "source": "ebay",
+      "notes": "auction, 8 bids; with BHL-DSP; +$25.00 shipping",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 1000.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227548012933",
+      "source": "ebay",
+      "notes": "auction, 2 bids; complete station: voice, digital, tuners, rechargeable battery; +$84.44 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 820.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336840020029",
+      "source": "ebay",
+      "notes": "Buy It Now; 'EXCELLENT CONDITION', USA model; +$38.48 shipping",
+      "flags": []
+    },
+    {
+      "price": 950.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137702526006",
+      "source": "ebay",
+      "notes": "or Best Offer (not marked accepted); USA version; +$40.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168752978976",
+      "source": "ebay",
+      "notes": "auction, 1 bid; complete station many extras; free shipping; same title/seller/price as 168751371614 (sold 2026-10-01)",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168751371614",
+      "source": "ebay",
+      "notes": "auction, 1 bid; complete station many extras; free shipping; same title/seller/price as 168752978976 (sold 2026-10-02)",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128093158281",
+      "source": "ebay",
+      "notes": "auction, 1 bid; +$15.65 shipping",
+      "flags": []
+    },
+    {
+      "price": 500.0,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178488884497",
+      "source": "ebay",
+      "notes": "Buy It Now; title 'yaesu ft 817 nd transceiver'; +$54.04 shipping",
+      "flags": []
+    },
+    {
+      "price": 899.95,
+      "sold_date": "2026-09-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237039970332",
+      "source": "ebay",
+      "notes": "or Best Offer (not marked accepted); with LDG Z100 tuner, 10Ah battery, go bag and more; +$25.38 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
