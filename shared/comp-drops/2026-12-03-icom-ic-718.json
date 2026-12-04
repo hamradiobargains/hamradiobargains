@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-718",
+  "slug": "icom-ic-718",
+  "searched_at": "2026-12-03T19:06:28-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 439.99, count 27, ledger date 2026-11-09 — ledger hit — individual sales behind the median are not auditable from this file. ask $425 plus actual shipping (amount not stated, recorded as 0); ad says the optional UT-106 DSP module is installed (option_installed)",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786247",
+    "site": "qth",
+    "ask": 425,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 439.99,
+    "low": 330,
+    "high": 599.99,
+    "count": 27,
+    "date": "2026-11-09"
+  }
+}
