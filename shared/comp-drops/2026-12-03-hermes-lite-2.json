@@ -1,0 +1,27 @@
+{
+  "model": "Hermes Lite 2",
+  "slug": "hermes-lite-2",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Hermes Lite 2, page 1. 50 sold results, almost all unrelated Hermes fashion items; rows priced $100 or more were itemised. 1 relevant sale kept (thin): item 206557088881, titled as a KIT with N2ADR board and enclosure, so it may not match a built unit. The ledger had Hermes Lite 2 at count 1 (2026-09-21), the same sale. The QTH ad (1786230) is a bundle that sells only as a pair: Hermes Lite 2 with filter board, pure signal and Pico jacks, plus a Xiegu XPA125B amp with built-in tuner, $800 plus shipping; the XPA125B was not comped.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786230",
+    "site": "qth",
+    "ask": 800,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 429.99,
+      "sold_date": "2026-09-21",
+      "condition": "not captured from results row",
+      "url": "https://www.ebay.com/itm/206557088881",
+      "source": "ebay",
+      "notes": "Free shipping. Title: Hermes Lite 2 SDR Amateur Radio Transceiver KIT w/N2ADR Board and Enclosure (listed as a kit).",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
