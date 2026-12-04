@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FT-710 AESS",
+  "slug": "yaesu-ft-710-aess",
+  "searched_at": "2026-12-03T19:06:21-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 932.78, count 15, ledger date 2026-12-01 — ledger hit — individual sales behind the median are not auditable from this file. ad says local pickup or split shipping (amount not stated, recorded as 0); an earlier file 2026-12-03-yaesu-ft-710-aess.json exists today",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786231",
+    "site": "qth",
+    "ask": 875,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 932.78,
+    "low": 775,
+    "high": 1498.42,
+    "count": 15,
+    "date": "2026-12-01"
+  }
+}
