@@ -1,0 +1,42 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-04",
+  "ran_at": "2026-12-04T05:55:46-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). One eHam page load (classifieds page 1), no challenge; page 1 reached the prior run's newest ad 629869, so no page 2. Window since 2026-12-03T05:57:30-05:00. New public ads 629875-629870. Not shown on the public list and not opened: 629874. Skipped as non-candidates: 629872 (WTB KAT500), 629871 (WANTED Pentek). An attempt to open ad 629870 directly by URL was refused by the session's permission check; ads were read from the list page only. Comps: IC-718 ledger hit; eBay sold searches for SPE Expert 1K-FA (0 exact results) and Yaesu FT-817ND (signed in as Leo, no challenge). eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629875",
+      "site": "eham",
+      "title": "Yaesu  FT-817nw",
+      "price": 850.0,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "Seller: as new in original box with accessories. Asking $850 OBO, buyer pays actual shipping (amount not stated) or pickup in Oakland CA; adds a 20m dipole and 25 ft coax if picked up. PayPal F&F or cleared check. MODEL UNCERTAIN: title says 'FT-817nw' (no such Yaesu suffix; likely FT-817ND but could be FT-817 or FT-818ND). [comps: eBay FT-817ND, treat with caution]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629873",
+      "site": "eham",
+      "title": "IC-718 with UT-106 DSP",
+      "price": 425.0,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "Seller: Icom IC-718, fully functional operating condition; optional UT-106 DSP installed; external tuner control plug and switch added; hand mic, DC cable, N6FN mini manual. $425 plus actual shipping (amount not stated); local pickup Shreveport LA. [comps: ledger]",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629870",
+      "site": "eham",
+      "title": "SPE Expert 1K-FA – SS Fully Auto HF/6m Amp w ATU",
+      "price": 2195.0,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "Seller: SPE Expert 1K-FA 1 kW solid-state fully automatic HF/6m amp with built-in ATU; includes bag. Condition not stated in the ad text. $2195 + shipping (amount not stated). Posted 2026-12-02 but was not on the public list at the prior run. [comps: eBay, zero exact sold results]",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
