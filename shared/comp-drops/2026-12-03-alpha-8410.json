@@ -1,0 +1,25 @@
+{
+  "model": "Alpha 8410",
+  "slug": "alpha-8410",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Alpha 8410, page 1. 4 sold results: 1 kept (thin), 1 manual excluded (item 188872018467, $49.99, best offer accepted), 2 unrelated items (Sony camera, Tumi backpack) excluded. Condition was not captured from the result row. The ledger had Alpha 8410 at count 1 (2026-09-29), the same sale. The QTH ad (1786257) says immaculate, board upgrade in 2020, Ortix brushless fan, $3799 plus $150 shipped and insured UPS.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786257",
+    "site": "qth",
+    "ask": 3799,
+    "shipping": 150
+  },
+  "comps": [
+    {
+      "price": 3499.99,
+      "sold_date": "2026-09-29",
+      "condition": "not captured from results row",
+      "url": "https://www.ebay.com/itm/188940026608",
+      "source": "ebay",
+      "notes": "Free shipping. Title: Alpha 8410 HF Ham Radio Linear Amplifier Alpha RF Systems Legal Limit.",
+      "flags": []
+    }
+  ]
+}
