@@ -1,0 +1,111 @@
+{
+  "model": "Yaesu FT-897D",
+  "slug": "yaesu-ft-897d",
+  "searched_at": "2026-12-04T17:57:50-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"yaesu ft-897d\", page 1, 32 results; accessories, manuals, boxes, boards excluded; FT-897 (non-D) excluded. 9 kept. Dropped 0 best-offer-accepted and 1 parts-only (278421636500 \"TECH SPECIAL\" Parts Only, $481). No outliers. Note 7 of 9 kept comps include add-ons (tuner/power supply) or option filters.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/267863684273",
+    "site": "ebay",
+    "ask": 700.0,
+    "shipping": 13.99
+  },
+  "comps": [
+    {
+      "price": 680.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198837084783",
+      "source": "ebay",
+      "notes": "Shown $680 with \"$578.00 with coupon\" also displayed; located in Japan; +$86.78 delivery incl. import fees",
+      "flags": []
+    },
+    {
+      "price": 600.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800924721765",
+      "source": "ebay",
+      "notes": "Buy It Now; +$23.63 delivery",
+      "flags": []
+    },
+    {
+      "price": 899.99,
+      "sold_date": "2026-11-14",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327452888338",
+      "source": "ebay",
+      "notes": "Includes LDG AT-897Plus tuner, original boxes; or Best Offer (not accepted)",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 849.99,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206565943277",
+      "source": "ebay",
+      "notes": "With LDG AT-897 tuner and MH-31 mic; +$20.00 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 899.0,
+      "sold_date": "2026-10-01",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178527797651",
+      "source": "ebay",
+      "notes": "With FP-30 power supply, original box; +$78.57 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1099.95,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237066701374",
+      "source": "ebay",
+      "notes": "With FP-30B power supply and FC-30 tuner; +$27.50 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 810.0,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257759146780",
+      "source": "ebay",
+      "notes": "Auction, 6 bids; with FC-30 tuner and FP-30 power supply; free delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 725.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398404936941",
+      "source": "ebay",
+      "notes": "Collins CW filter, USA version; +$50.00 delivery",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 975.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147554360453",
+      "source": "ebay",
+      "notes": "With FP-30B power supply and LDG AT-897 Plus tuner; +$28.86 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
