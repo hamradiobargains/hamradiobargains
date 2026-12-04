@@ -193,6 +193,14 @@ cursor: pointer;
 background: var(--accent);
 color: #111;
 }
+.dym-none-btn {
+border-color: var(--muted);
+color: var(--muted);
+}
+.dym-none-btn:hover {
+background: var(--muted);
+color: #111;
+}
 .result-card .query-label {
 color: var(--muted);
 font-size: 0.85rem;
@@ -542,7 +550,7 @@ showCompCheckOffer(term);
 function showDidYouMean(kw) {
 const wrap = document.getElementById('didyoumean');
 const list = didYouMean(kw);
-if (!list.length) { wrap.style.display = 'none'; return; }
+if (!list.length) { wrap.style.display = 'none'; return false; }
 document.getElementById('dym-text').textContent = 'Did you mean one of these?';
 const btns = document.getElementById('dym-buttons');
 btns.innerHTML = '';
@@ -560,7 +568,24 @@ runSearch();
 });
 btns.appendChild(b);
 });
+// Leo's adjustment (2026-12-04 PM): while suggestions are on the table the
+// missed-search beacon must NOT fire — the visitor may simply have mistyped,
+// and picking a suggestion means nothing was missed. The "No, none of these"
+// button is the trigger: only when the visitor says no suggestion fits is
+// the miss logged and the comp-check offer shown. Returns true when
+// suggestions were offered (the caller then defers the beacon to here).
+const noneBtn = document.createElement('button');
+noneBtn.type = 'button';
+noneBtn.className = 'disambig-btn dym-none-btn';
+noneBtn.textContent = 'No, none of these';
+noneBtn.addEventListener('click', () => {
+wrap.style.display = 'none';
+logMissedSearch(kw);
+showCompCheckOffer(kw);
+});
+btns.appendChild(noneBtn);
 wrap.style.display = 'block';
+return true;
 }
 
 const tok = s => s.toLowerCase().split(/[^a-z0-9]+|(?<=[a-z])(?=[0-9])|(?<=[0-9])(?=[a-z])/).filter(Boolean);
@@ -858,6 +883,10 @@ document.getElementById('disambig').style.display = 'block';
 
     function runSearch() {
 const kw = document.getElementById('f-keyword').value.trim().toLowerCase();
+// Every new search starts with the suggestion box cleared: chips left over
+// from a previous garbled search must not linger over a successful result.
+const dymWrapEl = document.getElementById('didyoumean');
+if (dymWrapEl) dymWrapEl.style.display = 'none';
 const dymFromChip = dymChipNav; dymChipNav = false;
 const promptEl = document.getElementById('prompt');
 const noResultsEl = document.getElementById('no-results');
@@ -925,10 +954,17 @@ promptEl.style.display = 'none';
 noResultsEl.style.display = 'block';
 resultCard.style.display = 'none';
 disambigEl.style.display = 'none';
-if (dymFromChip) { document.getElementById('didyoumean').style.display = 'none'; }
-else { showDidYouMean(kw); }
+if (dymFromChip) {
+document.getElementById('didyoumean').style.display = 'none';
 logMissedSearch(kw);
 showCompCheckOffer(kw);
+} else if (!showDidYouMean(kw)) {
+// No suggestions to offer: the miss is genuine, log it now. When
+// suggestions WERE offered, showDidYouMean defers the beacon and the
+// comp-check offer to its "No, none of these" button.
+logMissedSearch(kw);
+showCompCheckOffer(kw);
+}
 return;
 }
 
