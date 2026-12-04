@@ -1,0 +1,61 @@
+{
+  "model": "Alinco DJ-G7",
+  "slug": "alinco-dj-g7",
+  "searched_at": "2026-12-03T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search Alinco DJ-G7, page 1. 11 sold results: 5 kept (solid, median 578.00), 2 DJ-G7T sales excluded as a separate variant (item 298622698867 $289.95 2026-09-14 best offer accepted; item 318853737576 $275.00 2026-09-11), 4 accessories excluded (belt clips 394441902035 and 168318843447, programming cable 153219063776, antenna 137300557183). 1 best-offer-accepted dropped (the DJ-G7T one). OUTLIERS kept and flagged: item 147653200801 $250.00 (below 0.5x the median of the others) and item 366624431759 $852.73 (above 1.5x the median of the others). The QTH ad (1786170) is for a quantity of two DJ-G7 radios with cradle, programming cable, 12v cable and wall adapter, asking $525 plus any shipping; the ad does not say whether $525 is per radio or for both.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786170",
+    "site": "qth",
+    "ask": 525,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 578,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287726170818",
+      "source": "ebay",
+      "notes": "Free shipping. Title says w/ Battery.",
+      "flags": []
+    },
+    {
+      "price": 499,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158243754038",
+      "source": "ebay",
+      "notes": "Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 580,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/397835088370",
+      "source": "ebay",
+      "notes": "Shipping +$65.00. Title says Tested Working.",
+      "flags": []
+    },
+    {
+      "price": 250,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147653200801",
+      "source": "ebay",
+      "notes": "OUTLIER: below 0.5x the median of the other kept comps (579.00). Shipping +$24.99. Title begins: Alinco DJ-G7 FM Tri-band Handheld Tranceiver, Nice!",
+      "flags": []
+    },
+    {
+      "price": 852.73,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366624431759",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median of the other kept comps (538.50). Shipping +$100.00.",
+      "flags": []
+    }
+  ]
+}
