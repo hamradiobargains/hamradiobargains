@@ -84,6 +84,9 @@ border-color: var(--accent);
 #error { text-align: center; color: #ff6b6b; padding: 24px; display: none; }
 #prompt { text-align: center; color: var(--muted); padding: 32px 16px; display: none; }
 #no-results { text-align: center; color: var(--muted); padding: 32px 16px; display: none; }
+#didyoumean { display: none; margin: 0 auto 18px; }
+#didyoumean p { color: var(--text); font-size: 1rem; margin: 0 0 12px 0; }
+#dym-buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 
 #comp-check-offer {
 margin: 22px auto 0;
@@ -255,6 +258,10 @@ border-top: 1px solid var(--border);
 <div id="prompt">Type a model name above to look up its fair market value.</div>
 <div id="no-results">
 <div>No recorded sales for this search yet, and we know it can matter: you may be pricing gear for a family, not just shopping. We log every missed search and go looking for it ourselves, so check back in a few days. This one is on the list now, and it goes into the book as soon as we find its sales.</div>
+<div id="didyoumean">
+<p id="dym-text"></p>
+<div id="dym-buttons"></div>
+</div>
 <div id="comp-check-offer">
 <h3>Want us to run a real comp check on <span id="cc-term-label">this one</span>?</h3>
 <p>We log sold prices by hand, and this one isn't in the book yet. Leave your email and we'll dig up what it's actually been selling for and send you the answer &mdash; usually within a day or two.</p>
@@ -435,6 +442,126 @@ if (BRAND_FIX[lw]) return BRAND_FIX[lw];
 for (const bad in BRAND_FIX) if (lw.startsWith(bad) && lw.length > bad.length) return BRAND_FIX[bad] + lw.slice(bad.length);
 return w;
 });
+}
+
+// "Did you mean" suggestions (added 2026-12-04, Leo approved): only ever
+// shown on a COMPLETE miss, never alongside real results, and only when a
+// real model sits within a small edit distance of what was typed. A checker
+// that guesses wrong out loud costs more trust than one that says nothing,
+// so the trigger is strict: Damerau-Levenshtein distance <= 2 against the
+// model's full squashed name or its core (the model code past the brand),
+// squashed query at least 5 characters, brand words and generic descriptors
+// alone never trigger. The explicit map below is Leo's ruling for the
+// "kenwood 599" garble: there is no Kenwood 599, the visitor mashed two
+// real models together. TS-950S has no recorded sales yet, so its button
+// lands on the honest miss below, which logs the fetch request.
+const DID_YOU_MEAN = {
+kenwood599: ['KENWOOD TS-590SG', 'KENWOOD TS-950S'],
+'599': ['KENWOOD TS-590SG', 'KENWOOD TS-950S'],
+ts950sg: ['KENWOOD TS-590SG', 'KENWOOD TS-950S'],
+'950sg': ['KENWOOD TS-590SG', 'KENWOOD TS-950S']
+};
+const DYM_DESCRIPTORS = new Set(['receiver','transceiver','radio','mic','microphone','wattmeter','tuner','model','antenna','amp','amplifier','supply','speaker','mobile','handheld','base','rig','unit','the','a','an','for']);
+const dymSquash = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const dymDigits = s => s.replace(/[^0-9]/g, '');
+function dymDl(a, b) {
+const m = a.length, n = b.length;
+if (Math.abs(m - n) > 2) return 99;
+const d = [];
+for (let i = 0; i <= m; i++) { d.push(new Array(n + 1).fill(0)); d[i][0] = i; }
+for (let j = 0; j <= n; j++) d[0][j] = j;
+for (let i = 1; i <= m; i++) {
+for (let j = 1; j <= n; j++) {
+const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost);
+if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+}
+}
+}
+return d[m][n];
+}
+// Core candidates for a model key: the digit-anchored core (tokens from
+// just before the first digit-bearing token onward, so "KENWOOD TS-590SG"
+// -> "ts590sg" and "RADIO SHACK HTX-242" -> "htx242"); digit-less names
+// fall back to the suffixes past one- and two-token brands ("TEN-TEC
+// OMNI VI" -> "omnivi").
+function dymCores(key) {
+const toks = key.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+for (let i = 0; i < toks.length; i++) {
+if (/\d/.test(toks[i])) return [toks.slice(Math.max(0, i - 1)).join('')];
+}
+const out = [];
+for (let k = 1; k < toks.length; k++) out.push(toks.slice(k).join(''));
+return out;
+}
+function didYouMean(rawQuery) {
+const q = fixBrandQuery(String(rawQuery || '').toLowerCase());
+const sqFull = dymSquash(q);
+if (DID_YOU_MEAN[sqFull]) return DID_YOU_MEAN[sqFull].slice();
+const universe = [];
+(compModels || []).forEach(m => universe.push({ key: m.key, count: (m.latest && m.latest.count) || 0 }));
+(historyModels || []).forEach(m => universe.push({ key: m.key, count: (m.hist && m.hist.count) || 0 }));
+if (!universe.length) return [];
+const brands = new Set(universe.map(u => u.key.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)[0]));
+const toks = q.split(/[^a-z0-9]+/).filter(Boolean);
+if (!toks.length) return [];
+if (toks.every(t => DYM_DESCRIPTORS.has(t) || brands.has(t))) return [];
+const sqCore = dymSquash(toks.filter(t => !DYM_DESCRIPTORS.has(t)).join(' '));
+const forms = (sqCore === sqFull ? [sqFull] : [sqFull, sqCore]).filter(f => f.length >= 5);
+if (!forms.length) return [];
+const scored = [];
+for (const u of universe) {
+const full = dymSquash(u.key);
+const cands = [full].concat(dymCores(u.key));
+let dist = 99;
+for (const f of forms) for (const c of cands) { const dd = dymDl(f, c); if (dd < dist) dist = dd; }
+if (dist <= 2) {
+const ddg = (dymDigits(sqFull) && dymDigits(full)) ? dymDl(dymDigits(sqFull), dymDigits(full)) : 0;
+scored.push({ key: u.key, count: u.count, dist, ddg });
+}
+}
+scored.sort((a, b) => a.dist - b.dist || a.ddg - b.ddg || b.count - a.count || (a.key < b.key ? -1 : 1));
+return scored.slice(0, 2).map(s => s.key);
+}
+let dymChipNav = false;
+// A ruled suggestion can name a real model with no recorded sales yet
+// (the TS-950S). Its button must land on the honest miss, which logs the
+// fetch request — not on a search, where the prefix matcher would
+// substitute a suffixed variant's card (TS-950SDX) for the model the
+// visitor actually asked about.
+function showMissForModel(name) {
+document.getElementById('prompt').style.display = 'none';
+document.getElementById('no-results').style.display = 'block';
+document.getElementById('result-card').style.display = 'none';
+document.getElementById('disambig').style.display = 'none';
+document.getElementById('didyoumean').style.display = 'none';
+const term = name.toLowerCase();
+logMissedSearch(term);
+showCompCheckOffer(term);
+}
+function showDidYouMean(kw) {
+const wrap = document.getElementById('didyoumean');
+const list = didYouMean(kw);
+if (!list.length) { wrap.style.display = 'none'; return; }
+document.getElementById('dym-text').textContent = 'Did you mean one of these?';
+const btns = document.getElementById('dym-buttons');
+btns.innerHTML = '';
+list.forEach(name => {
+const b = document.createElement('button');
+b.type = 'button';
+b.className = 'disambig-btn';
+b.textContent = name;
+b.addEventListener('click', () => {
+document.getElementById('f-keyword').value = name;
+const inBook = (compModels || []).some(m => m.key === name) || (historyModels || []).some(m => m.key === name);
+if (!inBook) { showMissForModel(name); return; }
+dymChipNav = true;
+runSearch();
+});
+btns.appendChild(b);
+});
+wrap.style.display = 'block';
 }
 
 const tok = s => s.toLowerCase().split(/[^a-z0-9]+|(?<=[a-z])(?=[0-9])|(?<=[0-9])(?=[a-z])/).filter(Boolean);
@@ -732,6 +859,7 @@ document.getElementById('disambig').style.display = 'block';
 
     function runSearch() {
 const kw = document.getElementById('f-keyword').value.trim().toLowerCase();
+const dymFromChip = dymChipNav; dymChipNav = false;
 const promptEl = document.getElementById('prompt');
 const noResultsEl = document.getElementById('no-results');
 const resultCard = document.getElementById('result-card');
@@ -798,6 +926,8 @@ promptEl.style.display = 'none';
 noResultsEl.style.display = 'block';
 resultCard.style.display = 'none';
 disambigEl.style.display = 'none';
+if (dymFromChip) { document.getElementById('didyoumean').style.display = 'none'; }
+else { showDidYouMean(kw); }
 logMissedSearch(kw);
 showCompCheckOffer(kw);
 return;
