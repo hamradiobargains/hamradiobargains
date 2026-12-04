@@ -1,0 +1,65 @@
+{
+  "model": "Yaesu FTDX-1200",
+  "slug": "yaesu-ftdx-1200",
+  "searched_at": "2026-12-04T14:55:55-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "5 kept. Dropped 3 best-offer-accepted (Nov 10 $775, Oct 1 $895 w/ CW decode + MARS mod, Sep 13 $450). Dropped 0 parts-only. Left out accessories (tuning knob, sound EQ units). No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786306",
+    "site": "qth",
+    "ask": 575.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 839.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407378164593",
+      "source": "ebay",
+      "notes": "Title: 'EXCELLENT Box,Manual, Mic,voice Memory' (voice memory unit is an option). Free delivery.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 799.0,
+      "sold_date": "2026-11-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940087519840",
+      "source": "ebay",
+      "notes": "Title: 'TESTED and WORKING'. Buy It Now. +$29.90 delivery.",
+      "flags": []
+    },
+    {
+      "price": 699.95,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298741639251",
+      "source": "ebay",
+      "notes": "+$39.58 delivery.",
+      "flags": []
+    },
+    {
+      "price": 710.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336841303156",
+      "source": "ebay",
+      "notes": "Auction, 35 bids. Includes power supply and microphone per title. +$57.19 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 499.99,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307191244512",
+      "source": "ebay",
+      "notes": "Title: 'Yaesu HF 50MHz Transceiver 99 Memory Channels Transceiver FTDX1200'. Free delivery.",
+      "flags": []
+    }
+  ]
+}
