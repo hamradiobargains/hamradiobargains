@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-7100",
+  "slug": "icom-ic-7100",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "QTH ad 1786285 is an IC-7100 main unit only, FOR PARTS OR REPAIR, does not power up; the ledger median reflects working complete radios. ledger comps used, eBay sold search skipped — median 760, count 30, ledger date 2026-11-13 — ledger hit — individual sales behind the median are not auditable from this file",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786285",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 760,
+    "low": 450,
+    "high": 1049.95,
+    "count": 30,
+    "date": "2026-11-13"
+  }
+}
