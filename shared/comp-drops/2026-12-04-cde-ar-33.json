@@ -1,0 +1,25 @@
+{
+  "model": "CDE AR-33",
+  "slug": "cde-ar-33",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'CDE AR-33 rotor', page 1 only, sold + completed, signed in as Leo, no challenge. Kept 1, median 44.99 (thin, under 3). Best offer accepted dropped: 2 [287684420936 $36.95 (+$9.42); 186445239264 $97.19 (+$20.00)]. Parts-only/for-parts dropped: 0. Read Description dropped: 0. Extras-sweep search from QTH ad 1786226; searched_at approximate (searches ran about 18:55-19:01 ET, exact times not logged).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786226",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 25
+  },
+  "comps": [
+    {
+      "price": 44.99,
+      "sold_date": "2026-09-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318619094397",
+      "source": "ebay",
+      "notes": "Shipping shown: $12.28. Title: Vintage CDE Autorotor AR-33 Antenna Rotator Control Box; listing appears to be control box/system, not rotor-only",
+      "flags": []
+    }
+  ]
+}
