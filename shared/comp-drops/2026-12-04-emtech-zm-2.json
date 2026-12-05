@@ -1,0 +1,34 @@
+{
+  "model": "Emtech ZM-2",
+  "slug": "emtech-zm-2",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Emtech ZM-2', page 1 only, sold + completed, signed in as Leo, no challenge. Kept 2, median 84.5 (thin, under 3). Best offer accepted dropped: 0. Parts-only/for-parts dropped: 1 [900040371573 $49.00 (+$19.80) Parts Only]. Read Description dropped: 0. Held out: 206610207972 $275.00 Elecraft K1 transceiver bundled with ZM-2. Extras-sweep search from QTH ad 1786267; searched_at approximate (searches ran about 18:55-19:01 ET, exact times not logged).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786267",
+    "site": "qth",
+    "ask": 55,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 90,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198786592456",
+      "source": "ebay",
+      "notes": "Shipping shown: $13.28.",
+      "flags": []
+    },
+    {
+      "price": 79,
+      "sold_date": "2026-10-19",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/407299437531",
+      "source": "ebay",
+      "notes": "Free shipping shown; new unit",
+      "flags": []
+    }
+  ]
+}
