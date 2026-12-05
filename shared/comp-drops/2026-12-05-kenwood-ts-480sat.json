@@ -1,0 +1,43 @@
+{
+  "model": "Kenwood TS-480SAT",
+  "slug": "kenwood-ts-480sat",
+  "searched_at": "2026-12-05T14:57:20-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-480sat', page 1, fewer-words section ignored. 3 kept unit comps. dropped 1 best-offer-accepted (407247766860), dropped 2 parts-only (227510739052, 198600019556). Excluded TS-480HX and plain 'TS-480' titles (model not certain) and accessories/cables. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786404",
+    "site": "qth",
+    "ask": 950.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 650.0,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840050163983",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: Kenwood TS-480SAT Amateur Radio Transceiver. Shipping +$15.00.",
+      "flags": []
+    },
+    {
+      "price": 675.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287659437184",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Kenwood TS-480 SAT - HF/50 MHZ All Mode Transceiver. Shipping +$35.00.",
+      "flags": []
+    },
+    {
+      "price": 725.0,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147575723917",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Kenwood Ts-480SAT 50mhz All Mode Transceiver Amateur Ham Radio. Free delivery.",
+      "flags": []
+    }
+  ]
+}
