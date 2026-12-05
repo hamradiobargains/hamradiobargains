@@ -1,0 +1,112 @@
+{
+  "model": "MFJ-971",
+  "slug": "mfj-971",
+  "searched_at": "2026-12-05T17:56:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only, 14 exact-match results. Kept 10. Dropped 3 best-offer-accepted (307299775413 $115, 840089290382 $119.99, 318879681742 $139.93), dropped 1 parts-only (407244471621 $84.42, UK). OUTLIERS flagged: $50.00 (Sep 22, Brand New, 1-bid auction) vs ~$118.75 median of the rest; $160.00 (Nov 5, Brand New) vs ~$95 median of the rest; $144.98 (Oct 9) vs ~$95 median of the rest (just over the 1.5x line). Three $95 sales by the same seller flagged possible_duplicate.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/327494277170",
+    "site": "ebay",
+    "ask": 119.99,
+    "shipping": 22.3
+  },
+  "comps": [
+    {
+      "price": 140.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147460898532",
+      "source": "ebay",
+      "notes": "Or Best Offer listing, best offer not accepted. Shipping +$10.23.",
+      "flags": []
+    },
+    {
+      "price": 118.75,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned; title: Excellent condition",
+      "url": "https://www.ebay.com/itm/298596305678",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$22.64.",
+      "flags": []
+    },
+    {
+      "price": 95.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned; title: Excellent condition",
+      "url": "https://www.ebay.com/itm/237184422258",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$14.20. Same seller (fr33b4nd3r), same title and price as ads 237170198811, 237156251839.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 95.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned; title: Excellent condition",
+      "url": "https://www.ebay.com/itm/237170198811",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$14.20. Same seller (fr33b4nd3r), same title and price as ads 237184422258, 237156251839.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 160.0,
+      "sold_date": "2026-11-05",
+      "condition": "Brand New; title: new in box",
+      "url": "https://www.ebay.com/itm/198772848021",
+      "source": "ebay",
+      "notes": "OUTLIER: $160 vs ~$95 for the rest (new in box). Buy It Now. Shipping +$26.43.",
+      "flags": []
+    },
+    {
+      "price": 95.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned; title: Excellent condition",
+      "url": "https://www.ebay.com/itm/237156251839",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$14.20. Same seller (fr33b4nd3r), same title and price as ads 237184422258, 237170198811.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 144.98,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307063559813",
+      "source": "ebay",
+      "notes": "OUTLIER: $144.98 vs ~$95 for the rest (just over 1.5x). Buy It Now. Shipping +$9.99.",
+      "flags": []
+    },
+    {
+      "price": 135.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800769949239",
+      "source": "ebay",
+      "notes": "Or Best Offer listing, best offer not accepted. Shipping +$10.23.",
+      "flags": []
+    },
+    {
+      "price": 50.0,
+      "sold_date": "2026-09-22",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/800687825435",
+      "source": "ebay",
+      "notes": "OUTLIER: $50 vs ~$118.75 for the rest. Auction, 1 bid. Shipping +$12.00.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307167854419",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$9.95.",
+      "flags": []
+    }
+  ]
+}
