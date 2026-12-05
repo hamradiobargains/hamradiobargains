@@ -1,0 +1,54 @@
+{
+  "model": "LDG Z-11Pro II",
+  "slug": "ldg-z-11pro-ii",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'LDG Z-11Pro II', page 1 only, sold + completed, signed in as Leo, no challenge. Kept 4, median 128.75 (solid). Best offer accepted dropped: 0. Parts-only/for-parts dropped: 0. Read Description dropped: 0. Held out: Z-11Pro (non-II) 336819101616 $149.99 and 366719295130 $96.00 (Z-11 Pro + cables, open box) as different model; 132391250098 DC power adapter accessory $11.79. Extras-sweep search from QTH ad 1786246; searched_at approximate (searches ran about 18:55-19:01 ET, exact times not logged).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786246",
+    "site": "qth",
+    "ask": 125,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 137.5,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117544219028",
+      "source": "ebay",
+      "notes": "Shipping shown: $8.22.",
+      "flags": []
+    },
+    {
+      "price": 75,
+      "sold_date": "2026-11-22",
+      "condition": "pre-owned",
+      "url": "https://www.ebay.com/itm/128195129863",
+      "source": "ebay",
+      "notes": "Shipping shown: $27.77.",
+      "flags": []
+    },
+    {
+      "price": 185,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147600835393",
+      "source": "ebay",
+      "notes": "Shipping shown: $8.42.",
+      "flags": []
+    },
+    {
+      "price": 120,
+      "sold_date": "2026-09-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137694357158",
+      "source": "ebay",
+      "notes": "Shipping shown: $8.00. Title: with FT-991A/FT-710 cable",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
