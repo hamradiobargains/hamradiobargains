@@ -1,0 +1,251 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-04",
+  "ran_at": "2026-12-04T18:46:27-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-04 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-03-extras.json, ran_at 2026-12-03T18:46:33-05:00): 2026-12-04-eham.json (05:55; no extras list; eHam not opened), 2026-12-04-qth.json (14:52; extras list used, 24 IDs), 2026-12-04-ebay.json (17:57; no extras list). Previous CARRIED OVER (13, at the front) from 2026-12-03-extras.json; no previous BACKLOG CARRY. Named extra from Leo (stored task prompt): QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 (Leo's ruling; never FT-991A); already in dropped-urls.json so not appended again; the ad is GONE (checked once); FT-991 ledger hit (count 4, 2026-11-11, median 748.33, 23 days old) used, comp drop 2026-12-04-yaesu-ft-991.json carries the ledger block; no separate FT-991 search was run because the ledger hit covers it and the cap was used by ledger misses. Queue: 13 carry-overs + 1783910 + 24 fresh QTH extras (none already in dropped-urls) = 38. QTH ads opened once each in Leo's Chrome (no login), about 5 s apart. Triaged 22 incl. 1783910: live 20, gone 2 (1783910, 1786322); skipped 1 for comping (1786207 Yaesu ATAS: model number not stated, so no comp; it is in the listings as triaged). eBay sold searches used 15 of 15 (cap reached in queue order at M2 40M3L / 1786327): CDE AR-33, LDG Z-11Pro II, MFJ-901B, Kenwood PS-430, Chameleon MPAS 2.0, RF Concepts 2/70G, Yaesu DMR-2000, RK Explorer 20m kit, ATU-10, Emtech ZM-2, Ameritron QSK-5, QCX-mini 20m, FlexRadio FLEX-8400M, M2 KT36XA, M2 40M3L. Ledger hits (5 comp files, no search): FT-991, FTM-3200DR, IC-706 (original), MFJ-941E, IC-7100 (the last two ads are FOR PARTS; ledger medians are for working units). Ledger misses worked by search where in queue: Z-11Pro II (ledger 2026-09-06, too old), PS-430 (2026-10-26, too old), QSK-5 (count 2), Flex 8400 (count 2, and 8400M is a different model). Solid (3+ kept): LDG Z-11Pro II (4, median 128.75), MFJ-901B (8, median 75.00), Kenwood PS-430 (7, median 99.99), RF Concepts 2/70G (3, median 129.95), ATU-10 (3, median 106.00). Thin: CDE AR-33 (1, 44.99, a control-box listing), Emtech ZM-2 (2, 84.50), Ameritron QSK-5 (1, 200.00), QCX-mini (2, 139.99). Zero usable: Chameleon MPAS 2.0 (only sale best offer accepted), Yaesu DMR-2000 (0 exact; Yaesu's FT-2000 data unit is normally DMU-2000, not searched), RK Explorer kit (0), FLEX-8400M (0), M2 KT36XA (0), M2 40M3L (0). Outliers (kept, flagged in comp file): Kenwood PS-430 item 307214142385 $49.99. Cross-posts: none seen. No modification (MARS/CAP/11-meter/transmit) wording seen in any ad read; 1786314 (not yet triaged, carried over) says 'Center connections have been modified (reinforced)' (physical antenna modification, not a transmit mod). Needs-work wording (verbatim in work_flag): 1786285 IC-7100 'For parts or repair... It does not power up'; 1786297 MFJ-941E 'for Parts... forward meter does not move'. No-returns wording: 1786303 Flex 8400M 'NO return item'; carried 1786355 HP-23A 'no returns'; carried 1786319 Ham IV 'melted spot on the top of the control box'. UNCERTAIN: none. Method: eBay signed in as Leo, 18+ s between searches, one at a time, no challenge or CAPTCHA; eHam not opened; comp rows read from the eBay search-results page only; 'fewer words' sections ignored; QCX/Explorer/ATU-10 identity: ATU-100-family and Z-11Pro (non-II) sales held out. searched_at in comp files set to 19:00 approximately (searches ran about 18:55-19:01 ET, exact times not logged). found_at = date of the source drop (carry-overs from the 12-03 QTH drop: 2026-12-03; fresh extras and 1783910: 2026-12-04). Timestamps -05:00 (EST). CARRIED OVER (16, in this order): 1786335, 1786319, 1786295, 1786299, 1786300, 1786308, 1786291, 1786325, 1786323, 1786315, 1786311, 1786314, 1786326, 1786355, 1786354, 1786320. Carry-over detail (all opened once today and live at the recorded prices; not comped because the 15-search cap was reached): 1786335 M2 222-10EZ yagi $220 pickup only/Ocala hamfest delivery; 1786319 Hy-Gain HAM IV rotator system $325 shipped FedEx (melted spot on control box top, LED lamp replaced); 1786295 Yaesu FT-900 $600 free shipping; 1786299 Icom IC-701 $400 free shipping; 1786300 Palstar AT2K $550 free shipping; 1786308 Icom AH-730 $425 shipped CONUS; 1786291 Ten-Tec 253 tuner $450 OBO + shipping; 1786325 Tokyo Hy-Power HL-50B $349; 1786323 Yaesu FTM-350R $304.95 + $20.05 shipping; 1786315 MAT-30 tuner $150 shipped; 1786311 Hy-Gain TH3MK4 $120 pickup; 1786314 Antenna Discoverer 7-2 $150 pickup; 1786326 MFJ Cub 40m/20m set $99 shipped; 1786355 Heathkit HP-23A $145 shipped no returns; 1786354 XGG digimode interface for TS-940/440 $40 shipped; 1786320 Alinco DJ-W70 new in box $60 shipped, sold as is no return. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786207",
+      "site": "qth",
+      "title": "Yaesu ATAS antenna (HF/50 MHz 2m/70 cm)",
+      "price": 225,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"Lightly used Yaesu ATAS Antenna HF/50 MHz 2m/70 cm antenna. I have other pics. Pickup 02818 or will ship buyers expense with Venmo payment.\" Shipping not stated. not comped: ATAS model number not stated in the ad, so model identity not certain",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786226",
+      "site": "qth",
+      "title": "CDE AR-33 rotor (new, rotor only)",
+      "price": 100,
+      "shipping": 25,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"CDE New AR-33 Rotor, no control box. This is a five wire rotor.\" $100 picked up or shipped to lower 48 for $125. comps: cde-ar-33, 1 kept, median 44.99 (thin); the one kept comp is a control box/system listing, not rotor-only",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786246",
+      "site": "qth",
+      "title": "LDG Z-11Pro II tuner w/ICOM cable",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"The tuner operates as designed and is in good condition.\" Includes ICOM interface cable, power cable, original box and manual. $125 shipped CONUS (or make offer). comps: ldg-z-11pro-ii, 4 kept, median 128.75",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786264",
+      "site": "qth",
+      "title": "MFJ-901B tuner",
+      "price": 160,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"Nice little MFJ 901B 200 watt tuner. Asking 160 shipped in the con is or make offer\". comps: mfj-901b, 8 kept, median 75",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786249",
+      "site": "qth",
+      "title": "Kenwood PS-430 power supply",
+      "price": 110,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"a nice kenwood ps 430 power supply. asking $110 conus no paypal postal postal mo ok\". Shipping not clearly stated. comps: kenwood-ps-430, 7 kept, median 99.99; one OUTLIER comp (307214142385 $49.99) flagged in the comp file",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786209",
+      "site": "qth",
+      "title": "Chameleon MPAS 2.0 portable antenna",
+      "price": 450,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"Includes Vertical antenna, 100w coil, stake to place in ground. 50 ft. ABR Industries coax with built in choke, counterpoise wire, manual. Do not have carry case or optional Dacron rope supports\". Selling for $450 OBO plus shipping (shipping amount not stated; pickup OK). not comped: zero usable comps on eBay sold search (comps: chameleon-mpas-2-0, 0 kept) (only sale was best offer accepted)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786205",
+      "site": "qth",
+      "title": "RF Concepts 2/70G dual band amp (two units)",
+      "price": 135,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"I have for sale two RF Confepts 2/70G low power amplifier... Both units work great. Pride is $135 each unit.\" Shipping not stated. comps: rf-concepts-rfc-2-70g, 3 kept, median 129.95",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786272",
+      "site": "qth",
+      "title": "Yaesu DMR-2000 Data Management Unit",
+      "price": 450,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"THIS HAS THE CAD FOR THE FT-2000. THE FT-5000 DOESN'T NEED THE CARD. COMES WITH THE CABLE, POWER CORD AND MANUAL. $450 SHIPPED\". not comped: zero usable comps on eBay sold search (comps: yaesu-dmr-2000, 0 kept); model-name note: Yaesu's FT-2000 data unit is normally named DMU-2000, the ad says DMR-2000, no DMU-2000 search was run",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786265",
+      "site": "qth",
+      "title": "Unbuilt RK Explorer 20m CW/SSB kit",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"Kit is complete. $100, I pay shipping.\" not comped: zero usable comps on eBay sold search (comps: rk-explorer-20m-kit, 0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786266",
+      "site": "qth",
+      "title": "ATU-10 QRP autotuner",
+      "price": 50,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"Excellent condition, includes both internal batteries - $50, I pay shipping\". comps: atu-10, 3 kept, median 106; most comps are new/open-box units",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786267",
+      "site": "qth",
+      "title": "Emtech ZM-2 tuner",
+      "price": 55,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"Excellent condx - $55, I pay shipping\". comps: emtech-zm-2, 2 kept, median 84.5 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786239",
+      "site": "qth",
+      "title": "Ameritron QSK-5 unit",
+      "price": 225,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"Working Ameritron QSK-5 to make your HF amplifier run QSK... Asking $225.00 shipped lower 48. No paypal but others ok.\" comps: ameritron-qsk-5, 1 kept, median 200 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786236",
+      "site": "qth",
+      "title": "QCX Mini 20m CW transceiver",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-03",
+      "condition_notes": "live. Ad wording: \"fun CW QCX 20m QRP radio with a 3D printed stand and battery holder... Talentcell 12V 3000mAh rechargeable battery, charging cable, wall wart... Asking $125.00 Shipped... Extras seen in the pictures not included!\" comps: qrp-labs-qcx-mini-20m, 2 kept, median 139.99 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (treated as original FT-991 per Leo)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "no longer live (named extra from Leo: \"The ad number you specified, 1783910, is no longer in our system\"). Last recorded ask $600 firm. Treated as ORIGINAL Yaesu FT-991, never FT-991A. ledger hit: comps yaesu-ft-991 (ledger median 748.33, count 4, 2026-11-11); judge against FT-991 figures only. No separate sold search run because the ledger hit covers it",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786303",
+      "site": "qth",
+      "title": "FlexRadio Flex 8400M without ATU",
+      "price": 3100,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "live. Ad wording: \"flex 8400m with out atu unit... unit is in perfect conditions no scratches and has full output on all bands all final sales comes with exactly what came in the original box... this is a NO return item do to part swapping scammers. Selling price is 3,100.00 and customer will be entitled to pay shipping and any other fees\". Shipping amount not stated. not comped: zero usable comps on eBay sold search (comps: flexradio-flex-8400m, 0 kept)",
+      "work_flag": "NO return item (seller: \"this is a NO return item do to part swapping scammers\")",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786313",
+      "site": "qth",
+      "title": "M2 KT36XA tribander",
+      "price": 800,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "live. Ad wording: \"Six-element antenna for the 20, 15, and 10-meter bands, in good condition... in excellent condition, with no signs of corrosion. Local pickup in North Port, FL. Price: $800\". not comped: zero usable comps on eBay sold search (comps: m2-kt36xa, 0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786327",
+      "site": "qth",
+      "title": "M2 40M3L 40m yagi",
+      "price": 2000,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "live. Ad wording: \"3 element 40m yagi. Two years old. Moving need to sell. Asking $2000. Paid over 4K new from M2. Has 17m option as well. Local pick up in Texas.\" not comped: zero usable comps on eBay sold search (comps: m2-40m3l, 0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786322",
+      "site": "qth",
+      "title": "Icom IC-740",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "no longer live (\"The ad number you specified, 1786322, is no longer in our system\"). Last recorded ask $350. not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786289",
+      "site": "qth",
+      "title": "Yaesu FTM-3200DR/DE",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "live. Ad wording: \"purchased this radio used about a year ago, put it in my car and it seen very little use... non-smoking household and the price includes shipping... $200 Zelle, Venmo, or postal money. Ships via ups\". ledger hit: comps yaesu-ftm-3200dr (ledger median 160.00, count 5, 2026-11-19)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786288",
+      "site": "qth",
+      "title": "Icom IC-706 original (JP edition)",
+      "price": 180,
+      "shipping": 20,
+      "found_at": "2026-12-04",
+      "condition_notes": "live. Ad wording: \"Selling an original, working Japanese edition Icom IC-706. It comes with the original microphone. Selling for $180 + $20 for shipping.\" ledger hit: comps icom-ic-706 (ledger median 452.50, count 6, 2026-11-08)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786285",
+      "site": "qth",
+      "title": "Icom IC-7100 main unit only",
+      "price": 250,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "live. Ad wording: \"Icom IC-7100 body only FR For parts or repair. This is the main unit only. It does not power up. I tested it with two different control heads. Selling as is. Cash or PP or if shipping F&F, check or money order. Asking $250\". Shipping amount not stated. ledger hit: comps icom-ic-7100 (ledger median 760.00, count 30, 2026-11-13) - ledger median is for working complete radios, this ad is for parts",
+      "work_flag": "For parts or repair. Main unit only. It does not power up. Selling as is.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786297",
+      "site": "qth",
+      "title": "MFJ-941E tuner for parts",
+      "price": 50,
+      "shipping": 0,
+      "found_at": "2026-12-04",
+      "condition_notes": "live. Ad wording: \"MFJ-941E for Parts $50 Shipped. Tuner works but has a few problems. The forward meter does not move (reverse meter moves). Also, the ANTENNA knob works but I hear a slight scraping from the inside of the tuner when I turn it back and fourth so I'm assuming the capacitor needs an adjustment.\" ledger hit: comps mfj-941e (ledger median 127.50, count 12, 2026-11-23) - ledger median is for working units, this ad is for parts",
+      "work_flag": "For Parts. \"Tuner works but has a few problems. The forward meter does not move (reverse meter moves).\" Antenna knob scraping noise, \"I'm assuming the capacitor needs an adjustment.\"",
+      "seller_feedback": ""
+    }
+  ]
+}
