@@ -1,0 +1,83 @@
+{
+  "model": "Kenwood PS-430",
+  "slug": "kenwood-ps-430",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Kenwood PS-430', page 1 only, sold + completed, signed in as Leo, no challenge. Kept 7, median 99.99 (solid). Best offer accepted dropped: 2 [366574417942 $95.00 (+$30.17); 178135034859 $117.62 (+$13.50)]. Parts-only/for-parts dropped: 1 [287731582164 $13.99 (+$12.00) Parts Only]. Read Description dropped: 0. Held out: manuals 188884505289 and 255444269432; TS-430S transceiver w/ PS 257833686971 $249.95; TS-2000 + PS-430 bundle 257773213691 (best offer accepted, $1,099.95). OUTLIER flagged in comp notes. Extras-sweep search from QTH ad 1786249; searched_at approximate (searches ran about 18:55-19:01 ET, exact times not logged).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786249",
+    "site": "qth",
+    "ask": 110,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 99,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147684743245",
+      "source": "ebay",
+      "notes": "Shipping shown: $14.85.",
+      "flags": []
+    },
+    {
+      "price": 130,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267820563355",
+      "source": "ebay",
+      "notes": "Shipping shown: $24.65. Same title, price and shipping as 267819983331",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 130,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267819983331",
+      "source": "ebay",
+      "notes": "Shipping shown: $24.65. Same title, price and shipping as 267820563355",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 140,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257708884364",
+      "source": "ebay",
+      "notes": "Shipping shown: $40.00. Title: tested working",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307214142385",
+      "source": "ebay",
+      "notes": "Shipping shown: $11.54. OUTLIER: below 0.5x the median of the other kept comps (about 99.99); no reason shown in title",
+      "flags": []
+    },
+    {
+      "price": 90,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158309835790",
+      "source": "ebay",
+      "notes": "Shipping shown: $25.00. Title: Good Working, BIN $95",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398397828917",
+      "source": "ebay",
+      "notes": "Shipping shown: $36.85.",
+      "flags": []
+    }
+  ]
+}
