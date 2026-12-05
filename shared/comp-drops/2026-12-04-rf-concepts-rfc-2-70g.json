@@ -1,0 +1,47 @@
+{
+  "model": "RF Concepts RFC 2/70G",
+  "slug": "rf-concepts-rfc-2-70g",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'RF Concepts 2/70G amplifier', page 1 only, sold + completed, signed in as Leo, no challenge. Kept 3, median 129.95 (solid). Best offer accepted dropped: 0. Parts-only/for-parts dropped: 0. Read Description dropped: 0. Extras-sweep search from QTH ad 1786205; searched_at approximate (searches ran about 18:55-19:01 ET, exact times not logged).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786205",
+    "site": "qth",
+    "ask": 135,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 129.95,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377592826889",
+      "source": "ebay",
+      "notes": "Shipping shown: $16.95. Same title, price and shipping as 920046198436",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 129.95,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920046198436",
+      "source": "ebay",
+      "notes": "Shipping shown: $16.95. Same title, price and shipping as 377592826889",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 135,
+      "sold_date": "2026-09-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188917368286",
+      "source": "ebay",
+      "notes": "Free shipping shown",
+      "flags": []
+    }
+  ]
+}
