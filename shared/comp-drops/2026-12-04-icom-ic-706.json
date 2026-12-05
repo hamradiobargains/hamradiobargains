@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-706",
+  "slug": "icom-ic-706",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "QTH ad 1786288 is the original IC-706 (Japanese edition), matched to ledger key ICOM IC-706 (not MKII/MKIIG). ledger comps used, eBay sold search skipped — median 452.5, count 6, ledger date 2026-11-08 — ledger hit — individual sales behind the median are not auditable from this file",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786288",
+    "site": "qth",
+    "ask": 180,
+    "shipping": 20
+  },
+  "comps": [],
+  "ledger": {
+    "median": 452.5,
+    "low": 379.99,
+    "high": 628.55,
+    "count": 6,
+    "date": "2026-11-08"
+  }
+}
