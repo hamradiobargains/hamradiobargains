@@ -1,0 +1,43 @@
+{
+  "model": "ATU-10",
+  "slug": "atu-10",
+  "searched_at": "2026-12-04T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'ATU-10 QRP autotuner', page 1 only, sold + completed, signed in as Leo, no challenge. Kept 3, median 106 (solid). Best offer accepted dropped: 2 [168841445902 $79.95 (free); 407140032063 $95.95 (+$6.98)]. Parts-only/for-parts dropped: 0. Read Description dropped: 0. Held out as not clearly the ATU-10 or as ATU-100 variants: 318587067177 $170.69 (title mixes ATU-100 and ATU-10), 116514029966 $85.50 (generic QRP tuner title), ATU-100 family sales 198282444914, 117519728713, 317990585892. Most kept comps are new/open-box units; the QTH ad is a used unit with batteries. Extras-sweep search from QTH ad 1786266; searched_at approximate (searches ran about 18:55-19:01 ET, exact times not logged).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786266",
+    "site": "qth",
+    "ask": 50,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 77.95,
+      "sold_date": "2026-10-12",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/336840020550",
+      "source": "ebay",
+      "notes": "Shipping shown: $6.97. N7DDC-design ATU-10",
+      "flags": []
+    },
+    {
+      "price": 106,
+      "sold_date": "2026-12-03",
+      "condition": "not stated on results page",
+      "url": "https://www.ebay.com/itm/298466057109",
+      "source": "ebay",
+      "notes": "ATU-10 v1.6, free shipping shown",
+      "flags": []
+    },
+    {
+      "price": 118,
+      "sold_date": "2026-11-17",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/157589539044",
+      "source": "ebay",
+      "notes": "ATU-10 v1.5, free shipping shown",
+      "flags": []
+    }
+  ]
+}
