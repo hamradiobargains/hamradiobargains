@@ -1,0 +1,27 @@
+{
+  "model": "Icom IC-737",
+  "slug": "icom-ic-737",
+  "searched_at": "2026-12-05T17:56:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only, 8 exact-match results. Kept 1. Dropped 2 best-offer-accepted (840163153708 $175 — also titled not tested/as-is/for parts only; 407127323024 $520). Excluded IC-737A sales as a different model designation under the strict-identity rule (Nov 27 $245 Parts Only, Nov 15 $325 best offer accepted, Sep 17 $300 best offer accepted) and IC-740 sales. thin — single comp.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/920222425215",
+    "site": "ebay",
+    "ask": 300.0,
+    "shipping": 50.0
+  },
+  "comps": [
+    {
+      "price": 378.0,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned; title: With Desk Microphone G2U",
+      "url": "https://www.ebay.com/itm/178498767722",
+      "source": "ebay",
+      "notes": "Buy It Now; sold price shown $378.00 (struck-through $450.00). Shipping +$28.69. Includes desk microphone.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
