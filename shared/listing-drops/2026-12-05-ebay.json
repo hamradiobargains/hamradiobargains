@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-05",
+  "ran_at": "2026-12-05T17:57:30-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, pages 1-2 (page 2 reached back to items seen in the previous run, e.g. Gonset G-77); signed in as Leo, no challenges. Window since previous ebay run 2026-12-04T17:57:50-05:00 (browse page shows no listing times). None of the picks are in dropped-urls. Seller rule: 10 checked, 8 passed, 2 skipped (Ranger RCI-2970N2 920222594359: 83.3%, 5 ratings; TYT TH-9800 137988543284: 90%, 458 ratings). 8 candidates (cap): 3 ledger hits (Elecraft K3/100, Icom IC-705, Kenwood TS-2000), 4 eBay sold searches (IC-740, IC-737, MFJ-971, HL-100BDX), 1 listing with no comp (FLEX 6300: title vs item-specifics model conflict). Not picked: Parts Only items, auctions, accessories/boards/tubes/manuals, receivers/scanners, commercial gear, 10m export radios (Galaxy DX 88HL, Stryker SR-955HP), Kenwood TS-570D(G) (possibly listed before the window), RIGblaster Plus II, Heil PR40, MFJ-993B and Japan-seller lot on page 2 (over cap). Item descriptions (seller iframe) were not read except the FLEX (empty).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/327494318911",
+      "site": "ebay",
+      "title": "Elecraft K3/100 High Perf 160-6m Transceiver KPA3 2.8 # 4713 100 W TUNER",
+      "price": 1474.0,
+      "shipping": 53.75,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. Seller notes: \"Very nice !\" Title lists KPA3, 100 W and tuner. Buy It Now or Best Offer; free local pickup also offered (Temecula, CA).",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (2144 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/307320367235",
+      "site": "ebay",
+      "title": "FLEX Radio 6300",
+      "price": 1200.0,
+      "shipping": 21.64,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. MODEL AMBIGUOUS: title says FLEX Radio 6300 but item specifics say Model 6400; seller description has no text. Buy It Now or Best Offer. 30-day returns, buyer pays return shipping. No comp search run because model identity is uncertain.",
+      "work_flag": "",
+      "seller_feedback": "100% (952 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227648526380",
+      "site": "ebay",
+      "title": "Icom IC-705 HF/VHF/UHF 5-10w QRP portable transceiver, Exc+ condition, Extras",
+      "price": 1074.0,
+      "shipping": 8.1,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. Seller notes: \"Excellent condition. Used for 2 months as a base station.\" Title says extras included. Fixed price.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99% (2986 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920222445693",
+      "site": "ebay",
+      "title": "Icom IC-740 HF Multi Band Ham Transceiver 160-6m SSB CW FM RTTY VOX",
+      "price": 430.0,
+      "shipping": 60.0,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. No seller notes in item specifics; description not read. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (61 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920222425215",
+      "site": "ebay",
+      "title": "Icom IC-737 HF All Band Ham Transceiver w/ Tuner Preamp AGC SSB CW AM FM.",
+      "price": 300.0,
+      "shipping": 50.0,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. No seller notes in item specifics; description not read. Buy It Now or Best Offer. Same seller as the IC-740 listing.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (61 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/820441201346",
+      "site": "ebay",
+      "title": "Kenwood TS-2000 HF/6M/2M/70CM All-Mode Transceiver 100W DSP Tuner Orig Box",
+      "price": 1499.0,
+      "shipping": 39.0,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. Title says original box. No seller notes in item specifics. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (25 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/327494277170",
+      "site": "ebay",
+      "title": "MFJ 971 Portable Antenna Tuner 300W SWR Wattmeter HF Ham Radio Transceiver",
+      "price": 119.99,
+      "shipping": 22.3,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. Seller notes (truncated on page): \"Condition: (please see pics for cosmetics) Tested and in working condition, recently removed from a ...\" Buy It Now or Best Offer. 30-day returns, buyer pays return shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (3101 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/407413378707",
+      "site": "ebay",
+      "title": "Tokyo Hy-Power HL-100BDX HF/50MHz 100W Linear Amplifier",
+      "price": 839.95,
+      "shipping": 0,
+      "found_at": "2026-12-05",
+      "condition_notes": "eBay condition: Used. Seller notes: \"Some scratches and dirt are noted. 100 W output was confirmed using a dummy load.\" Ships from Japan, free standard international shipping (import fees may apply). Item specifics wrongly say Model 'Ameritron AL-80B'; title model used.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "98.5% (103 ratings)"
+    }
+  ]
+}
