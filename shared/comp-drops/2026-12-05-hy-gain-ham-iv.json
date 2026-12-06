@@ -1,0 +1,52 @@
+{
+  "model": "Hy-Gain HAM IV",
+  "slug": "hy-gain-ham-iv",
+  "searched_at": "2026-12-05T18:53:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'hy-gain ham iv rotator' (sold, completed, sort ended-recently, 120 per page, page 1 only; fewer-words section ignored), run by the extras sweep. 4 kept (solid), median 439.99, low 340, high 550. Dropped: 1 Best offer accepted (407302374419 $430.49, struck-through $524.99, open box); controller-only/accessory sales excluded: 227581889971 CD-45II control unit only $89.99, 298674273607 controller only $80.00, plugs/caps 388292472707 $34.95, 287347903604 $9.00, 125551528490 $37.79. No parts-only, no Read Description. searched_at is approximate (exact search time not logged); all searches ran in one session on 2026-12-05 between about 18:47 and 18:57 ET.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786319",
+    "site": "qth",
+    "ask": 325,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 499.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188941340822",
+      "source": "ebay",
+      "notes": "shipping $44.87; fixed price",
+      "flags": []
+    },
+    {
+      "price": 340,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940046834415",
+      "source": "ebay",
+      "notes": "shipping $49.95; fixed price shown $340.00 (struck-through $425.00 list price, listing says or Best Offer, not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287639787734",
+      "source": "ebay",
+      "notes": "shipping $49.95; fixed price or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 379.99,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128112892677",
+      "source": "ebay",
+      "notes": "shipping $31.38; fixed price",
+      "flags": []
+    }
+  ]
+}
