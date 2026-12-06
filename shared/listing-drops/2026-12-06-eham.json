@@ -1,0 +1,108 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-06",
+  "ran_at": "2026-12-06T05:55:05-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). Two eHam page loads (classifieds pages 1 and 2), paced ~30s, no challenge. Window since 2026-12-05T05:53:15-05:00. Pages 1-2 covered ads 629912 down to 629890; ads 629876-629889 (would be on page 3) were not scanned to avoid deep pagination. Ad numbers 629900 and 629901 were not on the public list; not opened. Comp searches capped at 6 candidates (4 ledger hits, 2 eBay sold); Modular RF KAW2020M16, Chameleon antenna kit and Digimode-3 interface are dropped without comps. Skipped as non-candidates: Tecsun SW receiver, oscilloscope, microscope, homemade speaker, MicroHam cable, Bird 43 elements, Elecraft KAT500 (no price), Daiwa CN901HP, Heathkit HM-10A, Powermaster/SW2000 watt meters, Jennings vacuum capacitor. eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629912",
+      "site": "eham",
+      "title": "100W 222Mhz Amp (Modular RF KAW2020M16)",
+      "price": 399.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "NEW per ad; 100W CW 220-245 MHz Class AB, 19-inch rack mount, built-in AC supply. $399 shipped CONUS. Commercial/lab amp marketed for 222 MHz ham use.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629908",
+      "site": "eham",
+      "title": "Icom IC-756PROII",
+      "price": 500.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "'Works fine with a good display.' Includes PS-125 power supply, non-Icom hand mic, copied manual. $500 + shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629907",
+      "site": "eham",
+      "title": "Elecraft K3/100 TRANSCEIVER # 4713",
+      "price": 1395.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "$1395 delivered. 100W, KAT3 internal tuner, 2.8 SSB filter, KIO3, KXV3, firmware 5.67. 'Works as it should. Great condition.'",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629906",
+      "site": "eham",
+      "title": "BEKO HLV-1000 1200W 2m RF Amp SS",
+      "price": 2650.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "'Mint condition', configured for 30W drive. $2650 OBO plus shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629902",
+      "site": "eham",
+      "title": "Chameleon Portable HF Antenna System",
+      "price": 300.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "Chameleon Hybrid-Mini base/feedpoint, 2-pc CHA whip, universal jaw mount, hardware, 50 ft coax. $300 shipped CONUS ($275 local pickup Denver).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629898",
+      "site": "eham",
+      "title": "HEIL PR 77 mic + LB-1B",
+      "price": 250.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "BNIB PR 77D with LB-1B lighted base. $250 + s/i (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629897",
+      "site": "eham",
+      "title": "Yaesu FT-891",
+      "price": 550.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "LNIB. $550 + s/i (amount not stated). Same ad also offers Yaesu ATAS-120A LNIB for $325 + s/i.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629896",
+      "site": "eham",
+      "title": "AnyTone AT-778UV Dualband Mobile Transceiver",
+      "price": 100.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "Like new in retail box, used very little, includes programming cable. $100 shipped.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629891",
+      "site": "eham",
+      "title": "Digimode interface for KENWOD",
+      "price": 40.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "DIGIMODE-3 digital interface (xggcomms, UK) wired for Kenwood TS-940/TS-440. Like new. $40 shipped continental US. Ad dated 2026-12-04 but not on the public list at the prior run.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
