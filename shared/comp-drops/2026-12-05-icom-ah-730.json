@@ -1,0 +1,45 @@
+{
+  "model": "Icom AH-730",
+  "slug": "icom-ah-730",
+  "searched_at": "2026-12-05T18:53:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ah-730' (sold, completed, sort ended-recently, 120 per page, page 1 only; fewer-words section ignored), run by the extras sweep. 3 kept (solid), median 474.8, low 439.95, high 789. 3 kept incl. 1 outlier (388774902725 $789.00 Sep 9 2025). Excluded as accessories: AH-730 extension/control cables and IC-705/AH-4 interface cables (145080305938, 397497868283, 397971925552, 257679727062, 145200377286, 144376948926). 0 Best offer accepted, 0 parts-only. searched_at is approximate (exact search time not logged); all searches ran in one session on 2026-12-05 between about 18:47 and 18:57 ET.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786308",
+    "site": "qth",
+    "ask": 425,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 439.95,
+      "sold_date": "2026-11-26",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/940112008986",
+      "source": "ebay",
+      "notes": "free shipping; fixed price; title: New, Never Used, includes long extension (cable)",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 474.8,
+      "sold_date": "2026-11-02",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/365470748339",
+      "source": "ebay",
+      "notes": "shipping $100.00 (eBay shows import fees included; seller located in Japan); fixed price",
+      "flags": []
+    },
+    {
+      "price": 789,
+      "sold_date": "2025-09-09",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/388774902725",
+      "source": "ebay",
+      "notes": "OUTLIER: 1.7x the median of the other two kept comps (457.38); also a year-old sale of a new unit; free delivery shown; fixed price; title lists CE/UKCA IPX4 version, Japan listing",
+      "flags": []
+    }
+  ]
+}
