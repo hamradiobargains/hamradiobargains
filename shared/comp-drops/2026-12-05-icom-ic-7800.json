@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-7800",
+  "slug": "icom-ic-7800",
+  "searched_at": "2026-12-05T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 3799.95, count 3, ledger date 2026-11-23 — ledger hit — individual sales behind the median are not auditable from this file. Ask written as \"$3.300\" in the ad (read as 3300), local pickup. Ledger key: ICOM IC-7800.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786409",
+    "site": "qth",
+    "ask": 3300,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 3799.95,
+    "low": 2300,
+    "high": 5600,
+    "count": 3,
+    "date": "2026-11-23"
+  }
+}
