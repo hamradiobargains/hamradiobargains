@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-06",
+  "ran_at": "2026-12-06T17:58:31-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, pages 1-2; signed in as Leo, no challenges. Window since previous ebay run 2026-12-05T17:57:30-05:00 (browse page shows no listing times). None of the picks are in dropped-urls. Seller rule: 9 checked, 8 passed, 1 skipped (Yaesu FT-8800R 137989912629: seller has 1 rating, no percentage shown). 8 candidates (cap): 4 ledger hits (FTDX10, FT-990, FT-900, IC-707), 4 eBay sold searches (TS-790S, ID-5200, KWM-2A, TM-V71A). Not picked: Parts Only items (FT-757GX, TS-520D, IC-732, TW-4000, Signal One CX7, Drake RR-2, etc.), accessories/parts/manuals/tubes, receivers, CB/10m export radios and amps (Ranger RCI X9, Super Star, General Lee, Texas Star, PAL 201B, Interceptor), commercial/repeater gear, kits; over cap: Hy-Gain HAM-M rotator 801012122169, Comet CAT-300 tuner 366864140937, Icom IC-2730 198849087980, Kenwood TM-201A 920225306379, Yaesu FTC-2003 336931557230, Ten-Tec 280 PS 860210175593, Alinco DJ-C4T 920225179510. Item descriptions (seller iframe) were not read.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/198849086201",
+      "site": "ebay",
+      "title": "YAESU FTDX10 HF/50MHz Band All Mode Transceiver 100W w/ XF-130CN & FH-2",
+      "price": 1400.0,
+      "shipping": 178.68,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Used. Or Best Offer. Ships from Hiroshima, Japan (eBay SpeedPAK); title says 100W and includes XF-130CN filter and FH-2 keypad.",
+      "work_flag": "",
+      "seller_feedback": "99.5% (8118 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287783170152",
+      "site": "ebay",
+      "title": "Yaesu FT-990 HF Transceiver Made In Japan Tested Works",
+      "price": 699.99,
+      "shipping": 29.42,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Used. Or Best Offer. Title says tested, works.",
+      "work_flag": "",
+      "seller_feedback": "99.9% (5052 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/206750590041",
+      "site": "ebay",
+      "title": "Kenwood TS-790S 144/430MHz All-mode Transceiver",
+      "price": 670.0,
+      "shipping": 85.51,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Used. Or Best Offer. Ships from Hiroshima, Japan (eBay SpeedPAK); TS-790S (Japan-market model, 144/430 MHz).",
+      "work_flag": "",
+      "seller_feedback": "99.5% (8118 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/117559447504",
+      "site": "ebay",
+      "title": "Yaesu FT-900 HF Ham Radio Transceiver AM/FM/SSB/CW Near mint condition",
+      "price": 599.0,
+      "shipping": 28.38,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Used. Title says near mint condition.",
+      "work_flag": "",
+      "seller_feedback": "100% (1964 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287783873462",
+      "site": "ebay",
+      "title": "ICOM IC-707 HF Transceiver /w HM-36 Mic & Power Cable, Repaired and Tested",
+      "price": 250.0,
+      "shipping": 15.63,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Used. Includes HM-36 mic and power cable. Title says repaired and tested.",
+      "work_flag": "",
+      "seller_feedback": "100% (368 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257888146850",
+      "site": "ebay",
+      "title": "ICOM ID-5200 Touchscreen",
+      "price": 750.0,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Open box. Or Best Offer. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (683 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/206750837748",
+      "site": "ebay",
+      "title": "Collins KWM-2A Ham Radio Transceiver Working From 1962. Serial # 10,977",
+      "price": 750.0,
+      "shipping": 75.0,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Used. Or Best Offer. Title says working; serial 10,977 (1962). Ships from Victoria, BC, Canada. No power supply mentioned in title.",
+      "work_flag": "",
+      "seller_feedback": "100% (285 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147717153568",
+      "site": "ebay",
+      "title": "Kenwood TM-V71A 144/440 MHz Dual Band FM Mobile Ham Radio w/ Bracket Untested",
+      "price": 199.95,
+      "shipping": 19.95,
+      "found_at": "2026-12-06",
+      "condition_notes": "eBay: Used. Or Best Offer. Includes bracket. Title says untested.",
+      "work_flag": "Untested",
+      "seller_feedback": "99.5% (612 ratings)"
+    }
+  ]
+}
