@@ -1,0 +1,25 @@
+{
+  "model": "Icom IC-701",
+  "slug": "icom-ic-701",
+  "searched_at": "2026-12-05T18:53:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-701' (sold, completed, sort ended-recently, 120 per page, page 1 only; fewer-words section ignored), run by the extras sweep. 1 kept (thin), median 292.61, low 292.61, high 292.61. Thin: 1 kept. Dropped: parts-only/for-parts sales: 880117204312 IC-701 FOR PARTS UNTESTED $147.50 (Nov 21, 5 bids, +$35.00 delivery); 358577973373 IC-RM2 remote controller Parts Only $99.00 (accessory, also parts-only). 0 Best offer accepted, 0 Read Description. searched_at is approximate (exact search time not logged); all searches ran in one session on 2026-12-05 between about 18:47 and 18:57 ET.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786299",
+    "site": "qth",
+    "ask": 400,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 292.61,
+      "sold_date": "2026-10-03",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/307203646557",
+      "source": "ebay",
+      "notes": "1 bid auction; eBay shows shipping estimate $137.19; title: IC-701 with IC-701PS power supply",
+      "flags": []
+    }
+  ]
+}
