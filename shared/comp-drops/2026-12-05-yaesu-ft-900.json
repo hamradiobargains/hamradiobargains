@@ -1,0 +1,61 @@
+{
+  "model": "Yaesu FT-900",
+  "slug": "yaesu-ft-900",
+  "searched_at": "2026-12-05T18:53:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-900' (sold, completed, sort ended-recently, 120 per page, page 1 only; fewer-words section ignored), run by the extras sweep. 5 kept (solid), median 510, low 399.99, high 546.33. Dropped: 1 Best offer accepted (800842308170 $625.00 Nov 4). As-is: 117522785059 FT-900/AT $643.15 Nov 22 (16 bids, title \"as-is, read condition and test results\"). Parts-only sales: 117543746645 $156.78 (Dec 3), 287683002612 $355.00 (Nov 6), 820229135753 $361.99 (Oct 21), 128161850529 knob/encoder $45.00, 128161856743 front panel $15.00. Accessories/other models excluded (YSK-900 kits, MMB-20 bracket, TCXO-3, mics, FT-891/FT-817 items). searched_at is approximate (exact search time not logged); all searches ran in one session on 2026-12-05 between about 18:47 and 18:57 ET.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786295",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 546.33,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/167707541417",
+      "source": "ebay",
+      "notes": "shipping $55.95; fixed price or Best Offer, not marked accepted; title says Works And Tested",
+      "flags": []
+    },
+    {
+      "price": 510,
+      "sold_date": "2026-05-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/397864558666",
+      "source": "ebay",
+      "notes": "shipping $76.50 (eBay shows import fees included); fixed price; old sale",
+      "flags": []
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287608308221",
+      "source": "ebay",
+      "notes": "shipping $15.95; fixed price; title says Works",
+      "flags": []
+    },
+    {
+      "price": 529,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/397895641108",
+      "source": "ebay",
+      "notes": "shipping $76.50 (import fees shown); fixed price or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377452434031",
+      "source": "ebay",
+      "notes": "shipping $23.94; fixed price or Best Offer, not marked accepted; title says TESTED Powers On",
+      "flags": []
+    }
+  ]
+}
