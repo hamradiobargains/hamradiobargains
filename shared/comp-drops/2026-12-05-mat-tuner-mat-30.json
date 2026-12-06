@@ -1,0 +1,106 @@
+{
+  "model": "MAT-Tuner MAT-30",
+  "slug": "mat-tuner-mat-30",
+  "searched_at": "2026-12-05T18:53:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'mat-30 tuner' (sold, completed, sort ended-recently, 120 per page, page 1 only; fewer-words section ignored), run by the extras sweep. 10 kept (solid), median 162.81, low 112, high 220.78. Excluded: 257743489146 carry handles accessory $64.00. 0 Best offer accepted, 0 parts-only, 0 Read Description, no outliers. Many sales are China/UK imports with high shipping. searched_at is approximate (exact search time not logged); all searches ran in one session on 2026-12-05 between about 18:47 and 18:57 ET.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786315",
+    "site": "qth",
+    "ask": 150,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 159.16,
+      "sold_date": "2026-12-02",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/127425184423",
+      "source": "ebay",
+      "notes": "free delivery; fixed price",
+      "flags": []
+    },
+    {
+      "price": 181.9,
+      "sold_date": "2026-10-31",
+      "condition": "New (title: 1PC NEW)",
+      "url": "https://www.ebay.com/itm/227306183737",
+      "source": "ebay",
+      "notes": "free delivery; fixed price or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 112,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206661984269",
+      "source": "ebay",
+      "notes": "shipping $6.97; fixed price or Best Offer, not marked accepted; title: Used Working - Very Clean",
+      "flags": []
+    },
+    {
+      "price": 153.9,
+      "sold_date": "2026-10-24",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/296798053031",
+      "source": "ebay",
+      "notes": "shipping $35.00 (import fees included, seller in China); shown $153.90 with struck-through $162.00; or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 218.99,
+      "sold_date": "2026-10-07",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/256351405684",
+      "source": "ebay",
+      "notes": "shipping $12.00; fixed price or Best Offer, not marked accepted; title: Latest Version",
+      "flags": []
+    },
+    {
+      "price": 166.46,
+      "sold_date": "2026-10-04",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/205591515437",
+      "source": "ebay",
+      "notes": "shipping $5.00 (import fees included, seller in China); shown $166.46 with struck-through $177.09; fixed price",
+      "flags": []
+    },
+    {
+      "price": 150,
+      "sold_date": "2026-09-22",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/237069807875",
+      "source": "ebay",
+      "notes": "shipping $3.85; fixed price",
+      "flags": []
+    },
+    {
+      "price": 141.64,
+      "sold_date": "2026-09-08",
+      "condition": "New (title)",
+      "url": "https://www.ebay.com/itm/206505650816",
+      "source": "ebay",
+      "notes": "shipping $40.00 (import fees included, seller in China); shown $141.64 with struck-through $149.10; or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 170.02,
+      "sold_date": "2026-11-16",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/317474344684",
+      "source": "ebay",
+      "notes": "shipping $48.72 (import fees included, seller in China); or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 220.78,
+      "sold_date": "2026-11-08",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/157932194143",
+      "source": "ebay",
+      "notes": "shipping $103.89 (import fees due, seller in UK); fixed price",
+      "flags": []
+    }
+  ]
+}
