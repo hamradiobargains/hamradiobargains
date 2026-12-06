@@ -1,0 +1,70 @@
+{
+  "model": "Palstar AT2K",
+  "slug": "palstar-at2k",
+  "searched_at": "2026-12-05T18:53:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'palstar at2k' (sold, completed, sort ended-recently, 120 per page, page 1 only; fewer-words section ignored), run by the extras sweep. 6 kept (solid), median 542, low 350, high 599. AT2K only (AT2KD is a separate ledger model, not mixed). Dropped: 1 Best offer accepted (198658279140 $400.00 Oct 4). No parts-only, no Read Description, no outliers. searched_at is approximate (exact search time not logged); all searches ran in one session on 2026-12-05 between about 18:47 and 18:57 ET.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786300",
+    "site": "qth",
+    "ask": 550,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 599,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137903087933",
+      "source": "ebay",
+      "notes": "shipping $35.09; fixed price or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 499,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128142741713",
+      "source": "ebay",
+      "notes": "shipping $63.22; auction, 1 bid",
+      "flags": []
+    },
+    {
+      "price": 595,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227488575020",
+      "source": "ebay",
+      "notes": "free shipping; fixed price; with manual",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189057666345",
+      "source": "ebay",
+      "notes": "shipping $65.76; fixed price or Best Offer, not marked accepted",
+      "flags": []
+    },
+    {
+      "price": 489.99,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128106973823",
+      "source": "ebay",
+      "notes": "shipping $28.12; fixed price",
+      "flags": []
+    },
+    {
+      "price": 585,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178404727145",
+      "source": "ebay",
+      "notes": "shipping $38.50; fixed price",
+      "flags": []
+    }
+  ]
+}
