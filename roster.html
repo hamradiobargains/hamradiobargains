@@ -363,6 +363,9 @@ const RosterLogic = (() => {
 
   function renderResult(title, res, placeLabel) {
     hideMsg();
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: "roster-search", title: "Roster search", event: true });
+    }
     current = { title: title, rows: res.rows };
     shown = 0;
     $("resBody").innerHTML = "";
