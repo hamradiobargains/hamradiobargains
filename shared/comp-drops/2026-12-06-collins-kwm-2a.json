@@ -1,0 +1,65 @@
+{
+  "model": "Collins KWM-2A",
+  "slug": "collins-kwm-2a",
+  "searched_at": "2026-12-06T17:58:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "5 kept comps. dropped 1 best-offer-accepted (377548673687, $1,499.95 KWM-2A with 516F-2 and DXE processor). dropped 7 parts-only: 5 labeled Parts Only (880042010702 $340, 206646804792 $340, 880023119858 $450, 206600558636 $380.32 auction, 198691294606 $500) and 2 titled AS-IS (287761058684 $450, 287760962399 $450). Excluded accessories/manuals/crystals/power supplies/mics/parts and a military PP-3990 power supply (best offer accepted). 1 OUTLIER flagged: $1,299 full-station bundle (178420991519).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/206750837748",
+    "site": "ebay",
+    "ask": 750.0,
+    "shipping": 75.0
+  },
+  "comps": [
+    {
+      "price": 480.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377700160174",
+      "source": "ebay",
+      "notes": "Title: \"Collins KWM-2A Amateur HF transceiver and power supply\". Fixed price (or Best Offer, not accepted-offer). Shipping +$60.00.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 849.99,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840089349061",
+      "source": "ebay",
+      "notes": "Title: \"Vintage Collins KWM-2A HAM Radio Transceiver (Round Emblem)\". Fixed price (or Best Offer, not accepted-offer). Shipping +$49.99.",
+      "flags": []
+    },
+    {
+      "price": 1299.0,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178420991519",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,299 vs ~$774 median for the rest (full station bundle with 516F-2 PSU and 312B-4 console, restored). Title: \"Collins Round Emblem Full Station: KWM-2A Restored with 516F-2 & 312B-4 w/Manual\". Fixed price. Shipping not captured.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 849.0,
+      "sold_date": "2026-09-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287593018121",
+      "source": "ebay",
+      "notes": "Title: \"COLLINS R.E. KWM-2A TRANSCEIVER S# 30,961 TESTED and WORKING see VIDEO\". Fixed price. Shipping +$27.38.",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407163161193",
+      "source": "ebay",
+      "notes": "Title: \"Collins KWM-2A Ham Radio Transceiver AM Mono Band VOX Gray/Black\". Fixed price (or Best Offer, not accepted-offer). Shipping +$171.21.",
+      "flags": []
+    }
+  ]
+}
