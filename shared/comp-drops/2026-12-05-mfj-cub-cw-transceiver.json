@@ -1,0 +1,34 @@
+{
+  "model": "MFJ Cub CW Transceiver (40m/20m)",
+  "slug": "mfj-cub-cw-transceiver",
+  "searched_at": "2026-12-05T18:53:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'mfj cub cw transceiver' (sold, completed, sort ended-recently, 120 per page, page 1 only; fewer-words section ignored), run by the extras sweep. 2 kept (thin), median 74.995, low 49.99, high 100. Thin: 2 kept; single units only, the QTH ad is a set of two (40m and 20m Cub). Band/model (MFJ-9340 40m vs MFJ-9320 20m) not separated in this search: only one title says 40-meter. Dropped: 1 Best offer accepted (267798323138 MFJ-9340 40m $85.00 Sep 30). Excluded as manuals only: 860050965812 $22.49, 840027343224 $22.49. 0 parts-only. searched_at is approximate (exact search time not logged); all searches ran in one session on 2026-12-05 between about 18:47 and 18:57 ET.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786326",
+    "site": "qth",
+    "ask": 99,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 100,
+      "sold_date": "2026-11-30",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/206737985369",
+      "source": "ebay",
+      "notes": "shipping $11.53; fixed price; title: MFJ Cub 40-Meter CW QRP Transceiver (very nice)",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-09-25",
+      "condition": "condition not shown",
+      "url": "https://www.ebay.com/itm/318918372861",
+      "source": "ebay",
+      "notes": "shipping $7.41; fixed price; title does not state the band (40m or 20m unknown)",
+      "flags": []
+    }
+  ]
+}
