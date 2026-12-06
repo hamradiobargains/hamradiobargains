@@ -1,0 +1,111 @@
+{
+  "model": "Kenwood TS-440S",
+  "slug": "kenwood-ts-440s",
+  "searched_at": "2026-12-06T15:00:56-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-440s', page 1 only (no 'fewer words' section shown). 9 qualifying unit comps kept. Dropped 5 best-offer-accepted (items 117549661563, 860165929364, 800725542356, 336835975947, 317898345311; the first two were also parts-only) and 16 more parts-only / for-parts / as-is units (incl. 'Untested Parts Repair AS-IS'). Excluded accessories/boards/manuals (fan, battery, AT-440 tuner unit, display, switches, cables, PLL board). OUTLIERS flagged: 550 (366515862733), 462 (157842758840), 400 (206543764898), 399.95 (327347483511) — kept prices are bimodal (~$210-275 auctions/flawed units vs ~$400-550 fixed-price), so each high comp is >1.5x the ~$255 median of the others. Trigger listing is a TS-440S with internal antenna tuner plus PS-50 and mic, local pickup only; comps flagged option_installed where the title shows the tuner. searched_at is the time recorded right after the eBay searches.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786496",
+    "site": "qth",
+    "ask": 390.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 275.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840182988131",
+      "source": "ebay",
+      "notes": "Title: Kenwood TS-440S HF Ham Radio Transceiver AM/FM/CW USB/LSB Auto Attune. Buy It Now. Shipping +$40.00.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366515862733",
+      "source": "ebay",
+      "notes": "OUTLIER: $550 vs ~$255 median of the other kept comps. Title: Kenwood TS-440S Amateur HF Transceiver. Or Best Offer listing, best offer not shown as accepted. Shipping +$41.44.",
+      "flags": []
+    },
+    {
+      "price": 235.5,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237156221986",
+      "source": "ebay",
+      "notes": "Title: KENWOOD TS-440S 160-10 METERS 100 WATTS OUTPUT WORKING HAS A COUPLE OF PROBLEMS. Auction, 8 bids. Shipping +$15.17.",
+      "flags": [
+        "faulty"
+      ]
+    },
+    {
+      "price": 227.5,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820288435599",
+      "source": "ebay",
+      "notes": "Title: KENWOOD TS-440S 100W HF Ham Radio Transceiver Antenna Tuner NO Power Cable READ. Auction, 3 bids. Shipping +$23.29. Same title and shipping as item 820239447601 (sold 2026-10-19) — possibly the same unit relisted.",
+      "flags": [
+        "option_installed",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 227.22,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820239447601",
+      "source": "ebay",
+      "notes": "Title: KENWOOD TS-440S 100W HF Ham Radio Transceiver Antenna Tuner NO Power Cable READ. Auction, 3 bids. Shipping +$23.29. Same title and shipping as item 820288435599 (sold 2026-11-02) — possibly the same unit relisted.",
+      "flags": [
+        "option_installed",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 211.5,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318943324587",
+      "source": "ebay",
+      "notes": "Title: Kenwood TS-440S Ham Radio Transceiver w/ PS-30 Power Supply + MC-60 Mic + Manual. Auction, 31 bids. Shipping +$111.55.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-09-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206543764898",
+      "source": "ebay",
+      "notes": "OUTLIER: $400 vs ~$255 median of the other kept comps. Title: Kenwood TS-440S Amateur HF Transceiver W/ Mic. Buy It Now. Shipping +$50.00.",
+      "flags": []
+    },
+    {
+      "price": 399.95,
+      "sold_date": "2026-09-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327347483511",
+      "source": "ebay",
+      "notes": "OUTLIER: $399.95 vs ~$255 median of the other kept comps. Title: KENWOOD TS-440S 100W HF Ham Radio Transceiver Antenna Tuner w/mic and manual. Buy It Now. Free shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 462.0,
+      "sold_date": "2026-05-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/157842758840",
+      "source": "ebay",
+      "notes": "OUTLIER: $462 vs ~$255 median of the other kept comps. Title: Kenwood TS-440S Used Tested Working Transceiver From Japan. Buy It Now. Shipping +$75.80.",
+      "flags": []
+    }
+  ]
+}
