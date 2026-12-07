@@ -1,0 +1,20 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-07",
+  "ran_at": "2026-12-07T05:53:03-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). One eHam page load (classifieds page 1); a Cloudflare 'Just a moment' interstitial cleared on its own after an ~8s wait with no interaction, no challenge solved. Window since 2026-12-06T05:55:05-05:00: only two new public ads (629914, 629913); everything below them on page 1 was already dropped or skipped by the prior run, so page 2 was not loaded. Ad numbers 629909-629911 are not on the public list; not opened. Skipped as non-candidate: Dunestar TV interference notch filters (TV/consumer filters, not a listed gear category). 1 candidate: ledger miss (Drake MN-2700 ledger date 2026-10-12, older than 30 days), 1 eBay sold search. eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629913",
+      "site": "eham",
+      "title": "Drake MN-2700 Antenna Tuner With B-1000 Balun",
+      "price": 225.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-07",
+      "condition_notes": "Posted 2026-12-06. 1.8-30 MHz, 1000W continuous / 2000W intermittent. Includes Drake B-1000 balun and dust cover. 200/2000W meter 'is accurate'. 'Good condition with the exception that a black end cap broke off of the end one of the slide switches.' $225, buyer pays shipping (amount not stated).",
+      "work_flag": "black end cap broke off of the end one of the slide switches",
+      "seller_feedback": ""
+    }
+  ]
+}
