@@ -1,0 +1,41 @@
+{
+  "model": "Collins R-390A",
+  "slug": "collins-r-390a",
+  "searched_at": "2026-12-07T15:44:47Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed search shared/listing-drops/2026-12-04-missed-search.json, visitor typed 'r390'. The R-390 (non-A) had no genuine comps: all 3 sold R-390/URR units were Parts Only ($185 Oct 22 Motorola-built, $150 and $250 Oct 18 Collins SN 871/3995), so nothing is deposited under R-390. The far more common R-390A is believed to be the intended model (r390 is the usual shorthand); its comps are deposited here per the variant rule and NOT merged into R-390. Searched 'R-390 receiver' and 'R-390A' sold/completed. Excluded: two Parts Only R-390A sales ($202.50 auction SN 121, $360 'needs love' SN 1567). Low confidence: only 3 comps, and all are well below typical working-unit prices - two titles signal condition caveats ('READ!!', 'Powers On'); listing descriptions could not be read.",
+  "comps": [
+    {
+      "price": 500,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned (Used)",
+      "url": "https://www.ebay.com/itm/287313486619",
+      "source": "ebay",
+      "notes": "Electronic Assistance Corp-built R-390A/URR, 115VAC; fixed price, sold at list",
+      "flags": []
+    },
+    {
+      "price": 499.99,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned (Used)",
+      "url": "https://www.ebay.com/itm/287517489161",
+      "source": "ebay",
+      "notes": "Buy It Now; title says 'READ!!' - description unreadable, likely condition caveats; +$105.52 shipping",
+      "flags": [
+        "as_is"
+      ]
+    },
+    {
+      "price": 300,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned (Used)",
+      "url": "https://www.ebay.com/itm/137419833453",
+      "source": "ebay",
+      "notes": "EAC-built R-390A/URR; title says only 'Powers On' - minimally tested; Buy It Now",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
