@@ -1,0 +1,43 @@
+{
+  "model": "Icom IC-756PRO III",
+  "slug": "icom-ic-756pro-iii",
+  "searched_at": "2026-12-07T14:56:20-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-756pro iii', page 1: 3 kept comps (thin-ish but 3+). dropped 1 best-offer-accepted (Sep 12, 2026, shown $775). dropped 1 parts-only ('Vintage 2004 Icom IC-756PRO III ... for Repair', Nov 22, 2026, $460 auction). Excluded manual, main PC board, VFO encoder, LED backlight kit (parts/accessories). No outliers. Ledger miss because comps.json has two differently named entries (ICOM IC-756PRO III and ICOM IC-756PROIII) with different numbers, so exact match was in doubt. Trigger listing is a finals-out unit (zero RF output).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786527",
+    "site": "qth",
+    "ask": 500.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 725.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287705034442",
+      "source": "ebay",
+      "notes": "Buy It Now; +$39.00 delivery shown",
+      "flags": []
+    },
+    {
+      "price": 810.99,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298722233994",
+      "source": "ebay",
+      "notes": "Auction, 7 bids; +$41.69 delivery shown",
+      "flags": []
+    },
+    {
+      "price": 925.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168689936426",
+      "source": "ebay",
+      "notes": "Buy It Now; +$60.00 delivery shown",
+      "flags": []
+    }
+  ]
+}
