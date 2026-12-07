@@ -1,0 +1,25 @@
+{
+  "model": "Central Electronics 100V",
+  "slug": "central-electronics-100v",
+  "searched_at": "2026-12-06T19:04:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, ended-recent order, page 1 only, signed in as Leo, no challenge). Query: 'central electronics 100v'. 2 results; 1 kept (thin). Dropped 1 'Best offer accepted': 198229278432 (2026-11-08, shown 295.00, +117.90 delivery, title 'Vintage Powers On'). Parts-only dropped: 0. Read-description dropped: 0. searched_at approximate.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786424",
+    "site": "qth",
+    "ask": 650,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 599.99,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840052387246",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not marked accepted); shown shipping 99.99; free returns shown; title 'Vintage Central Electronics 100V Multiphase Ham Transmitter'.",
+      "flags": []
+    }
+  ]
+}
