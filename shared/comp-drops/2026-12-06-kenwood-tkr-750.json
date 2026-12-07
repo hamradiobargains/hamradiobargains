@@ -1,0 +1,56 @@
+{
+  "model": "Kenwood TKR-750",
+  "slug": "kenwood-tkr-750",
+  "searched_at": "2026-12-06T19:22:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, ended-recent order, page 1 only, signed in as Leo, no challenge). Query: 'kenwood tkr-750'. Search returned a broad accessory-heavy set (no 'fewer words' split); only repeater units were considered. 4 kept, median 724.995 (solid). OUTLIER: 960188548232 (1774.00, 2.7x median of others, 'COMPLETE AND WORKING with 110W amp'). Titles mix TKR-750 / TKR-750-1 / 'Ver2'; kept together — identity of -1 and Ver2 suffixes not verified. Dropped 'Best offer accepted' (2): 287662580240 (2026-11-03, 200.00, parts only, +85.00), 227543403553 (2026-10-01, 419.99, +39.99). Parts-only dropped (3): 287662580240 (200.00), 407242085299 (2026-10-12, 478.99 or BO), 880004215566 (2026-10-17, AS-IS repeater module only, price not read). Left out: programming cables/software, controller 321467390042 (219.95), mics, plugs, interface cable 306878678549 (95.00). searched_at approximate.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786390",
+    "site": "qth",
+    "ask": 599,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 500,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227614816591",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not marked accepted); shown shipping 96.39; title 'Kenwood TKR-750 VHF FM Repeater Base Station, FCC ID ALH310310'.",
+      "flags": []
+    },
+    {
+      "price": 1774,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960188548232",
+      "source": "ebay",
+      "notes": "OUTLIER: 2.7x the median of the other kept comps; title 'COMPLETE AND WORKING with 110W amp' (amp included). Buy It Now; free delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 799.99,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/176739168266",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not marked accepted); free delivery; title 'UPGRADED KENWOOD TKR-750 Ver2 VHF REPEATER 144-174Mhz 50WATT'.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 650,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800798526049",
+      "source": "ebay",
+      "notes": "Buy It Now; shown shipping 75.33; title 'KENWOOD TKR-750 VHF REPEATER 144-174Mhz 50WATT'.",
+      "flags": []
+    }
+  ]
+}
