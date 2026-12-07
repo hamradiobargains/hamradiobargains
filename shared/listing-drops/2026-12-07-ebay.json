@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-07",
+  "ran_at": "2026-12-07T17:57:08-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, page 1 only (cap filled on page 1; browse page shows no listing times). Window since previous ebay run 2026-12-06T17:58:31-05:00. Signed in as Leo, no challenges. None of the picks are in dropped-urls. Seller rule: 8 checked, 8 passed. 8 candidates (cap): 5 ledger hits (FT-1000MP Mark-V x2, TM-V71A, IC-706, KWM-2A), 3 eBay sold searches (TS-430S, Swan 750CW, DenTron MT-3000A). Not picked: Parts Only items (KLM PA 10-70BL, Swan PSU-3/117XC, Footwarmer II, Palomar Skipper 300, Yaesu VX-1R, VX-5R, Hallicrafters HT37, etc.), accessories/parts/meters/dummy loads/analyzers, receivers (NRD-545, FRG-7, IC-R72A, HQ-110C, G-33), commercial/LMR gear, 10m export radio (Ranger RCI 2970), Chinese receivers/hotspots, generic end-fed wire; over cap: Yaesu FTM-300D 267866365311, Untested TRIO TS-820X 366866408977, Elecraft T1 198852054592, Yaesu VX-6R 307323257918, Standard C5000 366866408902, Yaesu FT-1900R 960285196942, Kenwood TM281A, MFJ-901B. Item descriptions (seller iframe) were not read.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/840200893595",
+      "site": "ebay",
+      "title": "Yaesu FT-1000MP Mark-V 200W Dual-Receive HF Amateur Radio Transceiver",
+      "price": 950.0,
+      "shipping": 51.49,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used; seller note: \"Used - Like New; smoke-free, climate-controlled home.\" Same seller also listed 840200892924 (same model, same $950 ask, different shipping) — possibly the same unit listed twice.",
+      "work_flag": "",
+      "seller_feedback": "100% (548 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840200892924",
+      "site": "ebay",
+      "title": "Yaesu Mark-V FT-1000MP 200W HF Transceiver Dual Receive Base Station",
+      "price": 950.0,
+      "shipping": 139.86,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used. Same seller also listed 840200893595 (same model, same $950 ask, $51.49 shipping) — possibly the same unit listed twice.",
+      "work_flag": "",
+      "seller_feedback": "100% (548 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840200890501",
+      "site": "ebay",
+      "title": "Kenwood TM-V71A 2m/70cm 50W FM Dual-Band Mobile Ham Radio Transceiver",
+      "price": 375.0,
+      "shipping": 15.03,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used. No condition description beyond eBay's Used label.",
+      "work_flag": "",
+      "seller_feedback": "100% (548 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/307323366565",
+      "site": "ebay",
+      "title": "ICOM IC-706 HF/VHF Ham Radio Transceiver - 100 watts - 2m & 6m - Works",
+      "price": 450.0,
+      "shipping": 25.0,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used; title says Works. Item specifics Model: ICOM IC-706 (original, not MKII/MKIIG). Or Best Offer.",
+      "work_flag": "",
+      "seller_feedback": "100% (2277 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840200633060",
+      "site": "ebay",
+      "title": "Kenwood TS-430S HF Transceiver Super Clean",
+      "price": 450.0,
+      "shipping": 17.45,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used; title says Super Clean.",
+      "work_flag": "",
+      "seller_feedback": "100% (30 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/880187704812",
+      "site": "ebay",
+      "title": "VTG from FCC Collins KWM-2A Winged Emblem HF Transceiver PM-2 SN 15683",
+      "price": 999.99,
+      "shipping": 68.54,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used; winged-emblem KWM-2A, title lists PM-2 (power supply) with it. No test status stated in title or condition.",
+      "work_flag": "",
+      "seller_feedback": "99.7% (9613 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147718360259",
+      "site": "ebay",
+      "title": "Swan 750CW Ham Radio HF Transceiver",
+      "price": 775.0,
+      "shipping": 35.75,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used; or Best Offer. No test status stated in title or condition.",
+      "work_flag": "",
+      "seller_feedback": "100% (5881 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840200592058",
+      "site": "ebay",
+      "title": "DenTron MT-3000A High-Power HF Antenna Tuner – 3kW PEP - Ham Radio - Functional",
+      "price": 449.0,
+      "shipping": 111.35,
+      "found_at": "2026-12-07",
+      "condition_notes": "Used; title says Functional.",
+      "work_flag": "",
+      "seller_feedback": "100% (1119 ratings)"
+    }
+  ]
+}
