@@ -1,0 +1,25 @@
+{
+  "model": "DenTron MT-3000A",
+  "slug": "dentron-mt-3000a",
+  "searched_at": "2026-12-07T17:57:08-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'dentron mt-3000a', page 1: 1 exact comp — thin. Dropped 0 best-offer-accepted, 0 parts-only. Ledger entry had count 1 (miss).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840200592058",
+    "site": "ebay",
+    "ask": 449.0,
+    "shipping": 111.35
+  },
+  "comps": [
+    {
+      "price": 599.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336640317804",
+      "source": "ebay",
+      "notes": "Dentron MT-3000A Antenna Tuner — fixed price (or Best Offer, not accepted), free shipping",
+      "flags": []
+    }
+  ]
+}
