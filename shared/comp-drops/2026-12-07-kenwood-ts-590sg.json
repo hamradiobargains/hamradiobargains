@@ -1,0 +1,59 @@
+{
+  "model": "Kenwood TS-590SG",
+  "slug": "kenwood-ts-590sg",
+  "searched_at": "2026-12-07T15:44:47Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed search shared/listing-drops/2026-12-04-missed-search.json, visitor typed 'ts-950sg'. No Kenwood TS-950SG exists (the 950 family is TS-950S/SD/SDX) and eBay sold search returned 0 exact matches; TS-590SG (same SG suffix, digits transposed) is believed to be the intended model, so comps are deposited under the variant per the variant rule. Alternative reading (TS-950S/SDX) not priced. Searched 'Kenwood TS-590SG' sold/completed. Excluded: 5 Best-offer-accepted sales ($1,500 Oct 12, $500 Oct 4, $1,100 Nov 15 w/VGS-1, $1,000 Nov 14, $1,495 Nov 16) because the real price is unknown; TS-590S (non-SG) sales as a different model; manuals, mics, cables and other accessories. TS-950S/SDX hits from the 'ts-950sg' search kept out entirely (different model; one SDX was parts-only).",
+  "comps": [
+    {
+      "price": 1075,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206732798483",
+      "source": "ebay",
+      "notes": "Auction, 15 bids; +$54.95 shipping",
+      "flags": []
+    },
+    {
+      "price": 1295,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327487876352",
+      "source": "ebay",
+      "notes": "Buy It Now; +$44 shipping",
+      "flags": []
+    },
+    {
+      "price": 1545,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287595147150",
+      "source": "ebay",
+      "notes": "Buy It Now; bundle with MC-60A desk mic, SO-3 TCXO, original box; free shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1200,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227579193201",
+      "source": "ebay",
+      "notes": "Fixed price (sold at list, not best offer); includes LDG KT-100 auto tuner; +$100 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1275,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128086799583",
+      "source": "ebay",
+      "notes": "Fixed price (sold at list, not best offer); free shipping; seller feedback shown as 0% positive",
+      "flags": []
+    }
+  ]
+}
