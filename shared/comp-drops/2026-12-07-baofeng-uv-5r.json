@@ -1,0 +1,113 @@
+{
+  "model": "Baofeng UV-5R",
+  "slug": "baofeng-uv-5r",
+  "searched_at": "2026-12-07T16:05:00Z",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed search shared/listing-drops/2026-12-04-missed-search.json, visitor typed 'baofeng uv5r'. Searched 'Baofeng UV-5R' sold/completed (240 results, ~Nov 8-Dec 7 2026 plus a few older). Kept only single standard Baofeng-branded UV-5R radios. Excluded: accessories (cables, batteries, holsters, antennas, repeater/relay boxes, programmers, speaker mics, reference cards, PTT gear); multi-packs and lots (2-pack, 2PCS, 5-pack, lot of 2); 'Best offer accepted' sales ($65, $24.99, $79.95 two-pack, $25 UV-5R Plus, $29 GT-5R, others); identity variants kept separate and NOT merged: UV-5RA, UV-5R Plus, UV-5R Pro/+Pro 8W, UV-5R Mini, GT-5R (FCC version), 5RM/AR-5RM 10W, TP5, BF-F8HP, and '8W long range' clones; unbranded 'UV-5R' clone listings with no Baofeng name. One $64.50 Aug 2026 sale flagged outlier (median $30.60 with it, $29.17 without).",
+  "comps": [
+    {
+      "price": 40,
+      "sold_date": "2026-12-04",
+      "condition": "Open Box (kit, unused)",
+      "url": "https://www.ebay.com/itm/960273638733",
+      "source": "ebay",
+      "notes": "Buy It Now; +$8.03 shipping",
+      "flags": []
+    },
+    {
+      "price": 25,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267852802617",
+      "source": "ebay",
+      "notes": "Fixed price with best-offer option, sold at list (not best-offer-accepted); +$6.47 shipping",
+      "flags": []
+    },
+    {
+      "price": 30.6,
+      "sold_date": "2026-11-21",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/204828966392",
+      "source": "ebay",
+      "notes": "Buy It Now (marked down from $36.00); free shipping",
+      "flags": []
+    },
+    {
+      "price": 19,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168878599177",
+      "source": "ebay",
+      "notes": "Buy It Now; +$7.89 shipping",
+      "flags": []
+    },
+    {
+      "price": 46.06,
+      "sold_date": "2026-11-16",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/375988438077",
+      "source": "ebay",
+      "notes": "Fixed price with best-offer option, sold at list; +$6.98 shipping",
+      "flags": []
+    },
+    {
+      "price": 35,
+      "sold_date": "2026-11-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/117521681248",
+      "source": "ebay",
+      "notes": "Buy It Now; includes 2 BL-5 batteries and charger; +$7.89 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 25,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407180903205",
+      "source": "ebay",
+      "notes": "Buy It Now; +$6.60 shipping",
+      "flags": []
+    },
+    {
+      "price": 27.74,
+      "sold_date": "2026-11-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/237160825358",
+      "source": "ebay",
+      "notes": "Fixed price with best-offer option, sold at list; free shipping",
+      "flags": []
+    },
+    {
+      "price": 14.99,
+      "sold_date": "2026-11-10",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/800898555392",
+      "source": "ebay",
+      "notes": "Fixed price with best-offer option, sold at list; +$8.22 shipping",
+      "flags": []
+    },
+    {
+      "price": 64.5,
+      "sold_date": "2026-08-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/206471171604",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping. Roughly double the cluster median and months older than the rest of the set.",
+      "flags": [
+        "outlier"
+      ]
+    },
+    {
+      "price": 35,
+      "sold_date": "2026-11-09",
+      "condition": "Open Box (new/open box)",
+      "url": "https://www.ebay.com/itm/147665130184",
+      "source": "ebay",
+      "notes": "Fixed price with best-offer option, sold at list; +$10.47 shipping",
+      "flags": []
+    }
+  ]
+}
