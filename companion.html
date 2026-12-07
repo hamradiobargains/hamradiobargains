@@ -244,6 +244,17 @@
       .logthis{ margin-top:16px; display:none; }
       .logthis.show{ display:block; }
 
+      /* ---------- WebSDR receivers ---------- */
+      .websdr-groups{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px 28px; margin-top:4px; }
+      @media (max-width:560px){ .websdr-groups{ grid-template-columns:minmax(0,1fr); } }
+      .websdr-group{ min-width:0; }
+      .websdr-group h3{ font-size:13px; letter-spacing:1.6px; text-transform:uppercase; color:var(--muted); margin:14px 0 2px; }
+      .websdr-list{ list-style:none; margin:0; padding:0; }
+      .websdr-list li{ padding:8px 0; border-bottom:1px solid var(--border); font-size:15px; }
+      .websdr-list li:last-child{ border-bottom:none; }
+      .websdr-list a{ font-weight:700; overflow-wrap:anywhere; }
+      .websdr-list span{ color:var(--muted); font-size:13.5px; display:block; }
+
       /* ---------- POTA activators panel ---------- */
       .pota-card{ margin-top:20px; }
       .pota-head{ display:flex; flex-wrap:wrap; gap:8px; align-items:flex-start; justify-content:space-between; }
@@ -449,6 +460,42 @@
         <p class="plan-note"><strong>60 meters:</strong> General and up, on four fixed channels (centers 5332, 5348, 5373 and 5405 kHz) plus a small shared segment at 5351.5–5366.5 kHz. Power there is tightly limited, so check the rules before you transmit.</p>
         <p class="plan-note"><strong>6 m, 2 m and 70 cm:</strong> every license class, Technician included, has full privileges. On 6 meters, 50.0–50.1 MHz is CW only.</p>
         <p class="prop-foot">US privileges under FCC Part 97, checked against the ARRL allocations chart. The Advanced class, no longer issued, sits between General and Extra on 80, 40, 20 and 15 meters. CW is allowed anywhere you hold privileges. This chart is a guide; the rule book wins.</p>
+      </section>
+
+      <section class="card" aria-label="Listen to your own signal">
+        <h2>Hear yourself on a distant receiver</h2>
+        <p class="sub">Call CQ, then tune one of these receivers and listen for your own signal coming back. If you hear yourself in Utah but not in Maine, the band is open that way. Each link opens that receiver's own page in a new tab; tune it to your frequency and listen.</p>
+        <div class="websdr-groups">
+          <div class="websdr-group">
+            <h3>United States</h3>
+            <ul class="websdr-list">
+              <li><a href="http://sebagolakesdr.us:8901/" target="_blank" rel="noopener">Sebago Lake, Maine</a><span>Sebago Lake WebSDR</span></li>
+              <li><a href="http://NA5B.com:8901/" target="_blank" rel="noopener">Washington, DC area</a><span>NA5B WebSDR, VLF through 10m</span></li>
+              <li><a href="http://n8mdp.ddns.net:8904/" target="_blank" rel="noopener">Cleveland, Ohio</a><span>WebSDR at N8MDP</span></li>
+              <li><a href="http://68.227.147.245:8903/" target="_blank" rel="noopener">New Orleans, Louisiana</a><span>KB5AVY WebSDR, 0 to 30 MHz</span></li>
+              <li><a href="http://sdr.kf5jmd.com:8901/" target="_blank" rel="noopener">Gatesville, Texas</a><span>KF5JMD WebSDR</span></li>
+              <li><a href="http://websdr1.sdrutah.org:8901/" target="_blank" rel="noopener">Northern Utah</a><span>Northern Utah WebSDR #1</span></li>
+              <li><a href="http://websdr1.kfsdr.com:8901/" target="_blank" rel="noopener">San Francisco Bay area, California</a><span>KFS WebSDR #1, Pacific coast</span></li>
+            </ul>
+          </div>
+          <div class="websdr-group">
+            <h3>Europe</h3>
+            <ul class="websdr-list">
+              <li><a href="http://websdr.ewi.utwente.nl:8901/" target="_blank" rel="noopener">Enschede, Netherlands</a><span>University of Twente, 0 to 29 MHz</span></li>
+              <li><a href="http://g0xbuwebsdr.ddns.net:8901/" target="_blank" rel="noopener">Jodrell Bank area, England</a><span>G0XBU WebSDR</span></li>
+              <li><a href="http://websdr.fi:8080/" target="_blank" rel="noopener">Ulvila, Finland</a><span>OH1E WebSDR</span></li>
+              <li><a href="http://ham.websdrbordeaux.fr:8000/" target="_blank" rel="noopener">Bordeaux, France</a><span>Ham WebSDR, 80m through 10m</span></li>
+            </ul>
+          </div>
+          <div class="websdr-group">
+            <h3>South and Central America</h3>
+            <ul class="websdr-list">
+              <li><a href="http://appr.org.br:8911/" target="_blank" rel="noopener">Pardinho, Brazil</a><span>APPR WebSDR</span></li>
+              <li><a href="http://websdr-panama.2ham.link:8091/" target="_blank" rel="noopener">Panama City, Panama</a><span>WebSDR Panama</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="prop-foot">These receivers are run by other hams and listed in the public WebSDR directory at <a href="http://websdr.org/" target="_blank" rel="noopener">websdr.org</a>. A receiver can be busy or offline; if one does not load, try another in the same direction.</p>
       </section>
 
       <div class="cols">
