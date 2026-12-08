@@ -1,0 +1,81 @@
+{
+  "model": "Icom IC-2730",
+  "slug": "icom-ic-2730",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Icom IC-2730' 2026-12-07, page 1 only (88 rows, nearly all accessories: cables, brackets, mics, control heads, cases). 7 kept (solid). Every kept radio is titled IC-2730A (the A suffix is the US-market name; identity of IC-2730 vs IC-2730A treated as the same radio - UNCERTAIN). Dropped 2 Best-offer-accepted radios: 287750116649 $250, 257847855996 $450. Excluded 1 different version: 198688313063 'IC-2730B' $270. Kept one MARS-modified unit (117425844366 $389), flagged modified. No parts or Read Description sales. Trigger: live, Used 'Good - Just fine', $370 or Best Offer plus $47.22 eBay SpeedPAK, 60-day returns seller pays, seller 99.5% positive (20K items sold). Ledger had no IC-2730 entry.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/198849087980",
+    "site": "ebay",
+    "ask": 370,
+    "shipping": 47.22
+  },
+  "comps": [
+    {
+      "price": 310,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880075079275",
+      "source": "ebay",
+      "notes": "shipping 8.42; title: IC-2730A with control head",
+      "flags": []
+    },
+    {
+      "price": 315,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880051230310",
+      "source": "ebay",
+      "notes": "shipping 8.42; title: IC-2730A with control head",
+      "flags": []
+    },
+    {
+      "price": 245,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880046941900",
+      "source": "ebay",
+      "notes": "shipping 8.42; title: IC-2730A with control head",
+      "flags": []
+    },
+    {
+      "price": 369.95,
+      "sold_date": "2026-10-22",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/115895620049",
+      "source": "ebay",
+      "notes": "free shipping; title: IC-2730A 50W",
+      "flags": []
+    },
+    {
+      "price": 400,
+      "sold_date": "2026-10-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/267790768738",
+      "source": "ebay",
+      "notes": "shipping 28.55; title: NEW IC-2730A",
+      "flags": []
+    },
+    {
+      "price": 389,
+      "sold_date": "2026-09-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/117425844366",
+      "source": "ebay",
+      "notes": "shipping 20.00; title: 'Brand New Mars Mod' - MARS-modified unit",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-09-26",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/287528953401",
+      "source": "ebay",
+      "notes": "free shipping; title: IC-2730A 50W",
+      "flags": []
+    }
+  ]
+}
