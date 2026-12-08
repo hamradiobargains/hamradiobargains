@@ -1,0 +1,112 @@
+{
+  "model": "Heathkit HP-23",
+  "slug": "heathkit-hp-23",
+  "searched_at": "2026-12-08T17:59:28-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'heathkit hp-23', page 1. 10 kept comps (solid). Exact HP-23 only — HP-23A/B/C excluded as different models. Dropped 3 best-offer-accepted (366571274531, 178536284475, 198533497472 — last also Parts Only/as-is), dropped 1 parts-only (178483436517, $80, untested). Excluded bundles where the HP-23 is only part of the sale (SB-600 speaker combos 278429844514 and 168761765775, HW-100/SB-102/SB-110 radio bundles, SB-600+HP-23 parts lot), the Stancor power transformer 800723236516, cables, manuals, and upgrade PCBs/kits. OUTLIERS: 168885162672 $49.99 and 327380730780 $39.99 vs ~$120 median of the rest.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/820454724446",
+    "site": "ebay",
+    "ask": 119.95,
+    "shipping": 21.95
+  },
+  "comps": [
+    {
+      "price": 119.99,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188433583210",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $20.00.",
+      "flags": []
+    },
+    {
+      "price": 119.94,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940123419947",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: 'REPAIRED, BENCH TESTED AND WORKING GREAT'. Shipping $25.30.",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168885162672",
+      "source": "ebay",
+      "notes": "OUTLIER: $49.99 vs ~$120 median for the rest. Fixed price. Title: 'w/ On/Off Switch, Bias Adjust'. Shipping $8.00.",
+      "flags": []
+    },
+    {
+      "price": 169.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307178809095",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Restored Upgraded'. Shipping $34.06.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 135.95,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940065936424",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: 'w/UPGRADE CIRCUIT BOARD; WORKING NICELY'. Shipping $25.30.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 129.5,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940044171303",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Title: 'REPAIRED, BENCH TESTED'. Shipping $25.30.",
+      "flags": []
+    },
+    {
+      "price": 119.95,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940021668819",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: 'COMPONENT UPGRADE, BENCH TESTED'. Shipping $13.34.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 110.0,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168785843310",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Excellent working condition'. Shipping $29.70.",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327383424902",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'WORKS'. Shipping $29.99.",
+      "flags": []
+    },
+    {
+      "price": 39.99,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327380730780",
+      "source": "ebay",
+      "notes": "OUTLIER: $39.99 vs ~$120 median for the rest. Fixed price. Shipping $24.99.",
+      "flags": []
+    }
+  ]
+}
