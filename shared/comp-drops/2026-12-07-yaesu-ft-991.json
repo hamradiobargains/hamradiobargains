@@ -1,0 +1,52 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Named extra from Leo's stored prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991, never the FT-991A. The ad is GONE (opened once today). One eBay sold search 'Yaesu FT-991' 2026-12-07, page 1 only (48 rows): 39 titled FT-991A were excluded. 4 kept - thin/borderline (the title does not show whether a seller's FT-991 is really the A model; identity follows hardware, so treat these four as UNCERTAIN). Dropped 2 Best-offer-accepted: 800647647024 $650, 117399359206 $1000. Excluded: 318849980696 'FT-991M' $900 (identity unclear), 386411316648 GPS accessory $62.70, 192037858843 manual $17.95. No parts or Read Description sales. Outlier kept: 128049506826 $990. For reference only: comps.json YAESU FT-991 count 4 median 748.33 (2026-11-11) and 'YAESU FT-991 (ORIGINAL, NOT FT-991A)' count 3 median 720 (2026-11-11). Trigger ask $600 firm (from the stored prompt; ad gone).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 990,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "shipping 39.99; OUTLIER: 1.52x the median (650) of the other kept comps; title says FT-991 but hardware (A or non-A) not shown",
+      "flags": []
+    },
+    {
+      "price": 586,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128169070600",
+      "source": "ebay",
+      "notes": "shipping 45.00; title 'ft-991'",
+      "flags": []
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "shipping 139.86; title FT-991",
+      "flags": []
+    },
+    {
+      "price": 650,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800686253602",
+      "source": "ebay",
+      "notes": "shipping 20.27; title FT-991",
+      "flags": []
+    }
+  ]
+}
