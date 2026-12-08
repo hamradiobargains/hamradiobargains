@@ -1,0 +1,25 @@
+{
+  "model": "Alinco DJ-C4T",
+  "slug": "alinco-dj-c4t",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Alinco DJ-C4T' 2026-12-07, page 1 only (1 row). 1 kept - THIN. No dropped sales. Trigger: live, Open box ('Unused New'), title ends 'READ' (seller description not read), $249.90 or Best Offer plus $12.53, 30-day returns seller pays, seller 99.8% positive (2.1K items sold). Ledger had no DJ-C4T entry.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/920225179510",
+    "site": "ebay",
+    "ask": 249.9,
+    "shipping": 12.53
+  },
+  "comps": [
+    {
+      "price": 249.9,
+      "sold_date": "2026-11-25",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/920139532198",
+      "source": "ebay",
+      "notes": "shipping 12.53; title: Vintage Alinco DJ-C4T UHF NOS New In Box; looks like an earlier sale of the same seller's listing (same price)",
+      "flags": []
+    }
+  ]
+}
