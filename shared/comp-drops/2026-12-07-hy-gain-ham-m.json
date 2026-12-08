@@ -1,0 +1,15 @@
+{
+  "model": "Hy-Gain HAM-M",
+  "slug": "hy-gain-ham-m",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Hy-Gain HAM-M' 2026-12-07, page 1: 2 rows, both parts (287347903604 rotor motor cap $9; 145333847687 Tailtwister item $22.95), no HAM-M unit sales. 0 usable comps, not comped from the search. For reference only (not a comp, not copied into a ledger block): comps.json has CDE HAM-M count 2, median 185, dated 2026-11-22 (count under 3, so not a ledger hit). Trigger: live Used, no returns, seller 99.4% positive (4.1K items sold). Spelling variants not tried.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/801012122169",
+    "site": "ebay",
+    "ask": 174.99,
+    "shipping": 34.2
+  },
+  "comps": []
+}
