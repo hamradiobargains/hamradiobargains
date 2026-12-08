@@ -1,0 +1,81 @@
+{
+  "model": "Astatic D-104",
+  "slug": "astatic-d-104",
+  "searched_at": "2026-12-08T19:32:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "7 kept, median 70.00, low 39.99, high 150.00. Solid. eBay sold search 'astatic d-104 microphone' page 1 (many results; the D-104 family has many variants, so identity is UNCERTAIN). Kept: complete D-104 mics on a stand/base, plain D-104 titles. Dropped: Best offer accepted x3 (336912505628 $55.99; 168899161891 $49.95; 327456471488 $179.00); parts-only (960275103175 $35.00, title ends 'Parts O...'); Night Eagle / Silver Eagle / President / D104M6B variants excluded as different variants (e.g. 920200077511 $91.00, 257876593407 $127.50, 336917301156 $265.00); kits, elements, felts, stands alone, flags, screws excluded; 327490893643 ($110.00, title cut off) not used. Trigger ad 1786581 is a D-104 Hi-Z mic, $95 shipped CONUS, 'No returns due to parts changers'. Same-model second ad: https://swap.qth.com/view_ad.php?counter=1786577 (D-104 Silver Eagle base with standard D-104 head, Hi-Z, preamp removed, $95 shipped, same seller, same no-returns wording); no serials shown, possible cross-post not applicable (different bases). Outliers: https://www.ebay.com/itm/137980666534, https://www.ebay.com/itm/800753658264.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786581",
+    "site": "qth",
+    "ask": 95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 150,
+      "sold_date": "2026-12-07",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/137980666534",
+      "source": "ebay",
+      "notes": "OUTLIER: 2.40x the median (62.50) of the other kept comps. Title: T-UG9-D104 crystal mic, 4-pin grip-to-talk, amplifier. Shown shipping $6.60.",
+      "flags": []
+    },
+    {
+      "price": 55,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227616253629",
+      "source": "ebay",
+      "notes": "D-104 on T-UG8 base, 5-pin connector. Shown shipping $15.00.",
+      "flags": []
+    },
+    {
+      "price": 70,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137960370427",
+      "source": "ebay",
+      "notes": "D-104 lollipop on T-UG8 amplified base. Free or no shipping shown.",
+      "flags": []
+    },
+    {
+      "price": 129.99,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800753658264",
+      "source": "ebay",
+      "notes": "OUTLIER: 2.08x the median (62.50) of the other kept comps. Black/chrome D-104 desk mic. Shown shipping $10.23.",
+      "flags": []
+    },
+    {
+      "price": 70,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237130890437",
+      "source": "ebay",
+      "notes": "D-104 on T-UG9 stand, 4-pin cord. Shown shipping $19.95.",
+      "flags": []
+    },
+    {
+      "price": 49,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920200118120",
+      "source": "ebay",
+      "notes": "Title: Astatic D104 Power Microphone. Shown shipping $6.98.",
+      "flags": []
+    },
+    {
+      "price": 39.99,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307309107640",
+      "source": "ebay",
+      "notes": "Title says silver D-104 on T-UG8 stand, untested. Shown shipping $12.00.",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
