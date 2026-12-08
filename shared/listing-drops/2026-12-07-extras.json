@@ -1,0 +1,251 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-07",
+  "ran_at": "2026-12-07T18:46:31-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-07 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-06-extras.json, ran_at 2026-12-06T18:46:32-05:00): 2026-12-07-eham.json (05:53; no extras list; eHam not opened), 2026-12-07-qth.json (14:52; extras list, 22 IDs), 2026-12-07-ebay.json (17:57; 8 'over cap' items used as extras). Previous CARRIED OVER (16) at the front; no previous BACKLOG CARRY. Named extra from Leo (stored task prompt): QTH 1783910 (Yaesu '991', $600 firm) treated as the ORIGINAL FT-991 (Leo's ruling; never FT-991A): ad GONE (opened once); one FT-991 sold search run as instructed (4 kept, UNCERTAIN identity; FT-991A rows excluded); URL already in dropped-urls.json so not appended again. Queue: 16 carry-overs + 1783910 + 22 fresh QTH extras (1786581 and 1786577 are two D-104 mics) + 6 fresh eBay extras with item numbers (TM281A and MFJ-901B were named in the eBay drop with no item number, so they cannot be queued or carried). Worked: 21 triaged (9 QTH carry-overs incl. 1786434, 7 eBay carry-overs, 1783910, 1786532, 1786536, 1786525, 1786546 and eBay 307323257918). Live 18, gone 3: QTH 1786434, QTH 1783910, eBay 860210175593 (sold today 2:36 PM). eBay sold searches used 15 of 15, in queue order: MFJ-989C (10 kept), CDE AR-33 (1), Icom IC-28H (5), Yaesu G-800DXA (12), Yaesu SP-5 (8), Yaesu DMU-2000 (6), SVP SV-DXSS (0 results), Kenwood MC-60 (30), Hy-Gain HAM-M (0 usable), Comet CAT-300 (6), Icom IC-2730 (7), Kenwood TM-201A (2), Yaesu FTC-2003 (0 results), Alinco DJ-C4T (1), Yaesu FT-991 (4). Ledger hits, no search (5 comp files, worked after the cap because they cost no search): IC-718, Ten-Tec Omni C, Elecraft P3, MFJ-941E, VX-6R (ledger count 16, 2026-11-21). The Ten-Tec 280 PS needed no search (sold). Solid (3+ kept): 989C, IC-28H, G-800DXA, SP-5, DMU-2000, MC-60, CAT-300, IC-2730. Thin: AR-33, TM-201A, DJ-C4T, FT-991 (borderline). Zero usable: SV-DXSS, HAM-M (2 parts rows only; spelling variants not tried), FTC-2003. Outliers kept and flagged in comp files: MFJ-989C 206709780452 $400 (1.67x); G-800DXA 178498593017 $179.10 (0.44x, controller only, the closest match to the trigger); CAT-300 156011226277 $345.95 (1.71x); FT-991 128049506826 $990 (1.52x). Cross-posts: none (no serials shown); 1786581 and 1786577 are both D-104 mics at $95 but different bases, carried over. Condition/modification wording verbatim in work_flag: 1786497 'the meter doesn't work'; 1786498 'Sold as is'; 1786546 'needs a couple of things fixed ... Selling AS IS'; 336931557230 'For parts or not working'; VX-6R 307323257918 'w/MARS mod' (transmit-modification wording); 920225179510 title ends 'READ' (UNCERTAIN, description not read); 1786479 DMU-2000 vs DMU-7000 identity UNCERTAIN. A MARS-modified IC-2730A comp (117425844366) is flagged modified in its comp file. Also seen in carried-over QTH ads read today: 1786540 'No returns', 1786581/1786577 'No returns due to parts changers', 1786586 'no returns'. Skipped: none for lack of price. Comp-file notes: MC-60A sales were kept out of the MC-60 comps; IC-2730 comps are all titled IC-2730A (treated as the same radio, UNCERTAIN). Seller rule for eBay extras: all passed (>=95% positive; item pages show items-sold counts of 95 to 20K, and 91 ratings on the VX-6R seller); item descriptions (seller iframe) were not read. Method: QTH ads read same-origin in Leo's Chrome about 4.5 s apart (ad pages fetched, not navigated); eBay signed in as Leo, item pages and searches one at a time, 15+ s apart, page 1 only, no challenge or CAPTCHA; eHam not opened. Comp-file searched_at values are approximate. found_at = date of the source drop. Timestamps -05:00 (EST). CARRIED OVER (24, in this order; the 19 QTH ones were opened once today and read live but not comped because the cap was reached, the 5 eBay ones were never opened): 1786596, 1786519, 1786515, 1786513, 1786533, 1786516, 1786544, 1786540, 1786504, 1786522, 1786553, 1786549, 1786581, 1786577, 1786600, 1786586, 1786541, 1786542, 1786528, 267866365311, 366866408977, 198852054592, 366866408902, 960285196942. Prices seen today for the QTH carry-overs: 1786596 Flex Maestro A $700 shipped; 1786519 OM Power OM2000+ $2300 (or $2800 with spare tube), meet up to 200 miles from Bakersfield CA; 1786515 RF2K-S new in box $4000; 1786513 Henry 4006A 6m $5,900 buyer transports; 1786533 Green Heron GH Everyware $795 plus shipping; 1786516 Icom AT-180 + SM-20 $225 ('***Sale Pending***'); 1786544 Icom AT-150 $125 pickup or you ship; 1786540 MFJ-939Y $120 shipped ('No returns'); 1786504 Alpha Delta DX-EE $150 shipped OBO; 1786522 Tokyo HY-Power HL-35V $100 plus shipping; 1786553 Xtronic XDC-4SO coupler $100 shipped; 1786549 Drake WV-4 $100 shipped; 1786581 and 1786577 D-104 mics $95 shipped each; 1786600 Collins 270G-1 speaker $260 plus shipping; 1786586 Kenwood KMC-22 new $25 shipped or best offer; 1786541 Icom RC-28 $175 shipped; 1786542 SharkRF M1KE $275 shipped; 1786528 Ten-Tec 302R keypad $150 pickup. eBay carry-over names and asks (from the 2026-12-07 ebay drop, asks not recorded there): 267866365311 Yaesu FTM-300D, 366866408977 Untested TRIO TS-820X, 198852054592 Elecraft T1, 366866408902 Standard C5000, 960285196942 Yaesu FT-1900R. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786497",
+      "site": "qth",
+      "title": "MFJ-989C antenna tuner",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Seller: 'MFJ-989C antenna tuner - works well.' 'It was painted by the previous owner, looks pretty good.' Asking $200 plus shipping (shipping amount not stated; Pirate Ship). comps: mfj-989c, 10 kept, median 239.5",
+      "work_flag": "USPS beat the box up when it was shipped to me so the meter doesn't work and had to be clicked back into place. I used an external meter so I never bothered to fix it.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786493",
+      "site": "qth",
+      "title": "CDE AR-33 rotor (new, no control box)",
+      "price": 100,
+      "shipping": 25,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Seller: 'CDE New AR-33 Rotor, no control box. This is a five wire rotor.' $100 picked up or shipped to lower 48 for $125. comps: cde-ar-33, 1 kept (thin), median 60",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786498",
+      "site": "qth",
+      "title": "Icom IC-28H 2 meter transceiver",
+      "price": 90,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Seller: 'Sold as is. Asking $90. Shipping to lower 48' (ad text read as $90 shipped). comps: icom-ic-28h, 5 kept, median 79.99",
+      "work_flag": "Sold as is",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786481",
+      "site": "qth",
+      "title": "Yaesu G-800DXA controller only with manual",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Seller: 'Yaesu G-800DXA controller with Manual. $100 plus shipping' (shipping amount not stated). Controller only, no rotator. comps: yaesu-g-800dxa, 12 kept, median 401 (mostly full rotator sets; the one controller-only comp is an OUTLIER at 179.10)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786431",
+      "site": "qth",
+      "title": "Yaesu SP-5 filtered desk speaker",
+      "price": 130,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Seller: 'Excellent condition, no scratches.' $130 picked up or plus shipping. comps: yaesu-sp-5, 8 kept, median 87.48",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786434",
+      "site": "qth",
+      "title": "Icom RC-28 remote encoder",
+      "price": 180,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "no longer live ('The ad number you specified is no longer in our system'). Ask $180 as recorded yesterday. not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786479",
+      "site": "qth",
+      "title": "Yaesu DMU-2000 (body says DMU-7000)",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Title DMU-2000; body: 'Like New Yaesu DMU-7000 with manual. In excellent shape.' 'Scope Board not included.' $150 plus shipping (amount not stated). comps: yaesu-dmu-2000, 6 kept, median 425",
+      "work_flag": "UNCERTAIN: model identity (title DMU-2000, body says DMU-7000); 'Scope Board not included'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786483",
+      "site": "qth",
+      "title": "SVP SV-DXSS receive antenna system (KD9SV DXpedition 4-port)",
+      "price": 275,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Asking $275 plus shipping (amount not stated). not comped: eBay sold search 'SVP SV-DXSS' returned 0 results (comps file shows empty comps)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786474",
+      "site": "qth",
+      "title": "Kenwood MC-60 microphone",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Seller: 'Excellent condition ... Cosmetically in exc cond. $100 which will include shipping.' comps: kenwood-mc-60, 30 kept, median 97 (MC-60A sales excluded)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (treated as original FT-991 per Leo's ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "no longer live (checked once today; also gone yesterday). Ask $600 firm as given in the stored prompt. comps: yaesu-ft-991, 4 kept (UNCERTAIN identity of sellers' FT-991 titles), median 713.33; FT-991A figures not used",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786532",
+      "site": "qth",
+      "title": "Icom IC-718",
+      "price": 395,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. Seller: 'Icom IC-718 in nice condition' ... '$395 Shipped'. comps: ledger hit (icom-ic-718, median 439.99, count 27, 2026-11-09)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786536",
+      "site": "qth",
+      "title": "Ten-Tec Omni C with optional filtering",
+      "price": 375,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. Seller: 'Ten-Tec Omni C with optional Filtering. Very nice condition and works great! $375 shipped/insured'. comps: ledger hit (ten-tec-omni-c, median 300, count 3, 2026-12-04)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786525",
+      "site": "qth",
+      "title": "Elecraft P3 panadapter (SVGA + TXMON w/ 2KW sensor)",
+      "price": 800,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. Seller: 'in excellent condition with both options installed'. 'Asking $800 / or your reasonable offer (pickup or you ship.)' comps: ledger hit (elecraft-p3, median 549.99, count 11, 2026-11-15)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786546",
+      "site": "qth",
+      "title": "MFJ-941E 300 W manual tuner",
+      "price": 45,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. $45 shipped (CONUS). comps: ledger hit (mfj-941e, median 127.5, count 12, 2026-11-23)",
+      "work_flag": "Tuner works but needs a couple of things fixed. For ... assuming the capacitor plates needs alignment. Selling AS IS.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.ebay.com/itm/801012122169",
+      "site": "ebay",
+      "title": "CDE / Hy-Gain HAM-M Series 5 antenna rotator",
+      "price": 174.99,
+      "shipping": 34.2,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Condition: Used. Seller does not accept returns. Seller description not read. comps: hy-gain-ham-m, 0 usable (not comped)",
+      "work_flag": "",
+      "seller_feedback": "99.4% positive (4.1K items sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366864140937",
+      "site": "ebay",
+      "title": "Comet CAT-300 antenna tuner SWR/power meter",
+      "price": 380.07,
+      "shipping": 85,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Condition: Used; title 'Tested Working'. 30-day returns, buyer pays return shipping. Shipping eBay SpeedPAK Expedited. comps: comet-cat-300, 6 kept, median 223.5 (1 OUTLIER)",
+      "work_flag": "",
+      "seller_feedback": "100% positive (479 items sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/198849087980",
+      "site": "ebay",
+      "title": "Icom IC-2730 dual band transceiver",
+      "price": 370,
+      "shipping": 47.22,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Condition: Used 'Good - Just fine'. $370 or Best Offer. 60-day returns, seller pays return shipping. Shipping eBay SpeedPAK Expedited. comps: icom-ic-2730, 7 kept, median 349.99 (comps titled IC-2730A)",
+      "work_flag": "",
+      "seller_feedback": "99.5% positive (20K items sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920225306379",
+      "site": "ebay",
+      "title": "Kenwood TM-201A 2 m FM mobile 25 W",
+      "price": 40,
+      "shipping": 10.23,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Condition: Used. $40 or Best Offer. Seller does not accept returns. comps: kenwood-tm-201a, 2 kept (thin), median 53.75",
+      "work_flag": "",
+      "seller_feedback": "100% positive (95 items sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/336931557230",
+      "site": "ebay",
+      "title": "Yaesu FTC-2003 VHF FM mono band transceiver with NC-1A charger",
+      "price": 40,
+      "shipping": 11.95,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Condition: 'For parts or not working'. $40 or Best Offer. Seller does not accept returns. not comped: eBay sold search 'Yaesu FTC-2003' returned 0 results",
+      "work_flag": "For parts or not working",
+      "seller_feedback": "100% positive (4.0K items sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860210175593",
+      "site": "ebay",
+      "title": "Ten-Tec Model 280 power supply",
+      "price": 49.99,
+      "shipping": 0,
+      "found_at": "2026-12-06",
+      "condition_notes": "no longer live (page says 'This listing sold on Mon, Dec 7 at 2:36 PM', sold at $49.99). not comped: sold before it could be worked",
+      "work_flag": "",
+      "seller_feedback": "100% positive"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920225179510",
+      "site": "ebay",
+      "title": "Alinco DJ-C4T UHF micro transceiver, NOS new in box",
+      "price": 249.9,
+      "shipping": 12.53,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Condition: Open box 'Unused New'. $249.90 or Best Offer. 30-day returns, seller pays return shipping. comps: alinco-dj-c4t, 1 kept (thin), median 249.90",
+      "work_flag": "Title ends 'READ' (seller description not read; UNCERTAIN what it discloses)",
+      "seller_feedback": "99.8% positive (2.1K items sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/307323257918",
+      "site": "ebay",
+      "title": "Yaesu VX-6R tri band w/MARS mod, cradle, speaker mic, batteries",
+      "price": 299,
+      "shipping": 6.41,
+      "found_at": "2026-12-06",
+      "condition_notes": "live. Condition: Used. $299 or Best Offer. 30-day returns, buyer pays return shipping. comps: ledger hit (yaesu-vx-6r, median 236.44, count 16, 2026-11-21)",
+      "work_flag": "Yaesu VX-6R Tri Band Submersible w/MARS mod*Cradle*Speaker Mic*Batteries - Black",
+      "seller_feedback": "100% positive (91 ratings, 44 items sold)"
+    }
+  ]
+}
