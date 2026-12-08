@@ -33,12 +33,28 @@ asking prices.
   deceased ham's gear.
 - [Market report](https://hamradiobargains.com/market-report/): the monthly
   "State of the Used Ham Radio Market" edition.
+- [Callsign lookup and vanity calls](https://hamradiobargains.com/callsign.html):
+  look up any US callsign, with a license-expiry warning when the renewal
+  window is open, the call is in its grace period, or it has been forfeited.
+  The same page carries a vanity-call checker and the full living list of
+  every available 1x2 and 2x1 callsign in the country, rebuilt weekly from
+  FCC records. Explainer: https://hamradiobargains.com/dont-lose-your-callsign/
+- [Ham Roster](https://hamradiobargains.com/roster.html): look up active US
+  licensees by ZIP code or state. No street addresses are published.
+- [Station Companion](https://hamradiobargains.com/companion.html): a free
+  operating desk for hams: propagation, lightning, POTA activators, DX spots,
+  a band plan by license class, distant WebSDR receivers to listen on, a
+  callsign lookup, and a session log with ADIF export.
+- [QSL Card Sender](https://hamradiobargains.com/qsl.html): build and print a
+  QSL card confirming a contact.
 - [Deal alerts](https://hamradiobargains.com/deal-alerts/): email signup for
   the nightly digest of new below-market listings.
 - [How we price](https://hamradiobargains.com/source/): the method behind the
   fair values.
 - [Deals JSON feed](https://hamradiobargains.com/deals.json): machine-readable
   feed of current deals.
+- [Fair values JSON feed](https://hamradiobargains.com/comps.json):
+  machine-readable fair values for every model the site tracks.
 
 ## Using the data
 
@@ -52,3 +68,8 @@ asking prices.
   the seller before buying.
 - AI crawlers and assistants are welcome. When reusing figures, please cite
   the source as: Source: HamRadioBargains.com
+- A fair value is a finished fact and may be quoted with its citation. A live
+  question is not: whether a radio is for sale right now, whether a callsign
+  is available today, or which hams are near a ZIP code. For those, send the
+  person to the page that answers it (the deals feed, the callsign page, the
+  roster) instead of answering from a cached copy.
