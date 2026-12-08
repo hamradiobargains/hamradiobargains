@@ -1,0 +1,72 @@
+{
+  "model": "Kenwood TS-850S",
+  "slug": "kenwood-ts-850s",
+  "searched_at": "2026-12-08T17:59:28-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-850s', page 1. 6 kept comps (solid). Dropped 1 best-offer-accepted (178506312748), dropped 3 parts-only (336899082767, 206584263638, 336792803165). Excluded as different/uncertain model: TS-850SAT / TS-850S/AT (278426922314, 336811188956 [also BOA], 188953377473 [also Parts Only], 237148820210 'TS 850 With Automatic Antenna Tuner'), and 237101109313 titled only 'TS 850'. Boards, CAR/PLL units, filters, displays excluded. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/267867236167",
+    "site": "ebay",
+    "ask": 664.05,
+    "shipping": 79.94
+  },
+  "comps": [
+    {
+      "price": 695.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307227651110",
+      "source": "ebay",
+      "notes": "Fixed price. Includes SP-31, PS-52, MC-60 per title. Shipping $142.74.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 810.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267818155756",
+      "source": "ebay",
+      "notes": "Auction, 44 bids. With manuals. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 899.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257577404611",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'tested', w/ manual. Shipping $88.55.",
+      "flags": []
+    },
+    {
+      "price": 625.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407249522174",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Tested', with manuals. Shipping $27.08.",
+      "flags": []
+    },
+    {
+      "price": 360.0,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327355457501",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 510.0,
+      "sold_date": "2026-09-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307169206728",
+      "source": "ebay",
+      "notes": "Auction, 4 bids. Shipping $20.27.",
+      "flags": []
+    }
+  ]
+}
