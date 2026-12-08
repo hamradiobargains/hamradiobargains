@@ -1,0 +1,28 @@
+{
+  "model": "Elecraft KX2",
+  "slug": "elecraft-kx2",
+  "searched_at": "2026-12-08T05:55:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (latest 2026-09-11). eBay sold page 1: 1 kept, thin. Dropped 1 best-offer-accepted ($1,600, Sep 22). 0 parts-only. Everything else on page 1 was accessories (mics, cases, knobs, cables, manuals, stands).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629930",
+    "site": "eham",
+    "ask": 1350.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 1300.0,
+      "sold_date": "2026-09-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336785373956",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '+ KXAT2 Tuner + MH3 Mic + extras!'. Shipping shown +$13.96.",
+      "flags": [
+        "option_installed",
+        "extras_included"
+      ]
+    }
+  ]
+}
