@@ -1,0 +1,70 @@
+{
+  "model": "Yaesu DMU-2000",
+  "slug": "yaesu-dmu-2000",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu DMU-2000' 2026-12-07, page 1 only (8 rows). 6 kept (solid). Dropped 1 Best-offer-accepted: 800706113558 $474.95. Excluded 1 other item: 336803180310 Yaesu SCP-UNIT V3 interface $75. No parts or Read Description sales. UNCERTAIN IDENTITY: the QTH ad title says DMU-2000 but the body says 'Like New Yaesu DMU-7000 with manual ... Scope Board not included' ($150 plus shipping), so ledger was not used and this search compares to the DMU-2000. Whether the comps include the scope board is not shown in the search titles.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786479",
+    "site": "qth",
+    "ask": 150,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 477.7,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336897386356",
+      "source": "ebay",
+      "notes": "shipping 39.00",
+      "flags": []
+    },
+    {
+      "price": 399,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287725507999",
+      "source": "ebay",
+      "notes": "shipping 22.34",
+      "flags": []
+    },
+    {
+      "price": 474.99,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880091394430",
+      "source": "ebay",
+      "notes": "shipping 29.98",
+      "flags": []
+    },
+    {
+      "price": 300,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287607154139",
+      "source": "ebay",
+      "notes": "shipping 18.00",
+      "flags": []
+    },
+    {
+      "price": 400,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198562128896",
+      "source": "ebay",
+      "notes": "shipping 34.50",
+      "flags": []
+    },
+    {
+      "price": 450,
+      "sold_date": "2026-09-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128077942479",
+      "source": "ebay",
+      "notes": "shipping 25.12",
+      "flags": []
+    }
+  ]
+}
