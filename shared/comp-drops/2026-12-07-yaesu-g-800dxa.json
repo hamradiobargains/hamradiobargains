@@ -1,0 +1,124 @@
+{
+  "model": "Yaesu G-800DXA",
+  "slug": "yaesu-g-800dxa",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu G-800DXA' 2026-12-07, page 1 only (21 rows). 12 kept (solid). Dropped 3 Best-offer-accepted: 287763649079 $20 (controller, working), 168613732218 $200, 206690158827 $429.99. Excluded 6 other models: Yaesu G-450ADC rows (267099372217, 267697671378, 407229269714, 126147861906, 267713261928) and 40M-WP 317526755569. No parts or Read Description sales. Most kept comps are full rotator + control box sets; trigger listing (QTH 1786481) is CONTROLLER ONLY with manual, $100 plus shipping, so only the one outlier comp (controller only) matches the trigger. Outlier kept: 178498593017 $179.10. Ledger date 2026-10-30 (38 days, stale) so searched.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786481",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 463.89,
+      "sold_date": "2026-11-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/227277427828",
+      "source": "ebay",
+      "notes": "free shipping; rotator + controller",
+      "flags": []
+    },
+    {
+      "price": 513.22,
+      "sold_date": "2026-11-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/135218242658",
+      "source": "ebay",
+      "notes": "shipping 90.00; Japan 100V version per title",
+      "flags": []
+    },
+    {
+      "price": 538.9,
+      "sold_date": "2026-11-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/395406450726",
+      "source": "ebay",
+      "notes": "shipping 270.00; Japan 100V version per title",
+      "flags": []
+    },
+    {
+      "price": 353.93,
+      "sold_date": "2026-11-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/135565270804",
+      "source": "ebay",
+      "notes": "shipping 110.00; 100V per title",
+      "flags": []
+    },
+    {
+      "price": 360,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880147115709",
+      "source": "ebay",
+      "notes": "shipping 34.23",
+      "flags": []
+    },
+    {
+      "price": 396,
+      "sold_date": "2026-11-18",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/365151710206",
+      "source": "ebay",
+      "notes": "shipping 80.00; 100V per title",
+      "flags": []
+    },
+    {
+      "price": 405,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198754802628",
+      "source": "ebay",
+      "notes": "free shipping; title: rotator and controller system",
+      "flags": []
+    },
+    {
+      "price": 462,
+      "sold_date": "2026-11-04",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/306649696282",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 397,
+      "sold_date": "2026-10-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/358865806518",
+      "source": "ebay",
+      "notes": "shipping 50.00",
+      "flags": []
+    },
+    {
+      "price": 179.1,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178498593017",
+      "source": "ebay",
+      "notes": "free shipping; OUTLIER: title says 'Controller Only' (0.44x the median of the other kept comps); this is the closest comp to the trigger listing, which is controller only",
+      "flags": []
+    },
+    {
+      "price": 389.8,
+      "sold_date": "2026-10-23",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/168625761181",
+      "source": "ebay",
+      "notes": "shipping 100.00",
+      "flags": []
+    },
+    {
+      "price": 463.48,
+      "sold_date": "2026-09-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/227400863611",
+      "source": "ebay",
+      "notes": "shipping 71.25",
+      "flags": []
+    }
+  ]
+}
