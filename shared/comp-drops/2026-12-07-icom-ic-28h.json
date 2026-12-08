@@ -1,0 +1,63 @@
+{
+  "model": "Icom IC-28H",
+  "slug": "icom-ic-28h",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Icom IC-28H' 2026-12-07, page 1 only (6 rows). 5 kept (solid; two look like duplicates of one listing, flagged). Dropped 1 Best-offer-accepted: 147605937034 $80. No parts or Read Description sales. Ledger date 2026-09-28 was stale (70 days). Trigger: seller says 'Sold as is', $90 with shipping to lower 48 per ad.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786498",
+    "site": "qth",
+    "ask": 90,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 100,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820325658698",
+      "source": "ebay",
+      "notes": "shipping 14.53",
+      "flags": []
+    },
+    {
+      "price": 79.95,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298714124603",
+      "source": "ebay",
+      "notes": "shipping 14.60",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398422214763",
+      "source": "ebay",
+      "notes": "shipping 16.85; same seller/price/date as 398422272150",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398422272150",
+      "source": "ebay",
+      "notes": "shipping 16.85; same seller/price/date as 398422214763 (likely two units of a multi-quantity listing)",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-09-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398407876110",
+      "source": "ebay",
+      "notes": "shipping 13.85",
+      "flags": []
+    }
+  ]
+}
