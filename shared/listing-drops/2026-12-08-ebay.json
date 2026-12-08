@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-08",
+  "ran_at": "2026-12-08T17:59:28-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, page 1 only (cap filled on page 1; browse page shows no listing times). Window since previous ebay run 2026-12-07T17:57:08-05:00. Signed in as Leo, no challenges. None of the picks are in dropped-urls. Seller rule: 8 checked, 8 passed. 8 candidates (cap): 3 ledger hits (IC-718, MC-60, MFJ-941E), 5 eBay sold searches (TS-480HX, TS-850S, MFJ-949E, Turner +2, Heathkit HP-23). Not picked: Parts Only items (Yaesu FT-901DM, Drake MN-4, Heathkit HW-12, Kenwood R-599, Command Technologies Commander II, Typhoon 150, etc.), tubes/boards/manuals/cables/accessories, receivers (DX-394, HR-1680), broadcast/FM transmitters, commercial/military gear (Racal PRC-139, Barrett 911 ATU), 10m export radio (Ranger RCI-2970N3), hotspots/SDR dongles, Mirage dual-band handheld amp (no model number in title); over cap: Icom IC-705 + Xiegu GPA100 + JPC-350 bundle 267867236661, Heathkit AT-1 287787803143, AM-Comm CSS-1 DSP speaker 336934497920, Heathkit HD-15 phone patch. Item descriptions (seller iframe) were not read.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/237236289216",
+      "site": "ebay",
+      "title": "KENWOOD TS 480HX HF 50MHZ TRANSCEIVER W/ MB 480M BRACKET",
+      "price": 1250.0,
+      "shipping": 60.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Includes MB-480M bracket per title. No seller condition notes shown; item description not read.",
+      "work_flag": "",
+      "seller_feedback": "99.4% (7136 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267867236167",
+      "site": "ebay",
+      "title": "Kenwood TS-850S HF Transceiver Ham Radio Tested Working Extras DRU-2, VS-2, SSB",
+      "price": 664.05,
+      "shipping": 79.94,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Title: tested working; extras DRU-2, VS-2, SSB (filter). Or Best Offer.",
+      "work_flag": "",
+      "seller_feedback": "100% (500 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257890701704",
+      "site": "ebay",
+      "title": "ICOM IC-718 HF All Band Ham Radio Transceiver w/ DSP, Original Box, Mic & Manual",
+      "price": 549.99,
+      "shipping": 15.1,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Seller notes: great stock condition, includes original box, manual, mic, power cord; has DSP; non-smoking home. Bought as a receive radio. Or Best Offer.",
+      "work_flag": "",
+      "seller_feedback": "100% (2434 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900156327491",
+      "site": "ebay",
+      "title": "mfj-949e deluxe versa tuner II",
+      "price": 175.0,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Seller notes: 'No issues. Works as it should'. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (1706 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900156278006",
+      "site": "ebay",
+      "title": "MFJ Tuner 941E",
+      "price": 155.0,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Seller notes: 'Used in working condition'. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (1706 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900156159742",
+      "site": "ebay",
+      "title": "Kenwood MC-60 Desk Mic",
+      "price": 140.0,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Seller notes: 'Used, Estate. Works fine, Like New'. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (1706 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147720324953",
+      "site": "ebay",
+      "title": "Turner +2 Desk Microphone Made in USA",
+      "price": 49.95,
+      "shipping": 8.75,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Seller notes: 'In Clean condition this is a somewhat Rare later version untested see description'.",
+      "work_flag": "untested",
+      "seller_feedback": "100% (11333 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/820454724446",
+      "site": "ebay",
+      "title": "Vintage HeathKit HP-23 AC Power Supply Limited Testing Nice!",
+      "price": 119.95,
+      "shipping": 21.95,
+      "found_at": "2026-12-08",
+      "condition_notes": "eBay condition: Used. Seller notes: 'Great Exterior Cosmetics Limited Testing'.",
+      "work_flag": "Limited Testing",
+      "seller_feedback": "100% (5510 ratings)"
+    }
+  ]
+}
