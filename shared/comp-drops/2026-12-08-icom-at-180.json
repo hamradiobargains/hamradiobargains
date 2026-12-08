@@ -1,0 +1,92 @@
+{
+  "model": "Icom AT-180",
+  "slug": "icom-at-180",
+  "searched_at": "2026-12-08T19:10:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "8 kept, median 270.00, low 229.00, high 379.95. Solid. eBay sold search 'icom at-180' page 1, Icom AT-180 tuner only (no brackets, cables alone, manuals). Dropped: 1 Best offer accepted (198805564667, $249.00); 1 parts-only (327388319481, $42.00 +$14.99, 2026-10-11); 2 radio+tuner bundles (880056821513 IC-706 w/ AT-180 BOA $475; 900005757708 IC-7000 + PS + AT180 BOA $1,050); Kenwood AT-180 and mAT-180H are different products and were excluded. Trigger ad (1786516) bundles an SM-20 desk mic and cable at $225, marked '***Sale Pending***', seller pays shipping in cont 48.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786516",
+    "site": "qth",
+    "ask": 225,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 270,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned, tested",
+      "url": "https://www.ebay.com/itm/398105791935",
+      "source": "ebay",
+      "notes": "Shown shipping $53.50.",
+      "flags": []
+    },
+    {
+      "price": 270.76,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/317566627794",
+      "source": "ebay",
+      "notes": "Shown shipping $40.00.",
+      "flags": []
+    },
+    {
+      "price": 330,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377593346878",
+      "source": "ebay",
+      "notes": "Free or no shipping shown.",
+      "flags": []
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned, excellent",
+      "url": "https://www.ebay.com/itm/147579117492",
+      "source": "ebay",
+      "notes": "Shown shipping $18.00.",
+      "flags": []
+    },
+    {
+      "price": 270,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned, mint",
+      "url": "https://www.ebay.com/itm/237073927526",
+      "source": "ebay",
+      "notes": "Free or no shipping shown.",
+      "flags": []
+    },
+    {
+      "price": 379.95,
+      "sold_date": "2026-09-11",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/327298322308",
+      "source": "ebay",
+      "notes": "Brand new unit. Shown shipping $12.95.",
+      "flags": []
+    },
+    {
+      "price": 249,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/389074157849",
+      "source": "ebay",
+      "notes": "Title: tuner + cable. Shown shipping $49.00.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 229,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800528448403",
+      "source": "ebay",
+      "notes": "Title: tuner + cable. Shown shipping $49.00.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
