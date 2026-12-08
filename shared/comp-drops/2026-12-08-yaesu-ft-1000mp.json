@@ -1,0 +1,85 @@
+{
+  "model": "Yaesu FT-1000MP",
+  "slug": "yaesu-ft-1000mp",
+  "searched_at": "2026-12-08T14:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "7 kept comps (solid). Query 'yaesu ft-1000mp'; original FT-1000MP only — Mark V, Mark V Field, power supply, speaker, parts boards, knobs, ICs, transistors excluded. Dropped 1 parts-only (Dec 2, $699.95, 'Works Has Sub Display Issue', labeled Parts Only — it was also best-offer-accepted). Dropped 0 other best-offer-accepted. No outliers. Three comps (items 940080813729, 257827763104, 940037231790) are the same seller (citurlo) with an identical title, flagged possible_duplicate. Ledger miss: entries 'YAESU FT-1000MP' and 'YAESU FT-1000MP (ORIGINAL, NOT MARK V)' both exist, so exact-name match was in doubt.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786670",
+    "site": "qth",
+    "ask": 595,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 699.99,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267702117229",
+      "source": "ebay",
+      "notes": "or Best Offer listing, not marked best offer accepted; title 'Yaesu FT-1000MP HF Ham Radio Transceiver Black LSB USB CW AM'; shipping shown +$155.65",
+      "flags": []
+    },
+    {
+      "price": 659.99,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940080813729",
+      "source": "ebay",
+      "notes": "auction, 1 bid; title 'YAESU FT-1000MP HF ALL MODE TRANSCEIVER EXCEPTIONAL'; shipping shown +$33.64; same seller and title as 257827763104 and 940037231790",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 610,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257827763104",
+      "source": "ebay",
+      "notes": "auction, 21 bids; same title; shipping shown +$33.64; same seller and title as 940080813729 and 940037231790",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 620,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940037231790",
+      "source": "ebay",
+      "notes": "auction, 35 bids; same title; shipping shown +$33.90; same seller and title as 940080813729 and 257827763104",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 800,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327383574565",
+      "source": "ebay",
+      "notes": "Buy It Now; title 'yaesu ft 1000mp'; shipping shown +$105.55",
+      "flags": []
+    },
+    {
+      "price": 774.99,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198659008271",
+      "source": "ebay",
+      "notes": "Buy It Now; title 'Yaesu FT-1000MP HF Amateur All Mode Transceiver SUPEB C MY OTHER HAM RADIO iCOM'; shipping shown +$59.87",
+      "flags": []
+    },
+    {
+      "price": 780,
+      "sold_date": "2026-09-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198618788525",
+      "source": "ebay",
+      "notes": "auction, 4 bids; title 'Yaesu Ft1000mp 100 Plus Watts Very Nice Used Hf Radio Rx Tx Very Well.'; shipping shown +$80.00",
+      "flags": []
+    }
+  ]
+}
