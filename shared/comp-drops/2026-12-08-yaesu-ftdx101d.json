@@ -1,0 +1,43 @@
+{
+  "model": "Yaesu FTDX101D",
+  "slug": "yaesu-ftdx101d",
+  "searched_at": "2026-12-08T14:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "3 kept comps (solid count, but 2 are outliers). Query 'yaesu ftdx101d'. OUTLIERS: $5,800 (Brand New, Nov 30) vs $2,349 median of the other two; $1,699 (Sep 17) vs ~$4,400 median of the other two — with only 3 comps the spread is wide. Dropped 1 best-offer-accepted (FTDX101MP Open Box $3,595 — also a different model). Excluded accessories: SCU-LAN10 ($238.98), two DVI video cables ($19.99). Dropped 0 parts-only. Ledger miss: two entries 'YAESU FTDX-101D' (count 3) and 'YAESU FTDX101D' (count 12) with different numbers, so exact-name match was in doubt.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786682",
+    "site": "qth",
+    "ask": 2599,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 5800,
+      "sold_date": "2026-11-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/128149040632",
+      "source": "ebay",
+      "notes": "OUTLIER: $5,800 vs ~$2,350 for the rest; Brand New, Buy It Now; title 'Yaesu FTDX101D 100W Ham Radio Transceivers'; shipping shown +$57.19",
+      "flags": []
+    },
+    {
+      "price": 2999,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820087468641",
+      "source": "ebay",
+      "notes": "or Best Offer listing, not marked best offer accepted; title 'Yaesu FTDX 101D Amateur Ham Radio Transceiver Excellent Condition 100 Watts'; shipping shown +$87.24",
+      "flags": []
+    },
+    {
+      "price": 1699,
+      "sold_date": "2026-09-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278384904419",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,699 vs ~$4,400 for the rest; Buy It Now; title 'YAESU FTDX101D AMATEUR RADIO TRANSCEIVER TESTED and WORKING EXCELLENT COND.'; shipping shown +$29.06",
+      "flags": []
+    }
+  ]
+}
