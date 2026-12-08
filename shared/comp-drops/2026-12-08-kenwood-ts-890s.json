@@ -1,0 +1,22 @@
+{
+  "model": "Kenwood TS-890S",
+  "slug": "kenwood-ts-890s",
+  "searched_at": "2026-12-08T05:55:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 3299.0, count 3, ledger date 2026-11-12 — ledger hit — individual sales behind the median are not auditable from this file.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629941",
+    "site": "eham",
+    "ask": 3200.0,
+    "shipping": 0.0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 3299.0,
+    "low": 2998.0,
+    "high": 3495.0,
+    "count": 3,
+    "date": "2026-11-12"
+  }
+}
