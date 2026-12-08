@@ -1,0 +1,22 @@
+{
+  "model": "MFJ-941E",
+  "slug": "mfj-941e",
+  "searched_at": "2026-12-08T19:45:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "Ad: $75. ledger comps used, eBay sold search skipped — median 127.5, count 12, ledger date 2026-11-23 — ledger hit — individual sales behind the median are not auditable from this file",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786698",
+    "site": "qth",
+    "ask": 75,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 127.5,
+    "low": 81,
+    "high": 149.95,
+    "count": 12,
+    "date": "2026-11-23"
+  }
+}
