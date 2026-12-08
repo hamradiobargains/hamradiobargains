@@ -1,0 +1,141 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-08",
+  "ran_at": "2026-12-08T05:53:00-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). Two eHam page loads (classifieds pages 1 and 2), no challenge. Window since 2026-12-07T05:53:03-05:00: page 1 = ads 629933-629942, page 2 = 629922-629932; page 3 not loaded (no deep pagination), so ads 629915-629921 may be new but were not scanned. Ad 629931 is not on the public list; not opened. 629929 is a duplicate posting of the KX2 ad 629930 (only 629930 dropped). Skipped as non-candidates: Data Precision 2480 DMM (test equipment), Elecraft KRX3 sub-receiver option kit, Elecraft P3 panadapter, Elecraft K3S/0 mini remote head, Telepost LP-PAN (accessories/options), Green Heron Everyware switch-control package (switch controller), Icom 910 project parts lot (two radios as parts). 12 candidates; comp cap applied newest-first: 6 comped (2 ledger hits: Kenwood TS-890S, Elecraft K3/100; 4 eBay sold searches: IC-756PROII, CIR Astro 200, K3S/100, KX2). Not comped this run due to cap: FT-710 (629928), KXPA100, FC-40, IC-R8600, SB-200, FT-710 Field. eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629941",
+      "site": "eham",
+      "title": "TS-890S and SP-890",
+      "price": 3200.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. Kenwood TS-890S with SP-890 speaker; original owner, 'pristine', light use. Includes optional 270 Hz narrow filter, power cord, original manuals, MC-43S mic, original boxes. $3,200 plus half of exact shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629940",
+      "site": "eham",
+      "title": "ICOM IC-756PROII",
+      "price": 500.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. IC-756PRO II, 'works fine with a good display'. Includes PS-125 power supply, a non-Icom hand mic, copied manual in binder. $500 + shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629939",
+      "site": "eham",
+      "title": "Elecraft K3/100 TRANSCEIVER # 2756",
+      "price": 907.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. K3/100 SN 2756, KPA3, 2.7 SSB filter, KIO3, 'Lots of mods done on 5/2023', firmware 5.67, 'Super clean', 'Works as it should', used on CW and SSB the day of posting. Power cord and manual. $907 delivered.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629937",
+      "site": "eham",
+      "title": "FOR SALE CIR ASTRO 200 TRANSCEIVER & bvps 200 PS",
+      "price": 185.0,
+      "shipping": 85.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. Vintage 1970s CIR Astro 200 HF transceiver (10-80m, 100W PEP) with BPS 200 power supply (PS 'fully functional'). SK estate. Excellent cosmetics, powers up, WWV receive works. $185 OBO plus $85 shipping.",
+      "work_flag": "the receiver needs to be calibrated and likely needs alignment",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629935",
+      "site": "eham",
+      "title": "Elecraft K3S/100 TRANSCEIVER # 10659 WOW !",
+      "price": 2749.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. K3S/100 SN 10659 with KPA3A, KAT3A internal tuner, 2.7 SSB and 400 CW filters, KSYN3A, KIO3B, KXV3B. Comes with power cord. $2,749 delivered.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629930",
+      "site": "eham",
+      "title": "ElCraft KX2",
+      "price": 1350.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. Elecraft KX2, 'very good condition', with extra battery, cables, manual. Internal tuner not mentioned. $1,350 + shipping (amount not stated). Same ad also posted as 629929.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629928",
+      "site": "eham",
+      "title": "Yaesu FT-710 - $700",
+      "price": 700.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. 'Great condition' FT-710 (variant not stated). Asking $700; shipping not mentioned.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629926",
+      "site": "eham",
+      "title": "Elecraft KXPA100 QRP HF amplifier",
+      "price": 1248.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. KXPA100 HF/6m amplifier, 'excellent working', with power cable and coax jumper. $1,248; shipping not mentioned. Internal tuner not mentioned.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629925",
+      "site": "eham",
+      "title": "Yaesu FC-40 antenna tuner",
+      "price": 188.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-07. FC-40 automatic tuner, 'lightly used', with manual, cables, factory box. $188; shipping not mentioned.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629924",
+      "site": "eham",
+      "title": "ICOM IC-R8600",
+      "price": 1800.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-06. IC-R8600 receiver, 'Excellent shape', 'fully functional', about 2 years old, hardly used, original box. $1,800 with free shipping to continental USA. Check/money order only.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629923",
+      "site": "eham",
+      "title": "HeathKit SB-200 Amplifier With Harbach Mods",
+      "price": 500.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-06. SB-200 with Harbach power supply board, soft start and soft key mods, standby/operate switch; 10m band modified to cover 6m (80/40/20/15/6m). Two Cetron tubes, 'fully operational', excellent cosmetics, original manual. $500 plus buyer pays shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629922",
+      "site": "eham",
+      "title": "FOR SALE - Yaesu FT-710 Field",
+      "price": 800.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-08",
+      "condition_notes": "Posted 2026-12-06. FT-710 Field, 'works well', original box and all included accessories, plus SD card. $800 shipped.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
