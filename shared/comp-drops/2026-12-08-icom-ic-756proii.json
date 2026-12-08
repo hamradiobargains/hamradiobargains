@@ -1,0 +1,36 @@
+{
+  "model": "Icom IC-756PROII",
+  "slug": "icom-ic-756proii",
+  "searched_at": "2026-12-08T05:55:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (exact entry 'ICOM IC-756PROII' count 2, dated 2026-09-26; a separate 'ICOM IC-756PRO II' entry exists but was not used under the exact-name rule). eBay sold page 1: 2 kept, thin. Dropped 1 best-offer-accepted ($679, Nov 4). Excluded 1 accessory (LED backlight kit). OUTLIER: $800 (Oct 11) is more than 1.5x the only other kept comp ($499.99) — with just two comps this is a weak flag.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629940",
+    "site": "eham",
+    "ask": 500.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 499.99,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327484086787",
+      "source": "ebay",
+      "notes": "Auction, 2 bids. Title: 'With Mic Tested'. Shipping shown +$88.55.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327352157836",
+      "source": "ebay",
+      "notes": "OUTLIER: $800 vs $499.99 for the only other kept comp. Buy It Now. Shipping shown +$75.00.",
+      "flags": []
+    }
+  ]
+}
