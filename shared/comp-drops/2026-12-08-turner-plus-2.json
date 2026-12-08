@@ -1,0 +1,27 @@
+{
+  "model": "Turner +2",
+  "slug": "turner-plus-2",
+  "searched_at": "2026-12-08T17:59:28-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin — 1 kept comp. eBay sold search for Turner +2 (eBay dropped the '+', query ran as 'turner 2 microphone'), page 1. Only titles reading 'Turner +2' were kept. Dropped 3 best-offer-accepted (800982408221, 267766712540 [also Parts Only], 820355966731), dropped 2 parts-only (377709615990 'Incomplete Parts', 147701537954 labeled Parts Only though title says 'Nice Working'). Excluded for model-identity doubt: ~20 'Turner SSB +2' / 'SSB+2' desk mic sales (roughly $26–$100) — not certain SSB+2 is the same model as the +2; Leo may want to decide. Also excluded M+2/U and JM+2/U hand mics, Plus Three, and other Turner models, plus replacement parts.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/147720324953",
+    "site": "ebay",
+    "ask": 49.95,
+    "shipping": 8.75
+  },
+  "comps": [
+    {
+      "price": 26.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128216849636",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Untested'. Shipping $9.00.",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
