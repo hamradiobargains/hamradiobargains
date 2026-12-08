@@ -1,0 +1,308 @@
+{
+  "model": "MFJ MFJ-949E",
+  "slug": "mfj-949e",
+  "searched_at": "2026-12-08T17:59:28-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'mfj 949e', page 1 (stopped at 'Results matching fewer words'). 32 kept comps (solid). Dropped 6 best-offer-accepted (287715475699, 307278211212, 168831667593, 407318956673, 377285325898, 318904715981 — the last also Parts Only), dropped 1 parts-only/as-is (840173575103, $50, 'powers on AS IS'). Excluded MFJ-924 (different model), manual, DC supply, lamp connector. OUTLIER: 800930667724 $299 (with original box) vs ~$120 median of the rest. 117430968521 and 128084511360 flagged possible_duplicate (same title, price, shipping).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/900156327491",
+    "site": "ebay",
+    "ask": 175.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 87.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257883374729",
+      "source": "ebay",
+      "notes": "Fixed price. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237220045979",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Tested Working'. Shipping $17.15.",
+      "flags": []
+    },
+    {
+      "price": 104.5,
+      "sold_date": "2026-12-02",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/237207498673",
+      "source": "ebay",
+      "notes": "Auction, 13 bids. Title: 'Tested Working'. Shipping $18.51.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920181699337",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $15.85.",
+      "flags": []
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307297468686",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $18.00.",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237200083661",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Tested Working'. Shipping $17.15.",
+      "flags": []
+    },
+    {
+      "price": 299.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800930667724",
+      "source": "ebay",
+      "notes": "OUTLIER: $299 vs ~$120 median for the rest. Fixed price. Title: '+ Original Box'. Shipping $49.00.",
+      "flags": []
+    },
+    {
+      "price": 145.0,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840142376527",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $18.00.",
+      "flags": []
+    },
+    {
+      "price": 102.5,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287722498036",
+      "source": "ebay",
+      "notes": "Auction, 11 bids. Shipping $18.51.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198792038256",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $11.14.",
+      "flags": []
+    },
+    {
+      "price": 119.95,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940087319174",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Tested Working'. Shipping $17.15.",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137928155684",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $11.96.",
+      "flags": []
+    },
+    {
+      "price": 135.0,
+      "sold_date": "2026-11-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/840122937052",
+      "source": "ebay",
+      "notes": "Fixed price. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237156347730",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $17.15.",
+      "flags": []
+    },
+    {
+      "price": 110.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307252836252",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Shipping $10.00.",
+      "flags": []
+    },
+    {
+      "price": 111.5,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287657303886",
+      "source": "ebay",
+      "notes": "Auction, 16 bids. Shipping $14.24.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880047825071",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $9.42.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117481898018",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $9.01.",
+      "flags": []
+    },
+    {
+      "price": 169.99,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206641498151",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $20.51.",
+      "flags": []
+    },
+    {
+      "price": 110.0,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267821938066",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $13.00.",
+      "flags": []
+    },
+    {
+      "price": 96.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327401770868",
+      "source": "ebay",
+      "notes": "Auction, 13 bids. Shipping $10.67.",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880019477594",
+      "source": "ebay",
+      "notes": "Fixed price. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 120.5,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287637747604",
+      "source": "ebay",
+      "notes": "Auction, 14 bids. Shipping $17.25.",
+      "flags": []
+    },
+    {
+      "price": 164.95,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227543812377",
+      "source": "ebay",
+      "notes": "Fixed price. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 149.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117430968521",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $16.70. Identical title, price and shipping to 128084511360.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 91.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287625006082",
+      "source": "ebay",
+      "notes": "Auction, 5 bids. Shipping $14.15.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128098637507",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Shipping $15.00.",
+      "flags": []
+    },
+    {
+      "price": 149.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128084511360",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $16.70. Identical title, price and shipping to 117430968521.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 120.0,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237086097971",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $10.56.",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198649070715",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $37.95.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327356755651",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $12.00.",
+      "flags": []
+    },
+    {
+      "price": 99.95,
+      "sold_date": "2026-09-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298660142510",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $18.85.",
+      "flags": []
+    }
+  ]
+}
