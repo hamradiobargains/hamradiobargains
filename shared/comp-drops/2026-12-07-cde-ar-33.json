@@ -1,0 +1,25 @@
+{
+  "model": "CDE AR-33",
+  "slug": "cde-ar-33",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'CDE AR-33' 2026-12-07, page 1 only (3 rows). 1 kept - THIN. Dropped 2 Best-offer-accepted: 287684420936 $36.95, 186445239264 $97.19 (the latter titled AR 33 TRA4, a different variant). Trigger listing is a NEW unused rotor, no control box ($100 pickup / $125 shipped); the only kept comp is a used vintage unit, so condition differs. Ledger had count 1 (2026-09-08), so searched.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786493",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 25
+  },
+  "comps": [
+    {
+      "price": 60,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377526508686",
+      "source": "ebay",
+      "notes": "shipping 18.00; Vtg CDE Autorotor AR-33 antenna rotator (title)",
+      "flags": []
+    }
+  ]
+}
