@@ -1,0 +1,106 @@
+{
+  "model": "MFJ-989C",
+  "slug": "mfj-989c",
+  "searched_at": "2026-12-07T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'MFJ-989C' 2026-12-07, page 1 only (20 rows). 10 kept (solid). Dropped 6 Best-offer-accepted sales (267858338498 $199.99, 327431378193 $175, 267824858953 $258, 800803165690 $195, 960054169240 $299.95, 227561082902 $225; 327431378193 and 800803165690 are also parts/as-is titles). Dropped 2 parts/repair/as-is sales not BOA: 168850868383 $119 (Parts Or Repair), 820295470314 $169.95 (Untested Sold As Is For Parts Or Repair). No Read Description sales. Excluded 2 accessories: 287117592070 drive belt $4.99, 196425535639 manual $8. Outlier kept: 206709780452 $400. Ledger date for this model was 2026-10-14 (54 days, stale) so searched. Trigger ask $200 plus shipping (shipping not stated); meter does not work per seller.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786497",
+    "site": "qth",
+    "ask": 200,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 239,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117551419526",
+      "source": "ebay",
+      "notes": "shipping 19.02; title: Tested Working, includes manual",
+      "flags": []
+    },
+    {
+      "price": 229,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307284372313",
+      "source": "ebay",
+      "notes": "shipping 50.63",
+      "flags": []
+    },
+    {
+      "price": 400,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206709780452",
+      "source": "ebay",
+      "notes": "shipping 22.73; OUTLIER: 1.67x the median (239) of the other kept comps",
+      "flags": []
+    },
+    {
+      "price": 229,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287656879538",
+      "source": "ebay",
+      "notes": "shipping 31.90",
+      "flags": []
+    },
+    {
+      "price": 240,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920018321692",
+      "source": "ebay",
+      "notes": "shipping 105.71",
+      "flags": []
+    },
+    {
+      "price": 224.99,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960025694510",
+      "source": "ebay",
+      "notes": "shipping 25.00",
+      "flags": []
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327391603862",
+      "source": "ebay",
+      "notes": "shipping 24.99",
+      "flags": []
+    },
+    {
+      "price": 299.95,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227464864239",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 299.99,
+      "sold_date": "2026-09-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188925966649",
+      "source": "ebay",
+      "notes": "shipping 37.10",
+      "flags": []
+    },
+    {
+      "price": 190,
+      "sold_date": "2026-09-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147550682187",
+      "source": "ebay",
+      "notes": "shipping 14.83",
+      "flags": []
+    }
+  ]
+}
