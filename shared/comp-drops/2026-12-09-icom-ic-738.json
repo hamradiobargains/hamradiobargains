@@ -1,0 +1,34 @@
+{
+  "model": "Icom IC-738",
+  "slug": "icom-ic-738",
+  "searched_at": "2026-12-09T17:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (ICOM IC-738 latest 2026-09-29, older than 30 days). eBay sold page 1: 3 exact-model results. Kept 2 — thin. Dropped 0 best-offer-accepted, dropped 1 parts-only (267801142455, $137.50 auction, 'Read Description'). No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/117563441963",
+    "site": "ebay",
+    "ask": 399.0,
+    "shipping": 24.11
+  },
+  "comps": [
+    {
+      "price": 305.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227588817883",
+      "source": "ebay",
+      "notes": "Auction, 4 bids. Shipping $37.39. Title: w/ Microphone.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198592671076",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping $46.00. Title: (works well).",
+      "flags": []
+    }
+  ]
+}
