@@ -1,0 +1,34 @@
+{
+  "model": "Hallicrafters R-46",
+  "slug": "hallicrafters-r-46",
+  "searched_at": "2026-12-09T17:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (ledger has HALLICRAFTERS R-46B only — different model). eBay sold page 1: 3 R-46 sales; 6 R-46B sales excluded as a different model. Kept 2 — thin. Dropped 1 best-offer-accepted (147626156187, shown $69.95), 0 parts-only. No outliers. Note: all three R-46 sales (three different sellers) and the trigger listing use near-identical title wording ('Vintage Original Condition!'); not flagged as duplicates since sellers differ.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/198857475449",
+    "site": "ebay",
+    "ask": 65.99,
+    "shipping": 63.15
+  },
+  "comps": [
+    {
+      "price": 64.99,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227570458608",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best-offer-accepted. Shipping $24.20. Title: Tested and Working.",
+      "flags": []
+    },
+    {
+      "price": 43.73,
+      "sold_date": "2026-09-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398327238255",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best-offer-accepted; shown $43.73 with $48.59 struck through. Shipping $83.20. Title: Tested and Working.",
+      "flags": []
+    }
+  ]
+}
