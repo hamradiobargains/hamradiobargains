@@ -89,13 +89,21 @@
       "term": "yaesu ft-727r",
       "searched_at": "2026-12-04T21:28:33-05:00",
       "priority": "front_of_queue",
-      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result."
+      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result.",
+      "likely_model": "Yaesu FT-727R",
+      "status": "worked",
+      "worked_at": "2026-12-09",
+      "result": "no comps found (only FT-727R sale on eBay was parts-only / for-parts bundle, excluded)"
     },
     {
       "term": "kenwood ts-130se",
       "searched_at": "2026-12-04T21:32:39-05:00",
       "priority": "front_of_queue",
-      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result."
+      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result.",
+      "likely_model": "Kenwood TS-130SE",
+      "status": "worked",
+      "worked_at": "2026-12-09",
+      "result": "2026-12-09-kenwood-ts-130se.json, 1 comp (low confidence)"
     }
   ]
 }
