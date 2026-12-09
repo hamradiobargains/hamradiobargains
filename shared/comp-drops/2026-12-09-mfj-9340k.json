@@ -1,0 +1,15 @@
+{
+  "model": "MFJ MFJ-9340K",
+  "slug": "mfj-9340k",
+  "searched_at": "2026-12-09T17:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (no 'MFJ MFJ-9340K' entry; ledger has 'MFJ CUB CW TRANSCEIVER (40M/20M)', not treated as a hit because model identity is not certain). eBay sold search returned '0 results for MFJ-9340K'; page showed only broadened matches, all ignored (incl. one assembled MFJ-9340 — different model — that was best-offer-accepted anyway, and Cub manuals). Kept 0 — no comps. Dropped 0 best-offer-accepted, 0 parts-only among exact matches.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/128242760371",
+    "site": "ebay",
+    "ask": 85.0,
+    "shipping": 7.92
+  },
+  "comps": []
+}
