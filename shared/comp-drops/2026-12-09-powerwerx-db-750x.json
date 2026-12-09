@@ -1,0 +1,25 @@
+{
+  "model": "Powerwerx DB-750X",
+  "slug": "powerwerx-db-750x",
+  "searched_at": "2026-12-09T17:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (no entry). eBay sold page 1: 1 unit sale; 2 accessory sales excluded (DB-750X hand mic, RT Systems USB-PW1 cable). Kept 1 — thin. Dropped 0 best-offer-accepted, 0 parts-only. No outliers (single comp).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/940157089931",
+    "site": "ebay",
+    "ask": 290.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 238.0,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/236989489060",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping $17.42. Title: Dual Band VHF/UHF 50W 750 Channel Commercial Mobile Radio Mic.",
+      "flags": []
+    }
+  ]
+}
