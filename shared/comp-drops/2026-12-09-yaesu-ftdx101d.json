@@ -1,0 +1,43 @@
+{
+  "model": "Yaesu FTDX101D",
+  "slug": "yaesu-ftdx101d",
+  "searched_at": "2026-12-09T15:02:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (signed in as Leo), page 1 only, 'Results matching fewer words' ignored. Kept 3 comps; dropped 0 best-offer-accepted; dropped 0 parts-only; left out (not the unit / model doubt): #2 FTDX101MP (different model; it was also best-offer-accepted), #3 SCU-LAN10 accessory, #5 video cable, #6 video cable; OUTLIERS flagged: 128149040632 $5,800.00, 278384904419 $1,699.00; only 7 results above 'fewer words'. Ledger miss: two entries ('YAESU FTDX-101D' count 3, 'YAESU FTDX101D' count 12) with different numbers, exact match in doubt; prices as shown, no fee haircut, shipping not added",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786711",
+    "site": "qth",
+    "ask": 2250.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 5800.0,
+      "sold_date": "2026-11-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/128149040632",
+      "source": "ebay",
+      "notes": "OUTLIER: $5,800.00 vs ~$2,349 median of the rest; title: Yaesu FTDX101D 100W Ham Radio Transceivers; shipping $57.19; Brand New per eBay",
+      "flags": []
+    },
+    {
+      "price": 2999.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820087468641",
+      "source": "ebay",
+      "notes": "title: Yaesu FTDX 101D Amateur Ham Radio Transceiver Excellent Condition 100 Wa; shipping $87.24",
+      "flags": []
+    },
+    {
+      "price": 1699.0,
+      "sold_date": "2026-09-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278384904419",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,699.00 vs ~$4,400 median of the rest; title: YAESU FTDX101D AMATEUR RADIO TRANSCEIVER TESTED and WORKING EXCELLENT CO; shipping $29.06",
+      "flags": []
+    }
+  ]
+}
