@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-09",
+  "ran_at": "2026-12-09T17:52:36-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, page 1 only (50 items; cap filled on page 1; browse page shows no listing times). Window since previous ebay run 2026-12-08T17:59:28-05:00. Signed in as Leo, no challenges. None of the picks are in dropped-urls. Seller rule: 8 checked, 8 passed. 8 candidates (cap): 2 ledger hits (IC-705, SignaLink USB), 6 eBay sold searches (IC-738 [ledger stale 2026-09-29], DB-750X, HS-24, R-46 [ledger has R-46B only], MFJ-9340K, MFJ-9320K). Not picked: Parts Only items (Drake T-4X, Drake T-4XC, Drake R-4B, Kenwood TM-731A, Icom IC-2AT, Dentron Super Tuner Plus, MFJ-949E, ARC-5 mount), receivers (Icom IC-PCR100, R&S ESN, SI4732/ATS25 pocket receivers), commercial/air-band (Icom IC-F1020, IC-A22, Kenwood TKM-707 marine SSB), CB amps (Hy-Gain Afterburner Plus 482, Truckerized heatsink amp), generic UHF booster, coax switches (B&W 595, 550A), duplexer (Diamond MX-214D), rotator thrust bearing (Yaesu GS-065), cables/manuals/parts/connectors; over cap: Hammarlund HQ-100 receiver 137996787185. Item descriptions (seller iframe) were not read.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/117563441963",
+      "site": "ebay",
+      "title": "Icom IC-738 HF Ham Radio with Tuner + Mic & Manual Power Cord + Extended TX",
+      "price": 399.0,
+      "shipping": 24.11,
+      "found_at": "2026-12-09",
+      "condition_notes": "Used. Seller notes: \"Tested and Working in Nice Condition\". Includes tuner, mic, manual, power cord; title says \"Extended TX\" (transmit mod). Returns accepted.",
+      "work_flag": "",
+      "seller_feedback": "100% (9313 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960292341420",
+      "site": "ebay",
+      "title": "Icom IC-705 HF/VHF/UHF Ham Radio SSB/CW/RTTY/AM/FM/DV Transceiver Combo",
+      "price": 1100.0,
+      "shipping": 31.2,
+      "found_at": "2026-12-09",
+      "condition_notes": "Open box. Seller notes: \"Excellent condition. Used for about one-half hour.\" Title says \"Combo\" but contents of the combo are not stated in title or item specifics (description not read).",
+      "work_flag": "",
+      "seller_feedback": "100% (74 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/940157089931",
+      "site": "ebay",
+      "title": "Powerwerx DB-750x Dual Band Commercial Part 90 Mobile Ham Radio with Accessories",
+      "price": 290.0,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Used (eBay standard used condition, no seller notes). \"with Accessories\" - which accessories not stated in title/specifics. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (44 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/940157236254",
+      "site": "ebay",
+      "title": "Tigertronics SignaLink USB SLUSBHTI for HT Radios with Jumper Module for Icom",
+      "price": 105.0,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Open box. HT version with jumper module for Icom. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (44 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/117563523599",
+      "site": "ebay",
+      "title": "Heathkit HS-24 External Communications Radio Speaker Works As Good As It Looks!",
+      "price": 65.0,
+      "shipping": 12.86,
+      "found_at": "2026-12-09",
+      "condition_notes": "Used. Title: \"Works As Good As It Looks!\"",
+      "work_flag": "",
+      "seller_feedback": "100% (3207 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/198857475449",
+      "site": "ebay",
+      "title": "Hallicrafters R-46 Speaker - Vintage Original Condition!",
+      "price": 65.99,
+      "shipping": 63.15,
+      "found_at": "2026-12-09",
+      "condition_notes": "Used, or Best Offer. Seller notes: \"see photos\". Not stated as tested in title. Shipping is high ($63.15).",
+      "work_flag": "",
+      "seller_feedback": "100% (247 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128242760371",
+      "site": "ebay",
+      "title": "MFJ MFJ-9340K Cub QRP CW 40M Mono Band Ham Radio Transceiver Kit Black w/key",
+      "price": 85.0,
+      "shipping": 7.92,
+      "found_at": "2026-12-09",
+      "condition_notes": "Open box, or Best Offer. Listed as a kit (MFJ-9340K) with key; title does not say whether assembled or unbuilt.",
+      "work_flag": "",
+      "seller_feedback": "100% (211 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128242725286",
+      "site": "ebay",
+      "title": "MFJ MFJ-9320K Cub QRP CW 20M Mono Band Ham Radio Transceiver Kit Black w/key",
+      "price": 72.0,
+      "shipping": 7.92,
+      "found_at": "2026-12-09",
+      "condition_notes": "Open box, or Best Offer. Listed as a kit (MFJ-9320K) with key; title does not say whether assembled or unbuilt. Same seller as MFJ-9340K listing.",
+      "work_flag": "",
+      "seller_feedback": "100% (211 ratings)"
+    }
+  ]
+}
