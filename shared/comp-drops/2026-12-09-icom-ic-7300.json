@@ -1,0 +1,513 @@
+{
+  "model": "Icom IC-7300",
+  "slug": "icom-ic-7300",
+  "searched_at": "2026-12-09T15:02:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (signed in as Leo), page 1 only, 'Results matching fewer words' ignored. Kept 53 comps; dropped 15 best-offer-accepted; dropped 6 parts-only; left out (not the unit / model doubt): #3 'Icon ICON-7300' misspelled title, identity not certain, #68 transverter accessory, #92 S-meter accessory; OUTLIERS flagged: 117438619830 $1,199.95, 940112347411 $1,250.00, 112189168069 $1,237.29, 178546500297 $1,500.00, 397214552229 $1,250.99, 407247848682 $385.00; IC-7300MK2 sales excluded (different model). Ledger has ICOM IC-7300 count 57 / 2026-11-22, but this trigger listing (bought new in 2025) does not say original vs MK2, so identity was not certain enough for a ledger hit; these comps are original IC-7300 only. #90 was both parts-only and best-offer-accepted (counted as parts-only); #104 'NOT WORKING' was best-offer-accepted (counted as best-offer-accepted); prices as shown, no fee haircut, shipping not added",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786776",
+    "site": "qth",
+    "ask": 750.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 700.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327490893394",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50 MHz Ham Radio with Box Mic   Power Cord; auction, 5 bids; shipping $34.00",
+      "flags": []
+    },
+    {
+      "price": 1199.95,
+      "sold_date": "2026-12-03",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/117438619830",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,199.95 vs ~$797 median of the rest; title: Icom IC-7300 100W Touchscreen HF/50MHz Transceiver; free delivery",
+      "flags": []
+    },
+    {
+      "price": 710.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800995495779",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Ham Transceiver w/ Tuner, Astron SS-30, Case; shipping $96.39; includes tuner, Astron SS-30, case",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 900.0,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880161378110",
+      "source": "ebay",
+      "notes": "title: IC-7300 HF/50MHz All Mode Transceiver 100W SDR Amateur Radio; shipping $139.86",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800970108906",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 Ham Radio Transceiver HF/50MHz 100W LCD 1.8-55MHz USB; shipping $12.50",
+      "flags": []
+    },
+    {
+      "price": 829.99,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920165213402",
+      "source": "ebay",
+      "notes": "title: ICOM IC-7300 Radio W/ Box; free delivery",
+      "flags": []
+    },
+    {
+      "price": 1146.99,
+      "sold_date": "2026-11-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/236870519336",
+      "source": "ebay",
+      "notes": "title: ICOM 7300 HF+50MHz Amateur Transceiver 100W SSB CW RTTY AM FM Ham Radio; shipping $142.40",
+      "flags": []
+    },
+    {
+      "price": 1250.0,
+      "sold_date": "2026-11-24",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/940112347411",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,250.00 vs ~$797 median of the rest; title: Icom IC-7300 HF Ham Radio Bundle SM-30 Mic Power Supply SWR Meter Access; free delivery; bundle with SM-30 mic, power supply, SWR meter",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198798100795",
+      "source": "ebay",
+      "notes": "title: Icom 7300 02 Direct Sampling Amateur Radio - Black; auction, 10 bids; shipping $50.00; title says 'Icom 7300 02'",
+      "flags": []
+    },
+    {
+      "price": 930.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206703878150",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 Ham Radio HF Transceiver + Mic + DC Cable (pristine); shipping $72.71",
+      "flags": []
+    },
+    {
+      "price": 799.99,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327450502351",
+      "source": "ebay",
+      "notes": "title: ICOM IC-7300 WITH BOX; auction, 10 bids; shipping $34.00",
+      "flags": []
+    },
+    {
+      "price": 771.0,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307264799802",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 Ham Radio Transceiver; auction, 4 bids; shipping $29.50",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198754829627",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 Base Transceiver amateur Ham Radio HF   50MHz -- Free Shipp; auction, 40 bids; free delivery",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820313798465",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz All Mode Transceiver with Mic and Power Cable; shipping $28.00",
+      "flags": []
+    },
+    {
+      "price": 1237.29,
+      "sold_date": "2026-11-04",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/112189168069",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,237.29 vs ~$797 median of the rest; title: Icom IC-7300 HF/50MHz 100W Base Transceiver with Nifty! Mini Manual Bund; free delivery; includes Nifty mini manual",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 775.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267827658184",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Ham Radio Transceiver w/ Mars Mod, Mic, Manua; shipping $39.69; MARS mod per title",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 695.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377593005239",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Transceiver with MARS Mod, Mic, Power Cord, Origin; shipping $85.00; MARS mod per title",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 949.99,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237154650214",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz SDR Ham Radio Transceiver 100W – Tested   Working; shipping $32.34",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257815881941",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Transceiver; auction, 19 bids; shipping $80.00",
+      "flags": []
+    },
+    {
+      "price": 999.0,
+      "sold_date": "2026-10-31",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/287648884581",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz with Ham Radio Transceiver full kit(everything inc; shipping $10.50",
+      "flags": []
+    },
+    {
+      "price": 690.0,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206641751692",
+      "source": "ebay",
+      "notes": "title: Icom 7300 Radio; auction, 4 bids; shipping $16.01",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128146745320",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Direct Sampling Transceiver US Version 100 Watt; auction, 5 bids; shipping $45.00",
+      "flags": []
+    },
+    {
+      "price": 779.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900015110575",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Transceiver Ham Radio Mint; auction, 14 bids; shipping $35.00",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147646494668",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Ham Radio Transceiver w/ Mars Mod, Mic, Manua; shipping $39.69; MARS mod per title",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 1500.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178546500297",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,500.00 vs ~$797 median of the rest; title: Icom IC-7300 - Radio Transceiver; shipping $19.86",
+      "flags": []
+    },
+    {
+      "price": 780.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257797200080",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300; auction, 6 bids; shipping $23.63",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-10-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/940014489293",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 Ham Radio Transceiver HF/50MHz LCD Screen Black LSB; shipping $15.08",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880011269733",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Transceiver - Excellent working and cosmetic condi; shipping $99.10",
+      "flags": []
+    },
+    {
+      "price": 860.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800766460603",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Direct Sampling Transceiver US Version 100 Watt; auction, 10 bids; shipping $25.00",
+      "flags": []
+    },
+    {
+      "price": 729.95,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920013860925",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Ham Radio Transceiver Ex Cond Orig Box   Accessori; shipping $34.95",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336835400701",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Transceiver; shipping $13.79",
+      "flags": []
+    },
+    {
+      "price": 707.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189033914843",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Transceiver; auction, 9 bids; shipping $17.17",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336828005688",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Transceiver; shipping $57.19",
+      "flags": []
+    },
+    {
+      "price": 950.0,
+      "sold_date": "2026-10-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307212494282",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Base Radio Amateur Ham Station USA Model Bran; shipping $25.00",
+      "flags": []
+    },
+    {
+      "price": 586.0,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318930539203",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Sampling Transceiver 100 Watt HF/50MHz GOOD CONDIT; auction, 8 bids; free delivery",
+      "flags": []
+    },
+    {
+      "price": 795.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158352058165",
+      "source": "ebay",
+      "notes": "title: iCOM IC-7300 HF Transceiver, Heil Hdset, Hand Mic, MARS, Mt Brkt, Owner; free delivery; MARS per title; includes Heil headset, hand mic, mount bracket",
+      "flags": [
+        "modified",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1250.99,
+      "sold_date": "2026-10-01",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/397214552229",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,250.99 vs ~$797 median of the rest; title: Icom IC-7300 HF/50MHz 100W Transceiver; free delivery",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117440690735",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Ham Radio Transceiver LCD Screen USB Black; shipping $11.89",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307096264004",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W Ham Radio Transceiver LCD Screen SSB CW AM FM; shipping $9.96",
+      "flags": []
+    },
+    {
+      "price": 686.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128091548808",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Direct Sampling Transceiver US Version 100 Watt; auction, 33 bids; shipping $139.86",
+      "flags": []
+    },
+    {
+      "price": 750.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278406272993",
+      "source": "ebay",
+      "notes": "title: iCOM IC-7300 HF Transceiver, Hand Mic, Manual, Box; shipping $75.00",
+      "flags": []
+    },
+    {
+      "price": 825.0,
+      "sold_date": "2026-09-26",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/267778026773",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Direct Sampling Transceiver US Version 100 Watt; free delivery",
+      "flags": []
+    },
+    {
+      "price": 385.0,
+      "sold_date": "2026-09-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/407247848682",
+      "source": "ebay",
+      "notes": "OUTLIER: $385.00 vs ~$800 median of the rest; title: NIB Icom IC-7300 Dual Band HF/50 MHz Ham Radio Transceiver w/ Manual Cab; shipping $75.33; NIB per title at $385",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178517033488",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF 50MHz Ham Radio Transceiver + Mic + Manual (US version,; shipping $60.26",
+      "flags": []
+    },
+    {
+      "price": 890.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117422164852",
+      "source": "ebay",
+      "notes": "title: ICOM IC-7300 HF/50MHz 100W Transceiver With Extras!; auction, 19 bids; free delivery; title says 'With Extras!'",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 809.99,
+      "sold_date": "2026-09-25",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178496482308",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz 100W SDR Transceiver, HM-219 Mic, Box, Manual, Tes; shipping $69.49",
+      "flags": []
+    },
+    {
+      "price": 640.0,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188962333403",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Direct Sampling Transceiver US Version 100w - Bare; shipping $24.87; title says 'Bare'",
+      "flags": []
+    },
+    {
+      "price": 727.01,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298671629451",
+      "source": "ebay",
+      "notes": "title: ICOM IC-7300 HF/50 MHz 100W SDR Transceiver w/Power Cable, Manuals   Box; auction, 30 bids; shipping $15.59",
+      "flags": []
+    },
+    {
+      "price": 749.99,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188939621763",
+      "source": "ebay",
+      "notes": "title: ICOM IC-7300 HF/50MHz Transceiver MARS Mod + PTRX-7300 Panadapter Box; shipping $18.93; MARS mod + PTRX-7300 panadapter per title",
+      "flags": [
+        "modified",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 500.0,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206561929086",
+      "source": "ebay",
+      "notes": "title: icom 7300 transceiver; auction, 1 bids; shipping $50.00",
+      "flags": []
+    },
+    {
+      "price": 600.0,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307177694775",
+      "source": "ebay",
+      "notes": "title: ICOM 7300 HF +50MHz 100W Transceiver - Excellent condition; auction, 2 bids; shipping $100.00",
+      "flags": []
+    },
+    {
+      "price": 806.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117398287182",
+      "source": "ebay",
+      "notes": "title: ICOM 7300 HF +50MHz 100W Transceiver - Excellent condition in original b; auction, 28 bids; shipping $39.13",
+      "flags": []
+    },
+    {
+      "price": 729.0,
+      "sold_date": "2026-09-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318833927527",
+      "source": "ebay",
+      "notes": "title: Icom IC-7300 HF/50MHz Sampling Transceiver 100 Watt HF/50MHz EXCELLENT C; auction, 1 bids; free delivery",
+      "flags": []
+    }
+  ]
+}
