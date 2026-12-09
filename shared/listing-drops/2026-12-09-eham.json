@@ -1,0 +1,152 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-09",
+  "ran_at": "2026-12-09T05:56:00-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). Two eHam page loads (classifieds pages 1 and 2), no challenge; page 2 was opened without an explicit 25-30 s wait after page 1 (may have been under the pacing floor). Window since 2026-12-08T05:53:00-05:00 (last eHam drop's highest ad 629942): page 1 = ads 629955-629964, page 2 = 629945-629954, all posted 2026-12-08; page 3 not loaded (no deep pagination), so ads 629943-629944 may be new but were not scanned. Not dropped: 629950 (identical duplicate of D-104 Silver Eagle ad 629953), 629948 (near-identical to D-104 ad 629949), 629947 radio tubes (no price, tubes). Skipped as non-candidates (Elecraft options/accessories, consistent with prior runs): 629964 KXV3B transverter/preamp option board, 629963 K3/0 Mini remote head, 629962 P3 panadapter, 629960 P3 transmit monitor option module. 13 candidates; comp cap applied newest-first: 6 comped (1 ledger hit: Elecraft K3/100; 5 eBay sold searches: Hallicrafters R-46B, RME 69, National NC-200, National NC-2-40D, Johnson Invader 2000 - only R-46B returned usable comps). Not comped this run due to cap: Johnson 6N2 Thunderbolt (629954), D-104 Silver Eagle (629953), Icom IC-R75 (629952; ledger has ICOM IC-R75 count 14 dated 2026-11-11), Shure 444 (629951), D-104 (629949), Alpha 9510 (629946), Harris RF-3200T (629945). eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629961",
+      "site": "eham",
+      "title": "Elecraft K3/100  TRANSCEIVER # 3194",
+      "price": 949.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Elecraft K3/100 SN 3194, 100 W, 2.7 SSB filter, KIO3, KXV3, firmware 5.67. 'Just a bit of surface rust in a few places.' 'Radio works great', 'Good condition', used on CW and SSB the day of posting. Power cord. $949 delivered; local pickup also fine.",
+      "work_flag": "Just a bit of surface rust in a few places",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629959",
+      "site": "eham",
+      "title": "Hallicrafters R-46B Speaker",
+      "price": 50.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. R-46B speaker 'in good condition. Sounds good'. $50 plus shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629958",
+      "site": "eham",
+      "title": "RME 69 and matching speaker",
+      "price": 100.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. RME 69 receiver with matching speaker, 'in working condition'. Cabinets refinished ('wrinkle finish is a little uneven on the sides but the front looks great'). Manual included. $100 plus shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629957",
+      "site": "eham",
+      "title": "National NC-200 Silver Anniversary Receiver",
+      "price": 125.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. National NC-200 Silver Anniversary Edition receiver with matching speaker; receiver 'has been recapped and works well'; both VGC. $125 for receiver and speaker; shipping not stated.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629956",
+      "site": "eham",
+      "title": "NATIONAL NC2-40D RECEIVER",
+      "price": 100.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. National NC-2-40D (listed as 'NC2-40D') receiver 'in working condition'; 'will benefit from a recap'. Includes a speaker from an NC-200. $100 for receiver and speaker; shipping not stated.",
+      "work_flag": "will benefit from a recap",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629955",
+      "site": "eham",
+      "title": "F/S F/T JOHNSON INVADER 2000",
+      "price": 750.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Johnson Invader 2000 'in excellent condition and works great'; power supply and transmitter recapped. Gold D-104 mic and power supply included. $750, pickup in NW Indiana only.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629954",
+      "site": "eham",
+      "title": "F/S F/T Johnson 6N2 Thunderbolt Amp",
+      "price": 450.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Johnson 6N2 Thunderbolt 6m/2m amplifier; chassis very clean, front panel and cabinet VGC; Peter Dahl plate and low-voltage transformers; manual included. Seller 'never put any RF through it' (bought as working). 100+ lb, pickup in NW Indiana only. $450.",
+      "work_flag": "never put any RF through it",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629953",
+      "site": "eham",
+      "title": "D-104 Silver Eagle standard D-104 head",
+      "price": 95.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Astatic D-104 Silver Eagle base with a standard D-104 head installed; Hi-Z, pre-amp removed from the base; 'works great', VGC. 'No returns due to parts changers.' $95 shipped CONUS. Ad 629950 appears to be an identical duplicate posting (not dropped).",
+      "work_flag": "No returns due to parts changers",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629952",
+      "site": "eham",
+      "title": "Icom R-75 Receiver",
+      "price": 385.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Icom IC-R75 receiver in VGC, 'works as it should', with power supply. $385 shipped CONUS.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629951",
+      "site": "eham",
+      "title": "Shure 444 microphone",
+      "price": 85.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Shure 444 Hi-Z microphone, VGC, works well. 'No returns due to parts changers.' $85 shipped CONUS.",
+      "work_flag": "No returns due to parts changers",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629949",
+      "site": "eham",
+      "title": "D-104 microphone",
+      "price": 95.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Astatic D-104 Hi-Z mic in VGC, 'looks and sounds great'. 'No returns due to parts changers.' $95 shipped CONUS. Ad 629948 has nearly identical text (duplicate posting or a second identical mic; not dropped).",
+      "work_flag": "No returns due to parts changers",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629946",
+      "site": "eham",
+      "title": "Alpha 9510 HF Amplifier",
+      "price": 5999.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Alpha 9510 (commercial/MARS counterpart of the Alpha 9500), single 3CX1500A7/8877, unlocked Alpha custom firmware (2-29.99 MHz TX); seller tested legal-limit-plus output on ham bands; 'looks and performs like new', 'very little use'. Includes wooden crate for the transformer. $5,999 shipped CONUS.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629945",
+      "site": "eham",
+      "title": "Harris RF3200T Suitcase HF Transceiver",
+      "price": 1999.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-09",
+      "condition_notes": "Posted 2026-12-08. Harris RF-3200T transportable HF suitcase system: RF-3200 125 W PEP transceiver, RF-3281T auto tuner in lid, internal AC supply, Zero Halliburton case; wire antenna, mic, throw cord, ground strap/clamp/rod included. TX 1.6-30 MHz. Condition beyond description not stated. $1,999 + shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
