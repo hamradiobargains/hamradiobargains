@@ -1,0 +1,22 @@
+{
+  "model": "FlexRadio FLEX-6600M",
+  "slug": "flexradio-flex-6600m",
+  "searched_at": "2026-12-09T15:02:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 3000.0, count 3, ledger date 2026-11-29 — ledger hit — individual sales behind the median are not auditable from this file",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786719",
+    "site": "qth",
+    "ask": 2400.0,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 3000.0,
+    "low": 2125.0,
+    "high": 3500.0,
+    "count": 3,
+    "date": "2026-11-29"
+  }
+}
