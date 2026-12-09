@@ -1,0 +1,45 @@
+{
+  "model": "SPE Expert 1.3K-FA",
+  "slug": "spe-expert-1-3k-fa",
+  "searched_at": "2026-12-09T15:02:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (signed in as Leo), page 1 only, 'Results matching fewer words' ignored. Kept 3 comps; dropped 0 best-offer-accepted; dropped 0 parts-only; OUTLIERS flagged: 307256322821 $2,950.00, 168831234406 $1,100.00; only 3 results above 'fewer words'. Ledger miss: SPE EXPERT 1.3K-FA count 2. Trigger listing titled 'SPE EXPERT 1.3 Amplifier W/AUTO. TUNE', read as the 1.3K-FA; prices as shown, no fee haircut, shipping not added",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786720",
+    "site": "qth",
+    "ask": 3200.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 2950.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307256322821",
+      "source": "ebay",
+      "notes": "OUTLIER: $2,950.00 vs ~$1,875 median of the rest; title: SPE Expert 1.3K-FA Linear Amplifier Solid State Fully Auto 1.8-50MHz; shipping $104.83",
+      "flags": []
+    },
+    {
+      "price": 1100.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168831234406",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,100.00 vs ~$2,800 median of the rest; title: SPE Expert 1.3K FA with tuner; auction, 1 bids; shipping $90.50; title 'SPE Expert 1.3K FA with tuner'",
+      "flags": []
+    },
+    {
+      "price": 2650.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960063990070",
+      "source": "ebay",
+      "notes": "title: SPE Expert 1.3K-FA Linear Amplifier Solid State Fully Auto 1.8-50MHz Bag; auction, 21 bids; shipping $43.32; title ends 'Bag'",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
