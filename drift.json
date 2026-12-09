@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:53:36+00:00",
+ "updated": "2026-12-09T13:53:36+00:00",
  "models": {
   "ALINCO DM-330MV": {
    "display": "Alinco DM-330MV",
@@ -24,9 +24,9 @@
    "pct": 0.0,
    "window": "3mo",
    "recent_median": 100.0,
-   "recent_count": 13,
+   "recent_count": 11,
    "prior_median": 100.0,
-   "prior_count": 7
+   "prior_count": 9
   },
   "BENCHER BY-1": {
    "display": "Bencher BY-1",
@@ -39,20 +39,20 @@
   },
   "DRAKE MN-2000": {
    "display": "Drake MN-2000",
-   "pct": -26.5,
+   "pct": -21.9,
    "window": "3mo",
-   "recent_median": 179.99,
-   "recent_count": 7,
-   "prior_median": 244.99,
-   "prior_count": 6
+   "recent_median": 187.47,
+   "recent_count": 6,
+   "prior_median": 239.99,
+   "prior_count": 7
   },
-  "ELECRAFT P3": {
-   "display": "Elecraft P3",
-   "pct": -1.5,
+  "DRAKE R-4B": {
+   "display": "Drake R-4B",
+   "pct": -33.3,
    "window": "3mo",
-   "recent_median": 541.49,
+   "recent_median": 199.99,
    "recent_count": 5,
-   "prior_median": 549.99,
+   "prior_median": 300.0,
    "prior_count": 5
   },
   "FX-4CR": {
@@ -96,9 +96,9 @@
    "pct": 0.0,
    "window": "3mo",
    "recent_median": 600.0,
-   "recent_count": 19,
-   "prior_median": 599.99,
-   "prior_count": 5
+   "recent_count": 18,
+   "prior_median": 600.0,
+   "prior_count": 6
   },
   "ICOM IC-7100": {
    "display": "Icom IC-7100",
@@ -111,21 +111,21 @@
   },
   "ICOM IC-718": {
    "display": "Icom IC-718",
-   "pct": -12.9,
+   "pct": -11.0,
    "window": "3mo",
    "recent_median": 400.0,
-   "recent_count": 18,
-   "prior_median": 459.0,
-   "prior_count": 9
+   "recent_count": 17,
+   "prior_median": 449.5,
+   "prior_count": 10
   },
   "ICOM IC-7300": {
    "display": "Icom IC-7300",
-   "pct": 6.5,
+   "pct": 6.6,
    "window": "3mo",
-   "recent_median": 799.0,
-   "recent_count": 45,
-   "prior_median": 750.0,
-   "prior_count": 11
+   "recent_median": 799.5,
+   "recent_count": 44,
+   "prior_median": 749.98,
+   "prior_count": 12
   },
   "ICOM IC-9700": {
    "display": "Icom IC-9700",
@@ -135,6 +135,15 @@
    "recent_count": 5,
    "prior_median": 1562.5,
    "prior_count": 6
+  },
+  "ICOM ID-5100A": {
+   "display": "Icom ID-5100A",
+   "pct": 0.0,
+   "window": "3mo",
+   "recent_median": 425.0,
+   "recent_count": 10,
+   "prior_median": 425.0,
+   "prior_count": 5
   },
   "ICOM SM-50": {
    "display": "Icom SM-50",
@@ -165,12 +174,21 @@
   },
   "KENWOOD R-1000": {
    "display": "Kenwood R-1000",
-   "pct": -24.8,
+   "pct": -1.5,
    "window": "3mo",
-   "recent_median": 195.5,
-   "recent_count": 8,
-   "prior_median": 259.99,
-   "prior_count": 9
+   "recent_median": 200.0,
+   "recent_count": 7,
+   "prior_median": 203.0,
+   "prior_count": 10
+  },
+  "KENWOOD SM-220": {
+   "display": "Kenwood SM-220",
+   "pct": -7.1,
+   "window": "3mo",
+   "recent_median": 324.99,
+   "recent_count": 7,
+   "prior_median": 349.99,
+   "prior_count": 5
   },
   "KENWOOD SP-23": {
    "display": "Kenwood SP-23",
@@ -183,12 +201,12 @@
   },
   "KENWOOD TH-F6A (AD LISTS TH-F6)": {
    "display": "Kenwood TH-F6A (ad lists TH-F6)",
-   "pct": -2.8,
+   "pct": 2.2,
    "window": "3mo",
-   "recent_median": 174.99,
-   "recent_count": 15,
-   "prior_median": 180.0,
-   "prior_count": 7
+   "recent_median": 175.0,
+   "recent_count": 14,
+   "prior_median": 171.25,
+   "prior_count": 8
   },
   "KENWOOD TM-281A": {
    "display": "Kenwood TM-281A",
@@ -201,12 +219,12 @@
   },
   "KENWOOD TM-V71A": {
    "display": "Kenwood TM-V71A",
-   "pct": 2.0,
+   "pct": -1.3,
    "window": "3mo",
-   "recent_median": 425.0,
-   "recent_count": 21,
-   "prior_median": 416.5,
-   "prior_count": 16
+   "recent_median": 422.5,
+   "recent_count": 20,
+   "prior_median": 428.0,
+   "prior_count": 17
   },
   "KENWOOD TS-2000": {
    "display": "Kenwood TS-2000",
@@ -237,10 +255,10 @@
   },
   "MFJ MFJ-949E": {
    "display": "MFJ MFJ-949E",
-   "pct": 9.3,
+   "pct": 9.5,
    "window": "3mo",
-   "recent_median": 120.25,
-   "recent_count": 18,
+   "recent_median": 120.5,
+   "recent_count": 31,
    "prior_median": 110.0,
    "prior_count": 16
   },
@@ -261,6 +279,15 @@
    "recent_count": 32,
    "prior_median": 185.0,
    "prior_count": 8
+  },
+  "MFJ-969": {
+   "display": "MFJ-969",
+   "pct": 87.0,
+   "window": "3mo",
+   "recent_median": 187.0,
+   "recent_count": 6,
+   "prior_median": 100.0,
+   "prior_count": 5
   },
   "MFJ-989C": {
    "display": "MFJ-989C",
@@ -330,9 +357,9 @@
    "pct": -14.4,
    "window": "3mo",
    "recent_median": 385.0,
-   "recent_count": 10,
-   "prior_median": 449.95,
-   "prior_count": 13
+   "recent_count": 9,
+   "prior_median": 449.98,
+   "prior_count": 14
   },
   "XIEGU X6200": {
    "display": "Xiegu X6200",
@@ -399,12 +426,12 @@
   },
   "YAESU FT-5DR": {
    "display": "Yaesu FT-5DR",
-   "pct": 1.6,
+   "pct": -3.4,
    "window": "3mo",
-   "recent_median": 325.0,
-   "recent_count": 17,
-   "prior_median": 320.0,
-   "prior_count": 7
+   "recent_median": 314.0,
+   "recent_count": 16,
+   "prior_median": 325.0,
+   "prior_count": 8
   },
   "YAESU FT-60R": {
    "display": "Yaesu FT-60R",
@@ -444,12 +471,12 @@
   },
   "YAESU FT-840": {
    "display": "Yaesu FT-840",
-   "pct": -6.2,
+   "pct": -6.7,
    "window": "3mo",
    "recent_median": 450.0,
-   "recent_count": 10,
-   "prior_median": 480.0,
-   "prior_count": 5
+   "recent_count": 9,
+   "prior_median": 482.5,
+   "prior_count": 6
   },
   "YAESU FT-847": {
    "display": "Yaesu FT-847",
@@ -507,12 +534,12 @@
   },
   "YAESU FT5D": {
    "display": "Yaesu FT5D",
-   "pct": -1.7,
+   "pct": -4.6,
    "window": "3mo",
-   "recent_median": 314.5,
-   "recent_count": 30,
-   "prior_median": 320.0,
-   "prior_count": 13
+   "recent_median": 309.99,
+   "recent_count": 29,
+   "prior_median": 325.0,
+   "prior_count": 14
   },
   "YAESU FTDX10": {
    "display": "Yaesu FTdx10",
@@ -534,12 +561,12 @@
   },
   "YAESU G-450ADC": {
    "display": "Yaesu G-450ADC",
-   "pct": 12.9,
+   "pct": 14.0,
    "window": "3mo",
-   "recent_median": 379.0,
-   "recent_count": 9,
-   "prior_median": 335.8,
-   "prior_count": 5
+   "recent_median": 379.5,
+   "recent_count": 8,
+   "prior_median": 333.02,
+   "prior_count": 6
   },
   "YAESU M-90D": {
    "display": "Yaesu M-90D",
