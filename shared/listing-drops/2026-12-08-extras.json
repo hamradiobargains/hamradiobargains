@@ -1,0 +1,240 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-08",
+  "ran_at": "2026-12-08T18:46:23-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-08 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-07-extras.json, ran_at 2026-12-07T18:46:31-05:00): 2026-12-08-eham.json (05:53; 6 extras listed as 'not comped due to cap', eHam not opened), 2026-12-08-qth.json (14:52; extras list, 26 IDs), 2026-12-08-ebay.json (17:59; over-cap items). Queue: 24 previous CARRIED OVER (first) + named extra QTH 1783910 (Yaesu '991', $600 firm; treated as the ORIGINAL FT-991 per Leo's ruling, never FT-991A) + 26 fresh QTH extras (1786546 already in dropped-urls, skipped) + 6 eHam extras + 3 eBay extras with item numbers (Heathkit HD-15 phone patch was named in the eBay drop with no item number, so it cannot be queued or carried). Worked: 21 triaged (14 QTH carry-overs comped by search incl. 1786581+1786577 sharing one D-104 search, 1786513 gone, named extra 1783910 gone, and 5 fresh QTH extras with ledger hits). Live 19, gone 2 (QTH 1786513, QTH 1783910). eBay sold searches used 15 of 15 (13 comp files plus 2 wasted lookups): Flex Maestro A (0 usable; one Maestro B kept out), OM Power OM2000+ (0), RF-Kit RF2K-S (0; two in-page lookups for it, one with a typo query 'yaesu rf2k-s' and one 'rf-kit rf2k-s amplifier', returned nothing parsable and are counted against the cap, then one page search gave 0 results), Green Heron Everyware (0), Icom AT-180 (8 kept), Icom AT-150 (4), MFJ-939Y (0 exact), Alpha Delta DX-EE (0), Tokyo Hy-Power HL-35V (0), Xtronic XDC-4SO (0), Drake WV-4 (1), Astatic D-104 (7, variant identity UNCERTAIN), Collins 270G-1 (1). Ledger hits, no search (6 comp files): Yaesu FT-991 (named extra, ledger count 5, 2026-12-03), Elecraft P3 (count 11, 2026-11-15), Palstar AT4K (count 3, 2026-11-26), MFJ-941E (count 12, 2026-11-23), Xiegu G106 (count 16, 2026-11-27), Clear Speech CSS-1 (count 4, 2026-11-09). Solid (3+ kept): AT-180, AT-150, D-104. Thin: WV-4, 270G-1. Zero usable: Maestro A, OM2000+, RF2K-S, GH Everyware, MFJ-939Y, DX-EE, HL-35V, XDC-4SO. Outliers: 2, both in the Astatic D-104 comp file and flagged OUTLIER there (137980666534 $150.00, 2.40x; 800753658264 $129.99, 2.08x). Cross-posts: none; 1786581 and 1786577 are two different D-104 mics from the same seller (different bases, no serials shown). Condition/modification wording verbatim in work_flag: 1786516 '***Sale Pending***'; 1786540 'No returns'; 1786581/1786577 'No returns due to parts changers'; 1786577 'the pre-amp has been removed from the base' (UNCERTAIN); 1786519 local meet only; 1786678 'NO BOX', 'AD WILL DELETE WHEN SOLD'. Skipped: none for lack of price. Seller rule (eBay extras): no eBay extras opened this run. Method: QTH ads read same-origin in Leo's Chrome about 4.5 s apart (ads fetched, not navigated); eBay signed in as Leo ('Hi Leo' header), searches one at a time, page 1 only, no challenge or CAPTCHA seen; eHam not opened. Note: the eBay search pages were loaded by navigation in Chrome; comp-file searched_at values are approximate. found_at = date of the source drop (1783910, the named extra from the task prompt: recorded as the run date). Timestamps -05:00 (EST). The 1786586, 1786541, 1786542 and 1786528 carry-overs were opened once today and read live (KMC-22 $24 shipped or best offer, no returns; RC-28 $175 shipped; M1KE $275 shipped; Ten-Tec 302R keypad $150 pickup) but not comped because the cap was reached. CARRIED OVER (38, in this order): 1786586, 1786541, 1786542, 1786528, 267866365311, 366866408977, 198852054592, 366866408902, 960285196942, 1786630, 1786631, 1786669, 1786610, 1786604, 1786637, 1786648, 1786699, 1786676, 1786641, 1786663, 1786661, 1786660, 1786685, 1786633, 1786617, 1786662, 1786686, 1786616, 1786636, https://www.eham.net/classifieds/629928, https://www.eham.net/classifieds/629926, https://www.eham.net/classifieds/629925, https://www.eham.net/classifieds/629924, https://www.eham.net/classifieds/629923, https://www.eham.net/classifieds/629922, 267867236661, 287787803143, 336934497920. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (named extra, treated as original FT-991 per Leo's ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "no longer live (opened once; 'The ad number you specified, 1783910, is no longer in our system'). Ask recorded as $600 firm from the stored task prompt. comps: ledger hit, yaesu-ft-991 (ledger median 776.66, count 5, 2026-12-03); no search used.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786596",
+      "site": "qth",
+      "title": "FlexRadio Maestro A",
+      "price": 700,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Flex Maestro A with DC power cable, AC adaptor, MIC adjustable feet and Box, in excellent condition $700 shipped with in the continental US.' comps: flexradio-maestro-a, 0 kept (no Maestro A sales on page 1; one Maestro B sale kept out as a different model).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786519",
+      "site": "qth",
+      "title": "OM Power OM2000+ amplifier",
+      "price": 2300,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Very nice condition, looks new. 50 watts drive gives about 1500+. Amp covers 160-6 Meters. Don't want to ship but I will meet up to 200 miles from Bakersfield, CA. $2300.00 or $ 2800.00 with a NOS spare Eimac 4CX1500B tube.' comps: om-power-om2000-plus, 0 kept.",
+      "work_flag": "Local meet only (within 200 miles of Bakersfield, CA); 'Don't want to ship'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786515",
+      "site": "qth",
+      "title": "RF-Kit RF2K-S amplifier, new in box",
+      "price": 4000,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'RF2K-S AMP NEW IN BOX/NEVER USED...... NEVER USED NEW IN BOX $4000.00'. comps: rf-kit-rf2k-s, 0 kept.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786533",
+      "site": "qth",
+      "title": "Green Heron GH Everyware controller system",
+      "price": 795,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Complete, tested Green Heron GH Everyware wireless antenna-switch control system. Includes 2 Wireless Bases, 4 Wireless Remotes with 16-NPN boards, 2 Mean Well 12V power supplies, prewired HamPlus cables and wiring harnesses.' $795 plus shipping (amount not stated, recorded as 0). comps: green-heron-gh-everyware, 0 kept.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786516",
+      "site": "qth",
+      "title": "Icom AT-180 tuner + SM-20 desk mic",
+      "price": 225,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'ICOM AT-180 automatic antenna tuner and cord. Also Icom SM-20 desk mike. Everything works. Non-smoker. IC718 manual included. $225. I will pay shipping within cont 48.***Sale Pending***'. comps: icom-at-180, 8 kept, median 270.00.",
+      "work_flag": "***Sale Pending***",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786544",
+      "site": "qth",
+      "title": "Icom AT-150 antenna tuner",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Cleaning out storage. Very clean / great cosmetic condition. Icom AT-150 Tested working w/ manual. $125 pickup or You Ship'. comps: icom-at-150, 4 kept, median 183.50.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786540",
+      "site": "qth",
+      "title": "MFJ-939Y IntelliTuner automatic tuner",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'MFJ-939Y IntelliTuner Automatic Antenna Tuner. Excellent condition. 200 watts. L-Network tuner. Matches 6-1600 ohms (SWR up to 32:1). 1.8-30mhz. Works very well. I have several of these and this is excess to my current needs. No scratches.' $120 shipped CONUS, Zelle preferred; 'No returns' per the 2026-12-07 extras read. comps: mfj-939y, 0 kept (no exact 939Y sales; other 939 variants kept out).",
+      "work_flag": "No returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786504",
+      "site": "qth",
+      "title": "Alpha Delta DX-EE 10-40M fan dipole",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'This Alpha Delta DX-EE is a short 10-40M fan dipole with a loading coil on each end... I put this together and tested it out, it works, but it is too heavy for my light duty mounting support' (ad read live; rest of wording not recorded). $150 shipped OBO. comps: alpha-delta-dx-ee, 0 kept.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786522",
+      "site": "qth",
+      "title": "Tokyo Hy-Power HL-35V 2m amp",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'From a SK estate, profits go to family. This is not the SSB model. Asking $100 plus shipping' (shipping not stated, recorded as 0). comps: tokyo-hy-power-hl-35v, 0 kept (one 'Power Plus HL-35V' sale left out, identity UNCERTAIN).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786553",
+      "site": "qth",
+      "title": "Xtronic XDC-4SO directional coupler",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Xtronic XDC-4SO Directional Coupler, great for PureSignal and APD use with power amplifiers, with SMA termination. $100 Shipped'. comps: xtronic-xdc-4so, 0 kept.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786549",
+      "site": "qth",
+      "title": "Drake WV-4 SWR/wattmeter",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Drake WV-4, directional through-line wattmeter for 20 to 200 MHz... wired remote coupler with SO-239 input and output connectors.' $100 shipped. comps: drake-wv-4, 1 kept, median 45.00 (thin).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786581",
+      "site": "qth",
+      "title": "Astatic D-104 microphone (Hi-Z)",
+      "price": 95,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Hi-Z D-104 mic in VGC. Mic look and sounds great. No returns due to parts changers. I'll sell this mic for $95 shipped conus.' comps: astatic-d-104, 7 kept, median 70.00 (D-104 variant identity UNCERTAIN). Same seller as 1786577; different base, no serials shown.",
+      "work_flag": "No returns due to parts changers",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786577",
+      "site": "qth",
+      "title": "Astatic D-104 Silver Eagle base with standard D-104 head (Hi-Z)",
+      "price": 95,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'D-104 Silver Eagle base with a standard D-104 head installed, the mic works great and is in VGC. This mic is a Hi-Z mic as the pre-amp has been removed from the base. No returns due to parts changers. I'll sell this mic for $95 shipped conus.' comps: astatic-d-104 (shared with 1786581), 7 kept, median 70.00. No serials shown; different bases, not a cross-post.",
+      "work_flag": "No returns due to parts changers; 'the pre-amp has been removed from the base' (UNCERTAIN whether needs-work)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786600",
+      "site": "qth",
+      "title": "Collins 270G-1 speaker",
+      "price": 260,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. Collins 270G-1 speaker, $260 plus shipping (amount not stated, recorded as 0); full wording not re-read this run. comps: collins-270g-1, 1 kept, median 225.00 (thin).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786513",
+      "site": "qth",
+      "title": "Henry 4006A 6m amplifier",
+      "price": 5900,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "no longer live ('The ad number you specified, 1786513, is no longer in our system'). Ask recorded from the 2026-12-07 extras drop ($5,900 buyer transports). not comped: gone.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786609",
+      "site": "qth",
+      "title": "Elecraft P3 panadapter #511",
+      "price": 475,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'Elecraft P3 Panadapter - # 511 ... $475 delivered - check, Zelle, PP FF ok. Comes with manual and cables for a k3. This is a very nice P3.' comps: ledger hit, elecraft-p3 (ledger median 549.99, count 11, 2026-11-15).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786678",
+      "site": "qth",
+      "title": "Palstar AT4K tuner",
+      "price": 675,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'AD WILL DELETE WHEN SOLD. 2500 Watts single tone continuous 160m to 10m... NO BOX $675 OBO + SHIPPING DUE TO ITS SIZE, SHIPPING WILL PROBABLY BE IN THE $100+ RANGE' (shipping recorded as 0). comps: ledger hit, palstar-at4k (ledger median 629.99, count 3, 2026-11-26).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786698",
+      "site": "qth",
+      "title": "MFJ-941E tuner",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'FS: MFJ-941e tuner. I have for sale this nice MFJ-941e antenna tuner. Price is $75'. comps: ledger hit, mfj-941e.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786703",
+      "site": "qth",
+      "title": "Xiegu G106 HF transceiver, new in box",
+      "price": 195,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'XIEGU G106 BRAND NEW $195 ... Brand New in the Box and Legs for the radio. USA Sales and Shipping Only. $195 Shipped.' comps: ledger hit, xiegu-g106.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786673",
+      "site": "qth",
+      "title": "Clear Speech CSS-1 noise reduction speaker",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'Clear Speech CSS-1 speaker THIS IS A NOISE REDUCTION SPEAKER $100 SHIPPED PAYPAL ZELLE VENMO CHECK'. comps: ledger hit, clear-speech-css-1.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
