@@ -1,0 +1,34 @@
+{
+  "model": "Heathkit HS-24",
+  "slug": "heathkit-hs-24",
+  "searched_at": "2026-12-09T17:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (no entry). eBay sold page 1: 7 HS-24 unit sales, plus excluded HS-24 assembly manual (397344602364) and a Heathkit HP-23B power supply (different item). Kept 2 — thin. Dropped 3 best-offer-accepted (267817100430, 287629694827, 168223877621), dropped 1 parts-only (128197074041, 'Untested', Parts Only). No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/117563523599",
+    "site": "ebay",
+    "ask": 65.0,
+    "shipping": 12.86
+  },
+  "comps": [
+    {
+      "price": 19.95,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398450559624",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping $14.95. Title: Working /P.",
+      "flags": []
+    },
+    {
+      "price": 14.99,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257771593303",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping $14.99.",
+      "flags": []
+    }
+  ]
+}
