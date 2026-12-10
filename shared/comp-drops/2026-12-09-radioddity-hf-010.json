@@ -1,0 +1,25 @@
+{
+  "model": "Radioddity HF-010",
+  "slug": "radioddity-hf-010",
+  "searched_at": "2026-12-09T19:00:21-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Query: radioddity hf-010. Ledger RADIODDITY HF-010 had count 2 (2026-11-17), below the 3-comp bar, so a sold search was run. 2 results: 1 kept; 1 excluded (406936272595, $39.99 HF-010A PL-259 adapter, an accessory). 1 kept, median 298.00 - thin. Page 1 of the eBay sold search only; searched_at is the time this file was built, the search itself ran earlier in the same sweep (per-search time not recorded).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786676",
+    "site": "qth",
+    "ask": 185,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 298.0,
+      "sold_date": "2026-10-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/198266652771",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" listing (not marked accepted); free delivery shown",
+      "flags": []
+    }
+  ]
+}
