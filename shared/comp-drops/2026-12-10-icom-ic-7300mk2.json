@@ -1,0 +1,70 @@
+{
+  "model": "Icom IC-7300MK2",
+  "slug": "icom-ic-7300mk2",
+  "searched_at": "2026-12-10T14:59:06-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo), 'Results matching fewer words' ignored; searches ran 14:54-14:59 ET, searched_at is the drop build time. 6 kept. Dropped 1 best-offer-accepted (278418382669, $1,195). Dropped 0 parts-only. Excluded: original (non-MK2) IC-7300 sales on the same page, incl. 236870519336 'ICOM 7300 ... New' $1,146.99 (no MK2 in title, identity unclear); MK2 dust covers. Kept median $1,212.50. No outliers. Ledger was stale (2026-11-01).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786803",
+    "site": "qth",
+    "ask": 1250.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1075.0,
+      "sold_date": "2026-11-27",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/206708018111",
+      "source": "ebay",
+      "notes": "Auction, 4 bids. Title: w/Box & Manuals, non-smoker. Shipping +$24.42.",
+      "flags": []
+    },
+    {
+      "price": 1250.0,
+      "sold_date": "2026-11-21",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/900096919714",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not marked accepted). Title: BRAND NEW / Untouched Hamfest Grand Prize, with box & manuals. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 1350.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820305179975",
+      "source": "ebay",
+      "notes": "Auction, 34 bids. Title: w/Box & Manuals. Shipping +$22.42.",
+      "flags": []
+    },
+    {
+      "price": 1175.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206648550079",
+      "source": "ebay",
+      "notes": "Auction, 37 bids. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 1250.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227549419422",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not marked accepted). Shipping +$22.38.",
+      "flags": []
+    },
+    {
+      "price": 1150.0,
+      "sold_date": "2026-09-11",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178483224373",
+      "source": "ebay",
+      "notes": "Buy It Now. Free delivery.",
+      "flags": []
+    }
+  ]
+}
