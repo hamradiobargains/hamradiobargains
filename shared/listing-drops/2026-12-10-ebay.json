@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-10",
+  "ran_at": "2026-12-10T17:58:59-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, page 1 only (50 items; cap filled on page 1; browse page shows no listing times). Window since previous ebay run 2026-12-09T17:52:36-05:00. Signed in as Leo, no challenges. None of the picks are in dropped-urls. Seller rule: 8 checked, 8 passed (3 of the 8 are from Japan-based seller J’s Market). 8 candidates (cap): 1 ledger hit (SignaLink USB), 7 eBay sold searches (HM-7, Globe Scout 680, Standard VX-3 [ledger has YAESU VX-3R only], FT-4800, TM-461S, UV-5X3, HR2600). Not picked: Parts Only items (Ten-Tec Centurion, Messenger 350 amp, Kenwood R-2000, Hallicrafters SX-110, Digitrex MPX QRP, Radioddity QB25, Ranger faceplate, Heathkit MP-14), receivers (Collins 75A-1, pocket SI4732/ATS25 receivers), commercial (Hytera HM682 DMR), auction-format items (RIGblaster lot), T/R switch (MFJ-1707B-SDR), Comet low pass filter, Alpha Delta TT3G50F arrestors, duplexers/circulators, RF lab amps, Kenwood TS-520 boards/modules, capacitors/switches/parts, solar panel, laptop. Item descriptions (seller iframe) were not read.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/327502272338",
+      "site": "ebay",
+      "title": "ICOM IC-HM -7 Microphone 8 Pin",
+      "price": 35.0,
+      "shipping": 0,
+      "found_at": "2026-12-10",
+      "condition_notes": "Used (eBay condition); 8-pin; free shipping; no seller notes in item specifics",
+      "work_flag": "",
+      "seller_feedback": "99.5% (2707 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/820463744603",
+      "site": "ebay",
+      "title": "Tigertronics SignaLink USB Interface + Elecraft K3 K3S K4 Cable & USB Cable FT8",
+      "price": 84.99,
+      "shipping": 12.99,
+      "found_at": "2026-12-10",
+      "condition_notes": "Used (eBay condition); or Best Offer; includes Elecraft K3/K3S/K4 radio cable (SLCABK3) and USB cable",
+      "work_flag": "",
+      "seller_feedback": "100% (25 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/407425292505",
+      "site": "ebay",
+      "title": "WRL GLOBE SCOUT 680 TRANSMITTER",
+      "price": 179.99,
+      "shipping": 30.55,
+      "found_at": "2026-12-10",
+      "condition_notes": "Used (eBay condition); seller notes: \"Working, has output.\"; MPN 680A",
+      "work_flag": "",
+      "seller_feedback": "99.9% (13625 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366873304360",
+      "site": "ebay",
+      "title": "STANDARD VX-3 144/430 MHz Dual Band Handheld Transceiver Wideband Receiver",
+      "price": 414.06,
+      "shipping": 85.0,
+      "found_at": "2026-12-10",
+      "condition_notes": "Used (eBay condition); ships from Japan (J’s Market), eBay SpeedPAK Expedited",
+      "work_flag": "",
+      "seller_feedback": "100% (256 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366873304294",
+      "site": "ebay",
+      "title": "YAESU FT-4800 144/430MHz 10W Mobile Transceiver Dual Band Radio Japan",
+      "price": 351.95,
+      "shipping": 85.0,
+      "found_at": "2026-12-10",
+      "condition_notes": "Used (eBay condition); Japan-market unit, ships from Japan (J’s Market)",
+      "work_flag": "",
+      "seller_feedback": "100% (256 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366873304242",
+      "site": "ebay",
+      "title": "KENWOOD TM-461S 430MHz 35W Mobile Transceiver LED Backlight Amateur Radio",
+      "price": 331.25,
+      "shipping": 85.0,
+      "found_at": "2026-12-10",
+      "condition_notes": "Used (eBay condition); title says \"LED Backlight\"; ships from Japan (J’s Market)",
+      "work_flag": "",
+      "seller_feedback": "100% (256 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860222326806",
+      "site": "ebay",
+      "title": "BTECH UV-5X3 Tri-Band Ham Radio VHF UHF 220MHz Handheld Two-Way Transceiver",
+      "price": 44.99,
+      "shipping": 6.98,
+      "found_at": "2026-12-10",
+      "condition_notes": "Open box (eBay condition); seller notes: \"Brand New - Open Box. Comes complete.\"; or Best Offer",
+      "work_flag": "",
+      "seller_feedback": "99.9% (3461 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/168918693349",
+      "site": "ebay",
+      "title": "President HR2600 10 Meter Mono Band AM/FM/CW/LSB/USB LCD Auto-Scan 13.8V",
+      "price": 125.0,
+      "shipping": 16.32,
+      "found_at": "2026-12-10",
+      "condition_notes": "Used (eBay condition); no seller notes in item specifics",
+      "work_flag": "",
+      "seller_feedback": "100% (1917 ratings)"
+    }
+  ]
+}
