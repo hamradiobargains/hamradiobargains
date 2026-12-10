@@ -1,0 +1,43 @@
+{
+  "model": "SharkRF M1KE",
+  "slug": "sharkrf-m1ke",
+  "searched_at": "2026-12-09T19:00:21-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Query: sharkrf m1ke. Ledger had SHARKRF M1KE count 2 (2026-11-24), below the 3-comp bar, so a sold search was run. 3 results, all kept; 0 Best offer accepted. 3 kept, median 275.00 - solid. Page 1 of the eBay sold search only; searched_at is the time this file was built, the search itself ran earlier in the same sweep (per-search time not recorded). OUTLIER: 137962957810 at $399.00 is 1.52x the median of the other kept comps.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786542",
+    "site": "qth",
+    "ask": 275,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 399.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137962957810",
+      "source": "ebay",
+      "notes": "OUTLIER: 1.52x the median of the other kept comps (262.50). fixed price, \"or Best Offer\" listing (not marked accepted); shipping +$6.60 shown",
+      "flags": []
+    },
+    {
+      "price": 250.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117533762060",
+      "source": "ebay",
+      "notes": "fixed price (Buy It Now); free delivery shown",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840145108564",
+      "source": "ebay",
+      "notes": "fixed price (Buy It Now); free delivery shown",
+      "flags": []
+    }
+  ]
+}
