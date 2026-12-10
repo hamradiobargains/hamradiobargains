@@ -1,0 +1,99 @@
+{
+  "model": "Xiegu X6200",
+  "slug": "xiegu-x6200",
+  "searched_at": "2026-12-09T19:00:21-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Query: xiegu x6200. Ledger XIEGU X6200 was count 15 but dated 2026-11-06 (33 days, stale), so a sold search was run. 38 results: 9 radio sales kept; 3 Best offer accepted dropped (880190120091 $650.00 DEC 9; 407389614010 $479.99 +$13.96 NOV 27; 336863908454 $580.00 OCT 26); the rest were accessories (brackets, cables, knobs, filters, heat sinks), excluded. Parts/Read Description: none. Listing 1786631 is a bundle (X6200 + PA50+ amp + AT-100M Pro tuner + speakers + 2 power adapters + cable), so the bare-radio comps are not apples to apples with the $850 ask. 880059388563 is a 3-bid auction titled \"Ham Radio + Accessories\". 9 kept, median 669.99 - solid. Page 1 of the eBay sold search only; searched_at is the time this file was built, the search itself ran earlier in the same sweep (per-search time not recorded). OUTLIER: 366698100985 at $275.00 is 0.41x the median of the other kept comps.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786631",
+    "site": "qth",
+    "ask": 850,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 525.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117557001737",
+      "source": "ebay",
+      "notes": "fixed price (Buy It Now); shipping +$9.01 shown",
+      "flags": []
+    },
+    {
+      "price": 669.99,
+      "sold_date": "2026-12-02",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/800990226044",
+      "source": "ebay",
+      "notes": "fixed price (Buy It Now); free delivery shown",
+      "flags": []
+    },
+    {
+      "price": 750.0,
+      "sold_date": "2026-11-27",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/405263739369",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" listing (not marked accepted); free delivery shown",
+      "flags": []
+    },
+    {
+      "price": 679.0,
+      "sold_date": "2026-11-15",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/820308503564",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" listing (not marked accepted); shipping +$8.42 shown",
+      "flags": []
+    },
+    {
+      "price": 600.0,
+      "sold_date": "2026-11-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/336883931630",
+      "source": "ebay",
+      "notes": "fixed price (Buy It Now); shipping +$9.29 shown",
+      "flags": []
+    },
+    {
+      "price": 725.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880059388563",
+      "source": "ebay",
+      "notes": "Title: \"Xiegu X6200 Ham Radio + Accessories\". auction, 3 bids; shipping +$14.85 shown",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 699.0,
+      "sold_date": "2026-11-02",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/820187702862",
+      "source": "ebay",
+      "notes": "fixed price, \"or Best Offer\" listing (not marked accepted); shipping +$8.42 shown",
+      "flags": []
+    },
+    {
+      "price": 579.99,
+      "sold_date": "2026-10-03",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178530737831",
+      "source": "ebay",
+      "notes": "fixed price (Buy It Now); free delivery shown",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-09-28",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/366698100985",
+      "source": "ebay",
+      "notes": "OUTLIER: 0.41x the median of the other kept comps (674.50). fixed price, \"or Best Offer\" listing (not marked accepted); shipping +$9.42 shown",
+      "flags": []
+    }
+  ]
+}
