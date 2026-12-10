@@ -277,6 +277,46 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .homeqth { margin-top: 16px; border-top: 1px solid var(--ink-line, #2c2c2e); padding-top: 14px; }
       .homeqth label { display: block; font-weight: 600; margin-bottom: 8px; }
       .homeqth-note { font-weight: 400; color: var(--muted, #9a9aa0); font-size: .85em; }
+/* ===== House tiles (vendor-style squares, 2026-12-10) ===== */
+.tiles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 auto 26px;max-width:720px;}
+.tile{position:relative;width:168px;height:168px;border-radius:8px;overflow:hidden;text-decoration:none;text-align:center;font-family:Arial,Helvetica,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);display:block;}
+.tile .t-brand{position:absolute;left:0;right:0;bottom:0;font-size:0.62rem;font-weight:700;letter-spacing:1.6px;padding:6px 4px;}
+.tile .t-head{font-weight:800;line-height:1.2;text-transform:uppercase;padding:16px 12px 0;}
+.tile .t-sub{font-size:0.76rem;line-height:1.35;padding:6px 14px 0;}
+.tile .t-ico{padding-top:14px;}
+/* Rig Check: paper + green inspection style */
+.tile-rigcheck{background:#f4f1e6;color:#1c3a24;}
+.tile-rigcheck .t-head{color:#1c3a24;font-size:1.02rem;}
+.tile-rigcheck .t-sub{color:#43543f;}
+.tile-rigcheck .t-brand{background:#1c3a24;color:#f4f1e6;}
+/* Vanity: deep purple + gold */
+.tile-vanity{background:linear-gradient(160deg,#2e1065,#4c1d95);color:#fde68a;}
+.tile-vanity .t-head{font-size:1.05rem;color:#fff;}
+.tile-vanity .t-sub{color:#e9d5ff;}
+.tile-vanity .t-brand{background:rgba(0,0,0,.35);color:#fde68a;}
+/* Roster: brick red directory */
+.tile-roster{background:#991b1b;color:#fff;}
+.tile-roster .t-head{font-size:1.05rem;}
+.tile-roster .t-sub{color:#fecaca;}
+.tile-roster .t-brand{background:rgba(0,0,0,.3);color:#fff;}
+/* Market report: newsprint */
+.tile-market{background:#f7f4ec;color:#111;border:1px solid #c9c2ae;}
+.tile-market .t-head{font-family:Georgia,'Times New Roman',serif;font-size:0.98rem;letter-spacing:.2px;}
+.tile-market .t-sub{color:#444;font-family:Georgia,'Times New Roman',serif;}
+.tile-market .t-brand{background:#111;color:#f7f4ec;}
+/* Silent Key: quiet slate */
+.tile-silentkey{background:linear-gradient(165deg,#1e293b,#334155);color:#e2e8f0;}
+.tile-silentkey .t-head{font-size:0.95rem;font-weight:700;text-transform:none;letter-spacing:.2px;}
+.tile-silentkey .t-sub{color:#cbd5e1;}
+.tile-silentkey .t-brand{background:rgba(0,0,0,.35);color:#e2e8f0;}
+/* Companion small: sky, matches the big block */
+.tile-companion{background:linear-gradient(165deg,#0a4d8c,#0284c7 60%,#38bdf8 140%);color:#fff;}
+.tile-companion .t-head{font-size:0.95rem;}
+.tile-companion .t-sub{color:#e0f2fe;}
+.tile-companion .t-brand{background:rgba(3,32,56,.85);color:#ffd83d;}
+.tile-companion .t-bolt{display:inline-block;animation:tileflash 5s infinite;}
+@keyframes tileflash{0%,100%{opacity:1}3%{opacity:.25}6%{opacity:1}9%{opacity:.3}12%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.tile-companion .t-bolt{animation:none;}}
 </style>
   </head>
   <body>
@@ -339,6 +379,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <p class="fineprint">Don&rsquo;t take our word for it: <a href="https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp" target="_blank" rel="noopener">verify any callsign in the FCC&rsquo;s own ULS license search</a>, the record itself.</p>
         <p class="fineprint">This lookup also lives in the <a href="https://hamradiobargains.com/companion.html">Station Companion</a>, with propagation, POTA activators, DX spots and your own logbook around it.</p>
       </div>
+
+<div class="tiles">
+<a class="tile tile-roster" href="/roster.html" data-goatcounter-click="roster-tile"><div class="t-head" style="padding-top:22px;">Ham Roster</div><p class="t-sub">Every licensed ham in your ZIP code. Who is on the air near you?</p><div class="t-brand">SEARCH BY ZIP</div></a>
+<a class="tile tile-silentkey" href="/silent-key/" data-goatcounter-click="silentkey-tile"><div class="t-head" style="padding-top:22px;">Silent Key Guide</div><p class="t-sub">Free, gentle help for a ham&rsquo;s family, when it is needed.</p><div class="t-brand">FOR FAMILIES &amp; CLUBS</div></a>
+</div>
 
 <div class="search-card" id="vanityCard">
         <label for="vanityInput">Vanity callsign check</label>
