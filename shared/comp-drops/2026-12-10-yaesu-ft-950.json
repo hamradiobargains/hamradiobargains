@@ -1,0 +1,130 @@
+{
+  "model": "Yaesu FT-950",
+  "slug": "yaesu-ft-950",
+  "searched_at": "2026-12-10T14:59:06-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo), 'Results matching fewer words' ignored; searches ran 14:54-14:59 ET, searched_at is the drop build time. 12 kept. Dropped 3 best-offer-accepted (206626946793 $600; 336856013472 $624; 128093283731 $650). Dropped 0 parts-only. Excluded: multi-radio lot (227307908901, FT-950 + Drake T-4X/R-4A + Astron, $2,749.99), main unit board, encoder knob, cable, manual, USB interface. OUTLIERS: 227647382427 $275 (sold with MD-1 mic, 0-feedback seller) vs ~$600 for the rest; 287741727884 $840 (shipped from Japan, import fees included) vs ~$550 for the rest. Kept median $575.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786805",
+    "site": "qth",
+    "ask": 545.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 840.0,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287741727884",
+      "source": "ebay",
+      "notes": "OUTLIER: $840 vs ~$550 median of the other kept comps (more than 1.5x). Buy It Now. Title: Tested Working. Located in Japan; free delivery, includes import fees.",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227647382427",
+      "source": "ebay",
+      "notes": "OUTLIER: $275 vs ~$600 median of the other kept comps (less than half). Fixed price (or Best Offer, not marked accepted). Title: w/ Yaesu MD-1 (desk mic). Seller had 0 feedback. Shipping +$75.33.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 440.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960201712428",
+      "source": "ebay",
+      "notes": "Auction, 5 bids. Shipping +$79.09.",
+      "flags": []
+    },
+    {
+      "price": 465.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287715184249",
+      "source": "ebay",
+      "notes": "Auction, 60 bids. Title: w/Box, Manual. Shipping +$22.61.",
+      "flags": []
+    },
+    {
+      "price": 610.0,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237170168421",
+      "source": "ebay",
+      "notes": "Auction, 9 bids. Shipping +$25.00.",
+      "flags": []
+    },
+    {
+      "price": 600.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257817196805",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ original mic, manual, works great. Shipping +$60.00.",
+      "flags": []
+    },
+    {
+      "price": 451.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117489006787",
+      "source": "ebay",
+      "notes": "Auction, 9 bids. Title: MH-31, manual and mic. Shipping +$60.00.",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287654630199",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Tested Working (same title wording as 287741727884, likely the same seller; different price/date, not flagged as duplicate). Shipping +$98.00.",
+      "flags": []
+    },
+    {
+      "price": 599.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198748915874",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$49.87.",
+      "flags": []
+    },
+    {
+      "price": 624.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336868741760",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not marked accepted). Title: Manual, Power Cable - Tested. Shipping +$42.75. Same title/price as 336856013472 (sold 2026-10-23, best offer accepted, dropped) - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 445.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800823208737",
+      "source": "ebay",
+      "notes": "Auction, 16 bids. Title: Works Good. Shipping +$70.00.",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117433725002",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not marked accepted). Title: w/ IF-2000 and LP-PAN. Shipping +$75.33.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
