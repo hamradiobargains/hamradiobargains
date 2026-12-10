@@ -1,0 +1,81 @@
+{
+  "model": "President HR2600",
+  "slug": "president-hr2600",
+  "searched_at": "2026-12-10T17:58:59-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold, page 1 of \"president hr2600\" (33 results above \"fewer words\"). Kept 7 (titles variously \"President HR2600\" / \"Uniden President HR-2600\"). Dropped 0 best-offer-accepted, 2 parts-only (128169569359, 117416563325). Excluded mics, adapters, power cords, internal speaker. 237193223390 has a title identical to the trigger listing but a different seller.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/168918693349",
+    "site": "ebay",
+    "ask": 125.0,
+    "shipping": 16.32
+  },
+  "comps": [
+    {
+      "price": 185.0,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287772672927",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); title: \"PRESIDENT HR2600 CB RADIO WITH MIC AND POWER CORD, EXCELLENT CONDITION, USED\"; +$15.30 delivery",
+      "flags": []
+    },
+    {
+      "price": 174.99,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920149872294",
+      "source": "ebay",
+      "notes": "Buy It Now; title: \"Uniden President HR-2600 ... with Microphone Tested\"; free delivery",
+      "flags": []
+    },
+    {
+      "price": 110.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237193223390",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); title identical to trigger listing's title but different seller (wb9vko); +$13.49 delivery",
+      "flags": []
+    },
+    {
+      "price": 139.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168867648755",
+      "source": "ebay",
+      "notes": "Buy It Now; title: \"Uniden President HR-2600 CB Radio Transceiver w/Microphone - TESTED READ\"; free delivery",
+      "flags": []
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860110272034",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); title: \"Uniden President HR-2600 ... with Microphone Tested\"; free delivery",
+      "flags": []
+    },
+    {
+      "price": 189.0,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940045574897",
+      "source": "ebay",
+      "notes": "Buy It Now; +$9.01 delivery",
+      "flags": []
+    },
+    {
+      "price": 240.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206552658146",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); title: \"Uniden President HR-2600 Ham Radio NOT TESTED\"; +$9.96 delivery",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
