@@ -1,0 +1,52 @@
+{
+  "model": "Clear Speech CSS-1",
+  "slug": "clear-speech-css-1",
+  "searched_at": "2026-12-10T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Query: Clear Speech CSS-1. 8 page-1 rows, 5 matched CSS-1; kept 4 (median 117.42). Best-offer-accepted dropped: 1. Parts: 0. Read Description: 0. Solid (4 kept) but ledger date 2026-11-09 had just gone stale (31 days), so searched. Median of kept: 117.42. eBay ask $115 or Best Offer, shipping $8.00.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/336934497920",
+    "site": "ebay",
+    "ask": 115,
+    "shipping": 8
+  },
+  "comps": [
+    {
+      "price": 109.5,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237168755819",
+      "source": "ebay",
+      "notes": "title: NCT ClearSpeech CSS-1 CSS-2 (title names both CSS-1 and CSS-2); free shipping shown",
+      "flags": []
+    },
+    {
+      "price": 119.95,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298714875642",
+      "source": "ebay",
+      "notes": "listing shows or Best Offer, not marked accepted; shipping shown $17.20",
+      "flags": []
+    },
+    {
+      "price": 114.89,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198653602665",
+      "source": "ebay",
+      "notes": "title: with cord and wires, vintage; shipping shown $14.20",
+      "flags": []
+    },
+    {
+      "price": 119.95,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298668884403",
+      "source": "ebay",
+      "notes": "listing shows or Best Offer, not marked accepted; shipping shown $17.20",
+      "flags": []
+    }
+  ]
+}
