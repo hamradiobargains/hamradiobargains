@@ -1,0 +1,25 @@
+{
+  "model": "Ten-Tec 302R",
+  "slug": "ten-tec-302r",
+  "searched_at": "2026-12-09T19:00:21-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Query: ten-tec 302r. Ledger had no 302R entry. 1 result (title: Ten-Tec 302R Wired Keypad For RX-350 Receiver). 1 kept, median 299.95 - thin. Page 1 of the eBay sold search only; searched_at is the time this file was built, the search itself ran earlier in the same sweep (per-search time not recorded).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786528",
+    "site": "qth",
+    "ask": 150,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 299.95,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/397830813128",
+      "source": "ebay",
+      "notes": "fixed price (Buy It Now); shipping +$13.50 shown",
+      "flags": []
+    }
+  ]
+}
