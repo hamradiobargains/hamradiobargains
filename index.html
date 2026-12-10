@@ -268,6 +268,46 @@ body.alertbar-visible{padding-bottom:78px;}
 .house-ad .ha-cta{display:inline-block;margin-top:5px;background:#ffd83d;color:#082f49;font-weight:800;font-size:0.9rem;padding:7px 16px;border-radius:6px;}
 @media (max-width:560px){.house-ad{max-width:none;}}
 @media (prefers-reduced-motion: reduce){.house-ad .ha-frame{animation:none;}.house-ad .ha-frame:first-child{opacity:1;}.house-ad .ha-bolt{animation:none;}}
+/* ===== House tiles (vendor-style squares, 2026-12-10) ===== */
+.tiles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 auto 26px;max-width:720px;}
+.tile{position:relative;width:168px;height:168px;border-radius:8px;overflow:hidden;text-decoration:none;text-align:center;font-family:Arial,Helvetica,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3);display:block;}
+.tile .t-brand{position:absolute;left:0;right:0;bottom:0;font-size:0.62rem;font-weight:700;letter-spacing:1.6px;padding:6px 4px;}
+.tile .t-head{font-weight:800;line-height:1.2;text-transform:uppercase;padding:16px 12px 0;}
+.tile .t-sub{font-size:0.76rem;line-height:1.35;padding:6px 14px 0;}
+.tile .t-ico{padding-top:14px;}
+/* Rig Check: paper + green inspection style */
+.tile-rigcheck{background:#f4f1e6;color:#1c3a24;}
+.tile-rigcheck .t-head{color:#1c3a24;font-size:1.02rem;}
+.tile-rigcheck .t-sub{color:#43543f;}
+.tile-rigcheck .t-brand{background:#1c3a24;color:#f4f1e6;}
+/* Vanity: deep purple + gold */
+.tile-vanity{background:linear-gradient(160deg,#2e1065,#4c1d95);color:#fde68a;}
+.tile-vanity .t-head{font-size:1.05rem;color:#fff;}
+.tile-vanity .t-sub{color:#e9d5ff;}
+.tile-vanity .t-brand{background:rgba(0,0,0,.35);color:#fde68a;}
+/* Roster: brick red directory */
+.tile-roster{background:#991b1b;color:#fff;}
+.tile-roster .t-head{font-size:1.05rem;}
+.tile-roster .t-sub{color:#fecaca;}
+.tile-roster .t-brand{background:rgba(0,0,0,.3);color:#fff;}
+/* Market report: newsprint */
+.tile-market{background:#f7f4ec;color:#111;border:1px solid #c9c2ae;}
+.tile-market .t-head{font-family:Georgia,'Times New Roman',serif;font-size:0.98rem;letter-spacing:.2px;}
+.tile-market .t-sub{color:#444;font-family:Georgia,'Times New Roman',serif;}
+.tile-market .t-brand{background:#111;color:#f7f4ec;}
+/* Silent Key: quiet slate */
+.tile-silentkey{background:linear-gradient(165deg,#1e293b,#334155);color:#e2e8f0;}
+.tile-silentkey .t-head{font-size:0.95rem;font-weight:700;text-transform:none;letter-spacing:.2px;}
+.tile-silentkey .t-sub{color:#cbd5e1;}
+.tile-silentkey .t-brand{background:rgba(0,0,0,.35);color:#e2e8f0;}
+/* Companion small: sky, matches the big block */
+.tile-companion{background:linear-gradient(165deg,#0a4d8c,#0284c7 60%,#38bdf8 140%);color:#fff;}
+.tile-companion .t-head{font-size:0.95rem;}
+.tile-companion .t-sub{color:#e0f2fe;}
+.tile-companion .t-brand{background:rgba(3,32,56,.85);color:#ffd83d;}
+.tile-companion .t-bolt{display:inline-block;animation:tileflash 5s infinite;}
+@keyframes tileflash{0%,100%{opacity:1}3%{opacity:.25}6%{opacity:1}9%{opacity:.3}12%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.tile-companion .t-bolt{animation:none;}}
 </style>
 <script data-goatcounter="https://hrb.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -339,6 +379,13 @@ body.alertbar-visible{padding-bottom:78px;}
 </div>
 <div class="ha-foot"><div class="ha-brand">STATION COMPANION</div><span class="ha-cta">Try it free &rarr;</span></div>
 </a>
+
+<div class="tiles">
+<a class="tile tile-rigcheck" href="/rig-check/" data-goatcounter-click="rigcheck-tile"><div class="t-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1c3a24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div><div class="t-head">Rig Check</div><p class="t-sub">Buying or selling? Ask the questions that decide the price.</p><div class="t-brand">FREE CHECKLISTS</div></a>
+<a class="tile tile-vanity" href="/callsign.html" data-goatcounter-click="vanity-tile"><div class="t-head" style="padding-top:22px;">Prized Calls</div><p class="t-sub">1x2 &amp; 2x1 calls open right now. The full list, refreshed weekly.</p><div class="t-brand">VANITY LIST</div></a>
+<a class="tile tile-roster" href="/roster.html" data-goatcounter-click="roster-tile"><div class="t-head" style="padding-top:22px;">Ham Roster</div><p class="t-sub">Every licensed ham in your ZIP code. Who is on the air near you?</p><div class="t-brand">SEARCH BY ZIP</div></a>
+<a class="tile tile-market" href="/market-report/" data-goatcounter-click="market-tile"><div class="t-head" style="padding-top:20px;">The Used Ham Market</div><p class="t-sub">What rigs really sold for this month, from recorded sales.</p><div class="t-brand">MONTHLY REPORT</div></a>
+</div>
 
 <div id="new-deals-section">
 <h2 class="section-title">New deals</h2>
