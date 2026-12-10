@@ -215,7 +215,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 26 · Dec 10, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 27 · Dec 10, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -506,17 +506,58 @@ function openChecker(name){
   else renderChecker(name);
 }
 
+// Missed-search filing (Dec 10, 2026): a model the book has no sales for
+// is a missed search, so file it to the same Formspark form the site
+// checker uses and the same collector picks it up. Fields mirror the
+// site's missed_search beacon exactly (type, term, site); that beacon
+// carries no email, and the app has no email to send, so nothing is
+// invented. Trimmed to one filing per model per visitor per day, same
+// key scheme as the site, and every failure is swallowed silently: a
+// missed filing must never break the card.
+function logMissedSearch(term){
+  try {
+    var norm = String(term || "").toLowerCase().replace(/\s+/g, " ").trim();
+    if (!norm) return;
+    var today = new Date().toDateString();
+    var key = "hrb-miss-" + norm;
+    var alreadyLogged = false;
+    try { alreadyLogged = !!(window.localStorage && localStorage.getItem(key) === today); } catch (e) {}
+    if (alreadyLogged) return;
+    var body = new URLSearchParams({ type: "missed_search", term: term, site: "hamradiobargains" });
+    fetch("https://submit-form.com/gW3mDIkF4", { method: "POST", mode: "no-cors", body: body });
+    try { if (window.localStorage) localStorage.setItem(key, today); } catch (e) {}
+  } catch (e) {}
+}
+
 // Honest miss for a name with no recorded sales (a "did you mean" pick like
 // the TS-950S, which is a real model the book has no sales for yet): say so
-// plainly instead of leaving the result area blank.
+// plainly instead of leaving the result area blank. The search is filed as
+// a missed search, and the model can still be hunted: with no fair value
+// to judge a deal against, a hunt from this card starts as Any listing,
+// so an alert carries the listing with no number until sales land.
 function renderNotInBook(name){
   var box = document.getElementById("chkResult");
+  logMissedSearch(name);
+  var inHunt = !!huntEntry(name);
   var html = '<div class="card">';
   html += '<div class="klabel">NOT IN THE BOOK YET</div>';
   html += '<div style="font-size:21px;font-weight:700;margin-top:6px">' + esc(name) + '</div>';
   html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">No recorded sales for this one yet, so there is no fair value to show. The book grows from the models hams go looking for — check back in a few days.</p>';
+  html += '<div class="btnrow">';
+  html += '<button type="button" class="btn ghost' + (inHunt ? " on" : "") + '" id="huntBtn">' + (inHunt ? "★ On your hunt list" : "☆ Hunt it anyway") + '</button>';
+  html += '</div>';
+  if (inHunt){
+    html += "<p style=\"color:var(--gray);font-size:13.5px;margin:12px 0 0\">We'll watch for listings of this model. There's no fair value for it yet, so an alert will carry the listing with no number until the book has sales for it.</p>";
+  }
   html += '</div>';
   box.innerHTML = html;
+  document.getElementById("huntBtn").addEventListener("click", function(){
+    var e = huntEntry(name);
+    if (e) hunt.splice(hunt.indexOf(e), 1); else hunt.push({model: name, mode: "any"});
+    saveHunt();
+    if (window.__syncHuntTags) window.__syncHuntTags();
+    renderNotInBook(name); renderHunt();
+  });
 }
 
 // Price-history card (Leo's ruling, 2026-12-02): a model whose recorded
@@ -559,7 +600,7 @@ function renderHunt(){
     return '<span class="huntchip"><span data-go="' + esc(name) + '">' + esc(name) + ' · <b style="color:var(--gold)">' + money(L.median) + '</b></span><button type="button" class="huntmodebtn" data-mode-toggle="' + esc(name) + '" title="Tap to change alert mode">' + (h.mode === "any" ? "Any listing" : "Deal only") + '</button><button type="button" data-rm="' + esc(name) + '" aria-label="Remove">×</button></span>';
   }).join("");
   box.querySelectorAll("[data-go]").forEach(function(el){
-    el.addEventListener("click", function(){ document.getElementById("chkSearch").value = el.dataset.go; showTab("checker"); renderChecker(el.dataset.go); });
+    el.addEventListener("click", function(){ document.getElementById("chkSearch").value = el.dataset.go; showTab("checker"); openChecker(el.dataset.go); });
   });
   box.querySelectorAll("[data-mode-toggle]").forEach(function(b){
     b.addEventListener("click", function(){
