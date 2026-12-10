@@ -1,0 +1,70 @@
+{
+  "model": "Yaesu FTdx3000",
+  "slug": "yaesu-ftdx3000",
+  "searched_at": "2026-12-10T14:59:06-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo), 'Results matching fewer words' ignored; searches ran 14:54-14:59 ET, searched_at is the drop build time. 6 kept (titles FTDX3000 / FT-DX3000 / FTdx-3000 / FTDX 3000 only). Dropped 1 best-offer-accepted (358594958341 $999). Dropped 0 parts-only. Left out for identity: 4 sales titled FTDX3000D (198787382671 $899.99, 880058506831 $899.99, 257841056392 $787, 366713629409 $2,468.13 'Wide TX Modified') - the listing says FTdx3000 and the D suffix is treated as a different model name; Leo may want to merge. Excluded accessories (M-90D mics, EQs, encoder, cover, brochure). Kept median $822.48. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786786",
+    "site": "qth",
+    "ask": 685.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 795.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327472358691",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Yaesu FT-DX3000. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 849.95,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900060442137",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not marked accepted). Title: FTdx-3000 w/ manual, mic, power cord. Shipping +$67.80.",
+      "flags": []
+    },
+    {
+      "price": 790.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257812837183",
+      "source": "ebay",
+      "notes": "Auction, 13 bids. Shipping +$26.55.",
+      "flags": []
+    },
+    {
+      "price": 900.0,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189019590288",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not marked accepted). Title: Tested Working w/ Mic. Shipping +$32.67.",
+      "flags": []
+    },
+    {
+      "price": 950.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158227520015",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not marked accepted). Title: with Mic and Manual. Shipping +$37.65.",
+      "flags": []
+    },
+    {
+      "price": 725.0,
+      "sold_date": "2026-09-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117401055027",
+      "source": "ebay",
+      "notes": "Buy It Now. Title says 'Read Description!' - description not read, condition detail unknown. Shipping +$29.95.",
+      "flags": []
+    }
+  ]
+}
