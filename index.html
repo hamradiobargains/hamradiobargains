@@ -251,14 +251,23 @@ body.alertbar-visible{padding-bottom:78px;}
 .chips a:hover{border-color:var(--accent);color:var(--accent);}
 .pop-links{font-size:0.86rem;color:var(--muted);}
 .pop-links a{color:var(--accent);text-decoration:none;}
-/* ===== House ad block (Companion, 2026-12-10) ===== */
-.house-ad{display:block;max-width:340px;margin:0 auto 26px;background:var(--card-bg);border:2px solid var(--accent);border-radius:12px;padding:20px 22px 18px;text-decoration:none;color:var(--text);text-align:center;}
-.house-ad:hover{border-color:#ffa25e;}
-.house-ad .ha-kicker{font-size:0.7rem;font-weight:700;letter-spacing:2.5px;color:var(--accent);margin:8px 0 6px;}
-.house-ad .ha-head{font-size:1.28rem;font-weight:700;line-height:1.25;margin:0 0 8px;}
-.house-ad .ha-body{font-size:0.88rem;color:var(--muted);line-height:1.45;margin:0 0 14px;}
-.house-ad .ha-cta{display:inline-block;background:var(--accent);color:#1a1206;font-weight:700;font-size:0.92rem;padding:10px 18px;border-radius:8px;}
+/* ===== House ad block (Companion, vendor-style animated, 2026-12-10) ===== */
+.house-ad{display:block;position:relative;max-width:340px;height:290px;margin:0 auto 26px;border-radius:8px;overflow:hidden;text-decoration:none;color:#fff;text-align:center;background:linear-gradient(165deg,#0a4d8c 0%,#0284c7 55%,#38bdf8 130%);box-shadow:0 2px 14px rgba(0,0,0,.35);font-family:Arial,Helvetica,sans-serif;}
+.house-ad .ha-burst{position:absolute;top:12px;right:-30px;transform:rotate(35deg);background:#e11d48;color:#fff;font-weight:800;font-size:0.72rem;letter-spacing:1px;padding:4px 40px;z-index:3;}
+.house-ad .ha-bolt{margin:18px auto 2px;animation:haflash 6.6s infinite;}
+@keyframes haflash{0%,100%{opacity:1}3%{opacity:.25}6%{opacity:1}9%{opacity:.3}12%{opacity:1}55%{opacity:1}57%{opacity:.3}59%{opacity:1}}
+.house-ad .ha-stage{position:relative;height:118px;}
+.house-ad .ha-frame{position:absolute;inset:0;padding:0 20px;opacity:0;animation:hacycle 6.6s infinite;}
+.house-ad .ha-frame:nth-child(2){animation-delay:2.2s;}
+.house-ad .ha-frame:nth-child(3){animation-delay:4.4s;}
+@keyframes hacycle{0%{opacity:0}4%{opacity:1}29%{opacity:1}33.3%{opacity:0}100%{opacity:0}}
+.house-ad .ha-head{font-size:1.32rem;font-weight:800;line-height:1.22;margin:2px 0 6px;text-transform:uppercase;text-shadow:0 1px 3px rgba(0,0,0,.35);}
+.house-ad .ha-sub{font-size:0.92rem;line-height:1.4;margin:0;color:#e0f2fe;}
+.house-ad .ha-foot{position:absolute;left:0;right:0;bottom:0;background:rgba(3,32,56,.85);padding:9px 10px 10px;}
+.house-ad .ha-brand{font-size:0.8rem;font-weight:700;letter-spacing:1.6px;color:#ffd83d;}
+.house-ad .ha-cta{display:inline-block;margin-top:5px;background:#ffd83d;color:#082f49;font-weight:800;font-size:0.9rem;padding:7px 16px;border-radius:6px;}
 @media (max-width:560px){.house-ad{max-width:none;}}
+@media (prefers-reduced-motion: reduce){.house-ad .ha-frame{animation:none;}.house-ad .ha-frame:first-child{opacity:1;}.house-ad .ha-bolt{animation:none;}}
 </style>
 <script data-goatcounter="https://hrb.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -321,11 +330,14 @@ body.alertbar-visible{padding-bottom:78px;}
 </div>
 
 <a class="house-ad" href="/companion.html" data-goatcounter-click="companion-house-ad" aria-label="Open the Station Companion">
-<svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#ffd83d" stroke="#0f1417" stroke-width="1" stroke-linejoin="round"/></svg>
-<div class="ha-kicker">STATION COMPANION</div>
-<div class="ha-head">Lightning is a ham&rsquo;s kryptonite.</div>
-<p class="ha-body">Live strikes near your station, propagation in plain English, DX spots and your log. One page for the whole session.</p>
-<span class="ha-cta">Open the Companion &rarr;</span>
+<span class="ha-burst">FREE</span>
+<svg class="ha-bolt" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#ffd83d" stroke="#082f49" stroke-width="1" stroke-linejoin="round"/></svg>
+<div class="ha-stage">
+<div class="ha-frame"><div class="ha-head">Lightning is a ham&rsquo;s kryptonite</div><p class="ha-sub">See strikes near YOUR station, live on the map. Unplug in time.</p></div>
+<div class="ha-frame"><div class="ha-head">Propagation in plain English</div><p class="ha-sub">Which bands are open right now, said like a ham, not a chart.</p></div>
+<div class="ha-frame"><div class="ha-head">DX spots &amp; your log</div><p class="ha-sub">Spots, worked-before, and a session log with ADIF export.</p></div>
+</div>
+<div class="ha-foot"><div class="ha-brand">STATION COMPANION</div><span class="ha-cta">Try it free &rarr;</span></div>
 </a>
 
 <div id="new-deals-section">
