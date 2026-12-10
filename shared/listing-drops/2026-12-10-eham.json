@@ -1,0 +1,31 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-10",
+  "ran_at": "2026-12-10T05:52:33-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). Cloudflare 'Performing security verification' interstitial on the first classifieds load cleared on its own after an ~8 s wait with no interaction; no 1015, no further challenges. 3 eHam page loads (classifieds page 1, ads 629966 and 629965), paced ~28 s+ apart. Window since 2026-12-09T05:56:00-05:00 (prior eham drop, highest ad 629964): new ads 629965-629968, contiguous, all on page 1; page 2 not needed. Not dropped: 629968 'Wanted: MFJ-9406' (wanted ad, no asking price); 629967 Grundig Satellite 750 (consumer portable shortwave radio, not ham gear; seller says it 'wouldn't work', $150 shipped). 2 candidates: Icom IC-7300 (ledger hit), Hammarlund PRO-310 (ledger miss; eBay sold search found zero same-model unit sales). eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629966",
+      "site": "eham",
+      "title": "Icom ic-7300",
+      "price": 750.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-10",
+      "condition_notes": "Posted 2026-12-09. Icom IC-7300 purchased new in 2025 (from HRO) as a backup; 'Used only once', 'basically a new rig'. Box, manual, mic and DC cord included. 'Guaranteed to look and work as new.' $750 plus shipping (amount not stated); Virginia Beach, local pickup fine. Title says IC-7300 (not MK2).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629965",
+      "site": "eham",
+      "title": "VERY RARE HAMMARLUND PRO-310 RECEIVER",
+      "price": 595.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-10",
+      "condition_notes": "Posted 2026-12-09 (Antiques). Hammarlund PRO-310 14-tube general coverage receiver (0.55-35.52 MHz, six bands, bandspread dial). Ad gives history/specs only; condition and working status NOT stated. $595, pickup only in Greer, SC (no shipping). More photos on request.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
