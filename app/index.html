@@ -99,6 +99,12 @@ h1{font-size:26px;line-height:1.2;margin:6px 0 4px}
 .modelrow .r span{display:block;color:var(--gray);font-size:12px}
 .huntchip{display:inline-flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 13px;margin:0 8px 8px 0;font-size:14.5px}
 .huntchip button{background:none;border:0;color:var(--red);font-size:17px;padding:2px 7px}
+.huntmodebtn{background:none;border:1px solid var(--line)!important;color:var(--gray)!important;border-radius:999px;padding:3px 9px!important;font-size:12.5px!important;font-weight:700}
+.huntmode{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.modeseg{display:flex;gap:8px;margin-top:8px}
+.modeseg button{flex:1;background:var(--card2);color:var(--white);border:1px solid var(--line);border-radius:12px;padding:11px 8px;font-size:14.5px;font-weight:700}
+.modeseg button.sel{background:#3A2E14;color:var(--gold);border-color:#6B5518}
+.modenote{color:var(--gray);font-size:13.5px;line-height:1.5;margin:8px 0 0}
 nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(20,29,42,.98);border-top:1px solid var(--line);display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
 nav.tabs button{flex:1;background:none;border:0;color:var(--gray);font-size:11.5px;font-weight:600;padding:6px 2px 3px;position:relative}
 nav.tabs button .ic{display:block;font-size:21px;margin-bottom:2px}
@@ -209,7 +215,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 24 · Dec 4, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 25 · Dec 9, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -248,6 +254,22 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 var comps = null, modelSlugs = {}, dealsCache = [], dealFilter = "all", soldMap = {}, drift = null;
 var hunt = [];
 try { hunt = JSON.parse(localStorage.getItem("hrb-hunt") || "[]"); } catch (e) { hunt = []; }
+// Hunt entries are {model, mode} with mode "deal" or "any". Older installs
+// stored plain model strings; those are Deal only, the default for every
+// hunt (ruled Nov 22, 2026), so they keep working unchanged.
+hunt = hunt.map(function(h){
+  if (typeof h === "string") return {model: h, mode: "deal"};
+  if (h && typeof h.model === "string") return {model: h.model, mode: (h.mode === "any" ? "any" : "deal")};
+  return null;
+}).filter(function(h){ return h && h.model; });
+function huntEntry(name){ for (var i = 0; i < hunt.length; i++) if (hunt[i].model === name) return hunt[i]; return null; }
+function saveHunt(){ try { localStorage.setItem("hrb-hunt", JSON.stringify(hunt)); } catch (e) {} }
+function setHuntMode(name, mode){
+  var e = huntEntry(name); if (!e) return;
+  e.mode = (mode === "any" ? "any" : "deal");
+  saveHunt();
+  if (window.__syncHuntTags) window.__syncHuntTags();
+}
 
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
 function money(n){ if (n == null || isNaN(n)) return "—"; var r = Math.round(n * 100) / 100; return "$" + (r % 1 === 0 ? r.toLocaleString("en-US") : r.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2})); }
@@ -416,7 +438,7 @@ function renderChecker(name){
   var entry = comps && comps.models[name];
   if (!entry){ box.innerHTML = ""; return; }
   var L = entry.latest || {};
-  var inHunt = hunt.indexOf(name) >= 0;
+  var inHunt = !!huntEntry(name);
   var slug = slugify(name);
   var hasPage = !!modelSlugs[slug];
   var html = '<div class="card">';
@@ -444,7 +466,14 @@ function renderChecker(name){
   html += '<button type="button" class="btn ghost' + (inHunt ? " on" : "") + '" id="huntBtn">' + (inHunt ? "★ On your hunt list" : "☆ Add to hunt list") + '</button>';
   if (hasPage) html += '<a class="btn" href="/models/' + slug + '/">Full model page</a>';
   html += '<a class="btn ghost" href="/rig-check/">Rig Check it</a>';
-  html += '</div></div>';
+  html += '</div>';
+  if (inHunt){
+    var hm = huntEntry(name).mode;
+    html += '<div class="huntmode"><div class="klabel">ALERT ME ABOUT THIS MODEL</div>';
+    html += '<div class="modeseg"><button type="button" data-mode="deal" class="' + (hm === "deal" ? "sel" : "") + '">Deal only</button><button type="button" data-mode="any" class="' + (hm === "any" ? "sel" : "") + '">Any listing</button></div>';
+    html += '<p class="modenote">' + (hm === "any" ? "Any listing alerts you the moment any listing for this model appears, at any price, with the fair value and a suggested offer." : "Deal only alerts you when this model makes the board at around 25% under fair value.") + '</p></div>';
+  }
+  html += '</div>';
   box.innerHTML = html;
   if (window.__fxRender) window.__fxRender();
   var ask = document.getElementById("askInp"), vres = document.getElementById("vRes");
@@ -460,11 +489,14 @@ function renderChecker(name){
     vres.style.display = "block";
   });
   document.getElementById("huntBtn").addEventListener("click", function(){
-    var i = hunt.indexOf(name);
-    if (i >= 0) hunt.splice(i, 1); else hunt.push(name);
-    try { localStorage.setItem("hrb-hunt", JSON.stringify(hunt)); } catch (e) {}
+    var e = huntEntry(name);
+    if (e) hunt.splice(hunt.indexOf(e), 1); else hunt.push({model: name, mode: "deal"});
+    saveHunt();
     if (window.__syncHuntTags) window.__syncHuntTags();
     renderChecker(name); renderHunt();
+  });
+  box.querySelectorAll("[data-mode]").forEach(function(b){
+    b.addEventListener("click", function(){ setHuntMode(name, b.dataset.mode); renderChecker(name); renderHunt(); });
   });
 }
 
@@ -521,17 +553,25 @@ function renderHistoryChecker(name){
 function renderHunt(){
   var box = document.getElementById("homeHunt");
   if (!hunt.length){ box.innerHTML = '<p class="sub" style="margin:0">Nothing hunted yet. Look a model up in the Checker and tap “Add to hunt list” — its fair value will ride here.</p>'; return; }
-  box.innerHTML = hunt.map(function(name){
+  box.innerHTML = hunt.map(function(h){
+    var name = h.model;
     var L = comps && comps.models[name] ? (comps.models[name].latest || {}) : {};
-    return '<span class="huntchip"><span data-go="' + esc(name) + '">' + esc(name) + ' · <b style="color:var(--gold)">' + money(L.median) + '</b></span><button type="button" data-rm="' + esc(name) + '" aria-label="Remove">×</button></span>';
+    return '<span class="huntchip"><span data-go="' + esc(name) + '">' + esc(name) + ' · <b style="color:var(--gold)">' + money(L.median) + '</b></span><button type="button" class="huntmodebtn" data-mode-toggle="' + esc(name) + '" title="Tap to change alert mode">' + (h.mode === "any" ? "Any listing" : "Deal only") + '</button><button type="button" data-rm="' + esc(name) + '" aria-label="Remove">×</button></span>';
   }).join("");
   box.querySelectorAll("[data-go]").forEach(function(el){
     el.addEventListener("click", function(){ document.getElementById("chkSearch").value = el.dataset.go; showTab("checker"); renderChecker(el.dataset.go); });
   });
+  box.querySelectorAll("[data-mode-toggle]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var e = huntEntry(b.dataset.modeToggle);
+      if (e) setHuntMode(e.model, e.mode === "any" ? "deal" : "any");
+      renderHunt();
+    });
+  });
   box.querySelectorAll("[data-rm]").forEach(function(b){
     b.addEventListener("click", function(){
-      hunt = hunt.filter(function(x){ return x !== b.dataset.rm; });
-      try { localStorage.setItem("hrb-hunt", JSON.stringify(hunt)); } catch (e) {}
+      hunt = hunt.filter(function(x){ return x.model !== b.dataset.rm; });
+      saveHunt();
       if (window.__syncHuntTags) window.__syncHuntTags();
       renderHunt();
     });
@@ -713,16 +753,25 @@ function huntTagKey(name){ return "hunt_" + name.toUpperCase().replace(/[^A-Z0-9
     btn.style.display = "none"; off.style.display = "none"; return;
   }
   setText("Loading the alert service\u2026 give it a second, then tap the button.");
+  // Hunt tags carry the mode as the value: "deal" or "any". The matcher
+  // (Step 2) reads the same key/value shape, so the app side is what the
+  // server side matches against. Old installs registered "1" for every
+  // hunt; the legacy array form below forces a one-time rewrite to "deal".
   function syncTags(){
     if (!OS) return;
     try {
-      var desired = hunt.map(huntTagKey);
-      var prev = [];
-      try { prev = JSON.parse(localStorage.getItem("hrb-hunt-tags") || "[]"); } catch (e) {}
-      var add = {}, changed = false;
-      desired.forEach(function(k){ if (prev.indexOf(k) < 0){ add[k] = "1"; changed = true; } });
-      var rem = prev.filter(function(k){ return desired.indexOf(k) < 0; });
-      if (changed) OS.User.addTags(add);
+      var desired = {};
+      hunt.forEach(function(h){ desired[huntTagKey(h.model)] = h.mode; });
+      var prev = {}, legacy = false;
+      try {
+        var raw = JSON.parse(localStorage.getItem("hrb-hunt-tags") || "[]");
+        if (Array.isArray(raw)){ legacy = true; raw.forEach(function(k){ prev[k] = "deal"; }); }
+        else { prev = raw || {}; }
+      } catch (e) {}
+      var add = {}, rem = [], changed = false;
+      Object.keys(desired).forEach(function(k){ if (legacy || prev[k] !== desired[k]){ add[k] = desired[k]; changed = true; } });
+      Object.keys(prev).forEach(function(k){ if (!(k in desired)) rem.push(k); });
+      if (changed && Object.keys(add).length) OS.User.addTags(add);
       if (rem.length) OS.User.removeTags(rem);
       localStorage.setItem("hrb-hunt-tags", JSON.stringify(desired));
     } catch (e) {}
