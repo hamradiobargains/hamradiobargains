@@ -1,0 +1,240 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-09",
+  "ran_at": "2026-12-09T19:01:19-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-09 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-08-extras.json, ran_at 2026-12-08T18:46:23-05:00): 2026-12-09-eham.json (05:56; 7 extras listed as 'not comped due to cap'), 2026-12-09-qth.json (14:52; extras list), 2026-12-09-ebay.json (17:52; one over-cap item). Queue: 38 previous CARRIED OVER IDs first (6 eHam ones, 629922-629928, are already in dropped-urls and were skipped; 32 eligible) + named extra QTH 1783910 (Yaesu '991', $600 firm; treated as the ORIGINAL FT-991 per Leo's ruling, never FT-991A) + 25 fresh QTH extras from the 12-09 qth drop (none already dropped) + 7 eHam extras from the 12-09 eham drop (all already in dropped-urls, skipped; eHam never opened) + 1 fresh eBay extra (Hammarlund HQ-100 receiver 137996787185). 59 eligible in all. Worked: 21 triaged. Live 15, gone 6 (QTH 1786630, 1786637, 1786641, 1783910; eBay 198852054592 sold Dec 8, 960285196942 ended Dec 7). eBay sold searches used 15 of 15 (cap reached), 16 comp files written (15 searches + 1 ledger hit). Ledger hits, no search: 1 (Yaesu FT-991 for named extra 1783910, ledger count 5, 2026-12-03). Searches with usable comps: KMC-22 (2 kept), RC-28 (16), M1KE (3), Ten-Tec 302R (1), FTM-300D (4), X6200 (9), Maestro B (1), HF-010 (1), MAT-705 (2). Solid (3+ kept): RC-28, M1KE, FTM-300D, X6200. Thin: KMC-22, 302R, Maestro B, HF-010, MAT-705. Zero usable (0 sold results for the query used, no retry): trio ts-820x, standard c5000, tokyo hy-power hl-200bdx, elecraft k3s/0 mini, ssb electronic lt6s, hy-gain 18dt. Outliers: 2 - SharkRF M1KE $399.00 (137962957810, 1.52x the other kept comps) and Xiegu X6200 $275.00 (366698100985, 0.41x), both flagged OUTLIER in their comp files. Cross-posts: none seen. Skipped for no price: none. Seller rule (eBay extras): 3 live eBay extras checked - vladim2007_2007 100% (759 ratings), J's Market 100% (255 ratings, two ads) - all pass; the 2 other eBay extras were no longer live (sold/ended) so seller was not verified. Condition/modification wording verbatim in work_flag: 1786586 'no returns'; 267866365311 'Seller does not accept returns' (seller wording 'Working ... FTM-300DR ... good condition, with all accessories in original box'); 366866408977 'Untested' (title); 1786669 '$750 shipped. FIRM.'; 1786676 'AD WILL DELETE WHEN SOLD', 'STOCK PHOTO - ACTUAL PICTURE AVAILABLE'. No transmit-modification wording seen. UNCERTAIN: none. Item identity notes: 1786631 is a bundle (X6200 + PA50+ + AT-100M Pro + speakers), the X6200 comps are bare radios; 1786663 is MAT-705 (not MAT-705PLUS), comps use exact MAT-705 only. Method: QTH ads read same-origin in Leo's Chrome about 4.5 s apart (fetched, not navigated); eBay item pages loaded in Chrome (signed in as 'Hi Leo') 15+ s apart; eBay sold searches one at a time, page 1 only, no challenge or CAPTCHA seen; eHam not opened. comp-file searched_at values are the file-build time, not per-search times. found_at = date of the source drop (1783910, the named extra from the task prompt, recorded as the run date). Timestamps -05:00 (EST). CARRIED OVER (38, in this order): 1786661, 1786660, 1786685, 1786633, 1786617, 1786662, 1786686, 1786616, 1786636, 267867236661, 287787803143, 336934497920, 1786760, 1786708, 1786745, 1786765, 1786764, 1786763, 1786753, 1786752, 1786762, 1786780, 1786730, 1786767, 1786751, 1786742, 1786741, 1786743, 1786779, 1786738, 1786718, 1786715, 1786772, 1786771, 1786768, 1786756, 1786755, 137996787185. Note: 336934497920 (CSS-1) and 267867236661 (IC-705 bundle) are ledger candidates (ICOM IC-705 count 23 / 2026-11-13 should hit until 2026-12-13; CLEAR SPEECH CSS-1 count 4 / 2026-11-09 goes stale after 2026-12-09, so it will likely need a search). BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786586",
+      "site": "qth",
+      "title": "Kenwood KMC-22 hand mic, new in box",
+      "price": 24,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'New in factory box is one Kenwood KMC-22 Hand Mic. Asking $24.00 shipped lower 48. Or best offer, no returns.' (last edited 12/08/26). comps: kenwood-kmc-22, 2 kept, median 27.995 (thin)",
+      "work_flag": "no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786541",
+      "site": "qth",
+      "title": "Icom RC-28 remote encoder",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Reduced RC-28 remote control, excellent condition. $175 Shipped, USA or Canada'. comps: icom-rc-28, 16 kept, median 169.495 (sold comps are mostly Brand New import units)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786542",
+      "site": "qth",
+      "title": "SharkRF M1KE handheld",
+      "price": 275,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Reduced M1KE, excellent condition, less than 12 cycles on the battery, I just don't use it. $275 Shipped, USA or Canada'. comps: sharkrf-m1ke, 3 kept, median 275.00 (one OUTLIER: $399.00 is 1.52x the others)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786528",
+      "site": "qth",
+      "title": "Ten-Tec 302R remote encoder keypad",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. 'Ten Tec 302R Remote Encoder Keypad available (sold Transceiver) In VGC w/ Cable $150 pickup'. Pickup price, shipping not stated, recorded as 0. comps: ten-tec-302r, 1 kept, median 299.95 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.ebay.com/itm/267866365311",
+      "site": "ebay",
+      "title": "Yaesu FTM-300D 50W Ham Radio Transceiver",
+      "price": 270,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. Used. 'Working Yaesu FTM-300DR Transceiver in good condition, with all accessories in original box.' Buy It Now with Make Offer; free delivery; seller does not accept returns. comps: yaesu-ftm-300d, 4 kept, median 337.475",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "vladim2007_2007 100% positive (759 ratings) - passes seller rule"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366866408977",
+      "site": "ebay",
+      "title": "Untested TRIO TS-820X SSB HF Transceiver Amateur Radio Manual Included",
+      "price": 612.35,
+      "shipping": 100,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. Used. Title: 'Untested TRIO TS-820X SSB HF Transceiver Amateur Radio Manual Included'. Buy It Now, shipping US $100.00, 30-day returns accepted. J's Market. comps: trio-ts-820x, 0 kept (0 sold results for the query; not comped)",
+      "work_flag": "Untested (as titled by seller)",
+      "seller_feedback": "J's Market 100% positive (255 ratings) - passes seller rule"
+    },
+    {
+      "url": "https://www.ebay.com/itm/198852054592",
+      "site": "ebay",
+      "title": "Elecraft T1 Ham Radio ATU QRP Antenna Tuner (HF-6m)",
+      "price": 325,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "no longer live - eBay page says 'This listing sold on Tue, Dec 8 at 3:00 PM.' Last ask shown US $325.00, free delivery. not comped: no longer live",
+      "work_flag": "",
+      "seller_feedback": "not checked (listing sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366866408902",
+      "site": "ebay",
+      "title": "Standard C5000 FM Twin Bander Amateur Radio Transceiver Black Vintage",
+      "price": 275.97,
+      "shipping": 85,
+      "found_at": "2026-12-07",
+      "condition_notes": "live. Used. Buy It Now, shipping US $85, 30-day returns accepted. J's Market. comps: standard-c5000, 0 kept (no C5000 radio on the sold page; not comped)",
+      "work_flag": "",
+      "seller_feedback": "J's Market 100% positive (255 ratings) - passes seller rule"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960285196942",
+      "site": "ebay",
+      "title": "Yaesu FT-1900R 2-meter VHF Ham radio",
+      "price": 108,
+      "shipping": 0,
+      "found_at": "2026-12-07",
+      "condition_notes": "no longer live - eBay page shows ENDED, Mon Dec 7 4:42 PM, last price US $108.00. not comped: ended",
+      "work_flag": "",
+      "seller_feedback": "not checked (listing ended)"
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786630",
+      "site": "qth",
+      "title": "Kenwood TM-D710GA w/ programming cable",
+      "price": 875,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "no longer live ('The ad number you specified, 1786630, is no longer in our system'). Ask $875 as recorded in the 2026-12-08 qth drop. not comped: gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786631",
+      "site": "qth",
+      "title": "Xiegu X6200 bundle: X6200 + PA50+ + AT-100M Pro tuner + GY03 speakers",
+      "price": 850,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'FOR SALE XIEGU X6200 HF/50MHZ All mode portable Transceiver SDR. Micro PA50+ HF Power Amplifier, AT-100M Pro Ntenna tuner, GY03 External Speakers 3W, 2-Power adapter, High quality digital cable Ethernet Slim 3Fts. Original box. $850 shipping included to 48 States.' comps: xiegu-x6200, 9 kept, median 669.99 (bare-radio comps; this ad is a bundle; one OUTLIER $275)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786669",
+      "site": "qth",
+      "title": "Tokyo Hy-Power HL-200BDX amp with remote",
+      "price": 750,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'Very clean Tokyo Hy-Power HL200-BDX... Very rare and built like a tank... I purchased it for using a 705 Mobile but it never happened. $750 shipped. FIRM.' comps: tokyo-hy-power-hl-200bdx, 0 kept (0 sold results; not comped)",
+      "work_flag": "$750 shipped. FIRM.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786610",
+      "site": "qth",
+      "title": "FlexRadio Maestro B with battery, legs and power supply",
+      "price": 850,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'Mint Maestro B, with Battery, legs and power supply. Shipped US $850. Just not using it enough, I use the computer. Will ship in original box. Payment via Venmo or check. 3% for Paypal or trade for 1296MHZ amp.' comps: flexradio-maestro-b, 1 kept, median 775.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786604",
+      "site": "qth",
+      "title": "Elecraft K3S/0 Mini Remote Head #407",
+      "price": 829,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'Elecraft K3S/0 Mini Remote Head # 407 - Super nice - cube and manual $829 delivered - check, Zelle, PP FF ok... Discontinued, and hard to find.' comps: elecraft-k3s-0-mini, 0 kept (0 sold results; not comped)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786637",
+      "site": "qth",
+      "title": "TE Systems 1452G 2m amp",
+      "price": 875,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "no longer live ('The ad number you specified, 1786637, is no longer in our system'). Ask $875 as recorded in the 2026-12-08 qth drop. not comped: gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786648",
+      "site": "qth",
+      "title": "SSB Electronic LT6S 6m transverter",
+      "price": 450,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'For Sale SSB Electr. LT6S 6m Transverter Mint condition... Serial Number 098037604... Requires 13.8VDC $450 shipped continental 48 USA.' comps: ssb-electronic-lt6s, 0 kept (0 sold results; not comped)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786699",
+      "site": "qth",
+      "title": "Hy-Gain 18DT tape doublet antenna",
+      "price": 180,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'FS: Hy-gain 18DT tape doublet ant. 2kw ... Price is $180 obo'. Shipping not stated, recorded as 0. comps: hy-gain-18dt, 0 kept (0 sold results; not comped)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786676",
+      "site": "qth",
+      "title": "Radioddity HF-010 portable HF antenna, new",
+      "price": 185,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'AD WILL DELETE WHEN SOLD. NEW - NEVER BEEN DEPLOYED ... $185 shipped US NOTE: STOCK PHOTO - ACTUAL PICTURE AVAILABLE'. comps: radioddity-hf-010, 1 kept, median 298.00 (thin)",
+      "work_flag": "AD WILL DELETE WHEN SOLD; NOTE: STOCK PHOTO - ACTUAL PICTURE AVAILABLE",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786641",
+      "site": "qth",
+      "title": "MFJ automatic tuner",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "no longer live ('The ad number you specified, 1786641, is no longer in our system'). Ask $175 as recorded in the 2026-12-08 qth drop. not comped: gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786663",
+      "site": "qth",
+      "title": "MAT-705 tuner for IC-705",
+      "price": 98,
+      "shipping": 0,
+      "found_at": "2026-12-08",
+      "condition_notes": "live. 'FS: MAT-705 tuner. I have for sale this nice working MAT-705 tuner for the IC-705. It comes with the USB-c cable only. Price is $98'. Shipping not stated, recorded as 0. comps: mat-705, 2 kept, median 174.50 (thin; exact MAT-705 only, MAT-705PLUS excluded)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (named extra, treated as the ORIGINAL FT-991 per Leo's ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "no longer live ('The ad number you specified, 1783910, is no longer in our system'; also found gone in the 2026-12-08 sweep). Ask $600 firm as given in the task prompt. comps: ledger hit, yaesu-ft-991 (YAESU FT-991 median 776.66, count 5, ledger date 2026-12-03). Filed as FT-991, never FT-991A; judge against FT-991 figures only.",
+      "work_flag": "'firm' ($600 firm, per task prompt)",
+      "seller_feedback": ""
+    }
+  ]
+}
