@@ -293,6 +293,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       }
       .map-toggles input{ accent-color:var(--accent); width:17px; height:17px; margin:0; cursor:pointer; }
       .grid-label{ background:transparent; border:none; box-shadow:none; pointer-events:none; }
+      .bolt-pin{ background:transparent; border:none; box-shadow:none; }
       .grid-label-in{ display:block; transform:translate(-50%,-50%); color:#1c4e9c; font-weight:700; font-size:12.5px; letter-spacing:.4px; white-space:nowrap; text-shadow:0 0 3px #fff, 0 0 3px #fff, 0 0 4px #fff; }
       .grid-label-in.sub{ font-size:11px; font-weight:600; }
       .zone-label-in{ display:block; transform:translate(-50%,-50%); color:#b01e4e; font-weight:700; font-size:13.5px; white-space:nowrap; text-shadow:0 0 3px #fff, 0 0 3px #fff, 0 0 4px #fff; }
@@ -702,7 +703,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 
       <section class="card map-card" id="mapCard" aria-label="Live map">
         <h2>Live map</h2>
-        <p class="sub">Your station, the station you are working, and the great-circle path between you. The yellow pins are the POTA activators on the air right now; click one to work it, same as the list above. Tick DX spots and the orange pins are the latest DX cluster spots, worked the same way, and those same spots list themselves under the activators above, so you can work them straight from the list too. Tick Satellites and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint. Tick Lightning and the yellow dots are strikes from the last 30 minutes. Tick Grid squares and the map draws the Maidenhead grid, the squares hams trade on FT8 and chase for awards, with finer squares and their names as you zoom in. Tick Zones, or just pick CQ or ITU beside it, and the map outlines that zone system and numbers each zone, the zones contests and awards are scored by. Zone boundaries from HB9HIL's open data. Tick Aurora and the map shades NOAA's aurora forecast for the next half hour, where the northern and southern lights are likely to show. Tick Moon and the map marks the spot where the moon is directly overhead, shades the half of the earth where the moon is up, and hovering its marker tells the distance, how much of it is lit, and where it sits in your own sky, the numbers moonbounce operators steer by.</p>
+        <p class="sub">Your station, the station you are working, and the great-circle path between you. The yellow pins are the POTA activators on the air right now; click one to work it, same as the list above. Tick DX spots and the orange pins are the latest DX cluster spots, worked the same way, and those same spots list themselves under the activators above, so you can work them straight from the list too. Tick Satellites and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint. Tick Lightning and the little yellow bolts are strikes from the last 30 minutes. Tick Grid squares and the map draws the Maidenhead grid, the squares hams trade on FT8 and chase for awards, with finer squares and their names as you zoom in. Tick Zones, or just pick CQ or ITU beside it, and the map outlines that zone system and numbers each zone, the zones contests and awards are scored by. Zone boundaries from HB9HIL's open data. Tick Aurora and the map shades NOAA's aurora forecast for the next half hour, where the northern and southern lights are likely to show. Tick Moon and the map marks the spot where the moon is directly overhead, shades the half of the earth where the moon is up, and hovering its marker tells the distance, how much of it is lit, and where it sits in your own sky, the numbers moonbounce operators steer by.</p>
         <div class="map-toggles">
           <label><input type="checkbox" id="mapPinsToggle" /> POTA pins</label>
           <label><input type="checkbox" id="mapSessionToggle" /> Session paths</label>
@@ -2735,9 +2736,21 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
                 (function (s) {
                   var ageMin = (now - s.t) / 60000;
                   var op = ageMin < 5 ? 1 : ageMin < 15 ? 0.7 : 0.45;
-                  var m = L.circleMarker([s.lat, s.lon], {
-                    radius: 4.5, color: '#0f1417', weight: 1.25, fillColor: '#ffd83d', fillOpacity: op
-                  });
+                  var m;
+                  if (L.marker && L.divIcon) {
+                    m = L.marker([s.lat, s.lon], {
+                      icon: L.divIcon({
+                        className: 'bolt-pin',
+                        html: '<svg width="16" height="16" viewBox="0 0 24 24" style="display:block;opacity:' + op + '"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="#ffd83d" stroke="#0f1417" stroke-width="1.4" stroke-linejoin="round"/></svg>',
+                        iconSize: [16, 16], iconAnchor: [8, 8]
+                      }),
+                      keyboard: false
+                    });
+                  } else {
+                    m = L.circleMarker([s.lat, s.lon], {
+                      radius: 4.5, color: '#0f1417', weight: 1.25, fillColor: '#ffd83d', fillOpacity: op
+                    });
+                  }
                   var d = new Date(s.t);
                   m.bindTooltip('<strong>Lightning strike</strong><br>' +
                     Math.round(s.d) + ' mi ' + cardinal16(s.b) + ' of your station &middot; ' +
