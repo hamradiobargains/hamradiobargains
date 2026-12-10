@@ -1,0 +1,70 @@
+{
+  "model": "Icom HM-7",
+  "slug": "icom-hm-7",
+  "searched_at": "2026-12-10T17:58:59-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold, page 1 of \"icom hm-7\" (11 results above \"fewer words\"). Kept 6. Dropped 1 best-offer-accepted (287566232363), 2 parts-only (147636014599, 407267344885), 1 bundle where the mic is a minor part (377584939685, Icom IC-255A radio w/ HM-7 mic; also best-offer-accepted). Both 8-pin and 4-pin HM-7 versions sold; trigger is 8-pin, one kept comp (298677996416) is 4-pin. OUTLIERS flagged: 177349064276 $169.99, 318929352524 $69.99, 298677996416 $19.99.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/327502272338",
+    "site": "ebay",
+    "ask": 35.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 45.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860185121977",
+      "source": "ebay",
+      "notes": "Buy It Now; title: \"Tested Working\", 8-pin; +$11.10 delivery",
+      "flags": []
+    },
+    {
+      "price": 45.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327446642313",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); 8 pin, built-in preamplifier; +$6.98 delivery",
+      "flags": []
+    },
+    {
+      "price": 169.99,
+      "sold_date": "2026-11-27",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/177349064276",
+      "source": "ebay",
+      "notes": "OUTLIER: $169.99 vs median $45.00 of the other kept comps. or Best Offer (not shown as accepted); title: \"VINTAGE NOS\"; free delivery",
+      "flags": []
+    },
+    {
+      "price": 69.99,
+      "sold_date": "2026-10-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/318929352524",
+      "source": "ebay",
+      "notes": "OUTLIER: $69.99 vs median $45.00 of the other kept comps. or Best Offer (not shown as accepted); title: \"NEW OPEN BOX\", 8-pin; +$15.70 delivery",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920015217730",
+      "source": "ebay",
+      "notes": "Buy It Now; title: \"Tested Working\", 8-pin; +$17.20 delivery",
+      "flags": []
+    },
+    {
+      "price": 19.99,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298677996416",
+      "source": "ebay",
+      "notes": "OUTLIER: $19.99 vs median $49.99 of the other kept comps. Buy It Now; 4-pin version (listing is 8-pin); +$6.29 delivery",
+      "flags": []
+    }
+  ]
+}
