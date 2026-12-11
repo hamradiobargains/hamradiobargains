@@ -1,0 +1,25 @@
+{
+  "model": "Alinco DX-SR8",
+  "slug": "alinco-dx-sr8",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 1 kept, median 179.99 (thin). 3 Best offer accepted dropped (336896436531 $349.99, 117539792644 $290.00, 960146404102 $350.00); 1 Read Description sale dropped (177921034296, title 'ALINCO DX-SR8 HF TRANSCEIVER. New Read...', $549.95 + $69.95 shipping, sold 2026-09-15); no parts-only. DX-SR8T sales (840172337334 $379.99, 880070660975 $379.99, 920145817951 $349.95, 327424780572 $429.95, 257712489412 $599.95 BOA) kept out as a different model/variant (identity uncertain, kept separate). Accessories (cables, manual, mic, programming interface) excluded. THIN (1 comp). Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786755",
+    "site": "qth",
+    "ask": 375,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 179.99,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336922677959",
+      "source": "ebay",
+      "notes": "title: w/ Instruct Man; low relative to DX-SR8T sales; shipping shown $17.00",
+      "flags": []
+    }
+  ]
+}
