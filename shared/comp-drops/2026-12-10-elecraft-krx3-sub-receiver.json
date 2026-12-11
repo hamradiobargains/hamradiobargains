@@ -1,0 +1,36 @@
+{
+  "model": "Elecraft KRX3 Sub Receiver",
+  "slug": "elecraft-krx3-sub-receiver",
+  "searched_at": "2026-12-10T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Query: Elecraft KRX3 subreceiver. 2 page-1 rows, both kept (K3/K3S KRX3 option unit). Best-offer-accepted dropped: 0. Parts: 0. Read Description: 0. Thin (2 kept). Ad 1786617 is an option kit pulled from a working radio (subreceiver + DSP, mixer, noise blanker, KNB3 and KSYN3 boards, cables, hardware), so comps are a sub-receiver option, not the same bundle. Second comp title mentions KRX3A; identity of KRX3 vs KRX3A not verified from this file. Ask $239 delivered ($203 with a K3 or P3 purchase).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786617",
+    "site": "qth",
+    "ask": 239,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 379.05,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/326345936388",
+      "source": "ebay",
+      "notes": "title: w/ 2.8 SSB filter; shipping shown $25.80",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 702.99,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327324951666",
+      "source": "ebay",
+      "notes": "title: KRX3A KRX3 subreceiver option, discontinued; shipping shown $25.80",
+      "flags": []
+    }
+  ]
+}
