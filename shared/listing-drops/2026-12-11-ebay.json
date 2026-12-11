@@ -1,0 +1,86 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-11",
+  "ran_at": "2026-12-11T17:52:30-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, page 1 only (50 items; browse page shows no listing times, picks are NEW LISTING / 'just listed' items). Window since previous ebay run 2026-12-10T17:58:59-05:00. Signed in as Leo, no challenges. None of the picks are in dropped-urls. Seller rule: 7 checked, 7 passed. 7 candidates: 1 ledger hit (Yaesu FT-817), 6 eBay sold searches (K3/100, HL-82V, Turner +2, IC-T90, ACOM 1010, TS-140S). Not picked: Parts Only items (Siltronix SLM-100, FT-8800R no power, Texas Star DX 600, IC-505, Hallicrafters S-38D, Ten-Tec T-kit 1260, Stryker SR-955HP, MFJ-945D, Swan 350C, Swan 1200X, Dentron Clipperton L, Ameritron ALS-500M, Realistic DX-302), receivers (Hallicrafters SX-100, Drake R8B, ATS25X2/SI4732/ATS200 pocket receivers), auctions (Kenwood VFO-240, Drake R8B), commercial/air band (Icom MS4880, Icom IC-A21, Motorola PM400), CB amp (Screaming Eagle 400 Gold), accessories (B&W 550A coax switch, Kenwood DW-1 converter, Yaesu SDD-13, Circuit Werkes DTMF-16, IC-705 DC cables, MMDVM hotspot board), filters/duplexers, kits/PCBs, LNAs. Item descriptions (seller iframe) were not read.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/327503906705",
+      "site": "ebay",
+      "title": "Elecraft K3/100 High Perf 160-6m Transceiver KPA3 2.7 # 2601 100 W TUNER",
+      "price": 1479.0,
+      "shipping": 53.75,
+      "found_at": "2026-12-11",
+      "condition_notes": "Used (eBay condition), seller note 'Very nice !'; title mentions KPA3 and 100 W tuner; Buy It Now or Best Offer; Temecula, CA",
+      "work_flag": "",
+      "seller_feedback": "100% (2153 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840212973088",
+      "site": "ebay",
+      "title": "Tokyo Hy-Power HL-82V 144MHz All Mode Linear Amplifier Ham Radio Japan Powers On",
+      "price": 175.99,
+      "shipping": 20.0,
+      "found_at": "2026-12-11",
+      "condition_notes": "Used (eBay condition); title says 'Powers On' only (no claim of tested operation); Buy It Now or Best Offer",
+      "work_flag": "Powers On",
+      "seller_feedback": "100% (1443 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/138001310436",
+      "site": "ebay",
+      "title": "Turner +2 Desk Microphone Made in USA",
+      "price": 44.75,
+      "shipping": 8.75,
+      "found_at": "2026-12-11",
+      "condition_notes": "Used (eBay condition), seller note 'Good condition untested see description'; description not read",
+      "work_flag": "untested",
+      "seller_feedback": "100% (11367 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147724842404",
+      "site": "ebay",
+      "title": "Yaesu FT-817 HF/VHF/UHF Transceiver",
+      "price": 479.0,
+      "shipping": 20.64,
+      "found_at": "2026-12-11",
+      "condition_notes": "Used (eBay condition); item specifics Model: Yaesu FT-817 (not ND); no seller notes shown; Buy It Now or Best Offer",
+      "work_flag": "",
+      "seller_feedback": "100% (36 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366875619504",
+      "site": "ebay",
+      "title": "Untested ICOM IC-T90 Tri-band Amateur Radio Handy Transceiver Complete Set",
+      "price": 602.14,
+      "shipping": 100.0,
+      "found_at": "2026-12-11",
+      "condition_notes": "Used (eBay condition); untested per title; 'complete set'; ships from Japan (J's Market) via SpeedPAK Expedited; page also shows $572.03 with coupon code; Japan-model IC-T90 (not IC-T90A)",
+      "work_flag": "Untested",
+      "seller_feedback": "100% (257 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267870057763",
+      "site": "ebay",
+      "title": "ACOM 1010 HF AMPLIFIER FOR AMATEUR RADIO ACOM BLACK COLOR.....",
+      "price": 2400.0,
+      "shipping": 90.11,
+      "found_at": "2026-12-11",
+      "condition_notes": "Used (eBay condition); no seller notes shown; Buy It Now or Best Offer; Clarksville, NY",
+      "work_flag": "",
+      "seller_feedback": "100% (104 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/940161769861",
+      "site": "ebay",
+      "title": "KENWOOD TS-140S HF All Mode Transceiver 100W Ham Radio CB",
+      "price": 330.0,
+      "shipping": 39.99,
+      "found_at": "2026-12-11",
+      "condition_notes": "Used (eBay condition); no seller notes shown; title includes 'CB' (no mod stated); Buy It Now or Best Offer; San Luis Obispo, CA",
+      "work_flag": "",
+      "seller_feedback": "100% (1200 ratings)"
+    }
+  ]
+}
