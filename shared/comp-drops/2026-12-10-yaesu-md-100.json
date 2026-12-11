@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu MD-100",
+  "slug": "yaesu-md-100",
+  "searched_at": "2026-12-10T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped - median 122.0, count 24, ledger date 2026-11-24 - ledger hit - individual sales behind the median are not auditable from this file. Ledger entry name is YAESU MD-100A8X; the ad (1786685) says wired for Yaesu 8 pin round, treated as the same mic (MD-100 and MD-100A8X are used interchangeably in eBay sold titles). NOTE: an eBay sold search for Yaesu MD-100 was run before the ledger check was made (59 page-1 rows) and counted toward the 15-search cap; its rows were not filed. Ask $100 shipped, like new, never used.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786685",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "ledger": {
+    "median": 122.0,
+    "low": 80.0,
+    "high": 206.39,
+    "count": 24,
+    "date": "2026-11-24"
+  },
+  "comps": []
+}
