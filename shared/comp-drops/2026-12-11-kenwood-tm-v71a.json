@@ -1,0 +1,22 @@
+{
+  "model": "Kenwood TM-V71A",
+  "slug": "kenwood-tm-v71a",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 425.0, count 37, ledger date 2026-11-21 — ledger hit — individual sales behind the median are not auditable from this file. Lot ad: TM-V71A $430 shipped plus a TS-2000 $1000 shipped (see kenwood-ts-2000 file).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786756",
+    "site": "qth",
+    "ask": 430,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 425,
+    "low": 330,
+    "high": 795,
+    "count": 37,
+    "date": "2026-11-21"
+  }
+}
