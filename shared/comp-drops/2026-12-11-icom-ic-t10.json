@@ -1,0 +1,43 @@
+{
+  "model": "Icom IC-T10",
+  "slug": "icom-ic-t10",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 3 kept, median 180.80 (solid). No Best offer accepted, parts-only or Read Description sales among the 3 matches; accessories (batteries, chargers, cases) excluded. All 3 comps are listed Brand New; the ad is also new in box (local pickup only, no shipping). Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786743",
+    "site": "qth",
+    "ask": 130,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 198.88,
+      "sold_date": "2026-12-07",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/820096871785",
+      "source": "ebay",
+      "notes": "shipping shown $38.88",
+      "flags": []
+    },
+    {
+      "price": 159,
+      "sold_date": "2026-11-03",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/206419414017",
+      "source": "ebay",
+      "notes": "title says opened; shipping shown $12.28",
+      "flags": []
+    },
+    {
+      "price": 180.8,
+      "sold_date": "2026-10-29",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/168363437300",
+      "source": "ebay",
+      "notes": "shipping shown $50.00",
+      "flags": []
+    }
+  ]
+}
