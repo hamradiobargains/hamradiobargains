@@ -1,0 +1,36 @@
+{
+  "model": "Dentron Super Tuner Plus",
+  "slug": "dentron-super-tuner-plus",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 2 kept, median 154.97 (thin). 1 Best offer accepted dropped (860143348295 $169.99, sold 2026-11-14, same title as the 2026-12-02 relist). Excluded as not 'Plus' (plain Super Tuner / 160-10AT, kept separate): 336896199747, 298686408117, 137732831224, 267835860084, 237006306843, 168790191919, 257659211030, 117397568880 ($5 item). THIN. Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786767",
+    "site": "qth",
+    "ask": 135,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 169.99,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860194694170",
+      "source": "ebay",
+      "notes": "title says TESTED; same listing title as BOA-dropped 860143348295 (relisted); shipping shown $21.65",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 139.95,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298718437542",
+      "source": "ebay",
+      "notes": "shipping shown $23.70",
+      "flags": []
+    }
+  ]
+}
