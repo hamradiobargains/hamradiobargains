@@ -1,0 +1,34 @@
+{
+  "model": "Tokyo Hy-Power HL-82V",
+  "slug": "tokyo-hy-power-hl-82v",
+  "searched_at": "2026-12-11T17:54:45-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Tokyo Hy-Power HL-82V', page 1: 2 results, both kept — thin. Dropped 0 best-offer-accepted, 0 parts-only. No ledger entry.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840212973088",
+    "site": "ebay",
+    "ask": 175.99,
+    "shipping": 20.0
+  },
+  "comps": [
+    {
+      "price": 140.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257857785042",
+      "source": "ebay",
+      "notes": "Buy It Now; +$11.55 shipping",
+      "flags": []
+    },
+    {
+      "price": 192.31,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900027535933",
+      "source": "ebay",
+      "notes": "Title says 'Tested'; or Best Offer (not accepted); +$34.00 shipping, includes import fees",
+      "flags": []
+    }
+  ]
+}
