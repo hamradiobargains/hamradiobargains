@@ -215,7 +215,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 28 · Dec 10, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 29 · Dec 11, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -294,7 +294,7 @@ function historyNames(){ return comps ? Object.keys(comps.history_models || {}) 
 var MONTHS3 = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function fmtMon(dstr){ var p = String(dstr || "").split("-"); if (p.length < 2) return String(dstr || ""); var mi = parseInt(p[1], 10) - 1; return (MONTHS3[mi] || p[1]) + " " + p[0]; }
 function fmtDay(dstr){ var p = String(dstr || "").split("-"); if (p.length < 3) return fmtMon(dstr); var mi = parseInt(p[1], 10) - 1; return (MONTHS3[mi] || p[1]) + " " + parseInt(p[2], 10) + ", " + p[0]; }
-var BRAND_FIX = { XIAEGU: "XIEGU", XIAGU: "XIEGU", XEIGU: "XIEGU", YEASU: "YAESU", ELCRAFT: "ELECRAFT", JST: "JRC" };
+var BRAND_FIX = { XIAEGU: "XIEGU", XIAGU: "XIEGU", XEIGU: "XIEGU", YEASU: "YAESU", ELCRAFT: "ELECRAFT", JST: "JRC", KNWD: "KENWOOD" };
 function fixBrandTok(t){
   if (BRAND_FIX[t]) return BRAND_FIX[t];
   for (var bad in BRAND_FIX) if (t.indexOf(bad) === 0 && t.length > bad.length) return BRAND_FIX[bad] + t.slice(bad.length);
