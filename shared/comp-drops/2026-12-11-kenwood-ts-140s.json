@@ -1,0 +1,65 @@
+{
+  "model": "Kenwood TS-140S",
+  "slug": "kenwood-ts-140s",
+  "searched_at": "2026-12-11T17:56:35-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Kenwood TS-140S', page 1: 18 results. Kept 5. Dropped 4 best-offer-accepted (128185176482, 860169477015, 960066654424, 237031840362), dropped 3 parts-only (147673797014, 206610432054, 128095019773). Excluded accessories/manuals (backup battery, service manual, stand feet, AT-250 tuner, CW filter board, knobs). No outliers. Ledger miss: KENWOOD TS-140S count 2.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/940161769861",
+    "site": "ebay",
+    "ask": 330.0,
+    "shipping": 39.99
+  },
+  "comps": [
+    {
+      "price": 360.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206738717709",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted); card also showed '$306.00 with coupon'; +$45.95 shipping, includes import fees",
+      "flags": []
+    },
+    {
+      "price": 352.0,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960226574186",
+      "source": "ebay",
+      "notes": "Auction, 17 bids; title: 'Vintage 1987 Kenwood TS 140S and Mic Powers up and make noise'; includes mic; +$25.55 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 289.97,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137737746737",
+      "source": "ebay",
+      "notes": "Bundle with Astron RS-20A power supply; Buy It Now; +$45.55 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 247.41,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158333330679",
+      "source": "ebay",
+      "notes": "Title: 'FOR BUYER Kenwood TS-140S'; or Best Offer (not accepted); located in United Kingdom; +$134.88 shipping estimate",
+      "flags": []
+    },
+    {
+      "price": 329.99,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278363856147",
+      "source": "ebay",
+      "notes": "Title says TESTED; or Best Offer (not accepted); +$47.99 shipping",
+      "flags": []
+    }
+  ]
+}
