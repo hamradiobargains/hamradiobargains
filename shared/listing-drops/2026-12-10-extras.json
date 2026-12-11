@@ -1,0 +1,229 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-10",
+  "ran_at": "2026-12-10T18:46:24-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-10 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-09-extras.json, ran_at 2026-12-09T19:01:19-05:00): 2026-12-10-eham.json (05:52; no extras listed), 2026-12-10-qth.json (14:52; extras list), 2026-12-10-ebay.json (17:58; no extras listed). Queue: 38 previous CARRIED OVER IDs first + named extra QTH 1783910 (Yaesu '991', $600 firm, Leo's FT-991 ruling) + 27 fresh QTH extras from the 12-10 qth drop (7 of them already in dropped-urls: 1786144, 1785984, 1786378, 1786335, 1786133, 1785656, 1786273, skipped). 1783910 was already triaged by the 2026-12-09 extras run (gone; FT-991 ledger hit written then) and is already in dropped-urls, so it was skipped by the dedupe rule, not re-worked. 20 fresh extras remain queued, 58 eligible in all. Worked: 20 triaged (in queue order up to the cap). Live 15, gone 5 (QTH 1786616 and 1786745 not in system, QTH 1786661 sold pending; eBay 267867236661 sold $1,499 and 287787803143 sold Dec 9). Ledger hits, no search: 1 (Yaesu MD-100 for 1786685, ledger entry YAESU MD-100A8X count 24, 2026-11-24). eBay sold searches used 15 of 15 (cap reached): RIGblaster Plug and Play, Yaesu MD-100 (run before the ledger check; counted but its rows were not filed), Yaesu MD-1, Elecraft KRX3, Yaesu XF-115C, Harbach PM-800, Icom CR-293, Clear Speech CSS-1, FlexRadio Flex-5000A, SteppIR Urban Beam, Collins KWM-380, Cubic Astro 150A, Swan 100MX, Hammarlund PRO-310, Drake TR-4C. 15 comp files written (14 search files + 1 ledger hit). Usable comps: MD-1 (11 kept), XF-115C (8), CSS-1 (4), RIGblaster Plug and Play (2, thin), KRX3 (2, thin), TR-4C (2, thin), KWM-380 (1, thin). Zero usable comps: Harbach PM-800, Icom CR-293 (only aftermarket compatible crystals), Flex-5000A, SteppIR Urban Beam, Cubic Astro 150A (parts-only sale dropped), Swan 100MX (parts-only sale dropped), Hammarlund PRO-310. Outliers: 1 - Yaesu MD-1 336786844621 $188.01 (flagged OUTLIER in its comp file). Cross-posts: none seen (1786661 and 1786660 are different RIGblasters). Skipped for no price: none. Seller rule (eBay extras): 1 live eBay extra checked - mimmie51 100% positive, 5348 ratings (passes); the two other eBay extras were sold so seller was not verified. Condition/modification wording verbatim in work_flag: 1786660 'Sold as-is due to nature of electronics, guaranteed not DOA 100%'; 336934497920 'Seller does not accept returns'; 1786765 'Sold as-is due to age, no returns'; 1786764 'Sold as-is, no returns'; 1786752 'Has lower power on high bands'. No transmit-modification wording seen. UNCERTAIN: none. Identity notes: 1786685 Yaesu MD-100 treated as ledger entry MD-100A8X (8-pin wiring stated); XF-115C comps include titles that pair XF-115C with YF-122C/YF-115C; 1786617 is an option kit with boards, comps are a KRX3 sub-receiver option; 1786752 offers a TR-4C and a TR-4 together, comps are TR-4C only. Method: QTH ads read same-origin in Leo's Chrome about 4.5 s apart (fetched, not navigated); eBay item pages loaded in Chrome (signed in as 'Hi Leo') 15+ s apart; eBay sold searches one at a time, page 1 only, no challenge or CAPTCHA seen; eHam not opened. comp-file searched_at values are the file-build time, not per-search times. found_at = date of the source drop that named the extra (2026-12-09 qth drop, or the 12-09 extras drop for carry-overs). Timestamps -05:00 (EST). CARRIED OVER (38, in this order): 1786762, 1786780, 1786730, 1786767, 1786751, 1786742, 1786741, 1786743, 1786779, 1786738, 1786718, 1786715, 1786772, 1786771, 1786768, 1786756, 1786755, 137996787185, 1774334, 1786827, 1786822, 1786814, 1786795, 1786793, 1786812, 1786811, 1786815, 1786788, 1786792, 1786790, 1786824, 1786825, 1786784, 1786783, 1781156, 1780949, 1779507, 1778110. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786661",
+      "site": "qth",
+      "title": "West Mountain RIGblaster Plus + extra cables (ad titled DIGITAL - SOLD PENDING FUND)",
+      "price": 60,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "no longer live - ad title reads SOLD PENDING FUND; seller wording: 100% clean, tested, and working; $60 shipped w/ PayPal; not comped: ad sold/pending",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786660",
+      "site": "qth",
+      "title": "West Mountain RIGblaster Plug & Play + 13-pin cable",
+      "price": 65,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: Clean, tested, and working ... powers up properly; $65 shipped w/ PayPal or $50 USPS Money Order; comps: west-mountain-rigblaster-plug-and-play, 2 kept, median 44.67 (thin)",
+      "work_flag": "Sold as-is due to nature of electronics, guaranteed not DOA 100%",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786685",
+      "site": "qth",
+      "title": "Yaesu MD-100 desk mic",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: like new...Never used as most of my time was on CW...wired for Yaesu 8 pin round; $100 shipped; ledger hit (comp file yaesu-md-100, ledger median 122.0, count 24, 2026-11-24; ledger entry name YAESU MD-100A8X)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786633",
+      "site": "qth",
+      "title": "Yaesu MD-1 desk mic",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: Like new, seldom used as I work mostly CW...Wired for Yaesu with 8 pin round connector; $75 plus shipping (amount not stated, recorded 0); comps: yaesu-md-1, 11 kept, median 99.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786617",
+      "site": "qth",
+      "title": "Elecraft K3/K3S KRX3 sub receiver option kit (removed from a working radio, incl. DSP, mixer, noise blanker, KNB3 and KSYN3 boards)",
+      "price": 239,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: Removed from a working radio - see list of what you get; $239 delivered, $203 with a K3 or P3 purchase; comps: elecraft-krx3-sub-receiver, 2 kept (thin), median 541.02",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786662",
+      "site": "qth",
+      "title": "Yaesu XF-115C 500 Hz CW Collins mechanical filter (526-8686-030)",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; $200 shipped; comps: yaesu-xf-115c, 8 kept, median 234.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786686",
+      "site": "qth",
+      "title": "Harbach Amp Supply PM 800 PS module for LK-500 series amps",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: New never installed; $125.00 plus shipping (amount not stated, recorded 0), or pickup in Bowling Green MO; comps: harbach-amp-supply-pm-800, 0 kept (no exact-model sale on page 1)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786616",
+      "site": "qth",
+      "title": "(item not recorded in the source notes; ad gone)",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "no longer live - QTH: ad number no longer in our system; not comped",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786636",
+      "site": "qth",
+      "title": "Icom CR-293 high stability crystal unit",
+      "price": 110,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: appears to be unused; $110 shipped to the lower 48, or pickup in 45056; comps: icom-cr-293, 0 kept (only aftermarket CR-293 Compatible crystals found)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.ebay.com/itm/267867236661",
+      "site": "ebay",
+      "title": "Icom IC-705 + Xiegu GPA100 amp + JPC-350 antenna - Pristine - Free Shipping",
+      "price": 1499,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "no longer live - eBay item page shows SOLD US $1,499.00; not comped (ledger candidate, not needed since sold)",
+      "work_flag": "",
+      "seller_feedback": "99.9% positive (seller rule not otherwise verified; ad sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287787803143",
+      "site": "ebay",
+      "title": "Heathkit AT-1 amateur radio transmitter (orig version), works on 80m and 40m",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "no longer live - eBay page shows This listing sold on Wed, Dec 9 at 6:35 AM; not comped",
+      "work_flag": "",
+      "seller_feedback": "seller not verified (listing sold)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/336934497920",
+      "site": "ebay",
+      "title": "AM-Comm Speaker CSS-1 Clear Speech DSP with cord and wires, vintage",
+      "price": 115,
+      "shipping": 8,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; Condition: Used; $115.00 or Best Offer, shipping $8.00 USPS Ground Advantage; listed in the last 3 days; comps: clear-speech-css-1, 4 kept, median 117.42",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "mimmie51 100% positive (5348 ratings)"
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786760",
+      "site": "qth",
+      "title": "Flex 5000A HF/6m with second receiver",
+      "price": 700,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: works great its been on the bench 1yr $700 dollars shipped no microphone radio power cord firewire cable and card (ad price dropped from $750 shipped in prior note to $700 shipped, edited ad); comps: flexradio-flex-5000a, 0 kept (zero FLEX-5000A sales on page 1)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786708",
+      "site": "qth",
+      "title": "SteppIR Urban Beam, pre-owned, with SDA-2000 controller and power supply",
+      "price": 2700,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: I have a used Urban beam from SteppIr ... all new boots, clamps, shrink tubes, etc; $2700 shipped to CONUS; comps: steppir-urban-beam, 0 kept (no Urban Beam sale on page 1)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786745",
+      "site": "qth",
+      "title": "TE Systems 1452G 2m amp",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "no longer live - QTH: ad number no longer in our system; not comped (ask in source note was $775)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786765",
+      "site": "qth",
+      "title": "Rockwell Collins KWM-380 solid-state HF transceiver, radio and power cable only (no mic)",
+      "price": 2800,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: excellent cosmetic and operating condition; tested and works as it should; $2,800 (+ shipping, amount not stated, recorded 0); comps: collins-kwm-380, 1 kept (thin), median 1600.00",
+      "work_flag": "Sold as-is due to age, no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786764",
+      "site": "qth",
+      "title": "Cubic Astro 150A solid-state HF transceiver",
+      "price": 500,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: great cosmetic and operating condition; tested and works as it should; $500 includes shipping; comps: cubic-astro-150a, 0 kept (only sale on page 1 was Parts Only)",
+      "work_flag": "Sold as-is, no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786763",
+      "site": "qth",
+      "title": "Swan / Cubic 100MX solid-state HF transceiver",
+      "price": 500,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: very clean cosmetic condition; tested and fully functional ... Good; $500, shipping included; comps: swan-100mx, 0 kept (only sale on page 1 was Parts Only, UK)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786753",
+      "site": "qth",
+      "title": "Hammarlund PRO-310 receiver",
+      "price": 595,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; $595, pickup only in Greer SC (no shipping); comps: hammarlund-pro-310, 0 kept (no PRO-310 sale on page 1)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786752",
+      "site": "qth",
+      "title": "Drake TR-4C (ad offers a TR-4C and a TR-4, each $150 + shipping)",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-09",
+      "condition_notes": "live; seller wording: working condition. Has lower power on high bands.; $150.00 each + shipping (amount not stated, recorded 0); comps: drake-tr-4c, 2 kept (thin), median 287.50",
+      "work_flag": "Has lower power on high bands",
+      "seller_feedback": ""
+    }
+  ]
+}
