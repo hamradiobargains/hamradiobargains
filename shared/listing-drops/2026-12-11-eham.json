@@ -1,0 +1,31 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-11",
+  "ran_at": "2026-12-11T05:55:06-05:00",
+  "ran_by": "claude",
+  "notes": "eHam signed out ('Welcome Guest!'). Classifieds page 1 loaded cleanly. Window since 2026-12-10T05:52:33-05:00 (prior eham drop, highest ad 629968): new public ads 629970 and 629972, both on page 1; page 2 not needed. Opening ad 629972 hit Cloudflare 'Performing security verification' that did not clear after ~60 s of ordinary waiting (renderer unresponsive) - stopped all eHam work per rules; both listings were taken from the full ad text shown on the public index page. 2 eHam page loads total. Ad numbers 629969 and 629971 do not appear on the public page (not opened). Comps: Yaesu FTX-1 Optima = ledger hit; Radioddity VB70-B = ledger miss, eBay sold search found zero same-model sales. eHam comp searches paused.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629972",
+      "site": "eham",
+      "title": "Yaesu FTX 1 OPTIMA,LIKE NEW.",
+      "price": 1750.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-11",
+      "condition_notes": "Posted 2026-12-10 (HF Radios). Yaesu FTX-1 Optima purchased April 2026, 'LIKE NEW'. MARS modded by HRO. Includes extras the seller lists as 'SCANN DISK CARD', FGPS-5, SPG-1, BU-6. $1750 shipped/insured (UPS, CONUS). Read from the public classifieds index page; individual ad page did not load (security check).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629970",
+      "site": "eham",
+      "title": "VB70-B Radioddity 70W Xcvr",
+      "price": 129.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-11",
+      "condition_notes": "Posted 2026-12-10 (VHF/UHF Radios). Radioddity VB-70B 70W Bluetooth hands-free mobile; never installed, seller checked it works, 'like-new, just out of the box condition'. Includes all items sold with it incl. PTT hands-free button. $129, free shipping CONUS. No returns. Read from the public classifieds index page.",
+      "work_flag": "No returns",
+      "seller_feedback": ""
+    }
+  ]
+}
