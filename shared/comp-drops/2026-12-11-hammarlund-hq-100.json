@@ -1,0 +1,34 @@
+{
+  "model": "Hammarlund HQ-100",
+  "slug": "hammarlund-hq-100",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 2 kept, median 250.00 (thin). 1 Best offer accepted dropped (840052387231 HQ-100A $199.99). HQ-100A sales (227572657522 $130.00 +$115.20, sold 2026-12-10) kept out as a different variant. Excluded: 267768023288 pair of HQ-series AVC/limiter switches $19.99. No parts-only or Read Description sales. THIN (2 comps, wide spread). Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/137996787185",
+    "site": "ebay",
+    "ask": 129.99,
+    "shipping": 64.99
+  },
+  "comps": [
+    {
+      "price": 99.99,
+      "sold_date": "2026-10-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189021902330",
+      "source": "ebay",
+      "notes": "OUTLIER: less than 0.5x the other kept comp ($400.00); only 2 comps; title 'Rare Vintage Hammarlund HQ-100 General Coverage Amateur Radio Receiver', fixed price or Best Offer (not marked accepted); shipping shown $75.00",
+      "flags": []
+    },
+    {
+      "price": 400,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257775465454",
+      "source": "ebay",
+      "notes": "OUTLIER: more than 1.5x the other kept comp ($99.99); only 2 comps; title 'Pristine 100% Working Hammarlund HQ-100 Tube Communications Receiver', or Best Offer (not marked accepted); shipping shown $51.05",
+      "flags": []
+    }
+  ]
+}
