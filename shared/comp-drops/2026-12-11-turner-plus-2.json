@@ -1,0 +1,27 @@
+{
+  "model": "Turner +2",
+  "slug": "turner-plus-2",
+  "searched_at": "2026-12-11T17:55:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Turner +2 microphone' (eBay ignored the '+', 383 results mixed); filtered page 1 to titles naming Turner +2 / Plus 2. Kept 1 — thin. Dropped 2 best-offer-accepted (267766712540 $59.99 Nov 28; 820355966731 $55 Nov 23), dropped 2 parts-only (377709615990 $29 Dec 6 incomplete; 147701537954 $40 Dec 4, title says working but eBay labels Parts Only). Excluded as different models: Turner M+2/U handheld mics, SSB+2 / 'SSB + Plus 2', Plus Three, Super Sidekick; excluded accessories (dial face plate, feet). Ledger miss: TURNER +2 count 1.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/138001310436",
+    "site": "ebay",
+    "ask": 44.75,
+    "shipping": 8.75
+  },
+  "comps": [
+    {
+      "price": 26.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128216849636",
+      "source": "ebay",
+      "notes": "Title: 'Vintage Turner +2 Transistorized Desktop CB Ham Radio Microphone - Untested'; Buy It Now; +$9.00 shipping",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
