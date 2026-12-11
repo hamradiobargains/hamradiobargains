@@ -1,0 +1,43 @@
+{
+  "model": "Ameritron ATR-20",
+  "slug": "ameritron-atr-20",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 3 kept, median 299.99 (solid). No Best offer accepted, parts-only or Read Description sales among the 3 matches on page 1; manuals/accessories excluded. Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786795",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 224,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880147973534",
+      "source": "ebay",
+      "notes": "title: Ham Radio Roller Inductor Antenna Tuner (nice); shipping shown $65.41",
+      "flags": []
+    },
+    {
+      "price": 299.99,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840123592635",
+      "source": "ebay",
+      "notes": "shipping shown $44.87",
+      "flags": []
+    },
+    {
+      "price": 325,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137747993227",
+      "source": "ebay",
+      "notes": "title: ATR-20 A roller inductor gear driven; shipping shown $13.79",
+      "flags": []
+    }
+  ]
+}
