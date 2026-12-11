@@ -1,0 +1,25 @@
+{
+  "model": "Alex Loop",
+  "slug": "alex-loop",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 1 kept, median 449.00 (thin). No BOA, parts or Read Description sales among matches. Excluded as different models: AlexLoop Walkham Premier (820145517025 $599.99), AlexLoop HamPack (198608469531 $280.98). THIN (1 comp). Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786751",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 449,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327456489107",
+      "source": "ebay",
+      "notes": "title: Original Alex Loop HF Magnetic Loop Antenna 7-30 MHz; shipping shown $6.05",
+      "flags": []
+    }
+  ]
+}
