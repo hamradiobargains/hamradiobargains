@@ -1,0 +1,70 @@
+{
+  "model": "Drake MN-2000",
+  "slug": "drake-mn-2000",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 6 kept, median 214.75 (solid). 2 Best offer accepted dropped (one is titled 'MN-2000 ... Parts Repair Vintage', item ending 27415, so it is also parts; one 'MN-2000 Manual HF Antenna Tuner w/ VSWR Meter Wattmeter', item ending 05749). Accessories excluded: air variable capacitor, bandswitch knob, RF power meter, instruction manuals. Ledger entry DRAKE MN-2000 (count 13, 2026-10-31) was stale (over 30 days), so this is a fresh search. Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786822",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 229.5,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327459883039",
+      "source": "ebay",
+      "notes": "title: 2KW HF Antenna Tuner Matching Unit; shipping shown $23.47",
+      "flags": []
+    },
+    {
+      "price": 349,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287707533686",
+      "source": "ebay",
+      "notes": "title: S#9775 TESTED and WORKING; shipping shown $24.97",
+      "flags": []
+    },
+    {
+      "price": 160,
+      "sold_date": "2026-11-15",
+      "condition": "Not specified",
+      "url": "https://www.ebay.com/itm/840079908012",
+      "source": "ebay",
+      "notes": "title: Heavy Duty HF Antenna Tuner; shipping shown $25.37",
+      "flags": []
+    },
+    {
+      "price": 200,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227581884402",
+      "source": "ebay",
+      "notes": "title: super clean in working condition; shipping shown $15.59",
+      "flags": []
+    },
+    {
+      "price": 255,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307204490099",
+      "source": "ebay",
+      "notes": "title: 2 KW, Extra Nice; shipping shown $22.00",
+      "flags": []
+    },
+    {
+      "price": 150,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158314582499",
+      "source": "ebay",
+      "notes": "shipping shown $35.00",
+      "flags": []
+    }
+  ]
+}
