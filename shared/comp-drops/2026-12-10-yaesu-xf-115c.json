@@ -1,0 +1,92 @@
+{
+  "model": "Yaesu XF-115C",
+  "slug": "yaesu-xf-115c",
+  "searched_at": "2026-12-10T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Query: Yaesu XF-115C 500 Hz filter. 17 page-1 rows, 9 matched XF-115C; kept 8 (median 234.00). Best-offer-accepted dropped: 1. Parts: 0. Read Description: 0. Several titles pair XF-115C with YF-122C or YF-115C naming; identity treated as the same 500 Hz Collins mechanical filter (ad 1786662 is part 526-8686-030); if that mapping is wrong these comps do not apply. Median of kept: 234.00. Ask $200 shipped.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786662",
+    "site": "qth",
+    "ask": 200,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 283.95,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/404608302747",
+      "source": "ebay",
+      "notes": "title also names YF-122C and FT-817/818/857 fit; shipping shown $46.75",
+      "flags": []
+    },
+    {
+      "price": 219.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800831856473",
+      "source": "ebay",
+      "notes": "title: YF-115C (XF-115C) 455kHz 500Hz CW Collins mechanical; shipping shown $9.00",
+      "flags": []
+    },
+    {
+      "price": 189.99,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178506571411",
+      "source": "ebay",
+      "notes": "title: XF-115C Collins 526-8686-030 plug-in; shipping shown $9.87",
+      "flags": []
+    },
+    {
+      "price": 249.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800836301529",
+      "source": "ebay",
+      "notes": "title: Collins XF-115C with board for FT-817 family; shipping shown $19.00",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 189.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800797971368",
+      "source": "ebay",
+      "notes": "title: YF-115C (XF-115C) 455kHz 500Hz CW Collins mechanical; shipping shown $9.00",
+      "flags": []
+    },
+    {
+      "price": 263.99,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/205296327503",
+      "source": "ebay",
+      "notes": "title: YF-122C XF-115C w/Box, FT-857/897 fit; shipping shown $42.99",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 190.0,
+      "sold_date": "2026-09-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178428063032",
+      "source": "ebay",
+      "notes": "title: XF-115C Collins 526-8686-030 plug-in; shipping shown $7.50",
+      "flags": []
+    },
+    {
+      "price": 264.99,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/365597351196",
+      "source": "ebay",
+      "notes": "title: YF-122C CW narrow filter XF-115C mechanical filter; shipping shown $35.00",
+      "flags": []
+    }
+  ]
+}
