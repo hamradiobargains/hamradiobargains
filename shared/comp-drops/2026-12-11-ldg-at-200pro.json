@@ -1,0 +1,65 @@
+{
+  "model": "LDG AT-200Pro",
+  "slug": "ldg-at-200pro",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 5 kept, median 165.00 (solid). 2 Best offer accepted dropped (267794812259 $150.00, 298632905294 $239.00 new); no parts-only, no Read Description. Excluded as different models: AT-200ProII / AT-200 ProII / AT-200PC / AC-DC adapters. Other queued ads for the same model: https://swap.qth.com/view_ad.php?counter=1786730. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786780",
+    "site": "qth",
+    "ask": 170,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 174.95,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227504133843",
+      "source": "ebay",
+      "notes": "free delivery shown or no shipping shown",
+      "flags": []
+    },
+    {
+      "price": 155,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267812940507",
+      "source": "ebay",
+      "notes": "title: NOT ProII, with Icom interface cable; shipping shown $15.00",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 175,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327391785343",
+      "source": "ebay",
+      "notes": "title: NOT ProII, with Icom interface cable; shipping shown $8.42",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 107.5,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287583043231",
+      "source": "ebay",
+      "notes": "shipping shown $12.00",
+      "flags": []
+    },
+    {
+      "price": 165,
+      "sold_date": "2026-09-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147564838297",
+      "source": "ebay",
+      "notes": "free delivery shown or no shipping shown",
+      "flags": []
+    }
+  ]
+}
