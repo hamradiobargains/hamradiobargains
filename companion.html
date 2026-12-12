@@ -266,6 +266,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .lic-red a{ color:#8c2b1a; }
       .lic-dark{ background:#40231d; border-color:#40231d; color:#f6e8e2; }
       .lic-dark a{ color:#ffd9a8; }
+      .my-lic{ display:none; color:var(--muted); font-size:13px; margin:9px 0 0; }
+      .my-lic.show{ display:block; }
       .qsl-sign{ text-align:right; font-family:Georgia,"Times New Roman",serif; font-style:italic; font-size:24px; color:var(--ink); margin:4px 2px 0; line-height:1; }
       .logthis{ margin-top:16px; display:none; }
       .logthis.show{ display:block; }
@@ -460,6 +462,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             <button type="button" id="homeBtn">Set station</button>
           </div>
           <p class="hint" id="homeStatus">Beam headings from: Burlington, NC (our home QTH)</p>
+          <p class="my-lic" id="myLicLine"></p>
         </div>
       </div>
 
@@ -1014,6 +1017,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         function gcStationSet() {
           hideStationAlert();
           if (!stationSetGcDone) { stationSetGcDone = true; gc('companion-station-set'); }
+          try { refreshMyLicense(); } catch (e) {}
         }
         var myCall = '';
         try { myCall = String(window.localStorage.getItem('hrbMyCall') || ''); } catch (e) {}
@@ -1180,6 +1184,69 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             window.goatcounter.count({ path: 'license-warning/' + state, title: 'License warning', event: true });
           }
         }
+
+        /* ---------- Your own license countdown ---------- */
+        var myLicEventState = '';
+        function renderMyLic(expiryStr) {
+          var el = $('myLicLine');
+          if (!el) return;
+          var exp = parseLicDate(expiryStr);
+          if (!exp) { el.className = 'my-lic'; el.innerHTML = ''; return; }
+          var now = new Date(); now.setHours(0, 0, 0, 0);
+          var days = Math.round((exp - now) / 86400000);
+          var grace = new Date(exp); grace.setFullYear(grace.getFullYear() + 2);
+          var guide = ' <a href="https://hamradiobargains.com/dont-lose-your-callsign/" target="_blank" rel="noopener">How renewal and the grace period work</a>';
+          var state = null, html = '', cls = '';
+          if (days < 0 && now > grace) {
+            state = 'forfeited'; cls = 'lic-dark';
+            html = '<strong>This license is gone.</strong> It expired ' + fmtLicDate(exp) + ' and its 2-year grace period ended ' + fmtLicDate(grace) + ', so the callsign is forfeited and anyone may apply for it as a vanity call. Getting back on the air means testing again.' + guide;
+          } else if (days < 0) {
+            state = 'grace'; cls = 'lic-red';
+            html = '<strong>Expired ' + fmtLicDate(exp) + '.</strong> An expired license means no transmitting until it is renewed. The good news: this license is inside the FCC&rsquo;s 2-year grace period, so renewing by ' + fmtLicDate(grace) + ' keeps the callsign and the license class.' + guide;
+          } else if (days <= 90) {
+            state = 'window'; cls = 'lic-amber';
+            html = '<strong>Renewal window open.</strong> Your license expires ' + fmtLicDate(exp) + ', and the FCC lets you renew starting 90 days out, so it can be taken care of now.' + guide;
+          }
+          if (!state) {
+            el.className = 'my-lic show';
+            el.textContent = 'License good through ' + fmtLicDate(exp) + '.';
+            return;
+          }
+          el.className = 'lic-banner ' + cls + ' show';
+          el.innerHTML = html;
+          if (myLicEventState !== state) {
+            myLicEventState = state;
+            if (window.goatcounter && window.goatcounter.count) {
+              window.goatcounter.count({ path: 'license-warning/' + state, title: 'License warning', event: true });
+            }
+          }
+        }
+        function refreshMyLicense() {
+          var el = $('myLicLine');
+          if (!el) return;
+          var call = String(myCall || '').trim().toUpperCase();
+          if (!call) { el.className = 'my-lic'; el.innerHTML = ''; return; }
+          var expStr = null, expAt = 0, expCall = '';
+          try {
+            expStr = window.localStorage.getItem('hrbLicExp');
+            expAt = +(window.localStorage.getItem('hrbLicExpAt') || 0);
+            expCall = String(window.localStorage.getItem('hrbLicExpCall') || '');
+          } catch (e) {}
+          if (expStr && expCall === call && (Date.now() - expAt) < 7 * 86400000) { renderMyLic(expStr); return; }
+          if (!/^[A-Z]{1,2}[0-9][A-Z]{1,3}$/.test(call)) return;
+          fetchJson('https://callook.info/' + encodeURIComponent(call) + '/json').then(function (d) {
+            if (!d || d.status !== 'VALID') return;
+            var exp = d.otherInfo && d.otherInfo.expiryDate;
+            if (!exp || !parseLicDate(exp)) return;
+            try {
+              window.localStorage.setItem('hrbLicExp', exp);
+              window.localStorage.setItem('hrbLicExpAt', String(Date.now()));
+              window.localStorage.setItem('hrbLicExpCall', call);
+            } catch (e) {}
+            if (String(myCall || '').trim().toUpperCase() === call) renderMyLic(exp);
+          });
+        }
+        if (myCall) refreshMyLicense();
 
         function renderResult(call, d) {
           var cur = d.current || {}, prev = d.previous || {}, addr = d.address || {}, loc = d.location || {}, info = d.otherInfo || {};
