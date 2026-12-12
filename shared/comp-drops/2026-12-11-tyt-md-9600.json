@@ -1,0 +1,70 @@
+{
+  "model": "TYT MD-9600",
+  "slug": "tyt-md-9600",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 6 kept, median 274.98 (solid). 1 parts-only sale dropped (840019721626 TYT MD-9600 FOR PARTS OR REPAIR, $199.99, sold 2026-11-13). No Best offer accepted or Read Description sales. Excluded accessories: 236652346163 wall power supply $29.99, 225906566686 mounting hardware $4.99. Two kept comps ship from China (import fees included); 366182099920 title is '1pcs for TYT MD-9600 UV Mobile Radio with DMR and GPS' - treated as the radio, wording ambiguous. Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786779",
+    "site": "qth",
+    "ask": 180,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 427.11,
+      "sold_date": "2026-12-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/137507680602",
+      "source": "ebay",
+      "notes": "OUTLIER: 1.64x the median of the other kept comps ($259.95); new unit shipped from China, import fees included; free delivery shown or no shipping shown",
+      "flags": []
+    },
+    {
+      "price": 290,
+      "sold_date": "2026-12-02",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/366182099920",
+      "source": "ebay",
+      "notes": "ships from China, import fees included; title '1pcs for TYT MD-9600 UV Mobile Radio with DMR and GPS'; shipping shown $9.90",
+      "flags": []
+    },
+    {
+      "price": 259.95,
+      "sold_date": "2026-07-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198496913859",
+      "source": "ebay",
+      "notes": "title: GPS AES256 Dual Band; free delivery shown or no shipping shown",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940112676645",
+      "source": "ebay",
+      "notes": "title: w/ GPS & 2 Wa...; shipping shown $15.00",
+      "flags": []
+    },
+    {
+      "price": 200,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800806313792",
+      "source": "ebay",
+      "notes": "shipping shown $6.98",
+      "flags": []
+    },
+    {
+      "price": 295,
+      "sold_date": "2026-09-21",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/227405016291",
+      "source": "ebay",
+      "notes": "title: NEW, w/ GPS; shipping shown $10.24",
+      "flags": []
+    }
+  ]
+}
