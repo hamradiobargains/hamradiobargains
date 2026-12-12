@@ -301,6 +301,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .pota-row .p-fm{ font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums; }
       .pota-row .p-geo{ color:var(--accent); font-size:13.5px; white-space:nowrap; }
       .pota-row .p-age{ color:var(--muted); font-size:13px; margin-left:auto; white-space:nowrap; }
+      .pota-row .p-wb{ display:inline-block; font-size:11px; font-weight:800; letter-spacing:.5px; color:#7ee2a0; border:1px solid #2e7d46; background:rgba(46,125,70,.14); border-radius:999px; padding:1px 8px; white-space:nowrap; }
+      .pota-row .p-wb.same-band{ background:rgba(46,125,70,.38); color:#b9f4cd; }
       .pota-quiet{ color:var(--muted); font-size:15px; padding:14px 4px 4px; margin:0; }
 
       /* ---------- Live map ---------- */
@@ -2160,6 +2162,36 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
            map keeps its own listener on the same box). Rows reuse the POTA
            row styling, and tapping one works the spot like a pin click. */
         var DX_CAP = 25;
+        /* Worked-before tags on the spot rows (Refinement #2): one pass
+           over the log builds the index, keyed by the same base-call rule
+           the lookup's Worked Before box uses (wbBase), so a spot for a
+           station already in the log wears the fact on its row. No log,
+           no tags: the rows render exactly as they always have. */
+        function dxWorkedIndex() {
+          var idx = {};
+          for (var i = 0; i < entries.length; i++) {
+            var en = entries[i];
+            var key = wbBase(en.call);
+            if (!key) continue;
+            var rec = idx[key];
+            if (!rec) { rec = idx[key] = { count: 0, lastKey: '', lastDate: '', bands: [] }; }
+            rec.count++;
+            var k = (en.date || '') + (en.timeOn || '');
+            if (k > rec.lastKey) { rec.lastKey = k; rec.lastDate = en.date || ''; }
+            if (en.band && rec.bands.indexOf(en.band) === -1) rec.bands.push(en.band);
+          }
+          return idx;
+        }
+        var DX_WB_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        function dxWbTag(sp, band, idx) {
+          var rec = idx[wbBase(sp.dxcall)];
+          if (!rec) return '';
+          var sameBand = !!band && rec.bands.indexOf(band) !== -1;
+          var txt = 'Worked &#215;' + rec.count + (sameBand ? ' &middot; this band' : '');
+          var dm = String(rec.lastDate || '').match(/^(\d{4})-(\d{2})-/);
+          if (dm) txt += ' &middot; last ' + DX_WB_MONTHS[+dm[2] - 1] + ' ' + dm[1];
+          return '<span class="p-wb' + (sameBand ? ' same-band' : '') + '">' + txt + '</span>';
+        }
         function renderDxList() {
           var list = $('dxList');
           if (!list) return;
@@ -2170,6 +2202,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           }
           $('dxCount').textContent = dxSpots.length + (dxSpots.length === 1 ? ' spot' : ' spots') + ' on the cluster' +
             (dxSpots.length > DX_CAP ? ' · showing the newest ' + DX_CAP : '');
+          var wbIdx = dxWorkedIndex();
           var rows = '';
           var n = Math.min(dxSpots.length, DX_CAP);
           for (var i = 0; i < n; i++) {
@@ -2182,6 +2215,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             var geoTxt = geo ? '&asymp; ' + Math.round(geo.miles).toLocaleString() + ' mi &middot; beam ' + Math.round(geo.brg) + '&deg; ' + cardinal16(geo.brg) : '';
             rows += '<button type="button" class="pota-row" data-dx="' + i + '">' +
               '<span class="p-call">' + esc(sp.dxcall) + '</span>' +
+              dxWbTag(sp, band, wbIdx) +
               '<span class="p-park">' + esc(sp.country || '') + (sp.comment ? ' &middot; ' + esc(sp.comment) : '') + '</span>' +
               '<span class="p-fm">' + (mhz ? esc(mhz) + ' MHz' : '') + (band ? ' &middot; ' + esc(band) : '') + (mode ? ' &middot; ' + esc(mode) : '') + '</span>' +
               (geoTxt ? '<span class="p-geo">' + geoTxt + '</span>' : '') +
