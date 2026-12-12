@@ -77,6 +77,16 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .wc-unit canvas{ width:88px; height:88px; }
       .wc-city{ font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; margin-top:2px; }
       .wc-time{ font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
+      .station-alert{
+        display:none;
+        background:rgba(255,213,79,.10); border:2px solid #ffd54f; border-radius:10px;
+        padding:12px 18px; margin:0 0 14px; cursor:pointer;
+        color:#ffd54f; font-size:17px; font-weight:800; line-height:1.45; text-align:center;
+        animation:stationPulse 1.1s ease-in-out infinite alternate;
+      }
+      .station-alert .sub{ display:block; font-size:14px; font-weight:600; margin-top:3px; }
+      @keyframes stationPulse{ from{ opacity:1; } to{ opacity:.45; } }
+      @media (prefers-reduced-motion: reduce){ .station-alert{ animation:none; } }
       .station-card{
         flex:1 1 320px;
         background:var(--card-bg); border:1px solid var(--border); border-radius:10px;
@@ -430,6 +440,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <h1>Station Companion</h1>
         <p class="intro">One window for the whole QSO. Look up the station you just heard, log the contact, and send the QSL card, without leaving the page. Built to be left open while you operate.</p>
       </header>
+
+      <div class="station-alert" id="stationAlert" role="button" tabindex="0" title="Go to the station setup">
+        New here? Set your station first.
+        <span class="sub">Enter your callsign and your grid square in the Your station box below. Beam headings, the band plan, DX spots and the log all run off your station, and it stays on this device only.</span>
+      </div>
 
       <div class="strip">
         <div class="clock-card">
@@ -993,13 +1008,20 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         function nowTime() { var d = new Date(); return pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()); }
 
         /* ---------- Your station ---------- */
+        var stationAlert = $('stationAlert');
+        function hideStationAlert() { if (stationAlert) stationAlert.style.display = 'none'; }
         var stationSetGcDone = false;
         function gcStationSet() {
+          hideStationAlert();
           if (!stationSetGcDone) { stationSetGcDone = true; gc('companion-station-set'); }
         }
         var myCall = '';
         try { myCall = String(window.localStorage.getItem('hrbMyCall') || ''); } catch (e) {}
         $('myCallInput').value = myCall;
+        try {
+          if (stationAlert && !myCall && !window.localStorage.getItem('hrbOrigin')) stationAlert.style.display = 'block';
+        } catch (e) {}
+        if (stationAlert) stationAlert.addEventListener('click', function () { try { $('myCallInput').focus(); } catch (e) {} });
         $('myCallInput').addEventListener('change', function () {
           myCall = $('myCallInput').value.trim().toUpperCase();
           $('myCallInput').value = myCall;
