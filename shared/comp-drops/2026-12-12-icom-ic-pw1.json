@@ -1,0 +1,52 @@
+{
+  "model": "Icom IC-PW1",
+  "slug": "icom-ic-pw1",
+  "searched_at": "2026-12-12T17:57:05-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "4 kept comps. dropped 0 best-offer-accepted, 0 parts-only. Excluded 1 service manual. No outliers. Two sales from the same seller (lilwing3) with near-identical titles, one marked '#2' — different item numbers, read as two units, not flagged as duplicates.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/820472562618",
+    "site": "ebay",
+    "ask": 2830.0,
+    "shipping": 193.0
+  },
+  "comps": [
+    {
+      "price": 1999.95,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377673117415",
+      "source": "ebay",
+      "notes": "Buy It Now. +$99.95 delivery. Title: Icom IC-PW1 HF+50MHz Ham Radio Linear KW Amplifier #2.",
+      "flags": []
+    },
+    {
+      "price": 1600.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237187134857",
+      "source": "ebay",
+      "notes": "Auction, 1 bid, final bid. +$23.64 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1999.95,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377643277347",
+      "source": "ebay",
+      "notes": "Buy It Now. +$99.95 delivery. Same seller as 377673117415.",
+      "flags": []
+    },
+    {
+      "price": 2695.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227593352827",
+      "source": "ebay",
+      "notes": "Buy It Now. +$129.00 delivery.",
+      "flags": []
+    }
+  ]
+}
