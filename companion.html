@@ -369,6 +369,45 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       @media (max-width:560px){
         html.map-view .map-back{ position:static; align-self:flex-end; margin-bottom:8px; }
       }
+      /* ---------- World clock pop-out (?view=clock): the clocks on their own screen ---------- */
+      .clock-popout-row{ margin:0 0 12px; }
+      .clock-popout-row a.btn-ghost{ display:inline-block; text-decoration:none; }
+      .clock-back{ display:none; }
+      html.clock-view body{ overflow:hidden; }
+      html.clock-view .wrap{ max-width:none; margin:0; padding:0; height:100dvh; display:flex; flex-direction:column; }
+      html.clock-view .wrap > *:not(.strip):not(#wcCard){ display:none !important; }
+      html.clock-view .strip{ margin:0; flex:0 0 auto; }
+      html.clock-view .strip .station-card{ display:none; }
+      html.clock-view .clock-card{
+        flex:1 1 auto; min-width:0; border:none; border-radius:0; padding:16px 10px 12px;
+      }
+      html.clock-view .clock-card .k{ font-size:15px; letter-spacing:5px; }
+      html.clock-view .clock-card .v{ font-size:clamp(72px, 13vw, 190px); letter-spacing:3px; }
+      html.clock-view .clock-card .d{ font-size:clamp(15px, 2vw, 24px); margin-top:4px; }
+      html.clock-view #wcCard{
+        position:relative; margin:0; flex:1 1 auto; min-height:0;
+        display:flex; flex-direction:column; border:none; border-radius:0; padding:14px 12px;
+      }
+      html.clock-view #wcCard h2, html.clock-view #wcCard .sub{ display:none; }
+      html.clock-view .clock-popout-row{ display:none; }
+      html.clock-view .wc-grid{
+        flex:1 1 auto; min-height:0; overflow-y:auto; align-content:start;
+        grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:20px 10px; margin-top:0; padding:6px 0;
+      }
+      html.clock-view .wc-unit canvas{ width:100%; max-width:176px; height:auto; }
+      html.clock-view .wc-city{ font-size:17px; margin-top:5px; }
+      html.clock-view .wc-time{ font-size:16px; }
+      html.clock-view .clock-back{
+        display:inline-block; position:absolute; top:10px; right:10px; z-index:1300;
+        background:rgba(15,20,23,.88); color:var(--text); border:1px solid var(--border);
+        border-radius:999px; padding:7px 13px; font-size:13px; font-weight:700;
+      }
+      html.clock-view .clock-back:hover{ border-color:var(--accent); text-decoration:none; }
+      @media (min-width:561px){ html.clock-view #wcCard{ padding-top:48px; } }
+      @media (max-width:560px){
+        html.clock-view .clock-card .v{ font-size:22vw; letter-spacing:1px; }
+        html.clock-view .clock-back{ position:static; align-self:flex-end; margin-bottom:8px; }
+      }
       .leaflet-container{ font:inherit; }
       .leaflet-popup-content-wrapper{ background:var(--card-bg); color:var(--text); border:1px solid var(--border); border-radius:8px; box-shadow:0 10px 24px rgba(0,0,0,.5); }
       .leaflet-popup-content{ font-size:14px; line-height:1.45; margin:12px 14px; }
@@ -481,13 +520,17 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 @media (max-width:560px){.tiles-companion .tile{width:calc(50% - 4px);height:auto;aspect-ratio:1/1;}}
 </style>
     <script>
-      // Map pop-out: companion.html?view=map puts the page in a map-only
-      // view (the stylesheet shows just the live map, full-window). This only
-      // sets the class, early, so the map view never flashes the full page
-      // first. Every page script still runs exactly as in the full view.
+      // Pop-out views: companion.html?view=map puts the page in a map-only
+      // view and ?view=clock in a world-clock-only view (the stylesheet
+      // shows just that block, full-window). This only sets the class,
+      // early, so a pop-out view never flashes the full page first. Every
+      // page script still runs exactly as in the full view.
       try {
-        if (new URLSearchParams(window.location.search).get('view') === 'map') {
+        var hrbView = new URLSearchParams(window.location.search).get('view');
+        if (hrbView === 'map') {
           document.documentElement.classList.add('map-view');
+        } else if (hrbView === 'clock') {
+          document.documentElement.classList.add('clock-view');
         }
       } catch (e) {}
     </script>
@@ -817,9 +860,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         </div>
       </section>
 
-      <section class="card" aria-label="World clocks">
+      <section class="card" id="wcCard" aria-label="World clocks">
+        <a class="clock-back" href="companion.html">&larr; Back to the full Companion</a>
         <h2>World clock</h2>
         <p class="sub">Local time where the DX is. The big clock up top stays UTC, because the log speaks UTC; these are for knowing whether it is breakfast or midnight on the other end.</p>
+        <p class="clock-popout-row"><a class="btn-ghost" href="companion.html?view=clock" target="_blank" rel="noopener">Open the world clock on its own screen</a></p>
         <div class="wc-grid">
           <div class="wc-unit"><canvas id="wc0" width="176" height="176"></canvas><div class="wc-city">UTC</div><div class="wc-time" id="wct0">--:--</div></div>
           <div class="wc-unit"><canvas id="wc1" width="176" height="176"></canvas><div class="wc-city">New York</div><div class="wc-time" id="wct1">--:--</div></div>
