@@ -1,0 +1,8 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-12",
+  "ran_at": "2026-12-12T05:52:35-05:00",
+  "ran_by": "claude",
+  "notes": "eHam blocked this run: first page load of the public classifieds index (https://www.eham.net/classifieds/) showed Cloudflare 'Performing security verification' that did not clear after ~60 s of ordinary waiting (renderer unresponsive, screenshot timed out). Stopped all eHam work per rules; no ads opened, no listings gathered. 1 eHam page load total. Intended window was since 2026-12-11T05:55:06-05:00 (prior eham drop, highest ad 629972) - these ads were not covered and are not recovered by this run. No comp searches (no candidates).",
+  "listings": []
+}
