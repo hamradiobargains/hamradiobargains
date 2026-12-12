@@ -1,0 +1,53 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-12",
+  "ran_at": "2026-12-12T17:57:05-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, pages 1-2 (browse page shows no listing times; window since previous ebay run 2026-12-11T17:52:30-05:00). Signed in as Leo, no challenges. None of the picks are in dropped-urls. Seller rule: 7 checked, 4 passed, 3 failed: Elecraft K3/100 #3799 237244835558 ($799, seller noma_3392 100% but only 4 ratings), Yaesu FT-101B 820472449943 ($305, seller 0 ratings), plus Turner Plus Three mic 336939914414 (seller passed 100%/168 but listed For parts or not working/untested, skipped as parts-only). 4 candidates, 0 ledger hits, 4 eBay sold searches (Flex-6500 needed a second query: 'flex 6500' returned only non-radio items, re-run as 'flexradio flex 6500'). Page 1 bottom half was a single Japan reseller's bulk listing (item numbers 407429...) at high asks, not picked. Not picked: Parts Only items (IC-R7000, Santec/Azden, Varmint XL-150, Heathkit SB-401, S-38B, Maco 200, Afterburner, Collins HF-8054A, KRIS amp, FT-107 filter board), receivers/SDR dongles, auctions (Kenwood PC-1, VFO-820), commercial/LMR (Motorola, Kenwood TK-7180K), CB (Ranger RCI-2970N4), accessories/manuals, BTECH AMP-25 (model unclear), SharkRF openSPOT 2 (hotspot).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/940164742999",
+      "site": "ebay",
+      "title": "Flex-6500 Signature Series HF 50MHz Amateur HAM Radio Transceiver With ATU",
+      "price": 2050.0,
+      "shipping": 44.42,
+      "found_at": "2026-12-12",
+      "condition_notes": "eBay condition: Used. Buy It Now or Best Offer. Ships FedEx Ground from Hot Springs National Park, AR. No seller notes; item description (seller iframe) not read.",
+      "work_flag": "",
+      "seller_feedback": "100% (986 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/820472562618",
+      "site": "ebay",
+      "title": "[HF/50MHz 1kW] ICOM IC-PW1 Linear Amplifier w/ Original Box Japan",
+      "price": 2830.0,
+      "shipping": 193.0,
+      "found_at": "2026-12-12",
+      "condition_notes": "eBay condition: Used. Seller notes: \"Please check the photos.\" Includes original box. Ships from Kanagawa, Japan (eBay SpeedPAK Expedited). Seller does not accept returns. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "98.8% (1076 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227659280945",
+      "site": "ebay",
+      "title": "BTECH AMP-U25 UHF Amplifier 25-30W 400-480MHz Tested + Mag Mount Antenna Cables",
+      "price": 74.99,
+      "shipping": 9.01,
+      "found_at": "2026-12-12",
+      "condition_notes": "eBay condition: Used. Seller notes: \"Tested and fully working. Bought new, one owner, always worked. Light cosmetic wear (scuffs...\" Includes mag mount antenna and cables. Seller does not accept returns. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (1465 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900166218393",
+      "site": "ebay",
+      "title": "Vintage KLM PA2-70B VHF Power Amplifier",
+      "price": 75.0,
+      "shipping": 6.95,
+      "found_at": "2026-12-12",
+      "condition_notes": "eBay condition: Used. No seller notes and no tested/working statement in title or condition. Seller does not accept returns. Buy It Now or Best Offer.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (276 ratings)"
+    }
+  ]
+}
