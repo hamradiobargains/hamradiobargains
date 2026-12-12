@@ -1,0 +1,101 @@
+{
+  "model": "Yaesu FT-847",
+  "slug": "yaesu-ft-847",
+  "searched_at": "2026-12-12T14:59:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-847', page 1 only, signed in as Leo, no challenge. 9 comps kept. Dropped 9 best-offer-accepted (900106009440, 327483788181 [also Parts Only], 237183538632, 117503008477, 298739262582, 278385143985, 206550528775, and two FT-847 station bundles 237089437739 / 237086873360 with tuner, power supply, mics). Dropped 3 more parts-only (198822178736 'AS-IS', 147659988352, 117455421483). Left out accessories/parts/manuals/box-only listings (power cord, RF unit board, switches, TCXO, knobs, manual, box only). Outliers flagged: 900092224845 $1,199.95 vs ~$655; 366460485548 $1,347.24 vs ~$655. searched_at is when this file was built; the search ran a few minutes earlier this run.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786994",
+    "site": "qth",
+    "ask": 675.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 435.0,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407406447068",
+      "source": "ebay",
+      "notes": "Auction, 6 bids. Title: 'w/ MH-31 Mic Tested HF 2m'. Shipping +$60.00.",
+      "flags": []
+    },
+    {
+      "price": 699.99,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/385501648406",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not marked best offer accepted). Title: 'Working Confirmed'. Shipping +$126.00.",
+      "flags": []
+    },
+    {
+      "price": 849.99,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880070718544",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'PRISTINE C...'. Shipping +$49.97.",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336850794717",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'All Mode Satellite Transceiver 8 Pin'. Shipping +$15.49.",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/236959181320",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$65.00.",
+      "flags": []
+    },
+    {
+      "price": 518.0,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318914124525",
+      "source": "ebay",
+      "notes": "Auction, 41 bids. Title: 'w/ MH-3...' mic. Shipping +$31.20.",
+      "flags": []
+    },
+    {
+      "price": 610.0,
+      "sold_date": "2026-09-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800645011727",
+      "source": "ebay",
+      "notes": "Auction, 7 bids. Title: 'EXCELLENT CONDITION'. No shipping amount shown on results card.",
+      "flags": []
+    },
+    {
+      "price": 1199.95,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900092224845",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,199.95 vs ~$655 median for the rest. Fixed price 'or Best Offer' (not marked best offer accepted). Title: 'W/Collins Filters'. Shipping +$33.52.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1347.24,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366460485548",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,347.24 vs ~$655 median for the rest. Buy It Now (struck-through higher list price shown). Title: 'General Coverage TX Modified'. Shipping +$120.00.",
+      "flags": [
+        "modified"
+      ]
+    }
+  ]
+}
