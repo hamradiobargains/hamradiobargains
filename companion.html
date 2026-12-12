@@ -864,6 +864,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             <button type="button" class="btn-ghost" id="importBtn">Import ADIF</button>
             <input type="file" id="importFile" accept=".adi,.adif,.txt" style="display:none;" />
             <button type="button" class="btn-ghost" id="clearBtn">Clear log</button>
+            <button type="button" class="btn-ghost" id="transferBtn">Move my Companion to another device</button>
+            <button type="button" class="btn-ghost" id="transferImportBtn">Bring in a transfer file</button>
+            <input type="file" id="transferFile" accept=".json,application/json" style="display:none;" />
           </div>
         </div>
         <div class="file-tools" id="fileLinkRow" style="display:none;">
@@ -874,6 +877,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <p class="hint" id="fileLinkStatus" style="display:none; margin-top:10px;"></p>
         <p class="hint" id="logStoreLine" style="margin-top:10px;"></p>
         <p class="hint" id="logStatus" style="margin-top:12px;"></p>
+        <p class="hint" id="transferHint" style="margin-top:8px;">Your transfer file is made on this device and opened by you on the other one. Nothing is uploaded anywhere: there is no server and no account behind it.</p>
         <div class="table-wrap">
           <table>
             <thead>
@@ -1714,6 +1718,136 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             $('logStatus').textContent = 'Import finished: ' + added + ' new QSO' + (added === 1 ? '' : 's') + ' added' + (incoming.length > added ? ', ' + (incoming.length - added) + ' already in the log' : '') + '.';
             gc('companion-adif-import');
             $('importFile').value = '';
+          };
+          if (file.text) { file.text().then(done); }
+          else {
+            var reader = new FileReader();
+            reader.onload = function () { done(String(reader.result || '')); };
+            reader.readAsText(file);
+          }
+        });
+        /* ---------- Move the Companion between devices (Refinement #4) ----------
+           One file carries the station settings and the whole log. Settings
+           replace on the way in; the log only ever merges, with duplicates
+           skipped, so a transfer can never wipe a contact. The file is made
+           and read on the visitor's own devices. Nothing is uploaded. */
+        var TRANSFER_MARKER = 'hamradiobargains-companion-transfer';
+        var TRANSFER_SETTING_KEYS = ['hrbMyCall', 'hrbOrigin', 'hrbLicExp', 'hrbLicExpAt', 'hrbLicExpCall'];
+        function buildTransfer() {
+          var settings = {};
+          TRANSFER_SETTING_KEYS.forEach(function (k) {
+            try { var v = window.localStorage.getItem(k); if (v !== null) settings[k] = v; } catch (e) {}
+          });
+          return {
+            format: TRANSFER_MARKER,
+            version: 1,
+            exportedAt: new Date().toISOString(),
+            settings: settings,
+            log: entries
+          };
+        }
+        function downloadTransfer(blob) {
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'companion-transfer.json';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        }
+        $('transferBtn').addEventListener('click', function () {
+          var blob = new Blob([JSON.stringify(buildTransfer(), null, 2)], { type: 'application/json' });
+          var shared = false;
+          try {
+            var f = new File([blob], 'companion-transfer.json', { type: 'application/json' });
+            if (navigator.canShare && navigator.share && navigator.canShare({ files: [f] })) {
+              shared = true;
+              navigator.share({ files: [f], title: 'Station Companion transfer' }).catch(function (err) {
+                if (err && err.name !== 'AbortError') downloadTransfer(blob);
+              });
+            }
+          } catch (e) { shared = false; }
+          if (!shared) downloadTransfer(blob);
+          $('logStatus').textContent = 'Transfer file made: your station and ' + entries.length + ' QSO' + (entries.length === 1 ? '' : 's') + '. Open it on your other device with “Bring in a transfer file”.';
+          gc('companion-transfer-export');
+        });
+        function cleanTransferEntry(en) {
+          function s(v) { return v == null ? '' : String(v); }
+          var out = {
+            call: s(en.call).trim().toUpperCase(),
+            name: s(en.name), date: s(en.date), timeOn: s(en.timeOn), timeOff: s(en.timeOff),
+            band: s(en.band), freq: s(en.freq), mode: s(en.mode),
+            rstS: s(en.rstS), rstR: s(en.rstR), grid: s(en.grid).trim().toUpperCase(),
+            qth: s(en.qth), country: s(en.country), note: s(en.note), qslSent: s(en.qslSent)
+          };
+          if (en.id) out.id = s(en.id);
+          if (isFinite(en.m)) out.m = +en.m;
+          return out;
+        }
+        function applyTransfer(data) {
+          var s = (data.settings && typeof data.settings === 'object') ? data.settings : {};
+          TRANSFER_SETTING_KEYS.forEach(function (k) {
+            try {
+              if (Object.prototype.hasOwnProperty.call(s, k) && s[k] !== null) window.localStorage.setItem(k, String(s[k]));
+              else window.localStorage.removeItem(k);
+            } catch (e) {}
+          });
+          try { myCall = String(window.localStorage.getItem('hrbMyCall') || ''); } catch (e) { myCall = ''; }
+          $('myCallInput').value = myCall;
+          var newOrigin = null;
+          try { newOrigin = JSON.parse(window.localStorage.getItem('hrbOrigin') || 'null'); } catch (e) {}
+          if (newOrigin && isFinite(newOrigin.lat) && isFinite(newOrigin.lon) && newOrigin.label) {
+            ORIGIN = { label: String(newOrigin.label), lat: +newOrigin.lat, lon: +newOrigin.lon, home: false };
+          } else {
+            ORIGIN = { label: 'Burlington, NC', lat: HOME.lat, lon: HOME.lon, home: true };
+          }
+          paintOrigin();
+          if (MAP) { try { MAP.stationMoved(); } catch (e) {} }
+          var seen = {};
+          entries.forEach(function (en) { seen[[en.call, en.date, en.timeOn, en.band, en.mode].join('|')] = true; });
+          var added = 0, skipped = 0;
+          data.log.forEach(function (raw) {
+            if (!raw || typeof raw !== 'object' || !raw.call) { skipped++; return; }
+            var en = cleanTransferEntry(raw);
+            var key = [en.call, en.date, en.timeOn, en.band, en.mode].join('|');
+            if (seen[key]) { skipped++; return; }
+            seen[key] = true;
+            if (!en.id) en.id = 'q' + Date.now().toString(36) + Math.floor(Math.random() * 1e9).toString(36) + added;
+            if (!en.date) en.date = todayISO();
+            if (!en.timeOn) en.timeOn = '00:00';
+            entries.push(en);
+            added++;
+          });
+          entries.sort(function (a, b) { return (a.date + a.timeOn) < (b.date + b.timeOn) ? -1 : 1; });
+          saveLog();
+          renderLog();
+          if (myCall) { gcStationSet(); }
+          else {
+            if (!ORIGIN.home) hideStationAlert();
+            try { refreshMyLicense(); } catch (e) {}
+          }
+          try { renderDxList(); } catch (e) {}
+          $('logStatus').textContent = 'Brought in ' + added + ' new QSO' + (added === 1 ? '' : 's') +
+            (skipped ? ', skipped ' + skipped + ' already in your log' : '') + '. ' +
+            (myCall ? 'Station set to ' + myCall + '.' : 'No station callsign came with that file.');
+          gc('companion-transfer-import');
+        }
+        $('transferImportBtn').addEventListener('click', function () { $('transferFile').click(); });
+        $('transferFile').addEventListener('change', function () {
+          var file = $('transferFile').files && $('transferFile').files[0];
+          if (!file) return;
+          var done = function (text) {
+            var data = null;
+            try { data = JSON.parse(text); } catch (e) {}
+            if (!data || typeof data !== 'object' || data.format !== TRANSFER_MARKER ||
+                !data.settings || typeof data.settings !== 'object' || !Array.isArray(data.log)) {
+              $('logStatus').textContent = 'That file is not a Companion transfer file. Nothing was changed.';
+              $('transferFile').value = '';
+              return;
+            }
+            applyTransfer(data);
+            $('transferFile').value = '';
           };
           if (file.text) { file.text().then(done); }
           else {
