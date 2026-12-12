@@ -144,6 +144,14 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .bolt-dot{ display:inline-block; width:9px; height:9px; border-radius:50%; background:#8fa1a8; margin-right:6px; vertical-align:1px; }
       .bolt-dot.live{ background:#ffd83d; box-shadow:0 0 6px rgba(255,216,61,.8); }
       .bolt-dot.down{ background:#e4572e; box-shadow:none; }
+      .bolt-verdict{ font-size:16px; line-height:1.55; margin:12px 0 2px; padding:11px 14px; border-radius:8px; border:1.5px solid var(--border); max-width:860px; }
+      .bolt-verdict.clear{ background:rgba(64,190,110,.12); border-color:rgba(64,190,110,.5); }
+      .bolt-verdict.clear strong{ color:#4ecb7d; }
+      .bolt-verdict.distant{ background:var(--bg); }
+      .bolt-verdict.closing{ background:rgba(240,180,60,.12); border-color:rgba(240,180,60,.55); }
+      .bolt-verdict.closing strong{ color:#f0b43c; }
+      .bolt-verdict.close{ background:rgba(230,90,80,.13); border-color:rgba(230,90,80,.6); }
+      .bolt-verdict.close strong{ color:#e66a5e; }
 
       /* ---------- Band plan ---------- */
       .plan-card{ margin-top:20px; }
@@ -533,6 +541,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           </div>
           <span class="prop-updated"><span class="bolt-dot" id="boltDot"></span><span id="boltStatusText">Connecting&hellip;</span></span>
         </div>
+        <p class="bolt-verdict" id="boltVerdict" style="display:none;"></p>
         <p class="prop-statement" id="boltStatement">Connecting to the lightning network&hellip;</p>
         <div class="prop-tiles" id="boltTiles" style="display:none;">
           <div class="prop-tile"><div class="k">Nearest strike</div><div class="v" id="boltNear">&ndash;</div><div class="t" id="boltNearTag"></div></div>
@@ -2366,6 +2375,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           if (txEl) txEl.textContent = boltState === 'live' ? 'Live' :
             boltState === 'down' ? 'Feed down, retrying' : 'Connecting\u2026';
           if (boltState !== 'live') {
+            var vOff = $('boltVerdict');
+            if (vOff) { vOff.style.display = 'none'; vOff.textContent = ''; }
             stEl.textContent = boltState === 'down'
               ? (boltEverLive
                   ? 'The lightning feed has dropped out and is reconnecting on its own. No reading is not the same as no lightning: if a storm is about, trust your ears over this card.'
@@ -2411,6 +2422,34 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           } else {
             stEl.innerHTML = 'Storms are around, but nothing close. The nearest strike was <strong>' +
               Math.round(near.d) + ' miles ' + cardinal16(near.b) + '</strong>, ' + boltAgeText(near.t) + '.';
+          }
+          /* Safety verdict: the same numbers as the statement and tiles
+             above, turned into what the operator should do about the
+             wire in the air. It speaks only on a live feed and only for
+             a station the visitor set themselves (ORIGIN.home is the
+             built-in default QTH): no reading never becomes all-clear. */
+          var vEl = $('boltVerdict');
+          if (vEl) {
+            if (ORIGIN.home) {
+              vEl.style.display = 'none';
+              vEl.textContent = '';
+            } else if (!near || near.d > 50) {
+              vEl.className = 'bolt-verdict clear';
+              vEl.innerHTML = '<strong>All clear.</strong> No lightning within 50 miles of your station in the last 30 minutes. Operate as normal.';
+              vEl.style.display = 'block';
+            } else if (near.d <= 10) {
+              vEl.className = 'bolt-verdict close';
+              vEl.innerHTML = '<strong>Lightning close: ' + boltDistText(near.d) + (near.d < 1 ? '' : ' miles') + ' away.</strong> Get off the air, disconnect the feedline and ground the antenna. Wait 30 minutes after the last nearby strike before reconnecting.';
+              vEl.style.display = 'block';
+            } else if (near.d <= 30) {
+              vEl.className = 'bolt-verdict closing';
+              vEl.innerHTML = '<strong>Lightning ' + Math.round(near.d) + ' miles away.</strong> That is close enough to reach you soon. Wrap up the QSO. If it gets inside 10 miles, disconnect.';
+              vEl.style.display = 'block';
+            } else {
+              vEl.className = 'bolt-verdict distant';
+              vEl.innerHTML = '<strong>Storms in the region, nothing close.</strong> The nearest strike was about ' + Math.round(near.d) + ' miles away. Keep an eye on it if you stay on the air.';
+              vEl.style.display = 'block';
+            }
           }
           var now = Date.now();
           if (now - boltMapPingAt >= 2000 || boltMapList.length !== boltMapPingLen) {
