@@ -313,6 +313,19 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .pota-row .p-wb.same-band{ background:rgba(46,125,70,.38); color:#b9f4cd; }
       .pota-quiet{ color:var(--muted); font-size:15px; padding:14px 4px 4px; margin:0; }
 
+      /* ---------- Next satellite passes card ---------- */
+      .satpass-list{ margin-top:6px; }
+      .satpass-row{
+        display:flex; flex-wrap:wrap; gap:4px 14px; align-items:baseline; width:100%;
+        border-bottom:1px solid var(--border); color:var(--text); padding:10px 4px;
+      }
+      .satpass-row:last-child{ border-bottom:none; }
+      .satpass-row .s-name{ font-weight:800; letter-spacing:.5px; font-size:16.5px; white-space:nowrap; }
+      .satpass-row .s-mode{ display:inline-block; font-size:11px; font-weight:800; letter-spacing:.5px; color:var(--accent); border:1px solid var(--border); border-radius:999px; padding:1px 8px; white-space:nowrap; }
+      .satpass-row .s-when{ font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums; }
+      .satpass-row .s-when.now{ color:#7ee2a0; }
+      .satpass-row .s-detail{ color:var(--muted); font-size:13.5px; }
+
       /* ---------- Live map ---------- */
       .map-card{ margin-top:20px; }
       .map-toggles{ display:flex; flex-wrap:wrap; gap:8px 22px; margin:2px 0 12px; }
@@ -531,6 +544,18 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <tbody id="propBandsBody"></tbody>
         </table>
         <p class="prop-foot">Numbers from NOAA's Space Weather Prediction Center, the same readings the classic solar banners republish. The band guide is a plain reading of those numbers, not a promise: your antenna and your local noise always get a vote.</p>
+      </section>
+
+      <section class="card satpass-card" id="satPassCard" aria-label="Next satellite passes for your station" style="display:none;">
+        <div class="prop-head">
+          <div>
+            <h2>Next satellite passes</h2>
+            <p class="sub" style="margin:0;">The workable birds over <span id="satPassOriginLabel">your station</span>, next 24 hours, in your local time.</p>
+          </div>
+          <span class="prop-updated" id="satPassUpdated"></span>
+        </div>
+        <div class="satpass-list" id="satPassList"></div>
+        <p class="prop-foot">Passes are figured on this device from the same orbital elements that draw the satellites on the map below, published by CelesTrak's amateur group. A bird with no live elements never appears here. The elevation is the highest the pass will climb over your station.</p>
       </section>
 
       <section class="card bolt-card" aria-label="Lightning near your station">
@@ -2697,12 +2722,17 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           }
           return byId;
         }
+        var satTlePromise = null;
         function satFetchTle() {
+          // One fetch per page load, shared by the map layer and the
+          // passes card: the same elements, never fetched twice.
+          if (satTlePromise) return satTlePromise;
           var primary = fetch('https://celestrak.org/NORAD/elements/gp.php?GROUP=amateur&FORMAT=tle')
             .then(function (r) { if (!r.ok) throw new Error('bad'); return r.text(); });
-          return primary.catch(function () {
+          satTlePromise = primary.catch(function () {
             return fetch('tle.txt').then(function (r) { if (!r.ok) throw new Error('bad'); return r.text(); });
           });
+          return satTlePromise;
         }
         function satJd(date) { return date.getTime() / 86400000 + 2440587.5; }
         function satGmstDeg(date) {
@@ -2841,6 +2871,178 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           }
           if (MAP && MAP.satChanged) MAP.satChanged();
         }
+
+        /* ---------- Next satellite passes (Refinement #5) ----------
+           A curated handful of workable birds, with the next pass of
+           each over the visitor's own station in the next 24 hours.
+           Everything rides the machinery the map layer already built:
+           the same TLE fetch (memoized inside satFetchTle), the same
+           parser, the same SGP4 pass finder (satNextPass). A bird with
+           no live elements in the feed never appears: the card can
+           only list satellites the elements actually describe. */
+        var SATPASS_DEFS = [
+          { id: '25544', name: 'ISS', mode: 'FM', aliases: ['ISS'] },
+          { id: '27607', name: 'SO-50', mode: 'FM', aliases: ['SO-50'] },
+          { id: '43017', name: 'AO-91', mode: 'FM', aliases: ['AO-91', 'FOX-1B', 'RADFXSAT'] },
+          { id: '43678', name: 'PO-101', mode: 'FM', aliases: ['PO-101', 'DIWATA-2'] },
+          { id: '44909', name: 'RS-44', mode: 'SSB/CW', aliases: ['RS-44'] },
+          { id: '07530', name: 'AO-7', mode: 'SSB/CW', aliases: ['AO-7', 'AO-07', 'OSCAR 7'] },
+          { id: '42761', name: 'CAS-4A', mode: 'SSB/CW', aliases: ['CAS-4A'] },
+          { id: '42759', name: 'CAS-4B', mode: 'SSB/CW', aliases: ['CAS-4B'] }
+        ];
+        var satPassEntries = [];   // [{def, rec, periodMin}]
+        var satPassRows = [];      // computed [{def, pass, aosAz, losAz, sort}]
+        var satPassOriginKey = '';
+        var satPassComputedAt = 0;
+        var satPassReady = false;
+
+        function satPassParse(text) {
+          var byId = satParseTle(text);
+          var byName = {};
+          var lines = String(text || '').split(/\r?\n/);
+          for (var i = 0; i + 1 < lines.length; i++) {
+            if (lines[i + 1].charAt(0) === '1' && lines[i].charAt(0) !== '1' && lines[i].charAt(0) !== '2') {
+              var nm = lines[i].trim().toUpperCase();
+              var id = lines[i + 1].substring(2, 7).trim();
+              if (nm && id && byId[id] && !byName[nm]) byName[nm] = byId[id];
+            }
+          }
+          return { byId: byId, byName: byName };
+        }
+        function satPassFind(parsed, def) {
+          // The feed's own name line first, the NORAD catalog number
+          // as the fallback: for every fleet bird the two agree.
+          var names = Object.keys(parsed.byName);
+          for (var a = 0; a < def.aliases.length; a++) {
+            var al = def.aliases[a].toUpperCase();
+            for (var i = 0; i < names.length; i++) {
+              var nm = names[i];
+              if (nm === al || nm.indexOf('(' + al + ')') >= 0 || nm.indexOf(al + ' ') === 0) {
+                return parsed.byName[nm];
+              }
+            }
+          }
+          return parsed.byId[def.id] || null;
+        }
+        function satPassAz(rec, date, obs) {
+          var sp = satPos(rec, date);
+          if (!sp) return null;
+          var la = ORIGIN.lat * Math.PI / 180, lo = ORIGIN.lon * Math.PI / 180;
+          var rx = sp.ecef.x - obs.x, ry = sp.ecef.y - obs.y, rz = sp.ecef.z - obs.z;
+          var e = -Math.sin(lo) * rx + Math.cos(lo) * ry;
+          var n = -Math.sin(la) * Math.cos(lo) * rx - Math.sin(la) * Math.sin(lo) * ry + Math.cos(la) * rz;
+          var az = Math.atan2(e, n) * 180 / Math.PI;
+          return az < 0 ? az + 360 : az;
+        }
+        function satPassCompute() {
+          var now = new Date();
+          var obs = satObsEcef();
+          var rows = [];
+          for (var i = 0; i < satPassEntries.length; i++) {
+            var en = satPassEntries[i];
+            var p = null;
+            try { p = satNextPass(en, now); } catch (e) { p = null; }
+            if (!p || p.geo) continue;
+            if (!p.now && (!p.aos || p.aos.getTime() - now.getTime() > 24 * 3600000)) continue;
+            var row = { def: en.def, pass: p, sort: p.now ? now.getTime() : p.aos.getTime(), aosAz: null, losAz: null };
+            if (p.aos) { try { row.aosAz = satPassAz(en.rec, p.aos, obs); } catch (e2) {} }
+            if (p.los) { try { row.losAz = satPassAz(en.rec, p.los, obs); } catch (e3) {} }
+            rows.push(row);
+          }
+          rows.sort(function (a, b) { return a.sort - b.sort; });
+          satPassRows = rows;
+          satPassOriginKey = ORIGIN.lat + ',' + ORIGIN.lon;
+          satPassComputedAt = now.getTime();
+        }
+        function satPassTime(d) {
+          return d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+        }
+        function satPassDay(d, now) {
+          if (d.toDateString() === now.toDateString()) return 'Today';
+          var t = new Date(now.getTime()); t.setDate(t.getDate() + 1);
+          if (d.toDateString() === t.toDateString()) return 'Tomorrow';
+          return d.toLocaleDateString('en-US', { weekday: 'short' });
+        }
+        function satPassRender() {
+          var card = $('satPassCard'), list = $('satPassList');
+          if (!card || !list) return;
+          if (!satPassReady) { card.style.display = 'none'; return; }
+          var now = new Date();
+          var oKey = ORIGIN.lat + ',' + ORIGIN.lon;
+          // Recompute on a station change, on a slow cadence, or once
+          // a listed pass has ended (the origin-key check is the same
+          // pattern the lightning card uses).
+          var stale = !satPassComputedAt || now.getTime() - satPassComputedAt > 10 * 60000 || oKey !== satPassOriginKey;
+          if (!stale) {
+            for (var i = 0; i < satPassRows.length; i++) {
+              var lp = satPassRows[i].pass;
+              if (lp.los && lp.los.getTime() < now.getTime()) { stale = true; break; }
+            }
+          }
+          if (stale) satPassCompute();
+          var lbl = $('satPassOriginLabel');
+          if (lbl) lbl.textContent = ORIGIN.label;
+          var upd = $('satPassUpdated');
+          if (upd) upd.textContent = 'Updated ' + satPassTime(now) + ' local';
+          if (!satPassRows.length) {
+            list.innerHTML = '<p class="pota-quiet">No passes from the regular birds over ' + esc(ORIGIN.label) + ' in the next 24 hours.</p>';
+            card.style.display = '';
+            return;
+          }
+          var rowsHtml = '';
+          for (var j = 0; j < satPassRows.length; j++) {
+            var r = satPassRows[j], p2 = r.pass;
+            var isNow = !!p2.now || !!(p2.aos && p2.los && now >= p2.aos && now <= p2.los);
+            var when, detail;
+            if (isNow) {
+              when = '<span class="s-when now">Up now</span>';
+              detail = 'max el ' + Math.round(p2.maxEl) + '&deg;';
+              if (p2.los) detail += ' &middot; sets ' + satPassTime(p2.los) + (r.losAz !== null ? ' in the ' + cardinal16(r.losAz) : '');
+            } else {
+              when = '<span class="s-when">' + satPassDay(p2.aos, now) + ' ' + satPassTime(p2.aos) + '</span>';
+              detail = 'max el ' + Math.round(p2.maxEl) + '&deg;';
+              if (r.aosAz !== null) detail += ' &middot; rises ' + cardinal16(r.aosAz);
+              if (p2.los) {
+                if (r.losAz !== null) detail += ' &middot; sets ' + cardinal16(r.losAz);
+                var mins = Math.round((p2.los.getTime() - p2.aos.getTime()) / 60000);
+                if (mins > 0) detail += ' &middot; about ' + mins + ' min';
+              }
+            }
+            rowsHtml += '<div class="satpass-row">' +
+              '<span class="s-name">' + esc(r.def.name) + '</span>' +
+              '<span class="s-mode">' + esc(r.def.mode) + '</span>' +
+              when +
+              '<span class="s-detail">' + detail + '</span>' +
+              '</div>';
+          }
+          list.innerHTML = rowsHtml;
+          card.style.display = '';
+        }
+        function satPassInit() {
+          if (!$('satPassCard')) return;
+          satLoadLib().then(function (ok) {
+            if (!ok || !window.satellite) return;
+            return satFetchTle().then(function (text) {
+              var parsed = satPassParse(text);
+              var built = [];
+              for (var i = 0; i < SATPASS_DEFS.length; i++) {
+                var def = SATPASS_DEFS[i], tle = satPassFind(parsed, def);
+                if (!tle) continue;
+                try {
+                  var rec = window.satellite.twoline2satrec(tle[0], tle[1]);
+                  if (rec && rec.error === 0 && isFinite(rec.no) && rec.no > 0) {
+                    built.push({ def: def, rec: rec, periodMin: 2 * Math.PI / rec.no });
+                  }
+                } catch (e) { /* skip a malformed element set */ }
+              }
+              satPassEntries = built;
+              satPassReady = built.length > 0;
+              satPassRender();
+              setInterval(satPassRender, 30000);
+            });
+          }).catch(function () { /* no elements, no card: it stays hidden */ });
+        }
+        satPassInit();
 
         /* ---------- Live map (Leaflet; an optional extra) ----------
            Everything map-shaped lives in this section and is guarded: if
