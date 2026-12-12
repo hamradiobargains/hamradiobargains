@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TS-930S",
+  "slug": "kenwood-ts-930s",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (sold + completed, sorted by end date, 120 per page), run from the 2026-12-11 evening extras sweep. Result: 1 kept, median 589.00 (thin). 3 parts-only sales dropped: 236791647278 $349.95 (sold 2026-11-22, 'Powers On-Parts/Repair/As Is (Read Desc)'), 147497919632 $382.49 (sold 2026-09-20, 'Power Tested Parts/Repair UNTESTED READ Powers On'), 940001021693 $37.44 (sold 2026-10-18, UK, parts/spares). 0 Best offer accepted among complete units. Excluded accessories and parts: S-meter, YK-88C-1 filter, front panel (BOA), LPF unit, power supply, backup battery, PHOENIX part. THIN (1 comp). The ad also lists SP-930 speaker and installed options (2 CW filters, SO-1 TCXO), comp is the bare TS-930S. Other queued ads for the same model: none. searched_at is file-build time.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1774334",
+    "site": "qth",
+    "ask": 550,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 589,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287615110103",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer (not marked accepted); title 'Kenwood TS-930S HF Transceiver Ham Radio'; shipping shown $32.99",
+      "flags": []
+    }
+  ]
+}
