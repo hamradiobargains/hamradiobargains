@@ -930,6 +930,10 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         function nowTime() { var d = new Date(); return pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()); }
 
         /* ---------- Your station ---------- */
+        var stationSetGcDone = false;
+        function gcStationSet() {
+          if (!stationSetGcDone) { stationSetGcDone = true; gc('companion-station-set'); }
+        }
         var myCall = '';
         try { myCall = String(window.localStorage.getItem('hrbMyCall') || ''); } catch (e) {}
         $('myCallInput').value = myCall;
@@ -937,6 +941,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           myCall = $('myCallInput').value.trim().toUpperCase();
           $('myCallInput').value = myCall;
           try { window.localStorage.setItem('hrbMyCall', myCall); } catch (e) {}
+          if (myCall) gcStationSet();
           renderLog();
         });
 
@@ -949,6 +954,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         function setOrigin(label, lat, lon) {
           ORIGIN = { label: label, lat: lat, lon: lon, home: false };
           try { window.localStorage.setItem('hrbOrigin', JSON.stringify({ label: label, lat: lat, lon: lon })); } catch (e) {}
+          gcStationSet();
           paintOrigin();
           if (MAP) MAP.stationMoved();
         }
