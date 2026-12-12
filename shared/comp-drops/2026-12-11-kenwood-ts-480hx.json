@@ -1,0 +1,22 @@
+{
+  "model": "Kenwood TS-480HX",
+  "slug": "kenwood-ts-480hx",
+  "searched_at": "2026-12-11T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 1000.0, count 8, ledger date 2026-11-30 — ledger hit — individual sales behind the median are not auditable from this file. Note: the ad is a parts-or-repair radio; the ledger median reflects working units.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786762",
+    "site": "qth",
+    "ask": 400,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 1000,
+    "low": 750,
+    "high": 1500,
+    "count": 8,
+    "date": "2026-11-30"
+  }
+}
