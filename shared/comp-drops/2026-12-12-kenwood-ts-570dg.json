@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TS-570DG",
+  "slug": "kenwood-ts-570dg",
+  "searched_at": "2026-12-12T14:59:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-570dg', page 1 only, signed in as Leo, no challenge. 1 comps kept. Only 2 results on page 1; one is a YK-88C-1 filter (accessory, left out). Dropped 0 best-offer-accepted, 0 parts-only. Thin: 1 comp. Ledger had count 7 dated 2026-10-22 (stale) — eBay search run. thin. searched_at is when this file was built; the search ran a few minutes earlier this run.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786973",
+    "site": "qth",
+    "ask": 495.0,
+    "shipping": 47.0
+  },
+  "comps": [
+    {
+      "price": 550.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237069446903",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'Kenwood TS 570DG HF Transceiver + MIC+ POWER CORD S.N.50100065'. Shipping +$3.85.",
+      "flags": []
+    }
+  ]
+}
