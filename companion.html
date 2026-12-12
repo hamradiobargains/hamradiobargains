@@ -1755,9 +1755,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         });
         /* ---------- Move the Companion between devices (Refinement #4) ----------
            One file carries the station settings and the whole log. Settings
-           replace on the way in; the log only ever merges, with duplicates
-           skipped, so a transfer can never wipe a contact. The file is made
-           and read on the visitor's own devices. Nothing is uploaded. */
+           replace on the way in; the log only ever merges, so a transfer can
+           never wipe a contact. A duplicate is never overwritten, but any
+           detail it carries that this copy is missing (a QSL-sent date, say)
+           is filled in. The file is made and read on the visitor's own
+           devices. Nothing is uploaded. */
         var TRANSFER_MARKER = 'hamradiobargains-companion-transfer';
         var TRANSFER_SETTING_KEYS = ['hrbMyCall', 'hrbOrigin', 'hrbLicExp', 'hrbLicExpAt', 'hrbLicExpCall'];
         function buildTransfer() {
@@ -1832,14 +1834,24 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           paintOrigin();
           if (MAP) { try { MAP.stationMoved(); } catch (e) {} }
           var seen = {};
-          entries.forEach(function (en) { seen[[en.call, en.date, en.timeOn, en.band, en.mode].join('|')] = true; });
-          var added = 0, skipped = 0;
+          entries.forEach(function (en) { seen[[en.call, en.date, en.timeOn, en.band, en.mode].join('|')] = en; });
+          var added = 0, skipped = 0, filled = 0;
+          var FILL_FIELDS = ['call', 'name', 'date', 'timeOn', 'timeOff', 'band', 'freq', 'mode', 'rstS', 'rstR', 'grid', 'qth', 'country', 'note', 'qslSent'];
           data.log.forEach(function (raw) {
             if (!raw || typeof raw !== 'object' || !raw.call) { skipped++; return; }
             var en = cleanTransferEntry(raw);
             var key = [en.call, en.date, en.timeOn, en.band, en.mode].join('|');
-            if (seen[key]) { skipped++; return; }
-            seen[key] = true;
+            if (seen[key]) {
+              var cur = seen[key], healed = false;
+              FILL_FIELDS.forEach(function (f) {
+                if ((cur[f] == null || cur[f] === '') && en[f]) { cur[f] = en[f]; healed = true; }
+              });
+              if (!isFinite(cur.m) && isFinite(en.m)) { cur.m = en.m; healed = true; }
+              if (healed) { cur.m = Date.now(); filled++; }
+              else skipped++;
+              return;
+            }
+            seen[key] = en;
             if (!en.id) en.id = 'q' + Date.now().toString(36) + Math.floor(Math.random() * 1e9).toString(36) + added;
             if (!en.date) en.date = todayISO();
             if (!en.timeOn) en.timeOn = '00:00';
@@ -1856,7 +1868,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           }
           try { renderDxList(); } catch (e) {}
           $('logStatus').textContent = 'Brought in ' + added + ' new QSO' + (added === 1 ? '' : 's') +
-            (skipped ? ', skipped ' + skipped + ' already in your log' : '') + '. ' +
+            (skipped ? ', skipped ' + skipped + ' already in your log' : '') +
+            (filled ? ', filled in missing details on ' + filled : '') + '. ' +
             (myCall ? 'Station set to ' + myCall + '.' : 'No station callsign came with that file.');
           gc('companion-transfer-import');
         }
