@@ -180,7 +180,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .plan-note strong{ color:var(--text); }
 .plan-picks{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 16px; margin:2px 0 12px; }
 .plan-pick{ display:inline-flex; align-items:center; gap:6px; cursor:pointer; font-weight:700; font-size:14.5px; line-height:1.15; padding:4px 2px; }
-.plan-pick input{ width:18px; height:18px; flex:none; align-self:center; accent-color:var(--accent); cursor:pointer; margin:0; }
+.plan-pick input{ -webkit-appearance:none; appearance:none; width:19px; height:19px; flex:none; align-self:center; margin:0; padding:0; cursor:pointer; background-color:#020304; border:2px solid #4a6b74; border-radius:5px; box-shadow:inset 0 1px 3px rgba(0,0,0,.7); }
+.plan-pick input:checked{ background-color:var(--accent); border-color:var(--accent); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12.5l5.2 5L20 6.5' fill='none' stroke='%2304262b' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-size:13px 13px; background-position:center; background-repeat:no-repeat; }
+.plan-pick input:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
 .plan-allnone{ margin-left:auto; display:inline-flex; gap:16px; }
 .plan-allnone button{ background:none; border:none; box-shadow:none; color:var(--accent); font-size:13.5px; font-weight:700; cursor:pointer; padding:2px 0; }
 
