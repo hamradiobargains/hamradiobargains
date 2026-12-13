@@ -1,0 +1,70 @@
+{
+  "model": "Kenwood SP-31",
+  "slug": "kenwood-sp-31",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "6 kept, median 100.49, low 65.00, high 179.99 (solid). eBay sold search 'Kenwood SP-31' (page 1). Excluded: TS-850S transceiver bundle 307227651110 ($695, speaker a minor part) and manual-only 267099940730 ($10). No Best-offer-accepted, parts or Read-Description sales among the SP-31 results. Outliers kept and flagged: 318569534412, 900023015783.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1779507",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 65,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned; metal black w/ headphone jack",
+      "url": "https://www.ebay.com/itm/820422387180",
+      "source": "ebay",
+      "notes": "shipping +7.53",
+      "flags": []
+    },
+    {
+      "price": 179.99,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318569534412",
+      "source": "ebay",
+      "notes": "OUTLIER: 179.99 is over 1.5x the median (85.99) of the other kept comps. shipping +40.00",
+      "flags": []
+    },
+    {
+      "price": 85.99,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336788038598",
+      "source": "ebay",
+      "notes": "for TS-950SDX/850/870/690/790; shipping +14.20",
+      "flags": []
+    },
+    {
+      "price": 75,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336851245263",
+      "source": "ebay",
+      "notes": "shipping +26.73",
+      "flags": []
+    },
+    {
+      "price": 129.99,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900023015783",
+      "source": "ebay",
+      "notes": "OUTLIER: 129.99 is over 1.5x the median (85.99) of the other kept comps. shipping +11.96",
+      "flags": []
+    },
+    {
+      "price": 114.99,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned; tested working, input A/B",
+      "url": "https://www.ebay.com/itm/187925342032",
+      "source": "ebay",
+      "notes": "shipping +20.00",
+      "flags": []
+    }
+  ]
+}
