@@ -1,0 +1,74 @@
+{
+  "model": "Alinco DJ-580",
+  "slug": "alinco-dj-580",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "6 kept, median 77.47, low 44.44, high 125.00 (solid). DJ-580 and DJ-580T treated as the same radio (US-market designation of the DJ-580); UNCERTAIN - if Leo/Archie want them separate, all kept comps except 206639752149 and 377575446206 are DJ-580T. Dropped: 4 Best offer accepted sales (377575446206 $32.47 listed, 117494822116 $60.00, 198704640776 $79.88, 257779709333 $50.00); 1 for-repair sale (188855582921 $49.99); excluded manual-only 860050993411 and DJ-G7 397835088370 (different model). OUTLIER: 125.00 (860179319785) is >1.5x median of the other kept comps (75.00). Outliers kept and flagged: 860179319785.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786792",
+    "site": "qth",
+    "ask": 180,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 125,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned; tested working; with EDC-32 charger",
+      "url": "https://www.ebay.com/itm/860179319785",
+      "source": "ebay",
+      "notes": "OUTLIER: 125.00 is over 1.5x the median (75.00) of the other kept comps. DJ-580T; fixed price or Best Offer (not marked accepted); shipping +15.35",
+      "flags": []
+    },
+    {
+      "price": 80,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned; with case ('nice')",
+      "url": "https://www.ebay.com/itm/206639752149",
+      "source": "ebay",
+      "notes": "DJ-580; Buy It Now; shipping +17.21",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 55,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned; tested working",
+      "url": "https://www.ebay.com/itm/206650657861",
+      "source": "ebay",
+      "notes": "DJ-580T; auction 1 bid; shipping +10.03",
+      "flags": []
+    },
+    {
+      "price": 75,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned; tested working",
+      "url": "https://www.ebay.com/itm/206625942382",
+      "source": "ebay",
+      "notes": "DJ-580T; auction 1 bid; shipping +14.10",
+      "flags": []
+    },
+    {
+      "price": 44.44,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned; with replacement battery and charger",
+      "url": "https://www.ebay.com/itm/257792447437",
+      "source": "ebay",
+      "notes": "DJ-580T; shipping +7.73",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 79.95,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298705170218",
+      "source": "ebay",
+      "notes": "DJ-580T; shipping +17.20",
+      "flags": []
+    }
+  ]
+}
