@@ -178,6 +178,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .plan-row.open .plan-detail{ display:block; }
       .plan-note{ padding:10px 0 2px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; line-height:1.55; }
       .plan-note strong{ color:var(--text); }
+.plan-picks{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 16px; margin:2px 0 12px; }
+.plan-pick{ display:inline-flex; align-items:center; gap:6px; cursor:pointer; font-weight:700; font-size:14.5px; line-height:1.15; padding:4px 2px; }
+.plan-pick input{ width:18px; height:18px; flex:none; align-self:center; accent-color:var(--accent); cursor:pointer; margin:0; }
+.plan-allnone{ margin-left:auto; display:inline-flex; gap:16px; }
+.plan-allnone button{ background:none; border:none; box-shadow:none; color:var(--accent); font-size:13.5px; font-weight:700; cursor:pointer; padding:2px 0; }
 
       /* ---------- Two-column working area ---------- */
       .cols{ display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px; align-items:start; }
@@ -534,6 +539,62 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         }
       } catch (e) {}
     </script>
+  
+    <style id="night-vision-theme">
+      /* ===== NIGHT VISION — the Station Companion's own look.
+         Near-black panels, cyan legends, green phosphor readouts.
+         Chosen by Leo 2026-12-13 as a complete departure from the
+         rest of the site; the house tiles keep their colors as the
+         spokes back. ===== */
+      :root{
+        --bg:#04060a;
+        --card-bg:#080b0f;
+        --border:#1c2a30;
+        --text:#d8f3e3;
+        --muted:#6e8f80;
+        --accent:#35d3e0;
+      }
+      body{
+        background:
+          radial-gradient(1100px 480px at 50% -60px, rgba(53,211,224,.05), transparent 60%),
+          repeating-linear-gradient(0deg, rgba(255,255,255,.012) 0 1px, transparent 1px 4px),
+          linear-gradient(180deg,#05070b,#04060a);
+        background-color:#04060a;
+      }
+      .card,.clock-card,.station-card{
+        background:linear-gradient(180deg,#0a0e13,#060809);
+        border:1px solid #1c2a30;
+        border-radius:10px;
+        box-shadow: inset 0 1px 0 rgba(53,211,224,.16), inset 0 0 22px rgba(0,0,0,.55), 0 4px 14px rgba(0,0,0,.6);
+      }
+      .card h2{
+        text-transform:uppercase; letter-spacing:2.4px; font-size:15px;
+        color:#8fe8f2; text-shadow:0 0 8px rgba(53,211,224,.35);
+      }
+      .clock-card .v{
+        color:#3dff73;
+        font-family:ui-monospace,'Cascadia Mono',Menlo,Consolas,'Courier New',monospace;
+        text-shadow:0 0 7px rgba(61,255,115,.55), 0 0 24px rgba(61,255,115,.25);
+      }
+      .prop-tile .v{
+        color:#3dff73;
+        font-family:ui-monospace,'Cascadia Mono',Menlo,Consolas,'Courier New',monospace;
+        text-shadow:0 0 6px rgba(61,255,115,.4);
+      }
+      .site-header h1{ text-transform:uppercase; letter-spacing:3px; }
+      .logo{ letter-spacing:1.2px; }
+      button{
+        background:linear-gradient(180deg,#0d1218,#07090c);
+        border-color:#22333b;
+        box-shadow: inset 0 1px 0 rgba(53,211,224,.14), 0 1px 3px rgba(0,0,0,.5);
+      }
+      input,select,textarea{
+        background-color:#020304;
+        box-shadow: inset 0 2px 6px rgba(0,0,0,.8);
+      }
+      .leaflet-bar a{ background:#0a0e13; color:#d8f3e3; border-color:#1c2a30; }
+      .leaflet-bar a:hover{ background:#10161d; }
+    </style>
   </head>
   <body>
     <div class="wrap">
@@ -648,12 +709,13 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 
       <section class="card plan-card" aria-label="Band plan by license class">
         <h2>Band plan</h2>
-        <p class="sub">US frequencies by license class. The color shows the lowest license that can transmit on that slice, and the scale under each bar marks the exact edges. Tap a band for the details.</p>
+        <p class="sub">US frequencies by license class. Tick a band to see its plan; your picks stay on this device. The color shows the lowest license that can transmit on that slice, and the scale under each bar marks the exact edges. Tap a shown band for the details.</p>
         <div class="plan-legend">
           <span><span class="sw sw-t"></span>Technician and up</span>
           <span><span class="sw sw-g"></span>General and up</span>
           <span><span class="sw sw-e"></span>Extra only</span>
         </div>
+        <div class="plan-picks" id="planPicks"><span class="plan-allnone" id="planAllNone"><button type="button" id="planAll">All</button><button type="button" id="planNone">None</button></span></div>
         <div id="planRows"></div>
         <p class="plan-note"><strong>60 meters:</strong> General and up, on four fixed channels (centers 5332, 5348, 5373 and 5405 kHz) plus a small shared segment at 5351.5–5366.5 kHz. Power there is tightly limited, so check the rules before you transmit.</p>
         <p class="plan-note"><strong>6 m, 2 m and 70 cm:</strong> every license class, Technician included, has full privileges. On 6 meters, 50.0–50.1 MHz is CW only.</p>
@@ -973,12 +1035,25 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       (function () {
         var HOME = { lat: 36.10, lon: -79.44 };
         var ORIGIN = { label: 'Burlington, NC', lat: HOME.lat, lon: HOME.lon, home: true };
+        var originFromSave = false;
         try {
           var savedOrigin = JSON.parse(window.localStorage.getItem('hrbOrigin') || 'null');
           if (savedOrigin && isFinite(savedOrigin.lat) && isFinite(savedOrigin.lon) && savedOrigin.label) {
             ORIGIN = { label: String(savedOrigin.label), lat: +savedOrigin.lat, lon: +savedOrigin.lon, home: false };
+            originFromSave = true;
           }
         } catch (e) {}
+        /* Newbie default: with no station of their own saved, the whole
+           page runs through W1AW (ARRL HQ, Newington, Connecticut,
+           grid FN31pr, coords are that grid's center) so a first-time
+           visitor gets the full experience. Nothing is written to
+           storage: the moment they set their own station, it takes
+           over everywhere and the demo never comes back. */
+        var hasOwnCall = false;
+        try { hasOwnCall = !!window.localStorage.getItem('hrbMyCall'); } catch (e) {}
+        if (!originFromSave && !hasOwnCall) {
+          ORIGIN = { label: 'W1AW · Newington, Connecticut', lat: 41.729, lon: -72.708, home: false, demo: true };
+        }
 
         function $(id) { return document.getElementById(id); }
         function esc(s) {
@@ -1146,9 +1221,16 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         }
         var myCall = '';
         try { myCall = String(window.localStorage.getItem('hrbMyCall') || ''); } catch (e) {}
+        var stationIsDefault = false;
+        try { stationIsDefault = !myCall && !window.localStorage.getItem('hrbOrigin'); } catch (e) {}
+        if (stationIsDefault) myCall = 'W1AW';
         $('myCallInput').value = myCall;
         try {
-          if (stationAlert && !myCall && !window.localStorage.getItem('hrbOrigin')) stationAlert.style.display = 'block';
+          if (stationAlert && stationIsDefault) {
+            stationAlert.innerHTML = 'You are seeing the Companion through W1AW, the ARRL station in Newington, Connecticut.<span class="sub">Everything works: headings, spots, the lookup, the log. Set your own callsign and grid in the Your station box below and the whole page becomes yours. It stays on this device only.</span>';
+            stationAlert.style.animation = 'none';
+            stationAlert.style.display = 'block';
+          }
         } catch (e) {}
         if (stationAlert) stationAlert.addEventListener('click', function () { try { $('myCallInput').focus(); } catch (e) {} });
         $('myCallInput').addEventListener('change', function () {
@@ -1161,7 +1243,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 
         var homeInput = $('homeInput'), homeStatus = $('homeStatus');
         function paintOrigin() {
-          homeStatus.textContent = ORIGIN.home
+          homeStatus.textContent = ORIGIN.demo
+            ? 'Beam headings from: W1AW · Newington, Connecticut — set your own station and they become yours'
+            : ORIGIN.home
             ? 'Beam headings from: Burlington, NC (our home QTH)'
             : 'Beam headings from: ' + ORIGIN.label + ' — set on this device only';
         }
@@ -1211,6 +1295,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 
         /* ---------- Lookup ---------- */
         var form = $('lookupForm'), input = $('callInput'), btn = $('lookupBtn');
+        var lookupQuiet = false;  // the W1AW default look is not a visitor's lookup: no counter event
+        var noFitOnce = false;    // ...and it does not drag the map to the contact
         var msg = $('message'), wrap = $('qslWrap');
         var LAST = null;
         var MAP = null;       // live-map bridge; the map section sets it when Leaflet is present
@@ -1227,7 +1313,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           var g = geoTo(lat, lon);
           if (!g) return null;
           var miles = Math.round(g.miles);
-          if (miles < 1) return ORIGIN.home ? 'Right here in Burlington, NC' : 'Right in your own neighborhood';
+          if (miles < 1) return ORIGIN.demo ? 'Right at W1AW · Newington, Connecticut' : ORIGIN.home ? 'Right here in Burlington, NC' : 'Right in your own neighborhood';
           return '≈ ' + miles.toLocaleString() + ' mi ' + cardinal16(g.brg) + ' of ' + ORIGIN.label;
         }
         function beamLine(lat, lon) {
@@ -1240,7 +1326,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           var dist = distanceLine(lat, lon);
           var distEl = $('qDist');
           if (dist) {
-            $('qDistK').textContent = ORIGIN.home ? 'From our home QTH' : 'From your station';
+            $('qDistK').textContent = ORIGIN.demo ? 'From W1AW' : ORIGIN.home ? 'From our home QTH' : 'From your station';
             $('qDistV').textContent = dist;
             distEl.style.display = '';
           } else { distEl.style.display = 'none'; }
@@ -1458,7 +1544,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             input.focus();
             return;
           }
-          gc('companion-lookup/' + call.toLowerCase());
+          if (!lookupQuiet) gc('companion-lookup/' + call.toLowerCase());
           btn.disabled = true;
           btn.textContent = 'Looking up…';
           wrap.classList.remove('show');
@@ -1482,9 +1568,16 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             .finally(function () {
               btn.disabled = false;
               btn.textContent = 'Look it up';
+              lookupQuiet = false;
             });
         }
         form.addEventListener('submit', function (e) { e.preventDefault(); lookup(input.value); });
+        /* Newbie default look: the lookup card opens on W1AW's own card,
+           so a first-time visitor sees what a worked lookup looks like.
+           The map keeps its world view: the default look is dissociated
+           from the map (noFitOnce is spent by MAP.contact if it fires,
+           and spot clicks are never affected). */
+        if (stationIsDefault) { try { noFitOnce = true; lookupQuiet = true; lookup('W1AW'); } catch (e) { noFitOnce = false; lookupQuiet = false; } }
 
         /* ---------- Log ---------- */
         var LOG_KEY = 'hrbCompanionLog';
@@ -3053,7 +3146,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           if (upd) upd.textContent = 'Updated ' + satPassTime(now) + ' local';
           if (!satPassRows.length) {
             list.innerHTML = '<p class="pota-quiet">No passes from the regular birds over ' + esc(ORIGIN.label) + ' in the next 24 hours.</p>';
-            card.style.display = '';
+            card.style.display = satPassTicked() ? '' : 'none';
             return;
           }
           var rowsHtml = '';
@@ -3084,8 +3177,18 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               '</div>';
           }
           list.innerHTML = rowsHtml;
-          card.style.display = '';
+          card.style.display = satPassTicked() ? '' : 'none';
         }
+        /* The passes card follows the map's Satellites tick box, the
+           same arrangement as the DX list and the POTA list: unticked,
+           the card stays out of the way; ticked, it shows. */
+        function satPassTicked() {
+          var t = $('mapSatToggle');
+          return !!t && t.checked === true;
+        }
+        if ($('mapSatToggle')) $('mapSatToggle').addEventListener('change', function () {
+          try { satPassRender(); } catch (e) {}
+        });
         function satPassInit() {
           if (!$('satPassCard')) return;
           satLoadLib().then(function (ok) {
@@ -3335,7 +3438,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               var mark = L.circleMarker([ORIGIN.lat, ORIGIN.lon], {
                 radius: 8, color: '#0f1417', weight: 2, fillColor: '#ff8c3b', fillOpacity: 1
               });
-              mark.bindTooltip('<strong>Your station</strong><br>' + esc(ORIGIN.label), TIP);
+              mark.bindTooltip(ORIGIN.demo ? '<strong>W1AW</strong><br>The demo station · Newington, Connecticut' : '<strong>Your station</strong><br>' + esc(ORIGIN.label), TIP);
               stationLayer.addLayer(mark);
             }
             function drawContact(fit) {
@@ -3832,7 +3935,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
                 var la = parseFloat(lat), lo = parseFloat(lon);
                 if (!isFinite(la) || !isFinite(lo)) return;
                 contactPt = { lat: la, lon: lo, label: label || '' };
-                drawContact(true);
+                drawContact(!noFitOnce);
+                noFitOnce = false;
               },
               stationMoved: function () {
                 drawStation();
@@ -3849,7 +3953,10 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               boltsChanged: function () { drawBolts(); }
             };
             drawStation();
-            map.setView([ORIGIN.lat, ORIGIN.lon], 3);
+            /* A newbie's first view is the world, not the demo station's
+               doorstep: in demo mode the map opens wide. */
+            if (ORIGIN.demo) map.setView([25, -30], 2);
+            else map.setView([ORIGIN.lat, ORIGIN.lon], 3);
             drawGray();
             drawPins();
             drawDx();
@@ -4078,12 +4185,21 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         ];
         var host = document.getElementById("planRows");
         if (!host) return;
+        var PLAN_KEY = "hrb.planBands.v1";
+        var savedPlan = null;
+        try { savedPlan = JSON.parse(localStorage.getItem(PLAN_KEY) || "null"); } catch (e) { savedPlan = null; }
+        var planOn = {};
+        PLAN_BANDS.forEach(function (b) { planOn[b.name] = savedPlan ? !!savedPlan[b.name] : false; });
+        function savePlan() { try { localStorage.setItem(PLAN_KEY, JSON.stringify(planOn)); } catch (e) {} }
+        var planPicks = [];
+        var planRowEls = {};
         PLAN_BANDS.forEach(function (b) {
           var row = document.createElement("div");
           row.className = "plan-row";
           var top = document.createElement("div");
           top.className = "plan-top";
           top.innerHTML = "<span class=\"plan-name\">" + b.name + "</span><span class=\"plan-range\">" + b.range + "</span>";
+          planRowEls[b.name] = row;
           row.appendChild(top);
           var bar = document.createElement("div");
           bar.className = "plan-bar";
@@ -4144,8 +4260,46 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             for (var i = 0; i < rows.length; i++) rows[i].classList.remove("open");
             if (!was) row.classList.add("open");
           });
-          host.appendChild(row);
         });
+        function renderPlan() {
+          while (host.firstChild) host.removeChild(host.firstChild);
+          PLAN_BANDS.forEach(function (b) {
+            if (planOn[b.name]) host.appendChild(planRowEls[b.name]);
+          });
+        }
+        var picksHost = document.getElementById("planPicks");
+        var planAllNoneEl = document.getElementById("planAllNone");
+        PLAN_BANDS.forEach(function (b) {
+          var lab = document.createElement("label");
+          lab.className = "plan-pick";
+          var cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.checked = !!planOn[b.name];
+          cb.setAttribute("aria-label", "Show the " + b.name + " band plan");
+          lab.appendChild(cb);
+          lab.appendChild(document.createTextNode(b.name));
+          cb.addEventListener("change", function () {
+            planOn[b.name] = cb.checked;
+            if (!cb.checked) planRowEls[b.name].classList.remove("open");
+            savePlan();
+            renderPlan();
+          });
+          planPicks.push({ name: b.name, cb: cb });
+          if (picksHost) picksHost.insertBefore(lab, planAllNoneEl);
+        });
+        renderPlan();
+        function setAllPlan(v) {
+          planPicks.forEach(function (pk) {
+            planOn[pk.name] = v;
+            pk.cb.checked = v;
+          });
+          savePlan();
+          renderPlan();
+        }
+        var planAllBtn = document.getElementById("planAll");
+        var planNoneBtn = document.getElementById("planNone");
+        if (planAllBtn) planAllBtn.addEventListener("click", function () { setAllPlan(true); });
+        if (planNoneBtn) planNoneBtn.addEventListener("click", function () { setAllPlan(false); });
       })();
     </script>
 <script data-goatcounter="https://hrb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
