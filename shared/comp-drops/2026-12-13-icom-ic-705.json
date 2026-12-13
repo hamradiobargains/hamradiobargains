@@ -1,0 +1,150 @@
+{
+  "model": "Icom IC-705",
+  "slug": "icom-ic-705",
+  "searched_at": "2026-12-13T14:58:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger ICOM IC-705 count 23 dated 2026-11-13 is exactly 30 days old — treated as a miss to refresh. 13 kept comps. dropped 8 best-offer-accepted (900107919868, 237165912644, 137920226312, 960105392800, 128133630611, 900004558892, 189006638611, 128062092846). dropped 0 parts-only. Excluded: W2HVH go-bag enclosure, an unrelated figure, accessories (cases, brackets, screen guards, control boards, brochure), and 136757720544 (Japanese 100V domestic IC-705 bundled with LC-192 and NTI-200 tuner, $1,098.88 — identity/bundle doubt). No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787056",
+    "site": "qth",
+    "ask": 850.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 699.0,
+      "sold_date": "2026-12-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/206751214540",
+      "source": "ebay",
+      "notes": "+$12.24 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1076.76,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/801006763575",
+      "source": "ebay",
+      "notes": "Auction, 24 bids; +$20.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1100.0,
+      "sold_date": "2026-12-09",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/960292341420",
+      "source": "ebay",
+      "notes": "Title says 'Transceiver Combo'; +$31.20 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1499.0,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267867236661",
+      "source": "ebay",
+      "notes": "Bundle: IC-705 + Xiegu GPA100 amp + JPC-350 antenna, 'Pristine'; free delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1074.0,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227648526380",
+      "source": "ebay",
+      "notes": "Title 'Exc+ condition, Extras'; same title as 900057538488 (sold 2026-11-08); +$14.24 delivery.",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307281181154",
+      "source": "ebay",
+      "notes": "+$24.48 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1044.07,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227602939638",
+      "source": "ebay",
+      "notes": "Auction, 14 bids; title 'Mars mod + many extras'; +$24.95 delivery.",
+      "flags": [
+        "modified",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1025.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900057538488",
+      "source": "ebay",
+      "notes": "Auction, 28 bids; title 'Exc+ condition, Extras'; same title as 227648526380 (sold 2026-12-07); +$25.95 delivery.",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 936.17,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880034839834",
+      "source": "ebay",
+      "notes": "Auction, 9 bids; +$15.25 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1029.99,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840014633450",
+      "source": "ebay",
+      "notes": "Title 'w/ HM-243 Mic'; same title as 189006638611 (sold 2026-10-11, best offer accepted, dropped); +$20.00 delivery.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 982.0,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168705434161",
+      "source": "ebay",
+      "notes": "Auction, 15 bids; with Peovi carry cage box; free delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 975.0,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257781360637",
+      "source": "ebay",
+      "notes": "Same title as 128062092846 (sold 2026-10-04, best offer accepted, dropped); +$25.00 delivery.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 975.0,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206568052811",
+      "source": "ebay",
+      "notes": "Auction, 1 bid; +$9.42 delivery.",
+      "flags": []
+    }
+  ]
+}
