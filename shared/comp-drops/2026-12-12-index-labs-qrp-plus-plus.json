@@ -1,0 +1,25 @@
+{
+  "model": "Index Labs QRP++",
+  "slug": "index-labs-qrp-plus-plus",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "1 kept, median 285.00, low 285.00, high 285.00 (thin). eBay sold search 'Index Labs QRP Plus Plus' (page 1, 30 result cards): 1 exact sale - THIN. QRP Companion not searched separately; the ad offers the radio at $400, the Companion at $200, both $550 plus shipping.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786839",
+    "site": "qth",
+    "ask": 400,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 285,
+      "sold_date": "2026-12-09",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/137981925906",
+      "source": "ebay",
+      "notes": "title 'Index Labratories QRP Plus Plus Ham Radio QRP Transceiver'; shipping +19.75",
+      "flags": []
+    }
+  ]
+}
