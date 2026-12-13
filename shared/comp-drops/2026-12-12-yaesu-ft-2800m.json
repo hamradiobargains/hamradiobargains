@@ -1,0 +1,63 @@
+{
+  "model": "Yaesu FT-2800M",
+  "slug": "yaesu-ft-2800m",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "5 kept, median 99.00, low 90.00, high 189.00 (solid). eBay sold search 'Yaesu FT-2800M' (page 1, 141 result cards). Dropped: 5 Best offer accepted (117370164264 $112.46, 237120887384 $44.00, 137780282146 $99.00, 800730996417 $45.00, 800677701676 $90.00); 2 parts/not-working or untested set aside (206570696345 $40.00 'no TX, sold for parts or repair', 237242661010 $74.00 'Unit Not Tested', 2026-12-12). Ledger entry YAESU FT-2800M (2026-10-28, count 15, median 120.0) is stale (>30 days). Outliers kept and flagged: 206548832404.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786921",
+    "site": "qth",
+    "ask": 150,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 99,
+      "sold_date": "2026-12-11",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/940146219328",
+      "source": "ebay",
+      "notes": "title 'FT-2800M 2 meter Ham radio mobile'; shipping +15.79",
+      "flags": []
+    },
+    {
+      "price": 189,
+      "sold_date": "2026-10-28",
+      "condition": "'Excellent Condition' per title",
+      "url": "https://www.ebay.com/itm/206548832404",
+      "source": "ebay",
+      "notes": "OUTLIER: 189.00 is over 1.5x the median (99.00) of the other kept comps. title 'FT-2800M VHF Transceiver - 75W - MARS/CAP Modded'; shipping +27.86",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 99,
+      "sold_date": "2026-09-25",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/137744885319",
+      "source": "ebay",
+      "notes": "'UNIT ONLY'; shipping +15.00",
+      "flags": []
+    },
+    {
+      "price": 90,
+      "sold_date": "2026-09-23",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/800683086633",
+      "source": "ebay",
+      "notes": "VHF FM mobile w/ LCD screen, black; shipping +20.64",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-09-15",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/407217081966",
+      "source": "ebay",
+      "notes": "2M FM mobile, LCD screen, black; shipping +16.32",
+      "flags": []
+    }
+  ]
+}
