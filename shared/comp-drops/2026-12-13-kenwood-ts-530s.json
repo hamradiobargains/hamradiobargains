@@ -1,0 +1,65 @@
+{
+  "model": "Kenwood TS-530S",
+  "slug": "kenwood-ts-530s",
+  "searched_at": "2026-12-13T14:58:36-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (no KENWOOD TS-530S entry). 5 kept comps. dropped 1 best-offer-accepted (860176000981, $450). dropped 3 parts-only (960196009627 'AS-IS' $150 — also showed best offer accepted; 189001037093 $169.99; 147582381786 'Untested, Powers on' $219). Excluded accessories/boards/manuals/brochures/filters/VFO-230/restoration kits. OUTLIERS: $137 (vs ~$305 median of the rest) and $475 (vs ~$254 median of the rest).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787061",
+    "site": "qth",
+    "ask": 425.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 137.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377668538736",
+      "source": "ebay",
+      "notes": "OUTLIER: $137 vs ~$305 median of the other kept comps. Auction, 13 bids; with user manual; +$34.12 delivery.",
+      "flags": []
+    },
+    {
+      "price": 329.99,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206690148520",
+      "source": "ebay",
+      "notes": "Title: '2 Missing Legs'. Fixed price or Best Offer (not shown as accepted); free delivery.",
+      "flags": []
+    },
+    {
+      "price": 281.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237178204355",
+      "source": "ebay",
+      "notes": "Auction, 10 bids; title: 'with antenna tuner, accessories'; +$39.65 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 227.5,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900027803429",
+      "source": "ebay",
+      "notes": "Auction, 26 bids; title 'Nice!'; +$50.88 delivery.",
+      "flags": []
+    },
+    {
+      "price": 475.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267811997636",
+      "source": "ebay",
+      "notes": "OUTLIER: $475 vs ~$254 median of the other kept comps. Title: 'With Desk Mic Works Great and Looks Nice'; +$43.65 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
