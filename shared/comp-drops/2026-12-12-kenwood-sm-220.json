@@ -1,0 +1,209 @@
+{
+  "model": "Kenwood SM-220",
+  "slug": "kenwood-sm-220",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "19 kept, median 249.99, low 100.00, high 389.00 (solid). eBay sold search 'Kenwood SM-220' (page 1). Dropped: 4 Best offer accepted (188072836504 $429.99, 278399068468 $350.00, 318886360843 $375.00, 158333235061 $323.05 - the last is an SM220 with BS-5 panadapter fitted); 3 parts/repair (327484087281 $82.01, 960226164313 $37.10, 860052001208 $59.99); excluded 3 manual-only sales (358694341293, 206455713532, 201445455356). Many comps include the BS-8 panadapter option (flag option_installed); the QTH ad is an SM-220 with optional BS-5 adapter. Outliers kept and flagged: 318815821011, 920032632673, 278442908039, 206449657235.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1780949",
+    "site": "qth",
+    "ask": 275,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 249.99,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377360762557",
+      "source": "ebay",
+      "notes": "'Vintage Kenwood SM-220 Ham Radio Station Monitor'; shipping +25.95",
+      "flags": []
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned; w/ BS-8 Panadapter option",
+      "url": "https://www.ebay.com/itm/237204288880",
+      "source": "ebay",
+      "notes": "shipping +25.00",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 150,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227520963249",
+      "source": "ebay",
+      "notes": "vintage station monitor oscilloscope; shipping +72.43",
+      "flags": []
+    },
+    {
+      "price": 225,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned; with original box",
+      "url": "https://www.ebay.com/itm/840126023982",
+      "source": "ebay",
+      "notes": "shipping +15.17",
+      "flags": []
+    },
+    {
+      "price": 189.18,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned; w/ BS-8 Panadapter option",
+      "url": "https://www.ebay.com/itm/227609950523",
+      "source": "ebay",
+      "notes": "shipping +44.76",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 364,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned; 'Near-Mint Condition, Bright CRT', BS-8",
+      "url": "https://www.ebay.com/itm/318815821011",
+      "source": "ebay",
+      "notes": "OUTLIER: 364.00 is over 1.5x the median (237.50) of the other kept comps. shipping +101.09",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned; w/ BS-8 Panadapter option",
+      "url": "https://www.ebay.com/itm/237148140014",
+      "source": "ebay",
+      "notes": "shipping +25.00",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 139.5,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned; with BS-8 Pan Adapter",
+      "url": "https://www.ebay.com/itm/147670971946",
+      "source": "ebay",
+      "notes": "shipping +17.28",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 165,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned; w/ BS-8 Panadapter option",
+      "url": "https://www.ebay.com/itm/820269747970",
+      "source": "ebay",
+      "notes": "shipping +22.62",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned; w/ BS-8 Panadapter option",
+      "url": "https://www.ebay.com/itm/237147371119",
+      "source": "ebay",
+      "notes": "shipping +25.00",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 299.99,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned; w/ BS-8 Panadapter option",
+      "url": "https://www.ebay.com/itm/267801814877",
+      "source": "ebay",
+      "notes": "shipping +25.00",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 103.51,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned; with manual and box",
+      "url": "https://www.ebay.com/itm/920032632673",
+      "source": "ebay",
+      "notes": "OUTLIER: 103.51 is under 0.5x the median (249.99) of the other kept comps. shipping +14.99",
+      "flags": []
+    },
+    {
+      "price": 100,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278442908039",
+      "source": "ebay",
+      "notes": "OUTLIER: 100.00 is under 0.5x the median (249.99) of the other kept comps. shipping +60.00",
+      "flags": []
+    },
+    {
+      "price": 324.99,
+      "sold_date": "2026-10-15",
+      "condition": "Pre-Owned; w/ BS-8 Pan Adapter scope",
+      "url": "https://www.ebay.com/itm/198705801981",
+      "source": "ebay",
+      "notes": "shipping +39.87",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 325,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287612438820",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 389,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned; w/ BS-8 Panadapter option",
+      "url": "https://www.ebay.com/itm/206449657235",
+      "source": "ebay",
+      "notes": "OUTLIER: 389.00 is over 1.5x the median (237.50) of the other kept comps. shipping +89.00",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 329,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned; w/ BS-8 Pan Adapter and manual",
+      "url": "https://www.ebay.com/itm/407139734966",
+      "source": "ebay",
+      "notes": "shipping +22.70",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 139.95,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298702283172",
+      "source": "ebay",
+      "notes": "shipping +24.71",
+      "flags": []
+    },
+    {
+      "price": 220,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned; vintage oscilloscope, bright CRT",
+      "url": "https://www.ebay.com/itm/198616473464",
+      "source": "ebay",
+      "notes": "shipping +39.50",
+      "flags": []
+    }
+  ]
+}
