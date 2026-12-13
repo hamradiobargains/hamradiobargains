@@ -1,0 +1,34 @@
+{
+  "model": "Drake MN7",
+  "slug": "drake-mn7",
+  "searched_at": "2026-12-13T18:00:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'drake mn7', page 1 (4 exact results). Kept 2 — thin. Dropped 1 best-offer-accepted (366800740660). Dropped 0 parts-only. Excluded an instruction manual (267830570812). Sellers list the model as both MN7 and MN-7 (same Drake matching network). OUTLIER 227557196957 $248.06 vs ~$160 (only 2 comps, so the outlier test is weak)",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/366879609468",
+    "site": "ebay",
+    "ask": 149.0,
+    "shipping": 37.19
+  },
+  "comps": [
+    {
+      "price": 160.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800818884961",
+      "source": "ebay",
+      "notes": "obo; title: w/ copy of manual, S/N 1156; +$31.20 shipping",
+      "flags": []
+    },
+    {
+      "price": 248.06,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227557196957",
+      "source": "ebay",
+      "notes": "OUTLIER: $248.06 vs ~$160 median for the rest; obo; title lists model as MN-7; +$37.75 shipping",
+      "flags": []
+    }
+  ]
+}
