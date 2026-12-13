@@ -1,0 +1,61 @@
+{
+  "model": "Daiwa CN-901HP3",
+  "slug": "daiwa-cn-901hp3",
+  "searched_at": "2026-12-13T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"daiwa CN-901HP3\", page 1, 2026-12-13 (extras sweep). 5 kept, median 175.00 (solid). Outliers kept and flagged: 407015255529 $369.90, 154063453338 $279.95. EXCL: Best offer accepted (2): 940112362542 $179.95 (Pre-Owned), 257775599781 $175.00 (Open Box); accessories (4): chargers/AC adapters 306945612937, 115474473835, 154611583206, 198612528811. Two kept comps are Brand New units (407015255529, 154063453338), the QTH ad is a used unit. QTH ad lists the unit as shipped at $179 (ad text also says about $275 new); earlier drop notes recorded $275.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786945",
+    "site": "qth",
+    "ask": 179,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 369.9,
+      "sold_date": "2026-12-08",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/407015255529",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median (165.00) of the other kept comps; cause not shown. ship none shown",
+      "flags": []
+    },
+    {
+      "price": 155,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880147824446",
+      "source": "ebay",
+      "notes": "ship $8.03",
+      "flags": []
+    },
+    {
+      "price": 117.5,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168853092588",
+      "source": "ebay",
+      "notes": "ship $14.85",
+      "flags": []
+    },
+    {
+      "price": 175,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137860603577",
+      "source": "ebay",
+      "notes": "ship none shown",
+      "flags": []
+    },
+    {
+      "price": 279.95,
+      "sold_date": "2026-10-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/154063453338",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median (165.00) of the other kept comps; cause not shown. ship none shown",
+      "flags": []
+    }
+  ]
+}
