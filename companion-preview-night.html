@@ -178,6 +178,13 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .plan-row.open .plan-detail{ display:block; }
       .plan-note{ padding:10px 0 2px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; line-height:1.55; }
       .plan-note strong{ color:var(--text); }
+.plan-pick{ display:inline-flex; align-items:center; cursor:pointer; padding:5px 7px 5px 0; margin:-5px 0; }
+.plan-pick input{ width:19px; height:19px; accent-color:var(--accent); cursor:pointer; margin:0; }
+.plan-row.off{ cursor:default; }
+.plan-row.off .plan-bar,.plan-row.off .plan-scale,.plan-row.off .plan-detail{ display:none; }
+.plan-row.off .plan-name,.plan-row.off .plan-range{ opacity:.5; }
+.plan-allnone{ margin-left:auto; display:inline-flex; gap:16px; }
+.plan-allnone button{ background:none; border:none; box-shadow:none; color:var(--accent); font-size:13.5px; font-weight:700; cursor:pointer; padding:2px 0; }
 
       /* ---------- Two-column working area ---------- */
       .cols{ display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px; align-items:start; }
@@ -702,11 +709,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 
       <section class="card plan-card" aria-label="Band plan by license class">
         <h2>Band plan</h2>
-        <p class="sub">US frequencies by license class. The color shows the lowest license that can transmit on that slice, and the scale under each bar marks the exact edges. Tap a band for the details.</p>
+        <p class="sub">US frequencies by license class. Tick the bands you want to see; your picks stay on this device. The color shows the lowest license that can transmit on that slice, and the scale under each bar marks the exact edges. Tap a shown band for the details.</p>
         <div class="plan-legend">
           <span><span class="sw sw-t"></span>Technician and up</span>
           <span><span class="sw sw-g"></span>General and up</span>
           <span><span class="sw sw-e"></span>Extra only</span>
+          <span class="plan-allnone"><button type="button" id="planAll">All</button><button type="button" id="planNone">None</button></span>
         </div>
         <div id="planRows"></div>
         <p class="plan-note"><strong>60 meters:</strong> General and up, on four fixed channels (centers 5332, 5348, 5373 and 5405 kHz) plus a small shared segment at 5351.5–5366.5 kHz. Power there is tightly limited, so check the rules before you transmit.</p>
@@ -4132,12 +4140,36 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         ];
         var host = document.getElementById("planRows");
         if (!host) return;
+        var PLAN_KEY = "hrb.planBands.v1";
+        var savedPlan = null;
+        try { savedPlan = JSON.parse(localStorage.getItem(PLAN_KEY) || "null"); } catch (e) { savedPlan = null; }
+        var planOn = {};
+        PLAN_BANDS.forEach(function (b) { planOn[b.name] = savedPlan ? !!savedPlan[b.name] : false; });
+        function savePlan() { try { localStorage.setItem(PLAN_KEY, JSON.stringify(planOn)); } catch (e) {} }
+        var planPicks = [];
         PLAN_BANDS.forEach(function (b) {
           var row = document.createElement("div");
           row.className = "plan-row";
           var top = document.createElement("div");
           top.className = "plan-top";
           top.innerHTML = "<span class=\"plan-name\">" + b.name + "</span><span class=\"plan-range\">" + b.range + "</span>";
+          var pick = document.createElement("label");
+          pick.className = "plan-pick";
+          var cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.checked = !!planOn[b.name];
+          cb.setAttribute("aria-label", "Show the " + b.name + " band plan");
+          pick.appendChild(cb);
+          top.insertBefore(pick, top.firstChild);
+          if (!planOn[b.name]) row.classList.add("off");
+          planPicks.push({ name: b.name, cb: cb, row: row });
+          cb.addEventListener("click", function (ev) { ev.stopPropagation(); });
+          cb.addEventListener("change", function () {
+            planOn[b.name] = cb.checked;
+            row.classList.toggle("off", !cb.checked);
+            if (!cb.checked) row.classList.remove("open");
+            savePlan();
+          });
           row.appendChild(top);
           var bar = document.createElement("div");
           bar.className = "plan-bar";
@@ -4193,6 +4225,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           det.textContent = b.detail;
           row.appendChild(det);
           row.addEventListener("click", function () {
+            if (row.classList.contains("off")) return;
             var was = row.classList.contains("open");
             var rows = host.querySelectorAll(".plan-row.open");
             for (var i = 0; i < rows.length; i++) rows[i].classList.remove("open");
@@ -4200,6 +4233,19 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           });
           host.appendChild(row);
         });
+        function setAllPlan(v) {
+          planPicks.forEach(function (pk) {
+            planOn[pk.name] = v;
+            pk.cb.checked = v;
+            pk.row.classList.toggle("off", !v);
+            if (!v) pk.row.classList.remove("open");
+          });
+          savePlan();
+        }
+        var planAllBtn = document.getElementById("planAll");
+        var planNoneBtn = document.getElementById("planNone");
+        if (planAllBtn) planAllBtn.addEventListener("click", function () { setAllPlan(true); });
+        if (planNoneBtn) planNoneBtn.addEventListener("click", function () { setAllPlan(false); });
       })();
     </script>
 <!-- preview: analytics removed -->
