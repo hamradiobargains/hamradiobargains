@@ -1,0 +1,112 @@
+{
+  "model": "Yaesu VX-5R",
+  "slug": "yaesu-vx-5r",
+  "searched_at": "2026-12-13T18:00:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu vx-5r', page 1 (87 results, no fewer-words section). Kept 10 radio sales. Dropped 4 parts-only (237190949921, 168853019267 parts lot, 147668442827 which was also best-offer-accepted, 206584582729). Dropped 1 further best-offer-accepted (257861264195). Excluded a 2-radio bundle (267815575946, $295), manuals, batteries, antennas, cables and other accessories. OUTLIER 880083612502 $361.00 vs ~$125; OUTLIER 137786999381 $199.00 vs ~$125; OUTLIER 287582940485 $60.00 vs ~$139",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/377730074508",
+    "site": "ebay",
+    "ask": 250.0,
+    "shipping": 10.23
+  },
+  "comps": [
+    {
+      "price": 109.95,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407415807667",
+      "source": "ebay",
+      "notes": "obo; free shipping",
+      "flags": []
+    },
+    {
+      "price": 361.0,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880083612502",
+      "source": "ebay",
+      "notes": "OUTLIER: $361.00 vs ~$125 median for the rest; title: US version, excellent; +$15.53 shipping",
+      "flags": []
+    },
+    {
+      "price": 99.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307295906196",
+      "source": "ebay",
+      "notes": "auction (1 bid); title: US version, excellent; +$10.03 shipping",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117485517126",
+      "source": "ebay",
+      "notes": "auction (1 bid); title: used excellent condition; +$12.28 shipping",
+      "flags": []
+    },
+    {
+      "price": 139.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117491783193",
+      "source": "ebay",
+      "notes": "obo; title: used good condition w/extras (tested); free shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137687203227",
+      "source": "ebay",
+      "notes": "+$14.70 shipping",
+      "flags": []
+    },
+    {
+      "price": 85.5,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327389791165",
+      "source": "ebay",
+      "notes": "title: w/ battery charger mic; +$7.73 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 199.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137786999381",
+      "source": "ebay",
+      "notes": "OUTLIER: $199.00 vs ~$125 median for the rest; obo; title: tested working; +$13.96 shipping",
+      "flags": []
+    },
+    {
+      "price": 179.95,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366698392376",
+      "source": "ebay",
+      "notes": "title: w/ 3 batteries + Diamond SRH320A antenna; +$19.95 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 60.0,
+      "sold_date": "2026-09-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287582940485",
+      "source": "ebay",
+      "notes": "OUTLIER: $60.00 vs ~$139 median for the rest; obo; title: w/ manual; +$8.00 shipping",
+      "flags": []
+    }
+  ]
+}
