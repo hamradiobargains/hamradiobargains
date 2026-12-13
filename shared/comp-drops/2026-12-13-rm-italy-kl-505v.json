@@ -1,0 +1,25 @@
+{
+  "model": "RM Italy KL 505V",
+  "slug": "rm-italy-kl-505v",
+  "searched_at": "2026-12-13T18:00:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'rm italy kl 505v', page 1 (1 result). Kept 1 — thin. Dropped 0 best-offer-accepted, 0 parts-only. The one comp's title is word-for-word identical to the trigger listing but from a different seller (hoa-ham vs freakrican); could be the same unit resold, not verified, so not flagged possible_duplicate.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/327506963471",
+    "site": "ebay",
+    "ask": 300.0,
+    "shipping": 25.0
+  },
+  "comps": [
+    {
+      "price": 250.0,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267798090851",
+      "source": "ebay",
+      "notes": "obo; seller hoa-ham; title is word-for-word identical to the trigger listing (different seller); +$13.79 shipping",
+      "flags": []
+    }
+  ]
+}
