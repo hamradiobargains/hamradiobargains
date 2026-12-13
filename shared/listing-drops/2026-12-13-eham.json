@@ -1,0 +1,75 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-13",
+  "ran_at": "2026-12-13T05:56:10-05:00",
+  "ran_by": "claude",
+  "notes": "Window: prior eham drop (2026-12-12) was blocked and gathered nothing, so this run covered everything newer than the last successful run's highest ad 629972 (ads 629974-629982, all posted 2026-12-11; nothing newer was listed). 1 eHam page load (classifieds index page 1), no challenge. Ad numbers 629973 and 629976 do not appear in the public list (not opened). Skipped as non-candidates: 629981 Elecraft P3 transmit monitor board (option board), 629975 BTECH UV-PRO HT lot ($125 each / $350 for 3, local pickup). Ads read from the index page summaries (full ad text shown there); individual ad pages not opened. eBay comp searches with 0 page-1 sold results: Yaesu FT-690RII, Elecraft KAT3, Vero VR-N7600.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/629982",
+      "site": "eham",
+      "title": "Yaesu FT-690 mk2 six meter SSB/FM portable radio",
+      "price": 350.0,
+      "shipping": 0,
+      "found_at": "2026-12-13",
+      "condition_notes": "Seller: very good condition physical and electrical; includes manual and MH15cb DTMF mic plus choice of FL-6020 amp or FBA-8 battery pack. $350 shipped (shipping included in price); $400 with both FL-6020 and FBA-8.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629980",
+      "site": "eham",
+      "title": "Elecraft KAT3 Antenna Tuner K3 K3S",
+      "price": 349.0,
+      "shipping": 0,
+      "found_at": "2026-12-13",
+      "condition_notes": "Internal ATU option for K3/K3S, 'pulled from a working K3'. $349 delivered; $30 less if buyer sends their KANT3 board.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629979",
+      "site": "eham",
+      "title": "Icom 5100d for sale!",
+      "price": 385.0,
+      "shipping": 0,
+      "found_at": "2026-12-13",
+      "condition_notes": "Body says ID5100A; excellent condition, works as it should, shack use only, all original equipment plus new power cable. $385 includes shipping to lower 48.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629978",
+      "site": "eham",
+      "title": "Flex Radio 6400 with ATU",
+      "price": 1400.0,
+      "shipping": 0,
+      "found_at": "2026-12-13",
+      "condition_notes": "FLEX-6400 with ATU; 'perfect working order'; includes Flex shipping box, DC cord, Flex mic. Asking $1400 plus shipping (shipping amount not stated; 0 = unknown). Seller near Ocala FL.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629977",
+      "site": "eham",
+      "title": "Yaesu FT-991A HF/VHF/UHF All-Mode Transceiver",
+      "price": 975.0,
+      "shipping": 0,
+      "found_at": "2026-12-13",
+      "condition_notes": "Original owner, purchased April 2025, excellent condition; original box, manual, MH-31 mic, USB cables, Radio Today guide; RT Systems license transferable for $15 extra. $975 includes shipping and insurance CONUS.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629974",
+      "site": "eham",
+      "title": "Vero VGC VR-N7600 50W Dual-Band Mobile Ham Radio",
+      "price": 250.0,
+      "shipping": 0,
+      "found_at": "2026-12-13",
+      "condition_notes": "Used; includes radio, wired color-display hand mic, DC lead. Local pickup only in Monroe, WA (no shipping offered).",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
