@@ -1,0 +1,36 @@
+{
+  "model": "Kenwood TS-790A",
+  "slug": "kenwood-ts-790a",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "2 kept, median 603.51, low 408.02, high 799.00 (thin). eBay sold search 'Kenwood TS-790A' (page 1): only 2 exact TS-790A sales - THIN. Kept out as different models or not the unit: TS-790S (206750590041 $670.00 2026-12-09; 315938051201 $390.00 'Unconfirmed Operation' 2026-06-03), plain TS-790 (128006528256 $499.99 2026-10-27, 920183711230 front panel $75.95), UT-10 1200 MHz unit, SP-950 speakers, relay interface, cords, manuals, knob set. The 2 kept comps differ by ~2x; with only 2 no OUTLIER flag is applied.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786897",
+    "site": "qth",
+    "ask": 495,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 799,
+      "sold_date": "2026-12-04",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/117555832576",
+      "source": "ebay",
+      "notes": "title 'TS-790A 144/430/1200 MHZ ALL MODE TRIBANDER WITH PS-430 KIT'; free shipping; includes PS-430 kit",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 408.02,
+      "sold_date": "2026-10-31",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/257815908102",
+      "source": "ebay",
+      "notes": "title 'Kenwood TS-790A Transciever'; shipping +60.00",
+      "flags": []
+    }
+  ]
+}
