@@ -1,0 +1,266 @@
+{
+  "model": "Kenwood TH-F6A",
+  "slug": "kenwood-th-f6a",
+  "searched_at": "2026-12-13T18:00:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood th-f6a', page 1 (68 results, all exact-match). Kept 26 radio sales. Dropped 4 best-offer-accepted (198609247815, 880152788228, 860023914911, 158311045354). Dropped 0 parts-only. Excluded a 2-radio lot (227647425969, $119), manuals, batteries, chargers, cables, a shelf mount and other accessories. Several comps include extras (flagged extras_included); trigger listing carries a much larger accessory bundle than any comp. OUTLIER 357264796846 $279.00 vs ~$175",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/206767829220",
+    "site": "ebay",
+    "ask": 439.0,
+    "shipping": 9.42
+  },
+  "comps": [
+    {
+      "price": 279.0,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/357264796846",
+      "source": "ebay",
+      "notes": "OUTLIER: $279.00 vs ~$175 median for the rest; obo; +$19.11 shipping",
+      "flags": []
+    },
+    {
+      "price": 145.0,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940036377779",
+      "source": "ebay",
+      "notes": "+$15.50 shipping",
+      "flags": []
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840187163077",
+      "source": "ebay",
+      "notes": "+$14.87 shipping",
+      "flags": []
+    },
+    {
+      "price": 211.0,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407009239195",
+      "source": "ebay",
+      "notes": "title: 2 antennas, battery pack; +$8.28 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 202.5,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206737592281",
+      "source": "ebay",
+      "notes": "auction; title: new battery, antenna and charger; +$7.73 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287767331526",
+      "source": "ebay",
+      "notes": "obo; +$9.99 shipping",
+      "flags": []
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128187666860",
+      "source": "ebay",
+      "notes": "title: tested and working; +$12.28 shipping",
+      "flags": []
+    },
+    {
+      "price": 225.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128189381539",
+      "source": "ebay",
+      "notes": "auction; title: tested/working; free shipping",
+      "flags": []
+    },
+    {
+      "price": 172.5,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137914441821",
+      "source": "ebay",
+      "notes": "auction; title: + box ***EXTRAS***; +$18.00 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 153.5,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137914446951",
+      "source": "ebay",
+      "notes": "auction; title: + box ***EXTRAS***; +$18.00 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 179.99,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198602967728",
+      "source": "ebay",
+      "notes": "+$13.87 shipping",
+      "flags": []
+    },
+    {
+      "price": 165.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237166057045",
+      "source": "ebay",
+      "notes": "obo; +$20.91 shipping",
+      "flags": []
+    },
+    {
+      "price": 179.95,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880046966811",
+      "source": "ebay",
+      "notes": "title: tested/working; +$10.70 shipping",
+      "flags": []
+    },
+    {
+      "price": 129.49,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307250432272",
+      "source": "ebay",
+      "notes": "auction; title: with Smiley tri-band antenna; +$9.99 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 130.01,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366750787583",
+      "source": "ebay",
+      "notes": "auction; title: estate item; +$6.47 shipping",
+      "flags": []
+    },
+    {
+      "price": 189.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307233686348",
+      "source": "ebay",
+      "notes": "title: + charger ***EXTRAS***; +$11.50 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 180.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960057304333",
+      "source": "ebay",
+      "notes": "obo; title: with box & manual; free shipping",
+      "flags": []
+    },
+    {
+      "price": 215.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206515516146",
+      "source": "ebay",
+      "notes": "title: + mic + manual; +$14.50 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 259.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237033999305",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 189.99,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117447361265",
+      "source": "ebay",
+      "notes": "auction; title: excellent working condition; +$12.28 shipping",
+      "flags": []
+    },
+    {
+      "price": 199.95,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298723801009",
+      "source": "ebay",
+      "notes": "title: + 2 microphones + Diamond SRH320CA antenna; +$19.95 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117451894176",
+      "source": "ebay",
+      "notes": "+$17.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198680542783",
+      "source": "ebay",
+      "notes": "+$19.70 shipping",
+      "flags": []
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178352362107",
+      "source": "ebay",
+      "notes": "title: US version, works; +$11.50 shipping",
+      "flags": []
+    },
+    {
+      "price": 174.99,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227523214690",
+      "source": "ebay",
+      "notes": "obo; title: US version, works; +$10.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278352353789",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    }
+  ]
+}
