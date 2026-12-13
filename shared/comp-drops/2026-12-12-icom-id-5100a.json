@@ -1,0 +1,115 @@
+{
+  "model": "Icom ID-5100A",
+  "slug": "icom-id-5100a",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "11 kept, median 415.00, low 325.00, high 629.95 (solid). eBay sold search 'Icom ID-5100A' (page 1, 57 result cards). Dropped: 5 Best offer accepted (257842508241 $425.00, 267816387450 $520.00, 820341847357 $240.00, 298630879410 $400.00, 820247418692 $199.99 'unit only read'). Non-working/incomplete units set aside (6): 227643218275 $199.99 main unit only no head tested; 227618711728 $199.95 screen only; 327450056999 $129.00 no display no mic; 117515204336 $199.50 'display frozen'; 327407623993 $199.99 no display no power; 307209426740 $59.95 replacement part. Accessories (cables, brackets, UT-133 Bluetooth units, VS-3 headsets, keyboards, mic cables) excluded. Search card text does not show condition wording. Outliers kept and flagged: 111792631305.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786903",
+    "site": "qth",
+    "ask": 385,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 405,
+      "sold_date": "2026-12-06",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/336922683160",
+      "source": "ebay",
+      "notes": "title 'Icom ID-5100A'; shipping +16.31",
+      "flags": []
+    },
+    {
+      "price": 629.95,
+      "sold_date": "2026-11-21",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/111792631305",
+      "source": "ebay",
+      "notes": "OUTLIER: 629.95 is over 1.5x the median (410.00) of the other kept comps. Deluxe touchscreen 2m/70cm 50W with D-STAR/GPS; dealer listing; free shipping",
+      "flags": []
+    },
+    {
+      "price": 325,
+      "sold_date": "2026-11-17",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/168853029245",
+      "source": "ebay",
+      "notes": "ID-5100A DELUXE 50W; shipping +21.65",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-11-08",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/287711980522",
+      "source": "ebay",
+      "notes": "VHF/UHF 50W FM GPS LCD w/ HM-207 mic; shipping +8.42",
+      "flags": []
+    },
+    {
+      "price": 475,
+      "sold_date": "2026-11-03",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/267830242866",
+      "source": "ebay",
+      "notes": "touchscreen 2m/70cm 50W mobile with D-STAR/GPS; free shipping",
+      "flags": []
+    },
+    {
+      "price": 435,
+      "sold_date": "2026-10-26",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/257819280479",
+      "source": "ebay",
+      "notes": "dual-band, with box; shipping +25.12",
+      "flags": []
+    },
+    {
+      "price": 475,
+      "sold_date": "2026-10-16",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/227520108514",
+      "source": "ebay",
+      "notes": "dual band 50W; free shipping",
+      "flags": []
+    },
+    {
+      "price": 405,
+      "sold_date": "2026-10-07",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/206597401191",
+      "source": "ebay",
+      "notes": "2m/70cm 50W mobile, GPS, Bluetooth; shipping +12.42",
+      "flags": []
+    },
+    {
+      "price": 500,
+      "sold_date": "2026-09-23",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/267788163901",
+      "source": "ebay",
+      "notes": "50W; free shipping",
+      "flags": []
+    },
+    {
+      "price": 354,
+      "sold_date": "2026-09-17",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/158278728018",
+      "source": "ebay",
+      "notes": "DELUXE 50W; free shipping",
+      "flags": []
+    },
+    {
+      "price": 415,
+      "sold_date": "2026-09-14",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/327356775499",
+      "source": "ebay",
+      "notes": "D-STAR; shipping +11.11",
+      "flags": []
+    }
+  ]
+}
