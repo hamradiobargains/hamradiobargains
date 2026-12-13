@@ -1,0 +1,22 @@
+{
+  "model": "Astron RS-50M",
+  "slug": "astron-rs-50m",
+  "searched_at": "2026-12-13T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 150.0, count 3, ledger date 2026-11-19 — ledger hit — individual sales behind the median are not auditable from this file. QTH ad is pickup only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787004",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 150,
+    "low": 130,
+    "high": 159.99,
+    "count": 3,
+    "date": "2026-11-19"
+  }
+}
