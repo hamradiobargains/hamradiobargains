@@ -1,0 +1,25 @@
+{
+  "model": "SGC SG-500",
+  "slug": "sgc-sg-500",
+  "searched_at": "2026-12-12T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "1 kept, median 2000.00, low 2000.00, high 2000.00 (thin). eBay sold search 'SGC SG-500' (page 1): 1 exact SG-500 amplifier sale kept - THIN and older than 30 days. Dropped: 257795642831 ('Very Nice SGC SG-500 Linear Amplifier', $2,000.00 listed, 2026-10-15) Best offer accepted. Kept out: SGC PS-50 power supplies for the SG-500 (198409528502 $390.00, 206329807615 $445.00 - accessories, not the 125A supply in the ad), SG-230/SG-235 tuners, Cisco SG500 switches. The ad bundles a '125A Power Supply'; no comp covers that bundle.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786838",
+    "site": "qth",
+    "ask": 1500,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 2000,
+      "sold_date": "2026-10-11",
+      "condition": "not shown on search card",
+      "url": "https://www.ebay.com/itm/206611277375",
+      "source": "ebay",
+      "notes": "title 'SGC SG-500 HF Mobile Radio Amplifier'; free shipping; sale is ~62 days old",
+      "flags": []
+    }
+  ]
+}
