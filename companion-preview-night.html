@@ -1033,12 +1033,25 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       (function () {
         var HOME = { lat: 36.10, lon: -79.44 };
         var ORIGIN = { label: 'Burlington, NC', lat: HOME.lat, lon: HOME.lon, home: true };
+        var originFromSave = false;
         try {
           var savedOrigin = JSON.parse(window.localStorage.getItem('hrbOrigin') || 'null');
           if (savedOrigin && isFinite(savedOrigin.lat) && isFinite(savedOrigin.lon) && savedOrigin.label) {
             ORIGIN = { label: String(savedOrigin.label), lat: +savedOrigin.lat, lon: +savedOrigin.lon, home: false };
+            originFromSave = true;
           }
         } catch (e) {}
+        /* Newbie default: with no station of their own saved, the whole
+           page runs through W1AW (ARRL HQ, Newington, Connecticut,
+           grid FN31pr, coords are that grid's center) so a first-time
+           visitor gets the full experience. Nothing is written to
+           storage: the moment they set their own station, it takes
+           over everywhere and the demo never comes back. */
+        var hasOwnCall = false;
+        try { hasOwnCall = !!window.localStorage.getItem('hrbMyCall'); } catch (e) {}
+        if (!originFromSave && !hasOwnCall) {
+          ORIGIN = { label: 'W1AW · Newington, Connecticut', lat: 41.729, lon: -72.708, home: false, demo: true };
+        }
 
         function $(id) { return document.getElementById(id); }
         function esc(s) {
@@ -1206,9 +1219,16 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         }
         var myCall = '';
         try { myCall = String(window.localStorage.getItem('hrbMyCall') || ''); } catch (e) {}
+        var stationIsDefault = false;
+        try { stationIsDefault = !myCall && !window.localStorage.getItem('hrbOrigin'); } catch (e) {}
+        if (stationIsDefault) myCall = 'W1AW';
         $('myCallInput').value = myCall;
         try {
-          if (stationAlert && !myCall && !window.localStorage.getItem('hrbOrigin')) stationAlert.style.display = 'block';
+          if (stationAlert && stationIsDefault) {
+            stationAlert.innerHTML = 'You are seeing the Companion through W1AW, the ARRL station in Newington, Connecticut.<span class="sub">Everything works: headings, spots, the lookup, the log. Set your own callsign and grid in the Your station box below and the whole page becomes yours. It stays on this device only.</span>';
+            stationAlert.style.animation = 'none';
+            stationAlert.style.display = 'block';
+          }
         } catch (e) {}
         if (stationAlert) stationAlert.addEventListener('click', function () { try { $('myCallInput').focus(); } catch (e) {} });
         $('myCallInput').addEventListener('change', function () {
@@ -1221,7 +1241,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 
         var homeInput = $('homeInput'), homeStatus = $('homeStatus');
         function paintOrigin() {
-          homeStatus.textContent = ORIGIN.home
+          homeStatus.textContent = ORIGIN.demo
+            ? 'Beam headings from: W1AW · Newington, Connecticut — set your own station and they become yours'
+            : ORIGIN.home
             ? 'Beam headings from: Burlington, NC (our home QTH)'
             : 'Beam headings from: ' + ORIGIN.label + ' — set on this device only';
         }
@@ -1287,7 +1309,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           var g = geoTo(lat, lon);
           if (!g) return null;
           var miles = Math.round(g.miles);
-          if (miles < 1) return ORIGIN.home ? 'Right here in Burlington, NC' : 'Right in your own neighborhood';
+          if (miles < 1) return ORIGIN.demo ? 'Right at W1AW · Newington, Connecticut' : ORIGIN.home ? 'Right here in Burlington, NC' : 'Right in your own neighborhood';
           return '≈ ' + miles.toLocaleString() + ' mi ' + cardinal16(g.brg) + ' of ' + ORIGIN.label;
         }
         function beamLine(lat, lon) {
@@ -1300,7 +1322,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           var dist = distanceLine(lat, lon);
           var distEl = $('qDist');
           if (dist) {
-            $('qDistK').textContent = ORIGIN.home ? 'From our home QTH' : 'From your station';
+            $('qDistK').textContent = ORIGIN.demo ? 'From W1AW' : ORIGIN.home ? 'From our home QTH' : 'From your station';
             $('qDistV').textContent = dist;
             distEl.style.display = '';
           } else { distEl.style.display = 'none'; }
@@ -1545,6 +1567,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             });
         }
         form.addEventListener('submit', function (e) { e.preventDefault(); lookup(input.value); });
+        /* Newbie default look: the lookup card opens on W1AW's own card,
+           so a first-time visitor sees what a worked lookup looks like. */
+        if (stationIsDefault) { try { lookup('W1AW'); } catch (e) {} }
 
         /* ---------- Log ---------- */
         var LOG_KEY = 'hrbCompanionLog';
@@ -3113,7 +3138,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           if (upd) upd.textContent = 'Updated ' + satPassTime(now) + ' local';
           if (!satPassRows.length) {
             list.innerHTML = '<p class="pota-quiet">No passes from the regular birds over ' + esc(ORIGIN.label) + ' in the next 24 hours.</p>';
-            card.style.display = '';
+            card.style.display = satPassTicked() ? '' : 'none';
             return;
           }
           var rowsHtml = '';
@@ -3144,8 +3169,18 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               '</div>';
           }
           list.innerHTML = rowsHtml;
-          card.style.display = '';
+          card.style.display = satPassTicked() ? '' : 'none';
         }
+        /* The passes card follows the map's Satellites tick box, the
+           same arrangement as the DX list and the POTA list: unticked,
+           the card stays out of the way; ticked, it shows. */
+        function satPassTicked() {
+          var t = $('mapSatToggle');
+          return !!t && t.checked === true;
+        }
+        if ($('mapSatToggle')) $('mapSatToggle').addEventListener('change', function () {
+          try { satPassRender(); } catch (e) {}
+        });
         function satPassInit() {
           if (!$('satPassCard')) return;
           satLoadLib().then(function (ok) {
