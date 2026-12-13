@@ -1,0 +1,106 @@
+{
+  "model": "Icom ID-5100A",
+  "slug": "icom-id-5100a",
+  "searched_at": "2026-12-13T05:56:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "10 kept comps. Dropped 5 best-offer-accepted, dropped 2 parts-only. Left out 4 incomplete units/parts (main unit only no head $199.99; no display no mic $129; screen/head only $199.95; replacement part $59.95) plus accessories (cables, Bluetooth units, VS-3 headset). Ledger miss: ledger latest 2026-11-08 is older than 30 days. OUTLIER flagged: $629.95 (brand-new dealer sale).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629979",
+    "site": "eham",
+    "ask": 385.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 405.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336922683160",
+      "source": "ebay",
+      "notes": "Auction, 7 bids; +$16.31 delivery.",
+      "flags": []
+    },
+    {
+      "price": 629.95,
+      "sold_date": "2026-11-21",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/111792631305",
+      "source": "ebay",
+      "notes": "OUTLIER: $629.95 vs median ~$415 for the rest. Dealer listing ('Icom Dealer'), ID-5100A Deluxe; Buy It Now; free delivery.",
+      "flags": []
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168853029245",
+      "source": "ebay",
+      "notes": "ID-5100A DELUXE; auction, 17 bids; +$21.65 delivery.",
+      "flags": []
+    },
+    {
+      "price": 475.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267830242866",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery.",
+      "flags": []
+    },
+    {
+      "price": 435.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257819280479",
+      "source": "ebay",
+      "notes": "'with Box'; Buy It Now; +$25.12 delivery.",
+      "flags": []
+    },
+    {
+      "price": 475.0,
+      "sold_date": "2026-10-16",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/227520108514",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not marked accepted); title says FreeSHIP.",
+      "flags": []
+    },
+    {
+      "price": 405.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206597401191",
+      "source": "ebay",
+      "notes": "Title mentions Bluetooth; auction, 9 bids; +$12.42 delivery.",
+      "flags": []
+    },
+    {
+      "price": 500.0,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267788163901",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not marked accepted); free delivery.",
+      "flags": []
+    },
+    {
+      "price": 354.0,
+      "sold_date": "2026-09-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158278728018",
+      "source": "ebay",
+      "notes": "ID-5100A DELUXE; auction, 22 bids; free delivery.",
+      "flags": []
+    },
+    {
+      "price": 415.0,
+      "sold_date": "2026-09-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327356775499",
+      "source": "ebay",
+      "notes": "Buy It Now; +$11.11 delivery.",
+      "flags": []
+    }
+  ]
+}
