@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-13",
+  "ran_at": "2026-12-13T17:52:47-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted newly listed, page 1 (browse page shows no listing times; window since previous ebay run 2026-12-12T17:57:05-05:00). Signed in as Leo, no challenges. Seller rule: 9 checked, 8 passed, 1 failed: Icom IC-2100H 287796952879 ($185, seller 100% but only 4 ratings). 8 candidates, 2 ledger hits (FT-950, IC-7100), 4 eBay sold comp searches (FLEX-5000A needed a second query: 'flexradio flex-5000a' returned 0 exact results, re-run as 'flex 5000a' which returned no radios; both FLEX-5000A listings share one comp drop). Drake MN7 treated as ledger miss because ledger name is 'DRAKE MN-7' (not an exact display-name match). Not picked: Parts Only items (FT-5100, IC-2000H, FT-991A, SX-99, Siltronix 1011D, MFJ-991, HQ-140X, homebrew TX), auctions (Ranger RCI-5054DX, ID-52A, Heathkit AT-1), CB/10m (Palomar 200-X, JoeBuilt, HTX-10), receivers (S-38C, Tecsun PL-360), accessories/parts/controllers (TS-520 boards, CD-45-II controller only, Icom AH-2 control unit, MFJ-1786 control unit, Diamond C110/MX-3000, Alpha 91B transformer, filters, loads, meters, keyer), and lower-priority radios over the 8 cap (IC-207H, TR-7930, Standard C5900DA, Mobilinkd TNC3, MFJ-931, KPS-10A, Kenwood HT bundles).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/940167105612",
+      "site": "ebay",
+      "title": "Yaesu FT-950 HF/50MHz Ham Radio Transceiver",
+      "price": 500.0,
+      "shipping": 125.47,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: Used. Description only says it was the seller's father's radio; no tested/working statement. Seller does not accept returns.",
+      "work_flag": "This was my fathers who used it to talk with people all over the world / Seller does not accept returns",
+      "seller_feedback": "100% (578 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/820477132185",
+      "site": "ebay",
+      "title": "FlexRadio FLEX-5000A 100W HF/6M SDR Ham Radio Transceiver ATU Installed",
+      "price": 890.0,
+      "shipping": 84.12,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: Used; or Best Offer. Internal ATU installed. External power supply and power cable not included. Returns accepted.",
+      "work_flag": "Operational condition has not been verified.",
+      "seller_feedback": "99.6% (896 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/820477130748",
+      "site": "ebay",
+      "title": "FlexRadio FLEX-5000A 100W HF/6M SDR Ham Radio Transceiver RX2 Installed",
+      "price": 999.0,
+      "shipping": 84.12,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: Used; or Best Offer. RX2 second receiver installed. External power supply and power cable not included. Returns accepted. Same seller as the ATU-installed FLEX-5000A.",
+      "work_flag": "Operational condition has not been verified.",
+      "seller_feedback": "99.6% (896 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257897054161",
+      "site": "ebay",
+      "title": "Icom IC-7100 HF/VHF/UHF All-Mode Ham Radio Transceiver w/ LCD Screen MARS MOD",
+      "price": 925.0,
+      "shipping": 25.12,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: New (seller says 'few months old', purchased from GigaParts). MARS mod done by GigaParts. Includes SM-8 microphone, power supply, adapters, dipole. or Best Offer. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (140 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/206767829220",
+      "site": "ebay",
+      "title": "Kenwood TH-F6A Tri-band HT with HF SSB/CW receive, plus terrific bundle, in USA",
+      "price": 439.0,
+      "shipping": 9.42,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: Used. Seller: bought new, very few hours, 'works perfectly 100%'. Large accessory bundle (RT Systems cable/software, 4 Diamond antennas, SMC-34 speaker mic, KHS-22 headset, PG-3J cord, BT-13, SC-51 case, 3 extra batteries, manual) — seller values accessories at $503. US model.",
+      "work_flag": "No returns.",
+      "seller_feedback": "100% (919 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/327506963471",
+      "site": "ebay",
+      "title": "RM Italy KL 505v HF Linear Amplifier with Fans (3-30 mhz)",
+      "price": 300.0,
+      "shipping": 25.0,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: Used. 3-30 MHz, 50-300 W out in 6 steps, 12-14 VDC, 2 cooling fans included. No tested/working statement in description.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.1% (1302 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366879609468",
+      "site": "ebay",
+      "title": "Drake MN7 HF Antenna Matching Network 1.8-30Mhz, 200 Watts, Serial Number 718",
+      "price": 149.0,
+      "shipping": 37.19,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: Used. Seller: 'in excellent working condition but the case could use a little attention' (cosmetic). eBay policy says no returns, but description says seller will refund if not satisfied.",
+      "work_flag": "",
+      "seller_feedback": "100% (123 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/377730074508",
+      "site": "ebay",
+      "title": "Yaesu VX-5R Tri-Band 50/144/430MHz FM 5W 999CH Black w/ Charger Manual",
+      "price": 250.0,
+      "shipping": 10.23,
+      "found_at": "2026-12-13",
+      "condition_notes": "eBay condition: Used; or Best Offer. Seller: '!!! UNIT WORKS !!!'. Includes charger and manual. Seller does not accept returns.",
+      "work_flag": "handheld battery does not have any charge after storing for so long / Seller does not accept returns",
+      "seller_feedback": "100% (51 ratings)"
+    }
+  ]
+}
