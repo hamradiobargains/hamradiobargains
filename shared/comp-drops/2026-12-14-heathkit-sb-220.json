@@ -1,0 +1,22 @@
+{
+  "model": "Heathkit SB-220",
+  "slug": "heathkit-sb-220",
+  "searched_at": "2026-12-14T15:00:49-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 1199.5, count 10, ledger date 2026-11-27 — ledger hit — individual sales behind the median are not auditable from this file",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787109",
+    "site": "qth",
+    "ask": 1200.0,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 1199.5,
+    "low": 795.0,
+    "high": 2000.0,
+    "count": 10,
+    "date": "2026-11-27"
+  }
+}
