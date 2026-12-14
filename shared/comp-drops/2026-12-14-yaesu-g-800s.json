@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu G-800S",
+  "slug": "yaesu-g-800s",
+  "searched_at": "2026-12-14T18:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu g-800s', page 1: 3 results. Kept 1 — thin. Dropped 1 best-offer-accepted (840190332009, $299.95 Dec 11 2026; same title as the trigger listing and similar seller feedback count — likely an earlier sale of the same listing). Dropped 0 parts-only. Left out 287485594310 ($200, Sep 21 2026, 'Yaesu G-800S Rotator Controller w/ led illumination') — title reads as controller only, not certain the rotator motor was included. Ledger has no YAESU G-800S entry (only G-800DXA, a different model).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840221332825",
+    "site": "ebay",
+    "ask": 349.95,
+    "shipping": 16.6
+  },
+  "comps": [
+    {
+      "price": 200.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188997164687",
+      "source": "ebay",
+      "notes": "Title: Manual included - with motor and bracket. 'or Best Offer' listing, not marked best offer accepted. Shipping $16.01.",
+      "flags": []
+    }
+  ]
+}
