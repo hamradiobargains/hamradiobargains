@@ -74,10 +74,6 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .clock-card .d{ font-size:13px; color:var(--muted); }
       /* ---------- World clock wall ---------- */
       .wc-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(102px,1fr)); gap:14px 8px; margin-top:6px; }
-      .wc-unit{ text-align:center; }
-      .wc-unit canvas{ width:88px; height:88px; }
-      .wc-city{ font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; margin-top:2px; }
-      .wc-time{ font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
       .station-alert{
         display:none;
         background:rgba(255,213,79,.10); border:2px solid #ffd54f; border-radius:10px;
@@ -396,9 +392,6 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         flex:1 1 auto; min-height:0; overflow-y:auto; align-content:start;
         grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:20px 10px; margin-top:0; padding:6px 0;
       }
-      html.clock-view .wc-unit canvas{ width:100%; max-width:176px; height:auto; }
-      html.clock-view .wc-city{ font-size:17px; margin-top:5px; }
-      html.clock-view .wc-time{ font-size:16px; }
       html.clock-view .clock-back{
         display:inline-block; position:absolute; top:10px; right:10px; z-index:1300;
         background:rgba(15,20,23,.88); color:var(--text); border:1px solid var(--border);
@@ -596,6 +589,45 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       }
       .leaflet-bar a{ background:#0a0e13; color:#d8f3e3; border-color:#1c2a30; }
       .leaflet-bar a:hover{ background:#10161d; }
+    </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+    <style id="leo-wall-clock-design">
+      /* ---------- Leo's wall clock design (preview 2): paneled wall, brass
+         bezels, DOM hands, day/night faces. Scoped to #wcCard only. Dial
+         size is driven by --wcw-d so the pop-out view can run larger. ---- */
+      #wcCard .wcw-wall{ border-radius:14px; overflow:hidden; border:1px solid #24323a; box-shadow:0 18px 36px -12px rgba(0,0,0,.7); margin-top:6px;
+        background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(0,0,0,.5) 0 2px,rgba(255,200,140,.05) 2px 4px,transparent 4px 128px),linear-gradient(180deg,#2e2018,#231710); }
+      #wcCard .wcw-crown{ height:20px; background:linear-gradient(180deg,#6a4c37,#3f2c20 60%,#2a1d14); box-shadow:0 4px 8px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,220,170,.25); }
+      #wcCard .wcw-base{ height:30px; background:linear-gradient(180deg,#3f2c20,#2a1d14 40%,#1b120c); box-shadow:inset 0 2px 4px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,220,170,.15); }
+      #wcCard .wc-grid{ grid-template-columns:repeat(auto-fill,minmax(118px,1fr)); gap:14px; padding:14px 18px 26px; margin-top:0; }
+      #wcCard .wcw-panel{ border-radius:6px; padding:16px 6px 12px; display:flex; flex-direction:column; align-items:center;
+        background:linear-gradient(145deg,#41301f,#2c1f15);
+        box-shadow:0 6px 10px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,215,160,.18),inset 0 -2px 4px rgba(0,0,0,.55),inset 0 0 0 5px #35261a,inset 0 0 0 6px rgba(0,0,0,.55),inset 0 0 0 7px rgba(255,215,160,.08); }
+      #wcCard .wcw-bezel{ --wcw-d:96px; position:relative; width:var(--wcw-d); height:var(--wcw-d); border-radius:50%; box-sizing:border-box; padding:calc(var(--wcw-d) * .073);
+        background:conic-gradient(from 210deg,#f7e6ae,#a37a2b,#f2dc92,#76551a,#f7e6ae);
+        box-shadow:0 14px 14px -6px rgba(0,0,0,.7),0 3px 4px rgba(0,0,0,.6),inset 0 1px 1px rgba(255,255,255,.6); }
+      #wcCard .wcw-face{ position:relative; width:100%; height:100%; border-radius:50%; overflow:hidden; background:#f3eee1; }
+      #wcCard .wcw-face > div{ position:absolute; }
+      #wcCard .wcw-ticks{ inset:calc(var(--wcw-d) * .042); border-radius:50%; }
+      #wcCard .wcw-cover{ inset:calc(var(--wcw-d) * .115); border-radius:50%; }
+      #wcCard .wcw-hand{ left:50%; bottom:50%; transform-origin:50% 100%; filter:drop-shadow(1px 2px 1.5px rgba(0,0,0,.5)); }
+      #wcCard .wcw-hh{ width:calc(var(--wcw-d) * .047); height:calc(var(--wcw-d) * .208); margin-left:calc(var(--wcw-d) * -.0235); border-radius:3px; }
+      #wcCard .wcw-mh{ width:calc(var(--wcw-d) * .031); height:calc(var(--wcw-d) * .3125); margin-left:calc(var(--wcw-d) * -.0156); border-radius:2px; }
+      #wcCard .wcw-sh{ width:calc(var(--wcw-d) * .0156); height:calc(var(--wcw-d) * .396); margin-left:calc(var(--wcw-d) * -.0078); bottom:calc(50% - var(--wcw-d) * .083); transform-origin:50% calc(100% - var(--wcw-d) * .083); background:#e5483b; }
+      #wcCard .wcw-cap{ left:50%; top:50%; width:calc(var(--wcw-d) * .104); height:calc(var(--wcw-d) * .104); margin:calc(var(--wcw-d) * -.052) 0 0 calc(var(--wcw-d) * -.052); border-radius:50%;
+        background:radial-gradient(circle at 35% 30%,#fff1c0,#9a7424); box-shadow:0 1px 2px rgba(0,0,0,.6); }
+      #wcCard .wcw-glass{ inset:0; border-radius:50%; pointer-events:none;
+        background:linear-gradient(145deg,rgba(255,255,255,.4),rgba(255,255,255,0) 42%),radial-gradient(circle,transparent 62%,rgba(0,0,0,.22));
+        box-shadow:inset 0 3px 7px rgba(0,0,0,.55); }
+      #wcCard .wcw-plate{ margin-top:14px; padding:4px 8px; max-width:100%; box-sizing:border-box; text-align:center; border-radius:3px;
+        background:linear-gradient(180deg,#ecd48f,#b48b36); color:#2a1c06;
+        font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:11px; letter-spacing:.04em; text-transform:uppercase;
+        box-shadow:0 1px 2px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.5); }
+      #wcCard .wcw-digital{ margin-top:8px; font-size:14px; color:#ecd9a6; font-family:'JetBrains Mono',monospace; }
+      /* Clock pop-out: the wall fills the screen, dials run larger */
+      html.clock-view #wcCard .wcw-wall{ flex:1 1 auto; min-height:0; display:flex; flex-direction:column; margin-top:0; }
+      html.clock-view #wcCard .wc-grid{ grid-template-columns:repeat(auto-fill,minmax(158px,1fr)); }
+      html.clock-view #wcCard .wcw-bezel{ --wcw-d:148px; }
     </style>
   </head>
   <body>
@@ -898,38 +930,13 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       <section class="card" id="wcCard" aria-label="World clocks">
         <a class="clock-back" href="companion.html">&larr; Back to the full Companion</a>
         <h2>World clock</h2>
-        <p class="sub">Local time where the DX is. The big clock up top stays UTC, because the log speaks UTC; these are for knowing whether it is breakfast or midnight on the other end.</p>
+        <p class="sub">Local time where the DX is. The big clock up top stays UTC, because the log speaks UTC; these are for knowing whether it is breakfast or midnight on the other end. Day faces are ivory, night faces are dark.</p>
         <p class="clock-popout-row"><a class="btn-ghost" href="companion.html?view=clock" target="_blank" rel="noopener">Open the world clock on its own screen</a></p>
-        <div class="wc-grid">
-          <div class="wc-unit"><canvas id="wc0" width="176" height="176"></canvas><div class="wc-city">UTC</div><div class="wc-time" id="wct0">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc1" width="176" height="176"></canvas><div class="wc-city">Honolulu</div><div class="wc-time" id="wct1">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc2" width="176" height="176"></canvas><div class="wc-city">Los Angeles</div><div class="wc-time" id="wct2">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc3" width="176" height="176"></canvas><div class="wc-city">Chicago</div><div class="wc-time" id="wct3">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc4" width="176" height="176"></canvas><div class="wc-city">New York</div><div class="wc-time" id="wct4">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc5" width="176" height="176"></canvas><div class="wc-city">Toronto</div><div class="wc-time" id="wct5">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc6" width="176" height="176"></canvas><div class="wc-city">Brasilia</div><div class="wc-time" id="wct6">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc7" width="176" height="176"></canvas><div class="wc-city">Reykjavik</div><div class="wc-time" id="wct7">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc8" width="176" height="176"></canvas><div class="wc-city">London</div><div class="wc-time" id="wct8">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc9" width="176" height="176"></canvas><div class="wc-city">Paris</div><div class="wc-time" id="wct9">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc10" width="176" height="176"></canvas><div class="wc-city">Berlin</div><div class="wc-time" id="wct10">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc11" width="176" height="176"></canvas><div class="wc-city">Stockholm</div><div class="wc-time" id="wct11">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc12" width="176" height="176"></canvas><div class="wc-city">Budapest</div><div class="wc-time" id="wct12">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc13" width="176" height="176"></canvas><div class="wc-city">Istanbul</div><div class="wc-time" id="wct13">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc14" width="176" height="176"></canvas><div class="wc-city">Jerusalem</div><div class="wc-time" id="wct14">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc15" width="176" height="176"></canvas><div class="wc-city">Moscow</div><div class="wc-time" id="wct15">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc16" width="176" height="176"></canvas><div class="wc-city">Cairo</div><div class="wc-time" id="wct16">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc17" width="176" height="176"></canvas><div class="wc-city">Johannesburg</div><div class="wc-time" id="wct17">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc18" width="176" height="176"></canvas><div class="wc-city">Dubai</div><div class="wc-time" id="wct18">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc19" width="176" height="176"></canvas><div class="wc-city">New Delhi</div><div class="wc-time" id="wct19">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc20" width="176" height="176"></canvas><div class="wc-city">Bangkok</div><div class="wc-time" id="wct20">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc21" width="176" height="176"></canvas><div class="wc-city">Singapore</div><div class="wc-time" id="wct21">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc22" width="176" height="176"></canvas><div class="wc-city">Hong Kong</div><div class="wc-time" id="wct22">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc23" width="176" height="176"></canvas><div class="wc-city">Seoul</div><div class="wc-time" id="wct23">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc24" width="176" height="176"></canvas><div class="wc-city">Tokyo</div><div class="wc-time" id="wct24">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc25" width="176" height="176"></canvas><div class="wc-city">Sydney</div><div class="wc-time" id="wct25">--:--</div></div>
-          <div class="wc-unit"><canvas id="wc26" width="176" height="176"></canvas><div class="wc-city">Auckland</div><div class="wc-time" id="wct26">--:--</div></div>
-        </div>
-      </section>
+        <div class="wcw-wall">
+          <div class="wcw-crown"></div>
+          <div class="wc-grid" id="wcGrid"></div>
+          <div class="wcw-base"></div>
+        </div>      </section>
 
       <section class="card map-card" id="mapCard" aria-label="Live map">
         <a class="map-back" href="companion.html">&larr; Back to the full Companion</a>
@@ -1137,7 +1144,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         setInterval(tickClock, 1000);
 
         /* ---------- World clock wall ---------- */
-        var WC = [['UTC','UTC'], ['Honolulu','Pacific/Honolulu'], ['Los Angeles','America/Los_Angeles'], ['Chicago','America/Chicago'], ['New York','America/New_York'], ['Toronto','America/Toronto'], ['Brasilia','America/Sao_Paulo'], ['Reykjavik','Atlantic/Reykjavik'], ['London','Europe/London'], ['Paris','Europe/Paris'], ['Berlin','Europe/Berlin'], ['Stockholm','Europe/Stockholm'], ['Budapest','Europe/Budapest'], ['Istanbul','Europe/Istanbul'], ['Jerusalem','Asia/Jerusalem'], ['Moscow','Europe/Moscow'], ['Cairo','Africa/Cairo'], ['Johannesburg','Africa/Johannesburg'], ['Dubai','Asia/Dubai'], ['New Delhi','Asia/Kolkata'], ['Bangkok','Asia/Bangkok'], ['Singapore','Asia/Singapore'], ['Hong Kong','Asia/Hong_Kong'], ['Seoul','Asia/Seoul'], ['Tokyo','Asia/Tokyo'], ['Sydney','Australia/Sydney'], ['Auckland','Pacific/Auckland']];
+        var WC = [['UTC','UTC'], ['Honolulu','Pacific/Honolulu'], ['Anchorage','America/Anchorage'], ['Los Angeles','America/Los_Angeles'], ['Denver','America/Denver'], ['Chicago','America/Chicago'], ['New York','America/New_York'], ['Toronto','America/Toronto'], ['Halifax','America/Halifax'], ['Buenos Aires','America/Argentina/Buenos_Aires'], ['Brasilia','America/Sao_Paulo'], ['Reykjavik','Atlantic/Reykjavik'], ['London','Europe/London'], ['Paris','Europe/Paris'], ['Berlin','Europe/Berlin'], ['Rome','Europe/Rome'], ['Stockholm','Europe/Stockholm'], ['Budapest','Europe/Budapest'], ['Istanbul','Europe/Istanbul'], ['Jerusalem','Asia/Jerusalem'], ['Moscow','Europe/Moscow'], ['Cairo','Africa/Cairo'], ['Nairobi','Africa/Nairobi'], ['Johannesburg','Africa/Johannesburg'], ['Dubai','Asia/Dubai'], ['Karachi','Asia/Karachi'], ['New Delhi','Asia/Kolkata'], ['Bangkok','Asia/Bangkok'], ['Singapore','Asia/Singapore'], ['Hong Kong','Asia/Hong_Kong'], ['Perth','Australia/Perth'], ['Beijing','Asia/Shanghai'], ['Seoul','Asia/Seoul'], ['Tokyo','Asia/Tokyo'], ['Sydney','Australia/Sydney'], ['Auckland','Pacific/Auckland']];
         var wcFmt = [];
         function wcParts(tz, d) {
           var f = wcFmt[tz];
@@ -1146,40 +1153,46 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           for (var i = 0; i < p.length; i++) o[p[i].type] = parseInt(p[i].value, 10);
           return o;
         }
-        function wcDraw(ctx, h, m, s) {
-          var c = 44, r = 42, cx = c, cy = c, k = 2;
-          ctx.clearRect(0, 0, 176, 176);
-          ctx.beginPath(); ctx.arc(cx * k, cy * k, r * k, 0, Math.PI * 2);
-          ctx.fillStyle = '#f4efe4'; ctx.fill();
-          ctx.lineWidth = 3 * k; ctx.strokeStyle = '#39434a'; ctx.stroke();
-          for (var i = 0; i < 12; i++) {
-            var a = i * Math.PI / 6, big = i % 3 === 0;
-            var r1 = big ? 33 : 36.5, r2 = 39.5;
-            ctx.beginPath();
-            ctx.moveTo((cx + r1 * Math.sin(a)) * k, (cy - r1 * Math.cos(a)) * k);
-            ctx.lineTo((cx + r2 * Math.sin(a)) * k, (cy - r2 * Math.cos(a)) * k);
-            ctx.lineWidth = (big ? 2.4 : 1.2) * k; ctx.strokeStyle = '#2a3238'; ctx.stroke();
+        /* Leo's wall clocks: the dial units are generated from the WC
+           array above (single source of truth) as DOM clocks — bezel, face,
+           tick ring, hands, cap, glass — and ticked once a second with the
+           same wcParts timezone math. Faces flip at each city's own
+           06:00 / 18:00; the digital readout keeps the Companion's
+           12-hour AM/PM format. */
+        var wcEls = [];
+        (function buildWallClocks() {
+          var grid = $('wcGrid');
+          if (!grid) return;
+          for (var i = 0; i < WC.length; i++) {
+            var d = document.createElement('div');
+            d.className = 'wcw-panel';
+            d.innerHTML = '<div class="wcw-bezel" role="img"><div class="wcw-face"><div class="wcw-ticks"></div><div class="wcw-cover"></div><div class="wcw-hand wcw-hh"></div><div class="wcw-hand wcw-mh"></div><div class="wcw-hand wcw-sh"></div><div class="wcw-cap"></div><div class="wcw-glass"></div></div></div><div class="wcw-plate"></div><div class="wcw-digital"></div>';
+            d.querySelector('.wcw-plate').textContent = WC[i][0];
+            grid.appendChild(d);
+            wcEls.push({ tz: WC[i][1], city: WC[i][0],
+              face: d.querySelector('.wcw-face'), ticks: d.querySelector('.wcw-ticks'),
+              cover: d.querySelector('.wcw-cover'), hh: d.querySelector('.wcw-hh'),
+              mh: d.querySelector('.wcw-mh'), sh: d.querySelector('.wcw-sh'),
+              dig: d.querySelector('.wcw-digital'), bz: d.querySelector('.wcw-bezel') });
           }
-          function hand(ang, len, w, col) {
-            ctx.beginPath();
-            ctx.moveTo(cx * k, cy * k);
-            ctx.lineTo((cx + len * Math.sin(ang)) * k, (cy - len * Math.cos(ang)) * k);
-            ctx.lineWidth = w * k; ctx.strokeStyle = col; ctx.lineCap = 'round'; ctx.stroke();
-          }
-          hand(((h % 12) + m / 60) * Math.PI / 6, 22, 4.4, '#20262b');
-          hand((m + s / 60) * Math.PI / 30, 32, 2.8, '#20262b');
-          hand(s * Math.PI / 30, 35, 1.2, '#ff8c3b');
-          ctx.beginPath(); ctx.arc(cx * k, cy * k, 2.6 * k, 0, Math.PI * 2); ctx.fillStyle = '#20262b'; ctx.fill();
-        }
+        })();
         function tickWorld() {
           var d = new Date();
-          for (var i = 0; i < WC.length; i++) {
-            var o = wcParts(WC[i][1], d);
-            var t = $('wct' + i);
-            if (t) { var hh = o.hour % 24, h12 = hh % 12; if (h12 === 0) h12 = 12; t.textContent = h12 + ':' + pad(o.minute) + (hh < 12 ? ' AM' : ' PM'); }
-            var cv = $('wc' + i); if (!cv || !cv.getContext) continue;
-            var ctx = cv.getContext('2d'); if (!ctx) continue;
-            wcDraw(ctx, o.hour, o.minute, o.second);
+          for (var i = 0; i < wcEls.length; i++) {
+            var e = wcEls[i], o = wcParts(e.tz, d);
+            var h = o.hour || 0, m = o.minute || 0, s = o.second || 0;
+            var night = h < 6 || h >= 18;
+            var faceBg = night ? '#16202b' : '#f3eee1', ink = night ? '#e9e2cf' : '#1d1a16';
+            e.face.style.background = faceBg; e.cover.style.background = faceBg;
+            e.ticks.style.background = 'repeating-conic-gradient(from -1deg,' + ink + ' 0 2deg,transparent 2deg 30deg)';
+            e.hh.style.background = ink; e.mh.style.background = ink;
+            e.hh.style.transform = 'rotate(' + ((h % 12) * 30 + m * .5) + 'deg)';
+            e.mh.style.transform = 'rotate(' + (m * 6 + s * .1) + 'deg)';
+            e.sh.style.transform = 'rotate(' + (s * 6) + 'deg)';
+            var hh = h % 24, h12 = hh % 12; if (h12 === 0) h12 = 12;
+            var t = h12 + ':' + pad(m) + (hh < 12 ? ' AM' : ' PM');
+            e.dig.textContent = t;
+            e.bz.setAttribute('aria-label', e.city + ' ' + t);
           }
         }
         try { tickWorld(); setInterval(tickWorld, 1000); } catch (e) {}
