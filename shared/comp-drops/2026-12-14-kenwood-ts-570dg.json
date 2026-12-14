@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TS-570DG",
+  "slug": "kenwood-ts-570dg",
+  "searched_at": "2026-12-14T05:58:11-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold page 1 (2 results). Kept 1. Dropped 0 best-offer-accepted, 0 parts-only. Excluded 1 accessory (YK-88C-1 filter). Thin - single comp, from Sep 15.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629998",
+    "site": "eham",
+    "ask": 495.0,
+    "shipping": 47.0
+  },
+  "comps": [
+    {
+      "price": 550.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237069446903",
+      "source": "ebay",
+      "notes": "Buy It Now; title 'Kenwood TS 570DG HF Transceiver + MIC+ POWER CORD'; +$3.85 delivery",
+      "flags": []
+    }
+  ]
+}
