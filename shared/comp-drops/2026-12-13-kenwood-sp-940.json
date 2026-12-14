@@ -1,0 +1,88 @@
+{
+  "model": "Kenwood SP-940",
+  "slug": "kenwood-sp-940",
+  "searched_at": "2026-12-13T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"kenwood SP-940\", page 1, 2026-12-13 (extras sweep). 8 kept, median 105.00 (solid). Outliers kept and flagged: 840116132760 $45.00, 287722471918 $55.00, 127891401080 $163.99, 188246644148 $149.99, 398366038166 $49.99. EXCL: Best offer accepted (2): 318698238105 $105.00, 318698238881 $105.00; parts-only (1): 128200751846 $227.99; accessories/not the unit (2): dust cover 960293350729 $23.50, TS-940S service manual 237069247477 $25.00 (also BO accepted).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787007",
+    "site": "qth",
+    "ask": 89,
+    "shipping": 15
+  },
+  "comps": [
+    {
+      "price": 95,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168797635004",
+      "source": "ebay",
+      "notes": "ship none shown",
+      "flags": []
+    },
+    {
+      "price": 115,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227520954619",
+      "source": "ebay",
+      "notes": "ship $6.47",
+      "flags": []
+    },
+    {
+      "price": 45,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840116132760",
+      "source": "ebay",
+      "notes": "OUTLIER: price is below 0.5x the median (115.00) of the other kept comps; cause not shown. ship $50.00",
+      "flags": []
+    },
+    {
+      "price": 55,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287722471918",
+      "source": "ebay",
+      "notes": "OUTLIER: price is below 0.5x the median (115.00) of the other kept comps; cause not shown. ship $11.96",
+      "flags": []
+    },
+    {
+      "price": 163.99,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/127891401080",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median (95.00) of the other kept comps; cause not shown. ship none shown",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188246644148",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median (95.00) of the other kept comps; cause not shown. ship $40.00",
+      "flags": []
+    },
+    {
+      "price": 130,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178546441895",
+      "source": "ebay",
+      "notes": "ship $40.85",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398366038166",
+      "source": "ebay",
+      "notes": "OUTLIER: price is below 0.5x the median (115.00) of the other kept comps; cause not shown. ship $39.05",
+      "flags": []
+    }
+  ]
+}
