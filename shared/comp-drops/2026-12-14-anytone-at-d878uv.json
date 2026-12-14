@@ -1,0 +1,65 @@
+{
+  "model": "AnyTone AT-D878UV",
+  "slug": "anytone-at-d878uv",
+  "searched_at": "2026-12-14T18:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'anytone at-d878uv', page 1: 52 results. Kept 5 — solid set. Dropped 0 best-offer-accepted and 0 parts-only among exact-model sales. Left out AT-D878UV Plus / AT-D878UVII Plus sales (different models), AT-D168UV listings, 840105288335 and 900008795070 (titled 'AT-D878uv +' — could be the Plus model, not certain), and accessories (mics, batteries, cases, chargers, cables). No outliers. Ledger has no entry for this model.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/147729611563",
+    "site": "ebay",
+    "ask": 75.0,
+    "shipping": 7.93
+  },
+  "comps": [
+    {
+      "price": 96.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287755672877",
+      "source": "ebay",
+      "notes": "Auction, 8 bids. Title: DMR/Analog UHF 7W GPS Bluetooth Portable Radio. Shipping $8.53.",
+      "flags": []
+    },
+    {
+      "price": 137.5,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117525220365",
+      "source": "ebay",
+      "notes": "Auction, 6 bids. Title: w/ GPS, 2 Batteries & Genuine Nagoya 701. Shipping $10.63.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 159.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298714331944",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Complete Box Charger Cable Antenna. Shipping $9.00.",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366690371194",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping $14.03.",
+      "flags": []
+    },
+    {
+      "price": 158.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147613376514",
+      "source": "ebay",
+      "notes": "'or Best Offer', not marked best offer accepted. Title: With Molle Case. Shipping $10.42.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
