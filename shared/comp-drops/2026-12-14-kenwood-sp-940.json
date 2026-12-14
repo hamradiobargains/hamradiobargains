@@ -1,0 +1,88 @@
+{
+  "model": "Kenwood SP-940",
+  "slug": "kenwood-sp-940",
+  "searched_at": "2026-12-14T05:58:11-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold page 1 (13 results). Kept 8. Dropped 2 best-offer-accepted. Dropped 1 parts-only (Dec 1 $227.99 'Untested'). Excluded 2 accessories (dust cover, TS-940S service manual). OUTLIERS flagged by the half/1.5x rule: $13.35, $45.00, $49.99 (low, auctions) and $149.99, $163.99 (high) - prices are widely spread, so the set is noisy; median of all 8 kept = $105.00.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630002",
+    "site": "eham",
+    "ask": 89.0,
+    "shipping": 15.0
+  },
+  "comps": [
+    {
+      "price": 95.0,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168797635004",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); free delivery",
+      "flags": []
+    },
+    {
+      "price": 115.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227520954619",
+      "source": "ebay",
+      "notes": "Buy It Now; title 'Filtered Accessory Speaker Ham Radio Tested'; +$6.77 delivery",
+      "flags": []
+    },
+    {
+      "price": 45.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840116132760",
+      "source": "ebay",
+      "notes": "OUTLIER: $45.00 vs ~$115 median of the other kept comps (below half). auction, 1 bid; +$50.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 13.35,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287722471918",
+      "source": "ebay",
+      "notes": "OUTLIER: $13.35 vs ~$115 median of the other kept comps (below half). auction, 1 bid; +$10.99 delivery",
+      "flags": []
+    },
+    {
+      "price": 163.99,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/127891401080",
+      "source": "ebay",
+      "notes": "OUTLIER: $163.99 vs ~$95 median of the other kept comps (above 1.5x). or Best Offer (not shown as accepted); title 'Good Condition Used Wor...' (truncated); free delivery",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188246644148",
+      "source": "ebay",
+      "notes": "OUTLIER: $149.99 vs ~$95 median of the other kept comps (above 1.5x). Buy It Now; title 'Tested Working Cable Included'; +$40.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178546441895",
+      "source": "ebay",
+      "notes": "Buy It Now; +$40.85 delivery",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398366038166",
+      "source": "ebay",
+      "notes": "OUTLIER: $49.99 vs ~$115 median of the other kept comps (below half). auction, 10 bids; +$39.05 delivery",
+      "flags": []
+    }
+  ]
+}
