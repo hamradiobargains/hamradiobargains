@@ -1196,6 +1196,31 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         }
         try { tickWorld(); setInterval(tickWorld, 1000); } catch (e) {}
 
+        /* Clock pop-out: fit the wall to the screen. In clock view only,
+           walk the dial size down from large until all 36 clocks fit the
+           window with no scrolling; refit whenever the window changes.
+           Wrapped so any failure leaves the CSS default size in place. */
+        (function fitClockWall() {
+          try {
+            if (!document.documentElement.classList.contains('clock-view')) return;
+            var grid = $('wcGrid');
+            if (!grid) return;
+            var bezels = grid.querySelectorAll('.wcw-bezel');
+            if (!bezels.length) return;
+            var fit = function () {
+              if (!grid.clientWidth || !grid.clientHeight) return;
+              for (var d = 208; d >= 52; d -= 4) {
+                for (var i = 0; i < bezels.length; i++) bezels[i].style.setProperty('--wcw-d', d + 'px');
+                grid.style.gridTemplateColumns = 'repeat(auto-fill,minmax(' + (d + 22) + 'px,1fr))';
+                if (grid.scrollHeight <= grid.clientHeight + 1) break;
+              }
+            };
+            fit();
+            var ft;
+            window.addEventListener('resize', function () { clearTimeout(ft); ft = setTimeout(fit, 150); });
+          } catch (e) {}
+        })();
+
         /* ---------- After-the-QSO desk ---------- */
         function deskCallsign() {
           var c = '';
