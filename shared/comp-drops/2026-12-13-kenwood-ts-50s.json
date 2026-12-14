@@ -1,0 +1,97 @@
+{
+  "model": "Kenwood TS-50S",
+  "slug": "kenwood-ts-50s",
+  "searched_at": "2026-12-13T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"kenwood TS-50S\", page 1, 2026-12-13 (extras sweep). 9 kept, median 399.60 (solid). Outliers kept and flagged: 880012449440 $815.00, 800788191557 $174.49. Also serves QTH 1786984 (TS-50S + AT-50, $450): https://swap.qth.com/view_ad.php?counter=1786984. Whole-radio TS-50S sales only; boards, knobs, batteries, kits, mic, cables excluded. Two kept sales (800788191557, 800677656443) are titled \"L@@K\" with no condition shown on the search page.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786899",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 399.99,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128224267744",
+      "source": "ebay",
+      "notes": "ship $25.44",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117554442324",
+      "source": "ebay",
+      "notes": "title says IN BOX. ship $15.00",
+      "flags": []
+    },
+    {
+      "price": 329.95,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377633642707",
+      "source": "ebay",
+      "notes": "title says with mic and power cable. ship $24.95",
+      "flags": []
+    },
+    {
+      "price": 815,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880012449440",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median (374.80) of the other kept comps; cause not shown. ship $26.22",
+      "flags": []
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-11-03",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/237145620811",
+      "source": "ebay",
+      "notes": "ship $57.19",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117486839636",
+      "source": "ebay",
+      "notes": "ship none shown",
+      "flags": []
+    },
+    {
+      "price": 469,
+      "sold_date": "2026-10-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/377578410447",
+      "source": "ebay",
+      "notes": "ship none shown",
+      "flags": []
+    },
+    {
+      "price": 174.49,
+      "sold_date": "2026-10-19",
+      "condition": "(condition not shown on search page)",
+      "url": "https://www.ebay.com/itm/800788191557",
+      "source": "ebay",
+      "notes": "OUTLIER: price is below 0.5x the median (399.80) of the other kept comps; cause not shown. condition not shown on search results page. ship $36.00",
+      "flags": []
+    },
+    {
+      "price": 399.6,
+      "sold_date": "2026-09-24",
+      "condition": "(condition not shown on search page)",
+      "url": "https://www.ebay.com/itm/800677656443",
+      "source": "ebay",
+      "notes": "condition not shown on search results page. ship $20.00",
+      "flags": []
+    }
+  ]
+}
