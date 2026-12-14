@@ -1,0 +1,110 @@
+{
+  "model": "Kenwood TS-830S",
+  "slug": "kenwood-ts-830s",
+  "searched_at": "2026-12-13T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"kenwood TS-830S\", page 1, 2026-12-13 (extras sweep). 10 kept, median 437.50 (solid). Outliers kept and flagged: 206608138806 $750.00, 278409931573 $200.00. EXCL: Best offer accepted (7 whole-radio): 267870006346 $475.00, 366815741599 $850.00, 267851407109 $475.00, 800835205083 $850.00, 198780362912 $295.00 (also for parts), 158177907981 $390.99, 128103928782 $585.00; parts-only (9): 880147973535 $240.00, 198779669281 $375.00 (also BO accepted), 198766050987 $450.00, 128155022587 $300.00, 398045647070 $375.00, 128137487323 $370.00, 298696658015 $203.78, 820016518393 $499.99 (also BO accepted), 800760013866 $150.81. Also excluded: boards, panels, VFO-230, manuals and other accessories. Search returned 50 results. Whole-radio sales only; two kept sales include extras per the title (VFO-230 remote VFO; filters) and are flagged extras_included. The QTH ask is a station (TS-830S + MC-50 + SP-30 + AT-230 + VFO-230).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1786991",
+    "site": "qth",
+    "ask": 750,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 499.99,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880195617873",
+      "source": "ebay",
+      "notes": "ship $54.37",
+      "flags": []
+    },
+    {
+      "price": 367.99,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960130340282",
+      "source": "ebay",
+      "notes": "ship $94.44",
+      "flags": []
+    },
+    {
+      "price": 379.99,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407316431371",
+      "source": "ebay",
+      "notes": "ship $32.04",
+      "flags": []
+    },
+    {
+      "price": 475,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267840350119",
+      "source": "ebay",
+      "notes": "ship $42.65",
+      "flags": []
+    },
+    {
+      "price": 400,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147662791892",
+      "source": "ebay",
+      "notes": "ship $59.90",
+      "flags": []
+    },
+    {
+      "price": 599,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198755562945",
+      "source": "ebay",
+      "notes": "title shows VFO-230 remote VFO included. ship $67.73",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 389,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940018319622",
+      "source": "ebay",
+      "notes": "ship $23.93",
+      "flags": []
+    },
+    {
+      "price": 750,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206608138806",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median (400.00) of the other kept comps; cause not shown. title shows filters included. ship $98.91",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 200,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278409931573",
+      "source": "ebay",
+      "notes": "OUTLIER: price is below 0.5x the median (475.00) of the other kept comps; cause not shown. condition beyond title not shown on search page. ship $65.00",
+      "flags": []
+    },
+    {
+      "price": 525,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287601890103",
+      "source": "ebay",
+      "notes": "ship $28.54",
+      "flags": []
+    }
+  ]
+}
