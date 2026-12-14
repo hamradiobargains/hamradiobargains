@@ -1,0 +1,43 @@
+{
+  "model": "Elecraft KPA500",
+  "slug": "elecraft-kpa500",
+  "searched_at": "2026-12-14T05:58:11-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold page 1 (10 results). Kept 3. Dropped 2 best-offer-accepted. Dropped 0 parts-only. Excluded 4 accessories (interface/control cables, RFI filter kit). No outliers. 3 comps - solid but small set.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629996",
+    "site": "eham",
+    "ask": 2399.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1500.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198769699181",
+      "source": "ebay",
+      "notes": "Buy It Now; title 'Elecraft KPA500 Ham Radio Amplifier + Manual (excellent)'; strikethrough $2,500.00 shown; +$87.83 delivery",
+      "flags": []
+    },
+    {
+      "price": 2475.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147662978975",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); title includes '+ Cables and Manuals'; +$39.75 delivery",
+      "flags": []
+    },
+    {
+      "price": 2795.0,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327384677825",
+      "source": "ebay",
+      "notes": "Buy It Now; +$59.00 delivery",
+      "flags": []
+    }
+  ]
+}
