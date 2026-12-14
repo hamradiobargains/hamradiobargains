@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-14",
+  "ran_at": "2026-12-14T18:01:00-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, page 1 (all marked NEW LISTING; browse page shows no listing times; window since previous ebay run 2026-12-13T17:52:47-05:00). Signed in as Leo, no challenges. Seller rule: 10 checked, 9 passed, 1 failed: Yaesu FT3DR 860233946009 ($279.99, seller has 0 ratings). 8 candidates (7 models; both NorCal 40A listings share one comp drop), 1 ledger hit (MFJ-949E), 6 eBay sold comp searches. Ledger misses: FT-710 (ledger date 2026-10-10) and IC-706MKIIG (ledger date 2026-11-13, 31 days) stale; G-800S, NorCal 40A, AT-D878UV, FT-50R not in ledger. Not picked: Parts Only items (IC-706, IC-718, Drake R8, Mirage B-1016, ACC ShackMaster, Galaxy, HW-30, HW-101, Cheyenne MT-1, Johnson 6N2, Kris Ventura, MFJ-432), auction-format FT-7900R, CB/10m (Emperor TS-5010, Palomar Elite 400 amp), receivers (Hallicrafters S-53A), controller only (Yaesu G-1000DXA controller), test gear/switches/accessories (Bird sampler, MFJ-259B, MFJ-4724, Ameritron RCS-10/ARB-702, W2IHY EQ, Comet CF-360, phone patches, meters, tube sockets, manuals, Dahl transformer), and lower-priority radios over the 8 cap (Icom IC-W2A 267872633050, Kenwood TR-2600A untested, Midland 73-005, TYT TH-350).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/840221332825",
+      "site": "ebay",
+      "title": "New - Yaesu G-800S antenna rotator - with G-800 motor and bracket Plus Extras",
+      "price": 349.95,
+      "shipping": 16.6,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Open box. Title: with G-800 motor and bracket Plus Extras. Or Best Offer. 30-day returns, buyer pays return shipping.",
+      "work_flag": "",
+      "seller_feedback": "99.9% (12102 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/377733173635",
+      "site": "ebay",
+      "title": "Yaesu FT-710 HF/50MHz Ham Radio Transceiver AM/FM/CW USB/LSB LCD Black",
+      "price": 825.0,
+      "shipping": 10.87,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Used. Item specifics Model/MPN FT-710 (variant — AESS or Field — not stated). Or Best Offer. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (10 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128251393034",
+      "site": "ebay",
+      "title": "ICOM IC-706MKIIG HF/VHF/UHF ALL-MODE TRANSCEIVER!",
+      "price": 699.99,
+      "shipping": 43.34,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Used. Seller notes: 'Good working radio!' Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.9% (13632 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/940169403248",
+      "site": "ebay",
+      "title": "MFJ MODEL MFJ-949E DELUXE VERSA TUNER II,EXCELLENT CONDITION, PRE-OWNED",
+      "price": 120.7,
+      "shipping": 13.74,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Used. Title: excellent condition. Or Best Offer. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (1686 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900170687256",
+      "site": "ebay",
+      "title": "Wilderness Radio NorCal 40A QRP CW 40m Transceiver Tested Receive Ham Radio",
+      "price": 179.99,
+      "shipping": 7.99,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Used. Seller notes: powers on with 12V DC and passes receive audio tests; RF Gain and main VFO tuning work (one small scratchy static spot on tuning dial); transmit RF output is untested; red hand-marked frequency ticks on front panel. Seller does not accept returns.",
+      "work_flag": "Transmit RF output is untested; one small scratchy static spot on tuning dial; seller does not accept returns",
+      "seller_feedback": "100% (907 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900170687014",
+      "site": "ebay",
+      "title": "Wilderness Radio NorCal 40A QRP CW 40m Transceiver w KC1 Keyer Counter Tested",
+      "price": 239.0,
+      "shipping": 7.99,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Used. Seller notes: powers on with 12V DC and passes receive audio tests; smooth RF Gain, RIT and VFO tuning; built-in KC1 Morse frequency readout works; transmit RF output is untested; BNC-to-SO239 adapter included. Seller does not accept returns.",
+      "work_flag": "Transmit RF output is untested; seller does not accept returns",
+      "seller_feedback": "100% (907 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147729611563",
+      "site": "ebay",
+      "title": "AnyTone AT-D878UV with GPS Dual Band DMR/Analog",
+      "price": 75.0,
+      "shipping": 7.93,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Used. Seller notes: 'Powers on' (nothing further about testing). 30-day returns, seller pays return shipping.",
+      "work_flag": "Powers on",
+      "seller_feedback": "100% (212 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128251352903",
+      "site": "ebay",
+      "title": "Yaesu FT-50R DUAL BAND HT",
+      "price": 99.99,
+      "shipping": 14.2,
+      "found_at": "2026-12-14",
+      "condition_notes": "eBay condition: Used. Seller notes: 'Good working radio!' Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.9% (13632 ratings)"
+    }
+  ]
+}
