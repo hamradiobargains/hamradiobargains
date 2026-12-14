@@ -1,0 +1,34 @@
+{
+  "model": "Heathkit HW-5400",
+  "slug": "heathkit-hw-5400",
+  "searched_at": "2026-12-13T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"heathkit HW-5400\", page 1, 2026-12-13 (extras sweep). 2 kept, median 199.00 (thin). EXCL parts-only (5): 117550988585 $150.00 (also Best offer accepted; no TX/RX); 128225791113 $22.00; 287727939545 $199.00 (no receive); 940087132803 $199.00 (no receive); 287714732224 $400.00 (with HWA-5400-1 supply). Also excluded as accessories: HWA-5400-1 power supply sales 287759774071 $99 and 287729656787 $149, manual, front panel, driver board, microphone accessory. Thin.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787008",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 199,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940078671249",
+      "source": "ebay",
+      "notes": "ship $30.50",
+      "flags": []
+    },
+    {
+      "price": 199,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940075750881",
+      "source": "ebay",
+      "notes": "ship $30.50",
+      "flags": []
+    }
+  ]
+}
