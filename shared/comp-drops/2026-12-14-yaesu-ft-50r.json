@@ -1,0 +1,109 @@
+{
+  "model": "Yaesu FT-50R",
+  "slug": "yaesu-ft-50r",
+  "searched_at": "2026-12-14T18:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-50r', page 1: 65 results. Kept 9 — solid set. Dropped 2 best-offer-accepted (377671464822 — also titled untested/parts repair; 267794634073). Dropped 4 parts-only (407403380309, 407385754678, 287594212923, and lot 168853019267 of mixed HTs). Left out accessories (programming cables, antennas, mics, quick-reference card). Two kept comps (117497163786, 800869942466) share title and price — flagged possible_duplicate. No outliers. Ledger has no entry for this model.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/128251352903",
+    "site": "ebay",
+    "ask": 99.99,
+    "shipping": 14.2
+  },
+  "comps": [
+    {
+      "price": 51.0,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366861062780",
+      "source": "ebay",
+      "notes": "Auction, 6 bids. Title: equipped with the FTT-12 optional keypad. Shipping $7.28.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 99.0,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267857505904",
+      "source": "ebay",
+      "notes": "'or Best Offer', not accepted. Title: Working ... w/ Charger 2 Batteries in Box. Shipping $17.15.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 60.0,
+      "sold_date": "2026-12-06",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/206748971384",
+      "source": "ebay",
+      "notes": "'or Best Offer', not accepted. Shipping $10.42.",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128175970049",
+      "source": "ebay",
+      "notes": "Buy It Now. Title 'Yaesu FT-50R DUAL BAND HT' is identical to the trigger listing's title at the same $99.99 ask; different item number, so a different listing (possibly same seller). Shipping $14.20.",
+      "flags": []
+    },
+    {
+      "price": 44.99,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960184895360",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Portable Only No Accessories. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 84.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117497163786",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Title: works, with AA battery case. Same title and price as ad 800869942466. Shipping $8.69.",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 84.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800869942466",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: works, with AA battery case. Same title and price as ad 117497163786. Shipping $18.00.",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 75.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366732104020",
+      "source": "ebay",
+      "notes": "'or Best Offer', not accepted. Shipping $8.69.",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137752989132",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: W/ Charger, manual & New Case. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
