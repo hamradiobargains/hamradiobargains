@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-14T13:53:37+00:00",
+ "updated": "2026-12-14T15:53:04-05:00",
  "source": "HamRadioBargains sold-comp ledger \u2014 genuine sold listings from eHam, QTH, eBay and site deals, plus the eHam comp archive. Prices are asking prices at sale; best offers may differ.",
  "models": {
+  "4O3A ANTENNA GENIUS 8X2": {
+   "latest": {
+    "date": "2026-10-25",
+    "median": 750.0,
+    "low": 725.0,
+    "high": 750.0,
+    "count": 3
+   },
+   "history": [
+    {
+     "date": "2026-10-25",
+     "median": 750.0,
+     "low": 725.0,
+     "high": 750.0,
+     "count": 3
+    }
+   ]
+  },
   "ACOM 06AT": {
    "latest": {
     "date": "2026-09-13",
@@ -3070,6 +3088,24 @@
     }
    ]
   },
+  "ETON ELITE 750": {
+   "latest": {
+    "date": "2026-12-10",
+    "median": 350.0,
+    "low": 175.0,
+    "high": 550.0,
+    "count": 9
+   },
+   "history": [
+    {
+     "date": "2026-12-10",
+     "median": 350.0,
+     "low": 175.0,
+     "high": 550.0,
+     "count": 9
+    }
+   ]
+  },
   "EXPERT ELECTRONICS SUNSDR2 DX": {
    "latest": {
     "date": "2026-09-14",
@@ -5129,11 +5165,11 @@
   },
   "ICOM IC-7100": {
    "latest": {
-    "date": "2026-11-13",
-    "median": 760.0,
+    "date": "2026-12-13",
+    "median": 752.5,
     "low": 450.0,
     "high": 1049.95,
-    "count": 30
+    "count": 36
    },
    "history": [
     {
@@ -5184,6 +5220,13 @@
      "low": 450.0,
      "high": 1049.95,
      "count": 30
+    },
+    {
+     "date": "2026-12-13",
+     "median": 752.5,
+     "low": 450.0,
+     "high": 1049.95,
+     "count": 36
     }
    ]
   },
@@ -5307,11 +5350,11 @@
   },
   "ICOM IC-7300": {
    "latest": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "median": 795.0,
     "low": 550.0,
     "high": 1500.0,
-    "count": 63
+    "count": 66
    },
    "history": [
     {
@@ -5341,6 +5384,13 @@
      "low": 550.0,
      "high": 1500.0,
      "count": 63
+    },
+    {
+     "date": "2026-12-13",
+     "median": 795.0,
+     "low": 550.0,
+     "high": 1500.0,
+     "count": 66
     }
    ]
   },
