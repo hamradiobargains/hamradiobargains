@@ -1,0 +1,34 @@
+{
+  "model": "Elecraft KXPA100",
+  "slug": "elecraft-kxpa100",
+  "searched_at": "2026-12-14T05:58:11-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold page 1 (4 results). Kept 2. Dropped 0 best-offer-accepted. Dropped 1 parts-only (Oct 19 $599.45 'Untested For Parts or Repair'). Excluded 1 accessory (USB CAT cable). Thin - 2 comps. The eHam unit includes the KXAT100 ATU.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/629994",
+    "site": "eham",
+    "ask": 1300.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1490.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940048410334",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); title 'Perfect condition'; +$12.64 delivery",
+      "flags": []
+    },
+    {
+      "price": 1380.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377573319588",
+      "source": "ebay",
+      "notes": "or Best Offer (not shown as accepted); title ends 'Dual Antenna KXAT100 ATU Option' - not clear from title whether the KXAT100 is installed, so not flagged; +$12.64 delivery",
+      "flags": []
+    }
+  ]
+}
