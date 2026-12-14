@@ -1,0 +1,81 @@
+{
+  "model": "Icom IC-7100",
+  "slug": "icom-ic-7100",
+  "searched_at": "2026-12-14T15:00:49-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold page 1 (sorted by end date, newest first): 7 qualifying IC-7100 unit sales kept. Dropped 1 best-offer-accepted (366860966387, $845) and 2 parts-only (940128003830 $275 and 287763201908 $424, both also best-offer-accepted). Excluded 1 accessory (remote head base mount). No 'Results matching fewer words' section on page. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787076",
+    "site": "qth",
+    "ask": 620.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 699.0,
+      "sold_date": "2026-12-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/940165871116",
+      "source": "ebay",
+      "notes": "Title: Icom IC-7100 100W HF/VHF/UHF All-Mode Transceiver. Fixed price 'or Best Offer' (not accepted offer). +$40.32 delivery.",
+      "flags": []
+    },
+    {
+      "price": 755.0,
+      "sold_date": "2026-12-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/960282697123",
+      "source": "ebay",
+      "notes": "Title: Icom IC-7100 VHF/UHF Dual Band Ham Radio Transceiver w/ LCD Screen Black. 'or Best Offer' (not accepted offer). +$50.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1049.95,
+      "sold_date": "2026-12-08",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/116164183723",
+      "source": "ebay",
+      "notes": "Buy It Now, free delivery, free returns.",
+      "flags": []
+    },
+    {
+      "price": 825.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267855483434",
+      "source": "ebay",
+      "notes": "Auction, 18 bids. Title: w/ LDG IT-100 Tuner. +$51.49 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 675.0,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147702983711",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not accepted offer). +$9.49 delivery.",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137973763150",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not accepted offer). +$17.67 delivery.",
+      "flags": []
+    },
+    {
+      "price": 825.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840168760758",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not accepted offer). +$15.47 delivery.",
+      "flags": []
+    }
+  ]
+}
