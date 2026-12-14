@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu FT-710",
+  "slug": "yaesu-ft-710",
+  "searched_at": "2026-12-14T18:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-710', page 1: 24 results. Kept 1 — thin. Dropped 1 best-offer-accepted (128128764840, plain FT-710). Dropped 0 parts-only among plain FT-710 sales. Left out 19 sales titled FT-710 AESS or FT-710 Field — the ledger tracks YAESU FT-710, FT-710 AESS and FT-710 FIELD as separate models, and the trigger listing (title and item specifics: Model FT-710, MPN FT-710) does not say which variant it is. Left out 3 accessories (handles, side rails, digimode interface). Ledger miss: YAESU FT-710 latest date 2026-10-10 (older than 30 days).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/377733173635",
+    "site": "ebay",
+    "ask": 825.0,
+    "shipping": 10.87
+  },
+  "comps": [
+    {
+      "price": 660.0,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940119581792",
+      "source": "ebay",
+      "notes": "Title: 100W LCD w/ Mic Manual Box. 'or Best Offer' listing, not marked best offer accepted. Shipping $29.42.",
+      "flags": []
+    }
+  ]
+}
