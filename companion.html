@@ -655,17 +655,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <p class="prop-foot">Numbers from NOAA's Space Weather Prediction Center, the same readings the classic solar banners republish. The band guide is a plain reading of those numbers, not a promise: your antenna and your local noise always get a vote.</p>
       </section>
 
-      <section class="card satpass-card" id="satPassCard" aria-label="Next satellite passes for your station" style="display:none;">
-        <div class="prop-head">
-          <div>
-            <h2>Next satellite passes</h2>
-            <p class="sub" style="margin:0;">The workable birds over <span id="satPassOriginLabel">your station</span>, next 24 hours, in your local time.</p>
-          </div>
-          <span class="prop-updated" id="satPassUpdated"></span>
-        </div>
-        <div class="satpass-list" id="satPassList"></div>
-        <p class="prop-foot">Passes are figured on this device from the same orbital elements that draw the satellites on the map below, published by CelesTrak's amateur group. A bird with no live elements never appears here. The elevation is the highest the pass will climb over your station.</p>
-      </section>
+      
 
       <section class="card bolt-card" aria-label="Lightning near your station">
         <div class="prop-head">
@@ -686,29 +676,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <p class="prop-foot">Strikes are located by the Blitzortung.org volunteer detector network: hams and weather folks running their own receivers, and each position reaches this page a few seconds after the strike. Tick Lightning on the map below to see the strikes themselves. It is a community feed, not an official safety service: if you can hear thunder, lightning is already close enough to matter, whatever this card says.</p>
       </section>
 
-      <section class="card pota-card" id="potaCard" aria-label="Parks on the Air activators on the air now">
-        <div class="pota-head">
-          <div>
-            <h2>Activators on the air now</h2>
-            <p class="sub" style="margin:0;">Live spots from <a href="https://pota.app" target="_blank" rel="noopener">Parks on the Air</a> &middot; <span id="potaCount">checking&hellip;</span></p>
-          </div>
-          <span class="pota-updated" id="potaUpdated"></span>
-        </div>
-        <div class="pota-list" id="potaList"><p class="pota-quiet">Loading activator spots&hellip;</p></div>
-        <p class="hint">Tap a spot to look the activator up and set up the log form with their frequency and mode.</p>
-      </section>
+      
 
-      <section class="card pota-card" id="dxCard" aria-label="Latest DX cluster spots" style="display:none;">
-        <div class="pota-head">
-          <div>
-            <h2>DX spots</h2>
-            <p class="sub" style="margin:0;">Live spots from <a href="https://www.dxsummit.fi" target="_blank" rel="noopener">DX Summit</a> &middot; <span id="dxCount">checking&hellip;</span></p>
-          </div>
-          <span class="pota-updated" id="dxUpdated"></span>
-        </div>
-        <div class="pota-list" id="dxList"><p class="pota-quiet">Loading DX spots&hellip;</p></div>
-        <p class="hint">Tap a spot to look the station up and set up the log form with their frequency and mode. The list follows the DX spots tick on the map below: tick it and the spots list themselves here, same as the activators above.</p>
-      </section>
+      
 
       <section class="card plan-card" aria-label="Band plan by license class">
         <h2>Band plan</h2>
@@ -990,6 +960,42 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <a class="tile tile-market" href="/market-report/" data-goatcounter-click="market-tile" target="_blank" rel="noopener"><div class="t-head" style="padding-top:20px;">The Used Ham Market</div><p class="t-sub">What rigs really sold for this month, from recorded sales.</p><div class="t-brand">MONTHLY REPORT</div></a>
         <a class="tile tile-silentkey" href="/silent-key/" data-goatcounter-click="silentkey-tile" target="_blank" rel="noopener"><div class="t-head" style="padding-top:22px;">Silent Key Guide</div><p class="t-sub">Free, gentle help for a ham&rsquo;s family, when it is needed.</p><div class="t-brand">FOR FAMILIES &amp; CLUBS</div></a>
       </div>
+
+      <section class="card satpass-card" id="satPassCard" aria-label="Next satellite passes for your station" style="display:none;">
+        <div class="prop-head">
+          <div>
+            <h2>Next satellite passes</h2>
+            <p class="sub" style="margin:0;">The workable birds over <span id="satPassOriginLabel">your station</span>, next 24 hours, in your local time.</p>
+          </div>
+          <span class="prop-updated" id="satPassUpdated"></span>
+        </div>
+        <div class="satpass-list" id="satPassList"></div>
+        <p class="prop-foot">Passes are figured on this device from the same orbital elements that draw the satellites on the map above, published by CelesTrak's amateur group. A bird with no live elements never appears here. The elevation is the highest the pass will climb over your station.</p>
+      </section>
+
+      <section class="card pota-card" id="potaCard" aria-label="Parks on the Air activators on the air now">
+        <div class="pota-head">
+          <div>
+            <h2>Activators on the air now</h2>
+            <p class="sub" style="margin:0;">Live spots from <a href="https://pota.app" target="_blank" rel="noopener">Parks on the Air</a> &middot; <span id="potaCount">checking&hellip;</span></p>
+          </div>
+          <span class="pota-updated" id="potaUpdated"></span>
+        </div>
+        <div class="pota-list" id="potaList"><p class="pota-quiet">Loading activator spots&hellip;</p></div>
+        <p class="hint">Tap a spot to look the activator up and set up the log form with their frequency and mode.</p>
+      </section>
+
+      <section class="card pota-card" id="dxCard" aria-label="Latest DX cluster spots" style="display:none;">
+        <div class="pota-head">
+          <div>
+            <h2>DX spots</h2>
+            <p class="sub" style="margin:0;">Live spots from <a href="https://www.dxsummit.fi" target="_blank" rel="noopener">DX Summit</a> &middot; <span id="dxCount">checking&hellip;</span></p>
+          </div>
+          <span class="pota-updated" id="dxUpdated"></span>
+        </div>
+        <div class="pota-list" id="dxList"><p class="pota-quiet">Loading DX spots&hellip;</p></div>
+        <p class="hint">Tap a spot to look the station up and set up the log form with their frequency and mode. The list follows the DX spots tick on the map above: tick it and the spots list themselves here, same as the activators above.</p>
+      </section>
 
       <section class="card log-card" aria-label="Your log">
         <div class="log-head">
