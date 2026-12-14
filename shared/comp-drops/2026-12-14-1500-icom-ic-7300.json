@@ -1,0 +1,470 @@
+{
+  "model": "Icom IC-7300",
+  "slug": "icom-ic-7300",
+  "searched_at": "2026-12-14T15:00:49-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold page 1 (sorted by end date, newest first): 48 qualifying IC-7300 unit sales kept (IC-7300MK2 listings excluded). Dropped 13 best-offer-accepted and 6 parts-only (2 of the parts-only were also best-offer-accepted): BOA 800939352937, 820363023484, 206701237164, 940078630861, 820328144332, 307262753405, 168814741379, 960097737628, 227567623066, 267814576040, 366725265063, 278442520069, 128088695414; parts-only 960154823678, 117397479308 (also BOA), 318899727035 (also BOA, 'NOT WORKING'), 237084806108, 227606283489, 168831749273. Excluded 17 accessories/manuals/EQs/handles etc. No 'Results matching fewer words' section on page. Outliers flagged: 940112347411, 112189168069, 178546500297, 397214552229, 407247848682. Ledger-number hit was skipped because the listing says 'bought new last year' and IC-7300 vs IC-7300MK2 identity was not certain; the listing title says IC-7300.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787083",
+    "site": "qth",
+    "ask": 725.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 710.0,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128237470206",
+      "source": "ebay",
+      "notes": "Title: 100W Touchscreen ... Excellent Co[ndition]. +$29.81 delivery.",
+      "flags": []
+    },
+    {
+      "price": 670.0,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198849960648",
+      "source": "ebay",
+      "notes": "Title: ... with Power Cable. +$31.20 delivery.",
+      "flags": []
+    },
+    {
+      "price": 870.0,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880168920165",
+      "source": "ebay",
+      "notes": "Title: transceiver + SEC-1235M Power Supply. +$29.80 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327490893394",
+      "source": "ebay",
+      "notes": "Title: with Box Mic & Power Cord. +$34.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1199.95,
+      "sold_date": "2026-12-03",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/117438619830",
+      "source": "ebay",
+      "notes": "Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 710.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800995495779",
+      "source": "ebay",
+      "notes": "Title: w/ Tuner, Astron SS-30, Case. +$96.39 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800970108906",
+      "source": "ebay",
+      "notes": "+$12.50 delivery.",
+      "flags": []
+    },
+    {
+      "price": 829.99,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920165213402",
+      "source": "ebay",
+      "notes": "Title: Radio W/ Box. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 1250.0,
+      "sold_date": "2026-11-24",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/940112347411",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,250.00 vs ~$800 median for the rest. Title: Bundle SM-30 Mic Power Supply SWR Meter Accessories. Free delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 930.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206703878150",
+      "source": "ebay",
+      "notes": "Title: + Mic + DC Cable (pristine). +$72.71 delivery.",
+      "flags": []
+    },
+    {
+      "price": 799.99,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327450502351",
+      "source": "ebay",
+      "notes": "Title: WITH BOX. +$34.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 771.0,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307264799802",
+      "source": "ebay",
+      "notes": "+$29.50 delivery.",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198754829627",
+      "source": "ebay",
+      "notes": "Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820313798465",
+      "source": "ebay",
+      "notes": "Title: with Mic and Power Cab[le]. +$28.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1237.29,
+      "sold_date": "2026-11-04",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/112189168069",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,237.29 vs ~$800 median for the rest. Title: with Nifty! Mini Manual. Free delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 775.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267827658184",
+      "source": "ebay",
+      "notes": "Title: w/ Mars Mod, Mic. +$39.69 delivery.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 695.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377593005239",
+      "source": "ebay",
+      "notes": "Title: with MARS Mod, Mic, Power Cord. +$85.00 delivery.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 949.99,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237154650214",
+      "source": "ebay",
+      "notes": "Title: Tested & W[orking]. +$29.11 delivery.",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257815881941",
+      "source": "ebay",
+      "notes": "+$80.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 999.0,
+      "sold_date": "2026-10-31",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/287648884581",
+      "source": "ebay",
+      "notes": "Title: full kit(everything included). +$10.50 delivery.",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128146745320",
+      "source": "ebay",
+      "notes": "+$45.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 779.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900015110575",
+      "source": "ebay",
+      "notes": "Title: Mint. +$35.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147646494668",
+      "source": "ebay",
+      "notes": "Title: w/ Mars Mod, Mic. +$39.69 delivery.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 1500.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178546500297",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,500.00 vs ~$800 median for the rest. Title: Icom IC-7300 - Radio Transceiver. +$19.86 delivery.",
+      "flags": []
+    },
+    {
+      "price": 780.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257797200080",
+      "source": "ebay",
+      "notes": "+$23.63 delivery.",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-10-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/940014489293",
+      "source": "ebay",
+      "notes": "+$14.41 delivery.",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880011269733",
+      "source": "ebay",
+      "notes": "Title: Excellent working and cosmeti[c]. +$99.10 delivery.",
+      "flags": []
+    },
+    {
+      "price": 860.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800766460603",
+      "source": "ebay",
+      "notes": "+$25.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 729.95,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920013860925",
+      "source": "ebay",
+      "notes": "Title: Ex Cond Orig Box & Ac[cessories]. +$34.95 delivery.",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336835400701",
+      "source": "ebay",
+      "notes": "+$13.79 delivery.",
+      "flags": []
+    },
+    {
+      "price": 707.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189033914843",
+      "source": "ebay",
+      "notes": "+$17.17 delivery.",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336828005688",
+      "source": "ebay",
+      "notes": "+$57.19 delivery.",
+      "flags": []
+    },
+    {
+      "price": 950.0,
+      "sold_date": "2026-10-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307212494282",
+      "source": "ebay",
+      "notes": "Title: USA Mod[el]. +$25.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 586.0,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318930539203",
+      "source": "ebay",
+      "notes": "Title: GOOD. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 795.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158352058165",
+      "source": "ebay",
+      "notes": "Title: Heil Hdset, Hand Mic, MARS, Mt Brkt. Free delivery.",
+      "flags": [
+        "modified",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1250.99,
+      "sold_date": "2026-10-01",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/397214552229",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,250.99 vs ~$800 median for the rest. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117440690735",
+      "source": "ebay",
+      "notes": "+$9.49 delivery.",
+      "flags": []
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307096264004",
+      "source": "ebay",
+      "notes": "+$10.63 delivery.",
+      "flags": []
+    },
+    {
+      "price": 686.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128091548808",
+      "source": "ebay",
+      "notes": "+$139.86 delivery.",
+      "flags": []
+    },
+    {
+      "price": 750.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278406272993",
+      "source": "ebay",
+      "notes": "Title: Hand Mic, Manual, Box. +$75.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 825.0,
+      "sold_date": "2026-09-26",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/267778026773",
+      "source": "ebay",
+      "notes": "Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 385.0,
+      "sold_date": "2026-09-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/407247848682",
+      "source": "ebay",
+      "notes": "OUTLIER: $385.00 vs ~$800 median for the rest. Title: NIB Dual Band HF/50 MHz ... w/ Man[ual]. +$75.33 delivery.",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178517033488",
+      "source": "ebay",
+      "notes": "Title: + Mic + Manual (US ve[rsion]). +$60.26 delivery.",
+      "flags": []
+    },
+    {
+      "price": 890.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117422164852",
+      "source": "ebay",
+      "notes": "Title: With Extras!. Free delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 809.99,
+      "sold_date": "2026-09-25",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178496482308",
+      "source": "ebay",
+      "notes": "Title: HM-219 Mic, Box, Manu[al]. +$69.49 delivery.",
+      "flags": []
+    },
+    {
+      "price": 640.0,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188962333403",
+      "source": "ebay",
+      "notes": "+$24.87 delivery.",
+      "flags": []
+    },
+    {
+      "price": 727.01,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298671629451",
+      "source": "ebay",
+      "notes": "Title: w/Power Cable, Manual. +$15.59 delivery.",
+      "flags": []
+    },
+    {
+      "price": 749.99,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188939621763",
+      "source": "ebay",
+      "notes": "Title: MARS Mod + PTRX-7300 Panadapter Box. +$18.93 delivery.",
+      "flags": [
+        "modified",
+        "extras_included"
+      ]
+    }
+  ]
+}
