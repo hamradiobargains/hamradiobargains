@@ -1,0 +1,141 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-14",
+  "ran_at": "2026-12-14T05:52:36-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since prior eham drop ran_at 2026-12-13T05:56:10-05:00 (highest ad then 629982). 2 eHam page loads (classifieds index pages 1 and 2, ads 629992-630011, no gaps); page 1 first showed a Cloudflare 'Performing security verification' interstitial that cleared on its own after a ~10s wait (no interaction), then normal. Still browsing as Guest (signed out). NOT COVERED: ads 629983-629991 (posted after the prior run, sit on index page 3) were not scanned because of the page-1-or-2 limit - they are older than this ran_at, so the next run's window will not catch them unless someone looks. Ads read from index page summaries (full ad text shown there); individual ad pages not opened. Skipped as non-candidates: 630011 Hy-gain element/boom clamps + balun (parts), 630010 Elecraft P3 panadapter ($469 delivered; panadapter not in the candidate gear list), 630008 Whistler WS-1080 scanner, 630006 WTB Swan 350D, 630005 RT Systems USB-57A cable, 630004 Drake W4 wattmeter (not in candidate gear list), 629999 scam warning post, 629993 Tecsun PL-398MP broadcast receiver. Comps: ledger hits for IC-7300 (x2), Yaesu SP-5, Yaesu FTX-1 Optima, AnyTone AT-778UV; eBay sold searches (6, the cap) for KPA500, IC-R75, TS-570DG, TS-450SAT, KXPA100, SP-940. No comp drop for 630009 Murch UT-2000A (ledger miss; not searched - eBay search cap reached).",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630009",
+      "site": "eham",
+      "title": "F/S MURCH UT-2000A TUNER",
+      "price": 185.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "Very nice condition per seller; counter works; couple of minor scratches; bearings cleaned and lubed; front plate 98%. $185 shipped (Pirate Ship). PayPal/Zelle.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630007",
+      "site": "eham",
+      "title": "Yaesu SP-5 Filtered Desk Speaker",
+      "price": 130.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "Excellent condition, no scratches per seller. $130 picked up or + shipping (shipping amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630003",
+      "site": "eham",
+      "title": "Kenwood TS-450 SAT Transceiver",
+      "price": 485.0,
+      "shipping": 49.5,
+      "found_at": "2026-12-14",
+      "condition_notes": "Seller: 'Absolutely pristine' TS-450SAT, looks and works great; includes mic, power cord, manual in binder, custom dust cover; YK-88SN-1 optional filter installed.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630002",
+      "site": "eham",
+      "title": "Kenwood SP-940 Speaker",
+      "price": 89.0,
+      "shipping": 15.0,
+      "found_at": "2026-12-14",
+      "condition_notes": "Excellent looking and working per seller.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630001",
+      "site": "eham",
+      "title": "Yaesu FTX-1 Optima",
+      "price": 1850.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "Shipped price. Includes Armoloq cage (mounted), 2x Yaesu SBR-52Li, Armaloq field kit, Yaesu SCF-1 external cooling fan, RT Systems software key; newest firmware per seller. Condition not otherwise described.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630000",
+      "site": "eham",
+      "title": "Icom R-75 Receiver",
+      "price": 335.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "IC-R75 receiver; 'looks and works great' per seller; $335 shipped CONUS. Ad text does not say whether the UT-106 DSP is installed.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629998",
+      "site": "eham",
+      "title": "Kenwood TS-570DG Transceiver",
+      "price": 495.0,
+      "shipping": 47.0,
+      "found_at": "2026-12-14",
+      "condition_notes": "'Very clean'; YK-88C-1 500Hz CW filter installed; looks and works great; includes mic, manual, power cord.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629997",
+      "site": "eham",
+      "title": "ICOM IC-7300 HF Transceiver",
+      "price": 749.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "Original IC-7300 (not MK2). Like-new cosmetic and operating condition, 'fully operational with no known problems' per seller; includes hand mic, DC cable, original box/packing, manual. $749 plus shipping (amount not stated); local pickup welcome.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629996",
+      "site": "eham",
+      "title": "Elecraft KPA500 HF/6 Solid State Amp",
+      "price": 2399.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "Late model, excellent condition, mainly used as backup, full power on all bands per seller; 110/220V; includes original box/packaging, cord, manual. $2399 shipped.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629995",
+      "site": "eham",
+      "title": "ICOM IC-7300 wBox Orig $750.00",
+      "price": 750.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "'Practically Brand New', bought as backup and never really used per seller; stock accessories (hand mic, manual, connector parts), original box. $750 local pickup (Broadview, IL) or ships for actual cost plus buyer's PayPal fees (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629994",
+      "site": "eham",
+      "title": "Elecraft KXPA-100 Amplifier with Tuner",
+      "price": 1300.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "KXPA-100 with KXAT100 internal ATU installed; 'LIKE NEW', no pets, smoke free per seller; includes power cable (Anderson Powerpole), optional RJ45 breakout box, factory manual. $1,300 shipped with full insurance CONUS.",
+      "work_flag": "No returns.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/629992",
+      "site": "eham",
+      "title": "AnyTone AT-778UV Dualband Mobile Transceiver",
+      "price": 100.0,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "'Like new in retail box', 'Used very little'; includes programming cable. $100 shipped.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
