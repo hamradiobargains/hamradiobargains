@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Station Companion Guide — How to Use the Ham Radio Bargains Station Companion</title>
+<meta name="description" content="A plain-language walkthrough of the free Station Companion: set your station, read propagation and the lightning verdict, work DX spots, use the band plan, the map, satellite passes and the browser log. No account, nothing to install.">
+<link rel="canonical" href="https://hamradiobargains.com/companion-guide/">
+<meta property="og:title" content="Station Companion Guide — How to Use the Station Companion">
+<meta property="og:description" content="Step by step through every part of the free Station Companion page: your station, propagation, lightning, DX spots, band plan, map, satellites and your log.">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --bg: #121212; --card: #1c1c1e; --text: #f2f2f2; --muted: #9a9aa0;
+    --accent: #ff8c1a; --accent-dim: rgba(255,140,26,.14);
+    --border: #2c2c2e; --green: #3ddc84; --amber: #ffbe3c;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text);
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         line-height: 1.75; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px 60px; }
+  header.site { display: flex; align-items: center; gap: 10px;
+                padding: 18px 20px; border-bottom: 1px solid var(--border);
+                max-width: 900px; margin: 0 auto; }
+  header.site .logo { font-weight: 800; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+  header.site .logo span { color: var(--accent); }
+  nav.crumb { font-size: .85rem; color: var(--muted); margin: 22px 0 6px; }
+  nav.crumb a { color: var(--muted); text-decoration: none; }
+  nav.crumb a:hover { color: var(--accent); }
+  h1 { font-size: 2rem; line-height: 1.3; margin-bottom: 20px; }
+  h2 { font-size: 1.35rem; line-height: 1.4; margin: 42px 0 12px; }
+  p { margin-bottom: 16px; font-size: 1.02rem; }
+  p a, li a { color: var(--accent); text-decoration: none; }
+  p a:hover, li a:hover { text-decoration: underline; }
+  ul, ol { margin: 0 0 16px 22px; }
+  li { margin-bottom: 12px; font-size: 1.02rem; }
+  li:last-child { margin-bottom: 0; }
+
+  .note { background: var(--card); border: 1px solid var(--border);
+          border-left: 4px solid var(--amber); border-radius: 10px;
+          padding: 16px 20px; margin: 26px 0; font-size: .98rem; }
+  .note p { margin-bottom: 0; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 36px 0 8px; }
+  .btn { display: inline-block; padding: 13px 22px; border-radius: 10px;
+         font-weight: 700; font-size: 1rem; text-decoration: none; }
+  .btn.primary { background: var(--accent); color: #121212; }
+  .btn.secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+  .btn:hover { text-decoration: underline; }
+
+  footer.page { border-top: 1px solid var(--border); margin-top: 44px; padding-top: 20px;
+                color: var(--muted); font-size: .92rem; }
+  footer.page a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 560px) { h1 { font-size: 1.65rem; } }
+</style>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="https://hamradiobargains.com/">Ham Radio <span>Bargains</span></a>
+</header>
+<div class="wrap">
+  <nav class="crumb"><a href="https://hamradiobargains.com/">Home</a> &rsaquo; <a href="https://hamradiobargains.com/companion.html">Station Companion</a> &rsaquo; Guide</nav>
+  <h1>The Station Companion, Explained</h1>
+
+  <p>The <a href="https://hamradiobargains.com/companion.html">Station Companion</a> is one free web page built to sit open next to your radio: look up the station you just heard, log the contact, check the bands, watch the weather over your own antenna, all without leaving the page. There is no account to make and nothing to install. It runs entirely in your browser, on your computer or your phone.</p>
+
+  <p>Open it for the first time and it is already working. Until you tell it who you are, the page runs through W1AW, the ARRL station in Newington, Connecticut, so you can see a finished, working page instead of a wall of empty boxes. Poke at everything. Nothing you do in that demo is saved, and the moment you set your own station, every heading, distance and list on the page becomes yours.</p>
+
+  <p>This guide walks through the page top to bottom, in plain language. If you only read one section, read Getting Started. The rest you can pick up as you need it.</p>
+
+  <h2>Getting started: set your station</h2>
+
+  <ol>
+    <li>Open the <a href="https://hamradiobargains.com/companion.html">Station Companion</a>.</li>
+    <li>Find the <strong>Your station</strong> box near the top and press <strong>Set station</strong>.</li>
+    <li>Type your callsign and your grid square. If you do not know your grid, it is the four or six character square for your location, the same one you exchange on FT8; any grid square finder will give it to you from your address or a map.</li>
+    <li>Save it. Beam headings, distances, the band plan, the DX spots and the log now all run off your station.</li>
+  </ol>
+
+  <p>Here is the part worth understanding: <strong>your station is stored on this device only</strong>, in your browser. It is never sent to us and there is no server holding it. That is why the page can be free with no account. It also means each device keeps its own copy, so if you set your station on the shack computer, your phone will still open on the W1AW demo until you set it there too, or carry it over with the transfer file described further down.</p>
+
+  <h2>Your license, counting down</h2>
+
+  <p>Once your callsign is set, the station box looks your license up and shows when it expires. Inside the last stretch it tells you plainly that the renewal window is open, because the FCC lets you renew starting 90 days before expiration. Losing track of a renewal date is an easy, expensive mistake; here it sits on the page you already open every day. Our <a href="https://hamradiobargains.com/dont-lose-your-callsign/">Don&rsquo;t Lose Your Callsign</a> page covers the renewal window and the grace period in full.</p>
+
+  <h2>Propagation today</h2>
+
+  <p>The propagation panel reads the day&rsquo;s numbers from NOAA&rsquo;s Space Weather Prediction Center: solar flux, sunspot count, and the A and K indices. Under the numbers is a band table with a plain reading of conditions for day and night, band by band.</p>
+
+  <p>Read it the way the panel itself puts it: the numbers are a guide, not a promise. Your antenna and your local noise always get a vote. The panel refreshes its readings on its own while the page sits open, so the K index you see in the evening is not the one from breakfast.</p>
+
+  <h2>Lightning near your station</h2>
+
+  <p>This is the panel to read before you decide whether the antenna stays connected. It listens to a live stream of lightning strikes and watches the ones near your station from the last 30 minutes. You do not get a map of raw dots to interpret first: you get a verdict in plain English, whether your wire should stay connected or come off, with the nearest strike&rsquo;s distance and direction behind it.</p>
+
+  <p>The page updates itself while it sits open. A new strike appears the moment it is reported, and as a storm moves away the old strikes age out of the 30 minute window, so the verdict walks itself back to safe on its own. One honest rule is built in: if the lightning feed ever fails, the panel says nothing rather than guess. A silent lightning panel means the data stopped, never that the sky is clear.</p>
+
+  <h2>DX spots, and the ones you have already worked</h2>
+
+  <p>The spots list shows current DX cluster spots with the beam heading and distance figured from your station, so you know where to point before you tune. POTA activators list themselves alongside, and you can work a station straight from either list into the lookup and the log.</p>
+
+  <p>The quiet trick is the pills. Because your log lives in the same page, the spots know what you have already worked. A station you have in the log wears a worked-before pill, including whether you worked it on this band. No account made that happen, and your log never left your machine to do it.</p>
+
+  <h2>The band plan, your way</h2>
+
+  <p>The band plan shows US frequencies by license class, colored by the lowest license that can use each segment, and it knows your class once your station is set. At the top is a row of tick boxes, one per band from 160 through 10 meters, plus All and None shortcuts.</p>
+
+  <p>Tick only the bands you want to see. Most hams know their regular bands cold; the plan earns its keep for the band you do not work much, so tick that one and leave the rest off. Your picks are remembered on this device, so the plan opens the way you left it.</p>
+
+  <h2>Hear yourself on a distant receiver</h2>
+
+  <p>Right after the band plan sits a row of distant receivers you can listen through from your browser: 13 of them, grouped across the United States, Europe, and South and Central America. Call CQ, open one in the direction you are aiming, tune it to your frequency, and listen for your own signal coming back.</p>
+
+  <p>It answers a question the propagation chart can only guess at. If you hear yourself in Utah but not in Maine, the band is open that way, tonight, from your antenna. Each link opens that receiver&rsquo;s own page in a new tab, so the Companion stays put. The receivers are run by other hams and listed in the public directory at websdr.org; one can be busy or offline, and when that happens, pick another in the same direction.</p>
+
+  <h2>The map</h2>
+
+  <p>The map is drawn around your station, with the night side of the earth shaded gently so you can see the grayline at a glance. Across the top is a row of tick boxes, and the map only shows the layers you tick: DX spots as pins, POTA activators, satellites in flight with their ground tracks, lightning strikes from the last 30 minutes, grid squares, CQ or ITU zones, the aurora forecast, and the moon.</p>
+
+  <p>Two buttons earn their space. <strong>Open the map on its own screen</strong> gives the map a full window of its own, handy on a second monitor while the rest of the page stays on the first. The world clock pops out the same way, a wall of city times you can read from across the room, while the clock on the main page stays on UTC, because the log speaks UTC.</p>
+
+  <h2>Next satellite passes</h2>
+
+  <p>Tick <strong>Satellites</strong> on the map and a second card appears: the next workable satellite passes over your station for the next 24 hours, in your local time, figured on your device. Each pass carries the frequencies you need, uplink and downlink, with any tone, and the elevation figure is the highest the pass will climb over your station. A pass time without frequencies is a schedule; with them, it is a plan. Untick Satellites and the card tucks itself away again.</p>
+
+  <h2>Look up a station</h2>
+
+  <p>Type a callsign in the lookup card and the page pulls the record: US records from the FCC, with fuller records for several other countries. Buttons under the result aim themselves at the station in front of you, so the station you just worked is one tap from its usual reference pages. When you open the Companion fresh, the lookup card opens on W1AW&rsquo;s own record, so a first-time visitor sees what a worked lookup looks like.</p>
+
+  <h2>Your log</h2>
+
+  <p>The log lives at the bottom of the page and in your browser. Work a station from the spots or the lookup and the entry is mostly filled in for you; finish it and save. The log holds the usual fields, call, name, band, mode, reports, grid, QTH and your QSL sent date, and it accumulates without a limit.</p>
+
+  <p>When you want the log somewhere else, it exports as standard ADIF, and ADIF imports back in. Buttons under the log will also hand it to the common online logbooks. The log is yours in the most literal sense: it sits on your machine, and ADIF export is how it outlives any one program, including this one.</p>
+
+  <h2>Your log and your privacy</h2>
+
+  <p>Everything on this page follows one rule: your data stays on your device. Your station, your band plan picks and your whole log live in your browser&rsquo;s storage on the machine you are using. There is no account, so there is nothing of yours on a server to be lost, sold or shut down.</p>
+
+  <p>To move between devices, use the transfer file. The <strong>Move my Companion to another device</strong> controls in the log section write one small file holding your station and your log together. Carry it to the phone or the laptop, bring it in there, and you are set up exactly as you left it. Importing <strong>merges</strong>: entries already on the new device are kept, gaps get filled in, and nothing is ever wiped. Keep a copy of that file somewhere safe and you hold your own backup.</p>
+
+  <div class="note">
+    <p><strong>One caution that follows from the design:</strong> because everything lives in the browser, clearing your browser&rsquo;s site data clears your station and log with it. Export an ADIF or save a transfer file now and then, the same way you would back up any log worth keeping.</p>
+  </div>
+
+  <h2>The tools row</h2>
+
+  <p>Under the map sits a row of house tiles, the rest of this site one tap away, each opening in a new tab so the Companion never navigates away:</p>
+
+  <ul>
+    <li><strong><a href="https://hamradiobargains.com/archive.html">Price Checker</a></strong>: what a rig is really worth, from real recorded sales.</li>
+    <li><strong><a href="https://hamradiobargains.com/models/">Model Library</a></strong>: fair value, price history and live deals, rig by rig.</li>
+    <li><strong><a href="https://hamradiobargains.com/rig-check/">Rig Check</a></strong>: buying or selling, the questions that decide the price.</li>
+    <li><strong><a href="https://hamradiobargains.com/callsign.html">Prized Calls</a></strong>: the 1x2 and 2x1 calls open right now, refreshed weekly.</li>
+    <li><strong><a href="https://hamradiobargains.com/roster.html">Ham Roster</a></strong>: every licensed ham in your ZIP code.</li>
+    <li><strong><a href="https://hamradiobargains.com/market-report/">The Used Ham Market</a></strong>: what rigs really sold for this month, from recorded sales.</li>
+    <li><strong><a href="https://hamradiobargains.com/silent-key/">Silent Key Guide</a></strong>: free, gentle help for a ham&rsquo;s family, when it is needed.</li>
+  </ul>
+
+  <h2>Put it on your phone or desktop</h2>
+
+  <p>The Companion is installable as a web app, so it can live on your home screen or taskbar like any other app while staying the same free page underneath. On a phone, open it in your browser and use the browser&rsquo;s Add to Home Screen option (in Safari on an iPhone, through the Share button). On a desktop browser, look for the install icon in the address bar. It opens straight into the page, station already set.</p>
+
+  <h2>If something looks wrong</h2>
+
+  <ul>
+    <li><strong>The page shows W1AW and Newington.</strong> That is the demo doing its job. Set your station and it never comes back on that device.</li>
+    <li><strong>The lightning panel is silent or says nothing.</strong> The feed is down, not your page. The panel refuses to guess, so it waits quietly and picks the stream back up when it returns.</li>
+    <li><strong>The spots list is empty.</strong> Give it a moment on a fresh open, and check that your station is set; headings and distances need a station to figure from. An empty list on a quiet band day is also just a quiet day.</li>
+    <li><strong>The satellite passes card is missing.</strong> It only exists while the Satellites box on the map is ticked. Tick it and the card appears.</li>
+    <li><strong>Your picks or your log are gone on a new device.</strong> They live on the old device, by design. Use the transfer file to carry them over; importing merges and never wipes.</li>
+    <li><strong>The popped-out map or clock still shows the browser&rsquo;s address bar.</strong> Press F11 in Firefox for true full screen. It is the difference between a window and a wall.</li>
+  </ul>
+
+  <h2>Why it will still be here</h2>
+
+  <p>We will close with the sentence that sits at the top of the Companion itself, because it is the whole idea in one breath:</p>
+
+  <div class="note">
+    <p>Tools that live on one company&rsquo;s server die with it. The Station Companion has no server to lose. It runs entirely in your browser, it asks for no account, and it is free for good: built to be here every time you turn on the radio.</p>
+  </div>
+
+  <p>Open it when you turn on the radio. Leave it open. That is all it asks.</p>
+
+  <div class="actions">
+    <a class="btn primary" href="https://hamradiobargains.com/companion.html">Open the Station Companion</a>
+    <a class="btn secondary" href="https://hamradiobargains.com/">Back to Ham Radio Bargains</a>
+  </div>
+
+  <footer class="page">
+    <p><em>The Station Companion is a free Ham Radio Bargains tool. It runs in your browser, asks for no account, and keeps your station and your log on your own device.</em></p>
+  </footer>
+</div>
+</body>
+</html>
