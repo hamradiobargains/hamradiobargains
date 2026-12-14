@@ -1,0 +1,111 @@
+{
+  "model": "Eton Elite 750",
+  "slug": "eton-elite-750",
+  "searched_at": "2026-12-14T10:50:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search drop 2026-12-13-missed-search.json: visitor typed 'eton 750 elite' and 'eton elite 750\\\\' (a third search, 'eton elite 750', is still in the queue for the next run). eBay sold search 'eton elite 750', sold+completed, 60/page, 21 results on page 1, all kept from the exact-match section. Excluded as Best Offer accepted, so the price actually paid is unknown: 820339264818 ($350), 880103092852 ($120), 128171349262 ($300), 307256897344 ($500), 206576591742 ($350). Excluded as accessories, not the radio: AC adapters 405907124271, 127523232700, 198023822666; battery door 236931851025; owner's manual 800780084605. 'Or Best Offer' listings with no 'Best offer accepted' tag sold at the list price and are kept. The $700 new-in-box sale (267812816266) is kept and flagged as an outlier. Median is $350 with it and $343.75 without it.",
+  "comps": [
+    {
+      "price": 350.0,
+      "sold_date": "2026-12-10",
+      "condition": "Brand new, unopened",
+      "url": "https://www.ebay.com/itm/336934682997",
+      "source": "ebay",
+      "notes": "Buy It Now; +$9.49 shipping",
+      "flags": []
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-12-10",
+      "condition": "Brand new",
+      "url": "https://www.ebay.com/itm/287777142172",
+      "source": "ebay",
+      "notes": "Listed 'or Best Offer', sold at list price; +$13.58 shipping; charity listing",
+      "flags": []
+    },
+    {
+      "price": 425.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-owned, excellent",
+      "url": "https://www.ebay.com/itm/800953555940",
+      "source": "ebay",
+      "notes": "Listed 'or Best Offer', sold at list price; +$14.36 shipping",
+      "flags": []
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-owned, working",
+      "url": "https://www.ebay.com/itm/257872275500",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 337.5,
+      "sold_date": "2026-11-19",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/860133318299",
+      "source": "ebay",
+      "notes": "Buy It Now, marked down from $375; +$25.75 shipping",
+      "flags": []
+    },
+    {
+      "price": 374.99,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-owned, excellent",
+      "url": "https://www.ebay.com/itm/377623855286",
+      "source": "ebay",
+      "notes": "Buy It Now; +$15.65 shipping",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-10-29",
+      "condition": "New, open box",
+      "url": "https://www.ebay.com/itm/168820552715",
+      "source": "ebay",
+      "notes": "Listed 'or Best Offer', sold at list price; +$6.86 shipping",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-10-27",
+      "condition": "New in box",
+      "url": "https://www.ebay.com/itm/267812816266",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping; roughly 2x the cluster",
+      "flags": [
+        "outlier"
+      ]
+    },
+    {
+      "price": 132.5,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/168703530355",
+      "source": "ebay",
+      "notes": "Auction, 4 bids; +$27.65 shipping",
+      "flags": []
+    },
+    {
+      "price": 229.99,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/307148319738",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-09-15",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/336739084817",
+      "source": "ebay",
+      "notes": "Listed 'or Best Offer', sold at list price; +$20.00 shipping; title mentions programmable SSB",
+      "flags": []
+    }
+  ]
+}
