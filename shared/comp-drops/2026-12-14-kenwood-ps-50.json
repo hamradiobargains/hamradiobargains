@@ -1,0 +1,70 @@
+{
+  "model": "Kenwood PS-50",
+  "slug": "kenwood-ps-50",
+  "searched_at": "2026-12-14T18:56:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"Kenwood PS-50\" (sold + completed, page 1 only, signed in as Leo, no challenge). 6 kept, median 105.00. Excluded: 1 Best offer accepted (800602640552 $90 \"ESTATE KENWOOD PS-50 POWER SUPPLY\"); 1 parts-only bundle (198680427959 $390 Kenwood TS-440S radio with PS-50, Parts Only); not the unit: 377652142245 power cord $14.87, 960269532043 Alinco DX-70 $110, 267842125431 Alinco DX-70 $265. Selling-format flag \"?\" on several rows means the search page did not label fixed price vs auction.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787108",
+    "site": "qth",
+    "ask": 90,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 200,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287744174551",
+      "source": "ebay",
+      "notes": "OUTLIER: 200.00 vs median 95.00 of the other kept comps. Pre-Owned; fixed price; title \"Kenwood PS-50 DC Power Supply For Ham Radio TS-440S\"; shipping shown $10.82",
+      "flags": []
+    },
+    {
+      "price": 169.94,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336847503412",
+      "source": "ebay",
+      "notes": "OUTLIER: 169.94 vs median 95.00 of the other kept comps. Pre-Owned; fixed price \"or Best Offer\" (not marked accepted); title \"Kenwood PS-50 HeavyDuty DC Power Supply 13.8V 20A Base Station w/ AC Cord Tested\"; shipping shown $21.00",
+      "flags": []
+    },
+    {
+      "price": 95,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128160062247",
+      "source": "ebay",
+      "notes": "Pre-Owned; title \"Kenwood PS-50 Heavy Duty DC Power Supply 13.8V 20A Base Station Works Vintage\"; shipping shown $23.08",
+      "flags": []
+    },
+    {
+      "price": 115,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267784335442",
+      "source": "ebay",
+      "notes": "Pre-Owned; title \"Kenwood PS-50 Vintage Ham Radio 20-Amp Power Supply Works Great See Photos\"; shipping shown $17.15",
+      "flags": []
+    },
+    {
+      "price": 69.99,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137767521692",
+      "source": "ebay",
+      "notes": "Pre-Owned; fixed price; title \"KENWOOD PS-50 20 Amp Power Supply Tested Working\"; shipping shown $28.73",
+      "flags": []
+    },
+    {
+      "price": 70,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307177431395",
+      "source": "ebay",
+      "notes": "Pre-Owned; fixed price; title \"Kenwood PS-50 Vintage Ham Radio Power Supply (ugly, but works)\"; shipping shown $40.00",
+      "flags": []
+    }
+  ]
+}
