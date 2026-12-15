@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-15",
+  "ran_at": "2026-12-15T17:59:08-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, page 1 (all marked NEW LISTING; window since previous ebay run 2026-12-14T18:01:00-05:00). Signed in as Leo, no challenges. Seller rule: 8 checked, 8 passed. 8 candidates (cap reached), 1 ledger hit (Kenwood TM-V71A), 7 eBay sold comp searches. Ledger misses: ID-52A (ledger date 2026-11-01), VX-7R (2026-11-03), FTM-100DR (2026-11-13) stale; IC-551 count 1; FT-757GX II ledger entries stale/ambiguous; VC-300DLP and MFJ-4225MV not in ledger. Not picked: Parts Only items (Icom IC-R71A, Realistic HTX-202, Mirage B-1016, MFJ-1274 TNC, Hallicrafters SX-100/S-107, Heathkit HM-10-A), auction-format Kenwood SM-220, controller only (Hy-Gain rotator control box), commercial/LMR/broadcast gear (Motorola MTR3000/Quantar/MaxTrac, Kenwood TK-880, GE MASTR II, Collins UHF amps, BE/NICOM FM), CB/10m (Stryker SR-655HPC, Sony ICB-870T, RadioShack 10m), receivers (Heathkit GR-91, Realistic DX-160, ATS200), test gear/accessories (Timewave DSP-9, MFJ-418, Transel meter, LDG balun, Misek phaser, AllScan node, IC-706 mic jack, Heathkit QF-1, Gonset Commander $25 listing, unbranded 40A supply), and over the 8 cap (Hustler RM-17 resonator).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/168929716197",
+      "site": "ebay",
+      "title": "ICOM ID-52A VHF/UHF D-STAR Dual Band Handheld Transceiver with Charging Base",
+      "price": 399.99,
+      "shipping": 6.77,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; or Best Offer; seller does not accept returns",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (241 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900173045590",
+      "site": "ebay",
+      "title": "Vectronics Model VC300DLP Antenna Tuner",
+      "price": 100.0,
+      "shipping": 20.0,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; seller notes: \"Good\"; seller does not accept returns",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (403 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227663657063",
+      "site": "ebay",
+      "title": "Yaesu FT-757GX II HF Transceiver, 160-10m, 100W, All Mode, Clean As Is",
+      "price": 399.0,
+      "shipping": 96.39,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; title says Clean As Is; or Best Offer; seller does not accept returns",
+      "work_flag": "As Is; seller does not accept returns",
+      "seller_feedback": "100% (94 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920259435256",
+      "site": "ebay",
+      "title": "MFJ 4225MV Deluxe Adjustable Switching Power Supply",
+      "price": 75.0,
+      "shipping": 24.99,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; 30-day returns, buyer pays return shipping",
+      "work_flag": "",
+      "seller_feedback": "97.8% (3518 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860236853329",
+      "site": "ebay",
+      "title": "Kenwood TM-V71A VHF/UHF with OEM DFK-3D Separation Kit & Nifty Manual!",
+      "price": 699.99,
+      "shipping": 15.35,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; includes DFK-3D separation kit and Nifty manual; or Best Offer; 30-day returns",
+      "work_flag": "",
+      "seller_feedback": "100% (15780 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/920259418728",
+      "site": "ebay",
+      "title": "Yaesu VX-7R Tri-Band Ham Radio – With Manual, Charger , Antenna - Tested Working",
+      "price": 269.99,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; title says Tested Working; free shipping; or Best Offer; 14-day returns",
+      "work_flag": "",
+      "seller_feedback": "99.7% (651 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840223880240",
+      "site": "ebay",
+      "title": "Yaesu FTM-100DR/DE With SCU-20 Cable, Tested and Working.",
+      "price": 285.0,
+      "shipping": 15.0,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; seller notes: \"Good working condition, Nice!\"; includes SCU-20 cable; 14-day returns",
+      "work_flag": "",
+      "seller_feedback": "100% (7030 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/206771794212",
+      "site": "ebay",
+      "title": "Icom IC-551 6 Meter Mono Band Ham Transceiver USB/LSB CW AM FM Meter. VGC WORKS",
+      "price": 399.0,
+      "shipping": 18.09,
+      "found_at": "2026-12-15",
+      "condition_notes": "Used; title says VGC WORKS; seller does not accept returns",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.5% (1169 ratings)"
+    }
+  ]
+}
