@@ -1,0 +1,88 @@
+{
+  "model": "Icom ID-52A",
+  "slug": "icom-id-52a",
+  "searched_at": "2026-12-15T17:59:08-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "8 kept comps. dropped 3 best-offer-accepted (327500902891 and two others; one of those was also eBay 'Parts Only'). dropped 0 other parts-only. Excluded ID-52A PLUS, ID-52 (non-A) and ID-5100A sales, and accessories (batteries, chargers, case).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/168929716197",
+    "site": "ebay",
+    "ask": 399.99,
+    "shipping": 6.77
+  },
+  "comps": [
+    {
+      "price": 298.93,
+      "sold_date": "2026-12-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/900151734940",
+      "source": "ebay",
+      "notes": "Auction final bid (11 bids); +$22.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 345.67,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206751593876",
+      "source": "ebay",
+      "notes": "+$19.80 shipping",
+      "flags": []
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137932017347",
+      "source": "ebay",
+      "notes": "+$22.77 shipping",
+      "flags": []
+    },
+    {
+      "price": 391.5,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287742660734",
+      "source": "ebay",
+      "notes": "Free shipping; title: w/ BC-202",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128096885104",
+      "source": "ebay",
+      "notes": "+$5.68 shipping",
+      "flags": []
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407312025129",
+      "source": "ebay",
+      "notes": "+$6.19 shipping; title: Complete with Original Box",
+      "flags": []
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137839118859",
+      "source": "ebay",
+      "notes": "+$10.63 shipping; title: includes battery charger",
+      "flags": []
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117445577939",
+      "source": "ebay",
+      "notes": "Free shipping",
+      "flags": []
+    }
+  ]
+}
