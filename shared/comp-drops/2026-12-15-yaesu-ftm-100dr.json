@@ -1,0 +1,74 @@
+{
+  "model": "Yaesu FTM-100DR",
+  "slug": "yaesu-ftm-100dr",
+  "searched_at": "2026-12-15T17:59:08-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "6 kept comps. dropped 1 best-offer-accepted (840183206557). dropped 0 parts-only. Trigger listing and several comps are titled FTM-100DR/DE (Yaesu's product naming); kept with FTM-100DR. Excluded 257825450610 (titled FTM-100D, $325 with optional FVS-2 voice module; model identity not certain) and mic/accessory sales. 168852184559 and 960075618979 have identical titles, price and shipping — possibly the same unit relisted.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840223880240",
+    "site": "ebay",
+    "ask": 285.0,
+    "shipping": 15.0
+  },
+  "comps": [
+    {
+      "price": 285.0,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128238460101",
+      "source": "ebay",
+      "notes": "+$15.85 shipping; titled FTM-100DR/DE; title: TESTED",
+      "flags": []
+    },
+    {
+      "price": 289.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168852184559",
+      "source": "ebay",
+      "notes": "+$16.99 shipping; title: Box & Manual; possible relist of 960075618979",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-11-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/880083612316",
+      "source": "ebay",
+      "notes": "+$37.94 shipping; title: US version, unused",
+      "flags": []
+    },
+    {
+      "price": 289.99,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960075618979",
+      "source": "ebay",
+      "notes": "+$16.99 shipping; title: Box & Manual; possible relist of 168852184559",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 285.0,
+      "sold_date": "2026-10-23",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/920064332374",
+      "source": "ebay",
+      "notes": "+$16.66 shipping; titled FTM-100DR/DE",
+      "flags": []
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-09-26",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178530293298",
+      "source": "ebay",
+      "notes": "+$8.08 shipping",
+      "flags": []
+    }
+  ]
+}
