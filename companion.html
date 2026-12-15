@@ -2406,6 +2406,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             var hz = Math.round(parseFloat(freqKhz) * 1000);
             if (!isFinite(hz) || hz < 100000 || hz > 1300000000) return;
             var mode = rigModeFor(modeStr, hz);
+            /* Leo's rule (2026-12-14): a spot that names no mode takes its band's
+               default phone mode, LSB under 10 MHz and USB above; a spot naming
+               FT8, CW or RTTY always wins over the default. HF only: above 54 MHz
+               a modeless spot stays frequency-only. */
+            if (!mode && hz < 54000000) mode = hz < 10000000 ? 'LSB' : 'USB';
             var url = 'hrb://tune?freq=' + hz + (mode ? '&mode=' + mode : '') + '&rig=1';
             var a = document.createElement('a');
             a.href = url;
