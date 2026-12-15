@@ -947,6 +947,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <label><input type="checkbox" id="mapGrayToggle" checked /> Grayline</label>
           <label><input type="checkbox" id="mapDxToggle" /> DX spots</label>
           <label><input type="checkbox" id="mapSatToggle" /> Satellites</label>
+          <label title="With the free HRB Rig Bridge helper running with OmniRig, clicking a POTA or DX spot also tunes your rig"><input type="checkbox" id="rigControlToggle" /> Rig control</label>
           <label><input type="checkbox" id="mapBoltToggle" checked /> Lightning</label>
           <label><input type="checkbox" id="mapGridToggle" /> Grid squares</label>
           <label><input type="checkbox" id="mapZoneToggle" /> Zones</label>
@@ -2376,6 +2377,50 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             renderPota();
           }).catch(function () { potaSpots = []; renderPota(); });
         }
+        /* Rig control (Leo approved 2026-12-14): when the Rig control tick is on,
+           working a POTA or DX spot also sends a tune link to the HRB Rig Bridge
+           helper (hrb:// protocol, OmniRig). Off by default, remembered on this
+           device. Fully wrapped: without the helper, or with the tick off, the
+           page behaves exactly as it always has. */
+        function rigControlOn() {
+          var t = $('rigControlToggle');
+          return !!(t && t.checked);
+        }
+        function rigModeFor(m, hz) {
+          if (!m) return '';
+          var up = String(m).toUpperCase();
+          if (up === 'CW') return 'CW';
+          if (up === 'USB') return 'USB';
+          if (up === 'LSB') return 'LSB';
+          if (up === 'SSB') return hz < 10000000 ? 'LSB' : 'USB';
+          if (up === 'FM') return 'FM';
+          if (up === 'AM') return 'AM';
+          if (up === 'FT8' || up === 'FT4' || up === 'RTTY' || up === 'PSK31' || up === 'DIG') return 'DIG';
+          return '';
+        }
+        function rigTune(freqKhz, modeStr) {
+          try {
+            if (!rigControlOn()) return;
+            var hz = Math.round(parseFloat(freqKhz) * 1000);
+            if (!isFinite(hz) || hz < 100000 || hz > 1300000000) return;
+            var mode = rigModeFor(modeStr, hz);
+            var url = 'hrb://tune?freq=' + hz + (mode ? '&mode=' + mode : '') + '&rig=1';
+            var a = document.createElement('a');
+            a.href = url;
+            a.style.display = 'none';
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(function () { if (a.parentNode) a.parentNode.removeChild(a); }, 2000);
+          } catch (e) {}
+        }
+        (function () {
+          var t = $('rigControlToggle');
+          if (!t) return;
+          try { t.checked = localStorage.getItem('hrb.rigControl.v1') === '1'; } catch (e) {}
+          t.addEventListener('change', function () {
+            try { localStorage.setItem('hrb.rigControl.v1', t.checked ? '1' : '0'); } catch (e) {}
+          });
+        })();
         function potaWorkSpot(sp) {
           if (!sp || !sp.activator) return;
           if (editingId) resetFormForNext();
@@ -2395,6 +2440,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           if (MAP) MAP.contact(sp.latitude, sp.longitude, sp.activator + (sp.reference ? ' · ' + sp.reference : ''));
           gc('companion-pota-spot');
           lookup(sp.activator);
+          rigTune(sp.frequency, mode);
         }
         $('potaList').addEventListener('click', function (e) {
           var t = e.target;
@@ -2552,6 +2598,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           }
           gc('companion-dx-spot');
           lookup(sp.dxcall);
+          rigTune(sp.freqKhz, mode);
         }
         function dxSetEnabled(on) {
           if (on) {
