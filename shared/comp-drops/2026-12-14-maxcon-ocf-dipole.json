@@ -1,0 +1,25 @@
+{
+  "model": "Maxcon OCF dipole",
+  "slug": "maxcon-ocf-dipole",
+  "searched_at": "2026-12-14T18:56:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"Maxcon OCF dipole\" (sold + completed, page 1 only, signed in as Leo, no challenge). 1 kept, median 47.95; thin (fewer than 3). Only 1 comp - thin. 0 Best offer accepted, 0 parts-only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787035",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 47.95,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178517039749",
+      "source": "ebay",
+      "notes": "Pre-Owned; auction final bid; title \"Ham Radio OCF Dipole Antenna Maxcon Model 3K80\". Ad names no model number (6/10/12/17/20/40/80 m, 3000 W PEP) so match to 3K80 is not confirmed; shipping shown $8.30",
+      "flags": []
+    }
+  ]
+}
