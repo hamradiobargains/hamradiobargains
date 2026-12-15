@@ -1,0 +1,19 @@
+{
+  "model": "Yaesu FT-767GX",
+  "slug": "yaesu-ft-767gx",
+  "searched_at": "2026-12-14T19:40:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search drop 2026-12-14-missed-search.json: visitor typed 'ft-767'. The only Yaesu FT-767 transceiver is the FT-767GX, so priced as that model. eBay sold searches 'yaesu ft-767' and 'yaesu ft-767gx' (sold+completed, 60/page) returned the same exact-match set of 9 sales. Excluded as Best Offer accepted (price paid unknown): 206591164900 ($350), 206540405849 ($400). Excluded as a multi-radio station bundle (FL-7000 + FT-767GX + FT-736R + mics + module) where the FT-767GX price can't be separated: 227604989201 ($1,300). Excluded as option modules/boards, not the radio: FEX-767 2m module 287774521794, FEX-767-7B 70cm module 287774696945, FEX-767 module 198172769511, lot of 2 FEX-767-2M modules 128078171585, transverter extender board kit 223241477846. Excluded as parts-only: Local board 168761382220. Only 1 genuine comp: low confidence.",
+  "comps": [
+    {
+      "price": 455.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-owned; includes antenna tuner, AM/FM",
+      "url": "https://www.ebay.com/itm/306876745459",
+      "source": "ebay",
+      "notes": "Listed 'or Best Offer', no 'Best offer accepted' tag, sold at list price; +$54.33 shipping",
+      "flags": []
+    }
+  ]
+}
