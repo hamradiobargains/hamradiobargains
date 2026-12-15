@@ -2395,7 +2395,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           if (up === 'SSB') return hz < 10000000 ? 'LSB' : 'USB';
           if (up === 'FM') return 'FM';
           if (up === 'AM') return 'AM';
-          if (up === 'FT8' || up === 'FT4' || up === 'RTTY' || up === 'PSK31' || up === 'DIG') return 'DIG';
+          if (up === 'RTTY') return 'DIG';
+          /* FT8 and its kin run USB on HF; OmniRig's DIG lands on the IC-7300's RTTY position (Leo's bench catch, 2026-12-14), so data spots send USB and only a true RTTY spot sends DIG. */
+          if (up === 'FT8' || up === 'FT4' || up === 'PSK31' || up === 'SSTV' || up === 'DIG') return 'USB';
           return '';
         }
         function rigTune(freqKhz, modeStr) {
