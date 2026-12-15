@@ -1,0 +1,8 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-15",
+  "ran_at": "2026-12-15T05:53:16-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since prior eham drop ran_at 2026-12-14T05:52:36-05:00 (highest ad then 630011). 1 eHam page load (classifieds index page 1, browsing as Guest/signed out, no challenge). Newest public ad is still 630011 (posted 2026-12-13); every ad on page 1 (630011-630000) predates the window and was already covered by the 2026-12-14 run, so page 2 was not loaded. Zero new listings, no comp searches. eHam stats box shows 'Ads Posted last 24 Hours: 6' while no public ad is newer than 2026-12-13 - likely ads not yet publicly listed (e.g. pending approval); not opened, not dropped. Ads 629983-629991 flagged as not covered in the 2026-12-14 notes remain unscanned (outside this run's page-1-or-2 scope).",
+  "listings": []
+}
