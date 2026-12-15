@@ -1,0 +1,27 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-14T18:56:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"Elecraft K3/100\" (sold + completed, page 1 only, signed in as Leo, no challenge). 1 kept, median 1650.00; thin (fewer than 3). Excluded: 1 Best offer accepted (327448594086 $1,199 K3/100 KPA3, Nov 16); 1 parts/repair (198772848023 $800, Nov 5, \"has problems, sold for repair\", Parts Only). Thin: 1 kept comp. Search returned only 3 results; ledger (K3/100, 2026-11-09, count 16) is older than 30 days but is a larger sample. Ad is a K3/100F s/n 8180 with options (KAT3-F, KTCX03-1-F, KBPF3, KXV3A, K3SSKT-F, KDVR3, 400HZ/1.8K/2.8K/6K/13K filters). Ledger K3/100 (2026-11-09, count 16, median 1199.49) is 35 days old so a fresh search was run.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787105",
+    "site": "qth",
+    "ask": 1600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1650,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "Pre-Owned; fixed price \"or Best Offer\" (not marked accepted); title \"Elecraft K3/100 High Perf 160-6m Transceiver # 3924 100 Watt - LOADED\"; shipping shown $80.00",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
