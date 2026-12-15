@@ -1,0 +1,61 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-14T18:56:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"Yaesu FT-991\" (sold + completed, page 1 only, signed in as Leo, no challenge). 5 kept, median 776.66.  Named extra from the task prompt: QTH ad 1783910 (Yaesu \"991\", $600 firm) treated as the ORIGINAL FT-991 per the prompt ruling; ad was gone when checked (\"The ad number you specified, 1783910, is no longer in our system\"). Search was \"Yaesu FT-991\"; page 1 returned 61 results of which about 50 are FT-991A titles (excluded; FT-991A is a different radio and is not filed here). Kept only titles reading FT-991 (not FT-991A). Excluded: 318849980696 $900 \"Yaesu FT-991M HF 6M 2M 70CM ... Japan Model\" (FT-991M variant, not the plain FT-991); 192037858843 manual $17.95; 386411316648 GPS $62.70; 353073632221 PC linker cable $64.91; 386551145957 FT4800 $249.99. 0 Best offer accepted among kept, 0 parts-only. Kept set matches the ledger YAESU FT-991 (2026-12-03, count 5, median 776.66).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 990,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "Pre-Owned; fixed price; title \"YAESU FT-991 HF/50/144/430MHz All Mode Transceiver Whith Manuals\"; shipping shown $39.99",
+      "flags": []
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "Pre-Owned; auction, 25 bids; title \"YAESU FT-991 HF/50/144/430MHz All Mode Transceiver Whith Manuals\"; shipping shown $139.86",
+      "flags": []
+    },
+    {
+      "price": 586,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128169070600",
+      "source": "ebay",
+      "notes": "Pre-Owned; auction; title \"Yaesu ft-991 hf ham radio transceiver\"; shipping shown $45.00",
+      "flags": []
+    },
+    {
+      "price": 650,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800686253602",
+      "source": "ebay",
+      "notes": "Pre-Owned; fixed price \"or Best Offer\" (not marked accepted); seller shows 1 feedback; title \"YAESU FT-991 HF/50/144/430MHz All Mode Transceiver Whith Manuals\"; shipping shown $20.27",
+      "flags": []
+    },
+    {
+      "price": 782.13,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227509624770",
+      "source": "ebay",
+      "notes": "Pre-Owned; title \"2016 Yaesu American Version Model FT-991 UHF VHF HF Transceiver Working\"; shipping shown $30.00",
+      "flags": []
+    }
+  ]
+}
