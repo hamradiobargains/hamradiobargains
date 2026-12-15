@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FTDX10",
+  "slug": "yaesu-ftdx10",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 1017.5, count 20, ledger date 2026-11-30 — ledger hit — individual sales behind the median are not auditable from this file. Triggering ad 1787194 Yaesu FTdx-10, $1020 plus shipping (amount not stated; recorded 0), 'Excellent. In original box looks as new.'",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787194",
+    "site": "qth",
+    "ask": 1020,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 1017.5,
+    "low": 790.0,
+    "high": 1698.88,
+    "count": 20,
+    "date": "2026-11-30"
+  }
+}
