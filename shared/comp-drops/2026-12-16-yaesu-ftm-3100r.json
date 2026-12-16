@@ -1,0 +1,34 @@
+{
+  "model": "Yaesu FTM-3100R",
+  "slug": "yaesu-ftm-3100r",
+  "searched_at": "2026-12-16T17:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin — 2 comps. eBay sold search \"Yaesu FTM-3100R\", page 1. Dropped 4 best-offer-accepted. No parts-only. With only 2 kept the half/1.5x rule flags both as OUTLIER ($167.96 open-box vs $49.98 auction).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/267874386757",
+    "site": "ebay",
+    "ask": 155.0,
+    "shipping": 8.03
+  },
+  "comps": [
+    {
+      "price": 167.96,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178542470494",
+      "source": "ebay",
+      "notes": "OUTLIER: $167.96 vs $49.98 for the other comp. Title \"FTM3100RE OPEN BOX\". Buy It Now (struck-through $199.95). Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 49.98,
+      "sold_date": "2026-09-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147563883400",
+      "source": "ebay",
+      "notes": "OUTLIER: $49.98 vs $167.96 for the other comp. Auction, 3 bids. Shipping $15.00.",
+      "flags": []
+    }
+  ]
+}
