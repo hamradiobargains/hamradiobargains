@@ -1,0 +1,50 @@
+{
+  "model": "Icom IC-9100",
+  "slug": "icom-ic-9100",
+  "searched_at": "2026-12-16T14:58:58-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1, signed in; results-matching-fewer-words section ignored. Dropped 2 best-offer-accepted (327401891358 $1,499.99; 128088680339 $1,440.00). Dropped 1 parts-only (237188901555 $444, for parts or repair). Left out 1 accessory (FL-430/FL-431 filter). OUTLIER: $2,916.61 (Japan seller, TX modified, EME) vs ~$1,575 for the rest. Thin: 3 comps.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787216",
+    "site": "qth",
+    "ask": 1200.0,
+    "shipping": 45.0
+  },
+  "comps": [
+    {
+      "price": 2916.61,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366624432622",
+      "source": "ebay",
+      "notes": "OUTLIER: $2,916.61 vs ~$1,575 for the rest; title 'HF 430MHz 100W EME D-STAR ... TX Modified'; located in Japan; +$200.00 delivery",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 1447.0,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840129007161",
+      "source": "ebay",
+      "notes": "title: D-STAR + FL-431 FILTER + BOX; free delivery",
+      "flags": [
+        "option_installed",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1700.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267803207692",
+      "source": "ebay",
+      "notes": "or Best Offer listing (not best-offer-accepted); title: W/ D-STAR MODULE; +$110.00 delivery",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
