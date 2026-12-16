@@ -1,0 +1,218 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-15",
+  "ran_at": "2026-12-15T18:46:39-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-15 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-14-extras.json, ran_at 2026-12-14T18:46:26-05:00): 2026-12-15-eham.json (05:53; zero new listings, no extras), 2026-12-15-qth.json (14:52; extras list), 2026-12-15-ebay.json (17:59; one over-cap pick named without an item number: Hustler RM-17 resonator - not workable, not carried). Previous extras drop listed no CARRIED OVER and no BACKLOG CARRY. Queue (19): the named extra QTH 1783910 (Yaesu '991', $600 firm, added by the task prompt, treated as the ORIGINAL FT-991, comps filed under 'Yaesu FT-991' only) first, then the 18 QTH extras from the 12-15 qth drop in listed order (1787194, 1787198, 1787171, 1787170, 1787138, 1787202, 1787150, 1787160, 1787159, 1787197, 1787206, 1787180, 1787178, 1787179, 1787177, 1787187, 1787186, 1787185). Worked (triaged): 19. Live 18, gone 1 (1783910, 'no longer in our system'; it was already in dropped-urls.json from the 12-14 run, so it is not appended again). Ledger hits, no search: 3 (Yaesu FTDX10 median 1017.5 count 20 2026-11-30 for 1787194; Kenwood TS-870S median 677.77 count 5 2026-11-16 for 1787171; Icom IC-7800 median 3799.95 count 3 2026-11-23 for 1787187). eBay sold searches used 15 of 15: Yaesu FT-991 (5 kept; the ad was gone, search run as the prompt instructed even though the ledger had a hit), Yaesu M-1 (5), Flex Aurora AU-520M (0), Mirage B-320-G (0), Atlas 350XL (0), Collins KWM-2 (1, thin), Yaesu FC-20 (6), Ten-Tec 307 speaker (2, thin), Icom IC-R9500 (0), Icom IC-746 (8), Heil Heritage (0, only BOA sales), Yaesu MD-100A8X (32), Astatic D-104 with T-UG8 (42), Yaesu FT-920 (7), Kenwood TS-950SDX (1, thin). 18 comp files written (15 search + 3 ledger), including empty-comps files for the 0-result searches. Skipped, not comped: 1787159 (Hustler POTA bundle, no single model). Not comped, 0 sold comps: 1787170, 1787138, 1787202, 1787206, 1787178. Cross-posts: none (1787185/86/87 are three different radios from the same seller UT5RP in Ukraine; 1787177/78/79 are three different mics from WA8ZLQ; 1787194 and 1787206 are K8SU). Outliers (kept and flagged OUTLIER in their files): Ten-Tec 307 speaker 206742819049 (180.00) and 287666995599 (85.00) against each other; Yaesu MD-100A8X 397591836409 (189.00, date shown as JUN 1) and 840166161233 (30.00, Open Box, or Best Offer); Astatic D-104 7 flagged (see file). Condition wording verbatim in work_flag: 1787202 (readout stuck, about 7 W output), 1787150 (selling for parts due to age of radio - UNCERTAIN), 1787180 (parts or repair, no HF output), 1787185 (7 MHz band no transmit). No transmit-modification wording seen in any of the 18 ads. UNCERTAIN / caveats: 1787180 comps are working-unit sales (not like-for-like); 1787177 D-104 comps are wide-ranging and not all titles say amplified; 1787171 title says TS-870F but body says TS-870S and the ledger median is radio-only while the ad is a bundle; 1787150 KWM-2 has 1 comp (KWM-2A kept separate; the comp includes a 516F-2 power supply); 1787185 TS-950SDX 1 comp; 1787187/86/85 are Ukraine-based listings with shipping by Nova Poshta/post and cost not stated (facts only; no judgment made). The ledger also holds a separate 'YAESU FT-991 (ORIGINAL, NOT FT-991A)' entry (count 3, 2026-11-11); this run's 5-comp FT-991 file matches the 'YAESU FT-991' entry (median 776.66, 2026-12-03). Method: QTH ads read same-origin in Leo's Chrome (fetched, not navigated, about 4.5 s apart; 1783910 opened once); eBay sold searches loaded one at a time in Chrome signed in as 'Hi Leo', page 1 only, well over 15 s apart, no challenge or CAPTCHA seen; eHam not opened; no seller contacted. Comp-file searched_at values are the file-build time. found_at = date of the source drop that named the extra (2026-12-14 for 1783910, the 2026-12-15 qth drop date for the rest). Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (named extra; treated as ORIGINAL FT-991)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live ('The ad number you specified, 1783910, is no longer in our system'). Ask $600 firm as recorded earlier. Treated as the ORIGINAL FT-991 per task prompt. comps: yaesu-ft-991, 5 kept, median 776.66 (search run despite the ad being gone, as instructed). Judge against FT-991 comps only, never FT-991A.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787194",
+      "site": "qth",
+      "title": "Yaesu FTdx-10",
+      "price": 1020,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Excellent. In original box looks as new.' $1020 plus shipping (amount not stated). ledger hit: comps yaesu-ftdx10 (median 1017.5, count 20, ledger 2026-11-30).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787198",
+      "site": "qth",
+      "title": "Yaesu M-1 deluxe base microphone",
+      "price": 498,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'like new Yaesu M-1 deluxe base microphone. Comes with all factory items and box' $498 (shipping not stated). comps: yaesu-m-1, 5 kept, median 487.70",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787171",
+      "site": "qth",
+      "title": "Kenwood TS-870S HF Transceiver bundle (ad title says TS-870F)",
+      "price": 1000,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'All items are in excellent condition.' Bundle: hand mic, power cord, PS430 power supply with OEM cable, SP930 speaker, manual, S/N 70800012; $1000 plus shipping from 94659 Port Costa, CA (amount not stated). Title says TS-870F, body says TS-870S. ledger hit: comps kenwood-ts-870s (median 677.77, count 5, ledger 2026-11-16; radio alone).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787170",
+      "site": "qth",
+      "title": "Flex Radio Aurora AU-520M with GPSDO and SmartSDR+ (Early Access license to June 2027)",
+      "price": 8750,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. Purchased June 2026, 'non-smoking shack', warranty transferable for $99 payable by buyer; $8,750.00 plus shipping and insurance (amount not stated); payment wording: PayPal + fee, Zelle, USPO Money Order, bank wire. not comped: 0 sold comps found (slug flexradio-aurora-au-520m, empty comps file written).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787138",
+      "site": "qth",
+      "title": "Mirage B-320-G 200 watt 2 m amp",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'As new, very lightly used.' $400 shipped CONUS. not comped: 0 sold comps found (slug mirage-b-320-g, empty comps file written).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787202",
+      "site": "qth",
+      "title": "Atlas 350XL HF transceiver + power supply",
+      "price": 225,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Rare find, only 900 or so made. RX works great. 2 issues need fixed: Digital readout stuck on 80405.0, tuning via VFO knob works as it should. Power output around 7 watts, all bands.' Includes heavy-duty power supply with speaker and clock, #305 VFO; ships in 2 boxes; $225 + ship (amount not stated). not comped: 0 sold unit comps (slug atlas-350xl, empty comps file written).",
+      "work_flag": "RX works great. 2 issues need fixed: Digital readout stuck on 80405.0, tuning via VFO knob works as it should. Power output around 7 watts, all bands.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787150",
+      "site": "qth",
+      "title": "Collins KWM2 (S/N 12319)",
+      "price": 750,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Verified that rcvr and tnx work on all bands. All Tubes are USA made and check good including finals. Replaced can electrolytics and C102 and C264.' $750 picked up or packed free and shipped (shipping cost not itemized). UNCERTAIN: seller also writes 'selling for parts due to age of radio'. comps: collins-kwm-2, 1 kept, median 750.00 (THIN; KWM-2A kept separate).",
+      "work_flag": "The radio operates 100% but I am selling for parts due to age of radio (UNCERTAIN wording; seller also says rcvr and tnx verified on all bands)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787160",
+      "site": "qth",
+      "title": "Yaesu FC-20 Auto Tuner",
+      "price": 135,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Working Yaesu FC-20. Has some scratches on the front and top where I put my FT-857 - overall in good condition. Comes with control cable and small RF jumper.' $135 shipped CONUS only. comps: yaesu-fc-20, 6 kept, median 164.97",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787159",
+      "site": "qth",
+      "title": "Hustler mobile antenna POTA setup (54 in foldover mast, ball mount, spring, resonators RM75/40/20/17/15/10-S)",
+      "price": 140,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Full Hustler Mobile setup ... spring (Brand New)'. $140 shipped CONUS. not comped: multi-part antenna bundle with no single model to comp; the eBay Hustler RM-17 resonator extra named in the 12-15 ebay drop has no item number and could not be worked.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787197",
+      "site": "qth",
+      "title": "Ten-Tec model 307 Speaker",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'As New.' $120 shipped USA only. comps: ten-tec-307-speaker, 2 kept, median 132.50 (THIN; the two comps are far apart, flagged OUTLIER).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787206",
+      "site": "qth",
+      "title": "Icom R-9500",
+      "price": 6495,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Top of the line receiver.' $6495 plus shipping (amount not stated). not comped: 0 receiver sales found (slug icom-ic-r9500, empty comps file written).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787180",
+      "site": "qth",
+      "title": "Icom IC-746 non-Pro, parts or repair",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Nice ic-746 non pro Works great on 2 meter no output power on hf Prob easy fix' $300 u ship, 'No paypal'. comps: icom-ic-746, 8 kept, median 474.50 (working-unit comps, not like-for-like for a non-working radio).",
+      "work_flag": "parts or repair; Works great on 2 meter no output power on hf; Prob easy fix",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787178",
+      "site": "qth",
+      "title": "HEIL 'the Heritage' Microphone",
+      "price": 79,
+      "shipping": 8.99,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Beautiful Chrome Finish, Very Good Condition. Includes Orig Box and Amphenol to 1/4 inch Cable.' $79 + $8.99 shipping. not comped: 0 non-BOA sold comps (slug heil-heritage-microphone, empty comps file written; the only two matching sales were Best-offer-accepted).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787179",
+      "site": "qth",
+      "title": "Yaesu MD-100 A8X Microphone",
+      "price": 79,
+      "shipping": 8.99,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Nice Shape. Includes 8 pin Cable. Also has Modular Jack on Back' $79.00 + $8.99 shipping. comps: yaesu-md-100a8x, 32 kept, median 125.50",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787177",
+      "site": "qth",
+      "title": "D-104 Mic w/ T-UG8 Stand, Amplified",
+      "price": 59,
+      "shipping": 8.99,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. 'Decent shape D-104 lollipop Microphone with T-UG8 Stand, Amplifier in Base. Has 4 pin cable end but you can rewire.' $59.00 + $8.99 shipping. comps: astatic-d-104-t-ug8, 42 kept, median 49.97 (wide spread, see comp file notes).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787187",
+      "site": "qth",
+      "title": "Icom IC-7800 1.8-50MHz with SM-20 microphone",
+      "price": 3500,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. Seller (UT5RP, Ukraine): 'During operation, no problems were found, everything works clearly and without failures both for reception and transmission.' $3500 for transceiver and SM-20; contact by e-mail/phone/Viber; shipping method and cost not stated. ledger hit: comps icom-ic-7800 (median 3799.95, count 3, ledger 2026-11-23, thin).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787186",
+      "site": "qth",
+      "title": "Yaesu FT-920 0.1-30 and 50MHz (S/N 2H580148)",
+      "price": 950,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. Seller (UT5RP, Ukraine): 'in perfect condition with microphone and power cable in fully working condition for about 950$US, but price maybe yours, offer without hesitation'; shipment by Nova Poshta with insurance for the full cost (cost not stated). comps: yaesu-ft-920, 7 kept, median 700.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787185",
+      "site": "qth",
+      "title": "Kenwood TS950SDX",
+      "price": 1600,
+      "shipping": 0,
+      "found_at": "2026-12-15",
+      "condition_notes": "live. Seller (UT5RP, Ukraine): 'perfect condition except 7Mc band which works only for RX and no transmitt, will sell with this defect for about 1600$US, but price maybe yours, offer without hesitation'; shipment via post (cost not stated). comps: kenwood-ts-950sdx, 1 kept, median 1200.00 (THIN, 1 comp).",
+      "work_flag": "perfect condition except 7Mc band which works only for RX and no transmitt, will sell with this defect",
+      "seller_feedback": ""
+    }
+  ]
+}
