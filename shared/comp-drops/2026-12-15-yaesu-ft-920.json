@@ -1,0 +1,81 @@
+{
+  "model": "Yaesu FT-920",
+  "slug": "yaesu-ft-920",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-920' page 1: 7 kept (median 700.00), solid. Ledger entry was stale (2026-11-02). Best-offer-accepted dropped: 3 (178386917587 600.00, 117455422600 539.99 also Parts Only, 237015086111 750.00). Parts-only dropped: 1 (the 539.99 above). Excluded: boards, TCXO-7, cords, SP-8 speaker. Ad 1787186: 'about 950$US, but price maybe yours, offer without hesitation', 'in perfect condition ... fully working', shipping by Nova Poshta with insurance for the full cost (cost not stated; recorded 0); seller UT5RP, same seller as 1787187 and 1787185.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787186",
+    "site": "qth",
+    "ask": 950,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 579.0,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287724951205",
+      "source": "ebay",
+      "notes": "title: with Manual; shown shipping $24.08",
+      "flags": []
+    },
+    {
+      "price": 719.0,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407080663259",
+      "source": "ebay",
+      "notes": "shown shipping $50.00",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336847488208",
+      "source": "ebay",
+      "notes": "title: with Manual; shown shipping $42.75",
+      "flags": []
+    },
+    {
+      "price": 750.94,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307204166674",
+      "source": "ebay",
+      "notes": "title ends (6356); no shipping shown",
+      "flags": []
+    },
+    {
+      "price": 525.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227549439018",
+      "source": "ebay",
+      "notes": "shown shipping $139.70",
+      "flags": []
+    },
+    {
+      "price": 750.0,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158247266669",
+      "source": "ebay",
+      "notes": "shown shipping $93.05",
+      "flags": []
+    },
+    {
+      "price": 695.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278371765874",
+      "source": "ebay",
+      "notes": "title: WORKING + INRAD CW, AM and 10.. filters; shown shipping $55.14",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
