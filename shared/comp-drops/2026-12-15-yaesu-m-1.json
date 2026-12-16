@@ -1,0 +1,65 @@
+{
+  "model": "Yaesu M-1",
+  "slug": "yaesu-m-1",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu m-1 microphone' page 1: 5 kept (median 487.70), all listed Brand New with shown shipping $75-$129 (several look like Japan-shipped listings); the QTH ad is 'like new' with box. Ledger entry was stale (2026-10-12). Excluded: Sanken CS-M1 microphones 307179038883 (BOA 800.00) and 257784564500 (700.00), different product. Best-offer-accepted dropped: 0 (of Yaesu M-1). Parts-only: 0. Possible duplicate pair 366206816373 / 188311052862 (same price, same shipping, one day apart) flagged.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787198",
+    "site": "qth",
+    "ask": 498,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 487.7,
+      "sold_date": "2026-12-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/366206816373",
+      "source": "ebay",
+      "notes": "same price and near-identical title as 188311052862; shown shipping $100.00",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 487.7,
+      "sold_date": "2026-12-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/188311052862",
+      "source": "ebay",
+      "notes": "shown shipping $100.00",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 464.56,
+      "sold_date": "2026-11-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/135377324104",
+      "source": "ebay",
+      "notes": "shown shipping $80.00",
+      "flags": []
+    },
+    {
+      "price": 464.84,
+      "sold_date": "2026-11-11",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307007437623",
+      "source": "ebay",
+      "notes": "shown shipping $129.00",
+      "flags": []
+    },
+    {
+      "price": 489.99,
+      "sold_date": "2026-11-03",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/235552168819",
+      "source": "ebay",
+      "notes": "shown shipping $75.00",
+      "flags": []
+    }
+  ]
+}
