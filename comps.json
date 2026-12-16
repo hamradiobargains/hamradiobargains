@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:53:38+00:00",
+ "updated": "2026-12-16T13:53:48+00:00",
  "source": "HamRadioBargains sold-comp ledger \u2014 genuine sold listings from eHam, QTH, eBay and site deals, plus the eHam comp archive. Prices are asking prices at sale; best offers may differ.",
  "models": {
   "4O3A ANTENNA GENIUS 8X2": {
@@ -1002,6 +1002,24 @@
     }
    ]
   },
+  "ASTATIC D-104 WITH T-UG8 STAND": {
+   "latest": {
+    "date": "2026-12-08",
+    "median": 49.97,
+    "low": 30.0,
+    "high": 90.0,
+    "count": 40
+   },
+   "history": [
+    {
+     "date": "2026-12-08",
+     "median": 49.97,
+     "low": 30.0,
+     "high": 90.0,
+     "count": 40
+    }
+   ]
+  },
   "ASTRON RS-12A": {
    "latest": {
     "date": "2026-11-25",
@@ -1670,6 +1688,24 @@
      "median": 521.0,
      "low": 521.0,
      "high": 521.0,
+     "count": 1
+    }
+   ]
+  },
+  "COLLINS KWM-2": {
+   "latest": {
+    "date": "2026-12-07",
+    "median": 750.0,
+    "low": 750.0,
+    "high": 750.0,
+    "count": 1
+   },
+   "history": [
+    {
+     "date": "2026-12-07",
+     "median": 750.0,
+     "low": 750.0,
+     "high": 750.0,
      "count": 1
     }
    ]
@@ -5557,11 +5593,11 @@
   },
   "ICOM IC-746": {
    "latest": {
-    "date": "2026-11-07",
-    "median": 525.0,
+    "date": "2026-12-02",
+    "median": 449.99,
     "low": 337.0,
-    "high": 550.0,
-    "count": 3
+    "high": 595.0,
+    "count": 9
    },
    "history": [
     {
@@ -5570,6 +5606,13 @@
      "low": 337.0,
      "high": 550.0,
      "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "median": 449.99,
+     "low": 337.0,
+     "high": 595.0,
+     "count": 9
     }
    ]
   },
@@ -6703,11 +6746,11 @@
   },
   "ICOM ID-52A": {
    "latest": {
-    "date": "2026-11-01",
-    "median": 399.99,
-    "low": 325.0,
+    "date": "2026-12-13",
+    "median": 350.0,
+    "low": 298.93,
     "high": 450.0,
-    "count": 5
+    "count": 9
    },
    "history": [
     {
@@ -6723,6 +6766,13 @@
      "low": 325.0,
      "high": 450.0,
      "count": 5
+    },
+    {
+     "date": "2026-12-13",
+     "median": 350.0,
+     "low": 298.93,
+     "high": 450.0,
+     "count": 9
     }
    ]
   },
@@ -9447,11 +9497,11 @@
   },
   "KENWOOD TS-950SDX": {
    "latest": {
-    "date": "2026-09-16",
-    "median": 1917.99,
-    "low": 1917.99,
+    "date": "2026-12-12",
+    "median": 1558.99,
+    "low": 1200.0,
     "high": 1917.99,
-    "count": 1
+    "count": 2
    },
    "history": [
     {
@@ -9460,6 +9510,13 @@
      "low": 1917.99,
      "high": 1917.99,
      "count": 1
+    },
+    {
+     "date": "2026-12-12",
+     "median": 1558.99,
+     "low": 1200.0,
+     "high": 1917.99,
+     "count": 2
     }
    ]
   },
@@ -10135,6 +10192,24 @@
      "low": 49.99,
      "high": 100.0,
      "count": 2
+    }
+   ]
+  },
+  "MFJ MFJ-4225MV": {
+   "latest": {
+    "date": "2026-12-08",
+    "median": 79.97,
+    "low": 55.0,
+    "high": 100.0,
+    "count": 6
+   },
+   "history": [
+    {
+     "date": "2026-12-08",
+     "median": 79.97,
+     "low": 55.0,
+     "high": 100.0,
+     "count": 6
     }
    ]
   },
@@ -12437,6 +12512,24 @@
     }
    ]
   },
+  "TEN-TEC 307 SPEAKER": {
+   "latest": {
+    "date": "2026-12-04",
+    "median": 132.5,
+    "low": 85.0,
+    "high": 180.0,
+    "count": 2
+   },
+   "history": [
+    {
+     "date": "2026-12-04",
+     "median": 132.5,
+     "low": 85.0,
+     "high": 180.0,
+     "count": 2
+    }
+   ]
+  },
   "TEN-TEC 405": {
    "latest": {
     "date": "2026-09-09",
@@ -13084,6 +13177,24 @@
     }
    ]
   },
+  "VECTRONICS VC-300DLP": {
+   "latest": {
+    "date": "2026-11-21",
+    "median": 90.0,
+    "low": 60.0,
+    "high": 119.95,
+    "count": 5
+   },
+   "history": [
+    {
+     "date": "2026-11-21",
+     "median": 90.0,
+     "low": 60.0,
+     "high": 119.95,
+     "count": 5
+    }
+   ]
+  },
   "VGC VR-N76": {
    "latest": {
     "date": "2026-10-11",
@@ -13507,6 +13618,24 @@
      "low": 200.0,
      "high": 260.0,
      "count": 2
+    }
+   ]
+  },
+  "YAESU FC-20": {
+   "latest": {
+    "date": "2026-11-27",
+    "median": 154.0,
+    "low": 139.95,
+    "high": 199.0,
+    "count": 4
+   },
+   "history": [
+    {
+     "date": "2026-11-27",
+     "median": 154.0,
+     "low": 139.95,
+     "high": 199.0,
+     "count": 4
     }
    ]
   },
@@ -14764,11 +14893,11 @@
   },
   "YAESU FT-757GX II": {
    "latest": {
-    "date": "2026-08-24",
-    "median": 362.5,
+    "date": "2026-10-28",
+    "median": 387.5,
     "low": 299.99,
     "high": 475.0,
-    "count": 4
+    "count": 6
    },
    "history": [
     {
@@ -14777,6 +14906,13 @@
      "low": 299.99,
      "high": 475.0,
      "count": 4
+    },
+    {
+     "date": "2026-10-28",
+     "median": 387.5,
+     "low": 299.99,
+     "high": 475.0,
+     "count": 6
     }
    ]
   },
@@ -15414,11 +15550,11 @@
   },
   "YAESU FT-920": {
    "latest": {
-    "date": "2026-11-02",
-    "median": 720.0,
+    "date": "2026-12-08",
+    "median": 719.0,
     "low": 525.0,
     "high": 775.19,
-    "count": 7
+    "count": 9
    },
    "history": [
     {
@@ -15427,6 +15563,13 @@
      "low": 525.0,
      "high": 775.19,
      "count": 7
+    },
+    {
+     "date": "2026-12-08",
+     "median": 719.0,
+     "low": 525.0,
+     "high": 775.19,
+     "count": 9
     }
    ]
   },
@@ -16010,11 +16153,11 @@
   },
   "YAESU FTM-100DR": {
    "latest": {
-    "date": "2026-11-13",
+    "date": "2026-12-07",
     "median": 285.0,
     "low": 249.99,
     "high": 300.0,
-    "count": 3
+    "count": 4
    },
    "history": [
     {
@@ -16030,6 +16173,13 @@
      "low": 249.99,
      "high": 300.0,
      "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "median": 285.0,
+     "low": 249.99,
+     "high": 300.0,
+     "count": 4
     }
    ]
   },
@@ -16597,11 +16747,11 @@
   },
   "YAESU MD-100A8X": {
    "latest": {
-    "date": "2026-11-24",
-    "median": 122.0,
+    "date": "2026-12-14",
+    "median": 127.5,
     "low": 80.0,
     "high": 206.39,
-    "count": 24
+    "count": 34
    },
    "history": [
     {
@@ -16610,6 +16760,13 @@
      "low": 80.0,
      "high": 206.39,
      "count": 24
+    },
+    {
+     "date": "2026-12-14",
+     "median": 127.5,
+     "low": 80.0,
+     "high": 206.39,
+     "count": 34
     }
    ]
   },
@@ -16952,11 +17109,11 @@
   },
   "YAESU VX-7R": {
    "latest": {
-    "date": "2026-11-03",
-    "median": 217.0,
-    "low": 152.5,
-    "high": 250.0,
-    "count": 10
+    "date": "2026-12-08",
+    "median": 215.0,
+    "low": 129.93,
+    "high": 275.0,
+    "count": 15
    },
    "history": [
     {
@@ -16965,6 +17122,13 @@
      "low": 152.5,
      "high": 250.0,
      "count": 10
+    },
+    {
+     "date": "2026-12-08",
+     "median": 215.0,
+     "low": 129.93,
+     "high": 275.0,
+     "count": 15
     }
    ]
   },
