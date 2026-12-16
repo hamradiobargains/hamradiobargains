@@ -1,0 +1,76 @@
+{
+  "model": "Yaesu FTM-300DR",
+  "slug": "yaesu-ftm-300dr",
+  "searched_at": "2026-12-16T17:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"Yaesu FTM-300DR\", page 1 (stopped at fewer-words section). 6 kept (titles naming FTM-300DR). Dropped 2 best-offer-accepted (FTM-300DR). Excluded 5 sales titled only \"FTM-300D\" (identity not certain; 3 of those were best-offer-accepted anyway) and 4 accessories (case, control panel, GPS, cable). No parts-only. No outliers. 287789890545 is the same seller and same $425.99 price as the trigger listing — possibly the same unit relisted.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/287801983908",
+    "site": "ebay",
+    "ask": 425.99,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 375.0,
+      "sold_date": "2026-12-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880203120956",
+      "source": "ebay",
+      "notes": "Or Best Offer (not accepted). Shipping $9.49.",
+      "flags": []
+    },
+    {
+      "price": 425.99,
+      "sold_date": "2026-12-11",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287789890545",
+      "source": "ebay",
+      "notes": "Title \"FTM-300D ... FTM-300DR\". Or Best Offer (not accepted). Free shipping. Same seller (prattric) and price as trigger listing 287801983908.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 297.01,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327418733358",
+      "source": "ebay",
+      "notes": "Auction, 8 bids. Shipping $10.00.",
+      "flags": []
+    },
+    {
+      "price": 311.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880015261054",
+      "source": "ebay",
+      "notes": "Auction, 23 bids. Title: \"(NO DC CABLE)\". Shipping $10.99. Same seller and title as 178551488361.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 270.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178551488361",
+      "source": "ebay",
+      "notes": "Auction, 19 bids. Title: \"(NO DC CABLE)\". Shipping $10.99. Same seller and title as 880015261054.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 220.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920017937334",
+      "source": "ebay",
+      "notes": "Or Best Offer (not accepted). Shipping $15.43.",
+      "flags": []
+    }
+  ]
+}
