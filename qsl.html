@@ -1212,7 +1212,7 @@ footer{border-top:1px solid var(--border);margin-top:36px;padding-top:18px;text-
   function cardLink(){
     // In the receive view the address bar already holds this card's link.
     // In the form view the link exists once "Make my card" has built it.
-    if($('formView').classList.contains('hidden')) return window.location.href;
+    if($('formView').classList.contains('hidden')) return buildLink();
     var sl = $('shareLink');
     if(sl && $('shareBox').classList.contains('show') && sl.value) return sl.value;
     return '';
@@ -1273,7 +1273,7 @@ footer{border-top:1px solid var(--border);margin-top:36px;padding-top:18px;text-
       ? 'This message carries the card link, so there is nothing to attach.'
       : 'Your email app cannot attach the card by itself: download the card image above first, then attach it to the message before you send.';
     var slr = $('shareLinkR');
-    if(slr && $('formView').classList.contains('hidden')) slr.value = window.location.href;
+    if(slr && $('formView').classList.contains('hidden')) slr.value = cardLink();
   }
   var _rpEmail = renderPreview;
   renderPreview = function(){ _rpEmail(); updateEmail(); };
