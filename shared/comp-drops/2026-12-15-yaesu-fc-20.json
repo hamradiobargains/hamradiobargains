@@ -1,0 +1,74 @@
+{
+  "model": "Yaesu FC-20",
+  "slug": "yaesu-fc-20",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu fc-20' page 1: 6 kept (median 164.97), solid. Best-offer-accepted dropped: 5 (237205662864 179.95, 900094610785 199.95 NOS, 900092393942 129.95, 307212740977 120.00, 336859149687 105.00). Parts-only dropped: 0. Excluded: control cables (377410251589, 800328815890), FT-100 bundle 278431832832 (499.99), misc. Possible duplicate pair 900138608314 / 900129712717. Ad: $135 shipped CONUS, 'some scratches on the front and top', comes with control cable and small RF jumper.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787160",
+    "site": "qth",
+    "ask": 135,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 169.95,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900138608314",
+      "source": "ebay",
+      "notes": "same title and price as 900129712717; shown shipping $21.00",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 169.95,
+      "sold_date": "2026-11-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/900129712717",
+      "source": "ebay",
+      "notes": "listed condition shown as Brand New though title says Nice; same title and price as 900138608314; shown shipping $21.00",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 199.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/389856573020",
+      "source": "ebay",
+      "notes": "shown shipping $49.00",
+      "flags": []
+    },
+    {
+      "price": 159.99,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327218056042",
+      "source": "ebay",
+      "notes": "shown shipping $34.99",
+      "flags": []
+    },
+    {
+      "price": 148.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128150749691",
+      "source": "ebay",
+      "notes": "shown shipping $40.00",
+      "flags": []
+    },
+    {
+      "price": 139.95,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188961489791",
+      "source": "ebay",
+      "notes": "free delivery shown",
+      "flags": []
+    }
+  ]
+}
