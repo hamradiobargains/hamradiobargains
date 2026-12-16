@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-16",
+  "ran_at": "2026-12-16T17:56:47-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, page 1 only (all marked NEW LISTING; window since previous ebay run 2026-12-15T17:59:08-05:00). Signed in as Leo, no challenges. Seller rule: 8 checked, 8 passed. 8 candidates (cap reached), 4 ledger hits (FT-8900R, ID-52A, IC-705, FT-710 AESS), 4 eBay sold comp searches (MFJ-1278 - ledger only has MFJ-1278B; FTM-300DR - ledger has 'YAESU FTM-300D', identity not certain; FT-901DM and FTM-3100R not in ledger). Not picked: Parts Only (Ten-Tec 570, Transel Nitro 300, Realistic PRO-2006), auctions (Raider amp, MFJ-259B, telegraph key), local-pickup-only (Kenrich Eagle 500), receivers/SDRs/scanners (National NC-190, Malahit, MLite-880, JRC NRD-515, Hallicrafters SX-96, Realistic DX-200, IC-R6), CB/10m (Galaxy DX76HP, Ranger RCI-69FFB4, Stryker SR-94HPC, RM Italy amp), accessories/parts/test gear (Larsen duplexer, Xiegu CE-19, AT-940 internal tuner unit, YC-601, SCU-17, B&W switch/dip meters, Landliner, keyer, HM-95 mic, MFJ-1702, Bird combiner, LNA, components), commercial (GE MVP, Powerwerx DB-750X 'commercial radio'), and over the 8 cap (Kenwood TH-22AT, Yaesu FT-50R untested, Icom IC-T8A untested, Icom IC-22S, Yaesu SP-901P, Kenwood VC-H1).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/880212678050",
+      "site": "ebay",
+      "title": "Yaesu FT-8900R Quad Band FM Ham Radio Transceiver w/ Box Manuals Card",
+      "price": 465.0,
+      "shipping": 60.1,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: New. Box, manuals, card. Or Best Offer. Seller does not accept returns.",
+      "work_flag": "",
+      "seller_feedback": "100% (238 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/168931696179",
+      "site": "ebay",
+      "title": "Icom ID-52A D-STAR Dual Band VHF/UHF FM Digital Bluetooth Handheld Ham Radio",
+      "price": 429.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: Used. Free shipping. Or Best Offer.",
+      "work_flag": "Seller does not accept returns (no returns on a used radio)",
+      "seller_feedback": "100% (96 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267874482714",
+      "site": "ebay",
+      "title": "Yaesu FT-901DM Ham Radio Transceiver AM FM CW USB LSB Heater AGC APF",
+      "price": 549.0,
+      "shipping": 63.1,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: Used. Seller notes (truncated on page): \"Cosmetic Condition: Very good vintage condition; clean cabinet, crisp faceplate markings, intact...\" Or Best Offer. Ships FedEx from Hillsboro, OR.",
+      "work_flag": "Seller does not accept returns (no returns on a used radio)",
+      "seller_feedback": "99.3% (606 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366886830609",
+      "site": "ebay",
+      "title": "Icom IC-705 Tri-Band HF/VHF/UHF Ham Transceiver D-STAR 10W AM FM SSB",
+      "price": 1395.0,
+      "shipping": 15.99,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: Used. Seller notes (truncated): \"The radio is in very good condition with some very light wear. Please refer to the photos...\" Or Best Offer.",
+      "work_flag": "Seller does not accept returns (no returns on a used radio)",
+      "seller_feedback": "100% (71 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147732549373",
+      "site": "ebay",
+      "title": "MFJ 1278 Multi-Mode Data Controller with Power Supply, Cable, Manuals",
+      "price": 49.99,
+      "shipping": 18.23,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: Used. Seller notes: \"Nice cosmetics. Original box and packing. I was not able to fully test this unit, but it does power up and appears to be working (see 2nd photo).\" Includes power supply, cable, manuals. Item specifics MPN MFJ-1278 (not 1278B).",
+      "work_flag": "not fully tested (\"I was not able to fully test this unit, but it does power up and appears to be working\"); seller does not accept returns",
+      "seller_feedback": "100% (1981 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287801983908",
+      "site": "ebay",
+      "title": "Yaesu FTM-300DR 50W C4FM/FM 144/430MHz Dual-band Digital Mobile FTM-300D",
+      "price": 425.99,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: Used. Free shipping. Or Best Offer. Same seller (prattric) sold an FTM-300D/DR at the same $425.99 ask on 2026-12-11 (eBay item 287789890545) — possibly the same unit relisted.",
+      "work_flag": "Seller does not accept returns (no returns on a used radio)",
+      "seller_feedback": "100% (445 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267874386757",
+      "site": "ebay",
+      "title": "Yaesu FTM-3100R/E VHF FM 2M Mobile Ham Transceiver LCD Mic Power Cable",
+      "price": 155.0,
+      "shipping": 8.03,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: Used. Includes mic and power cable.",
+      "work_flag": "Seller does not accept returns (no returns on a used radio)",
+      "seller_feedback": "100% (14 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/206773880384",
+      "site": "ebay",
+      "title": "FT-710 AESS w/SP-40 HF 50MHz 100W transceiver Ham Radio JAPAN New",
+      "price": 888.0,
+      "shipping": 150.0,
+      "found_at": "2026-12-16",
+      "condition_notes": "eBay condition: New. Title says \"JAPAN New\"; located in Japan, ships eBay SpeedPAK Expedited $150. Includes SP-40 speaker per title. 60-day returns, seller pays return shipping. Or Best Offer.",
+      "work_flag": "",
+      "seller_feedback": "99.9% (7535 ratings)"
+    }
+  ]
+}
