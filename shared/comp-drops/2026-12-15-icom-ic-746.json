@@ -1,0 +1,90 @@
+{
+  "model": "Icom IC-746",
+  "slug": "icom-ic-746",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-746' page 1: 8 kept working-radio sales of the non-Pro IC-746 (median 474.50); IC-746PRO excluded as a different radio. Best-offer-accepted dropped: 3 (307318681021 499.00, 920149578774 550.00 with MFJ supply, 820276933664 475.00). Parts-only dropped: 1 (820151485808 165.50, 'for parts or repair'). Excluded accessories: SM-20 mic, PS-125 supply, manuals, backlights, control boards. IMPORTANT: the ad is a non-working unit ('parts or repair', 'no output power on hf'), so these working-unit comps are NOT like-for-like; Archie to apply Leo's rulings. Ad: $300 'u ship' (shipping included; recorded 0), 'No paypal'.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787180",
+    "site": "qth",
+    "ask": 300,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 499.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307312999231",
+      "source": "ebay",
+      "notes": "title: 100W Tested; shown shipping $50.00",
+      "flags": []
+    },
+    {
+      "price": 595.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366797874607",
+      "source": "ebay",
+      "notes": "title: 100W Tested; shown shipping $39.41",
+      "flags": []
+    },
+    {
+      "price": 429.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940080859028",
+      "source": "ebay",
+      "notes": "shown shipping $104.45",
+      "flags": []
+    },
+    {
+      "price": 425.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237202065987",
+      "source": "ebay",
+      "notes": "free delivery shown",
+      "flags": []
+    },
+    {
+      "price": 449.99,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880133381083",
+      "source": "ebay",
+      "notes": "same title as 840123678600; shown shipping $151.87",
+      "flags": []
+    },
+    {
+      "price": 449.99,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840123678600",
+      "source": "ebay",
+      "notes": "same title as 880133381083; shown shipping $54.87",
+      "flags": []
+    },
+    {
+      "price": 525.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267830494252",
+      "source": "ebay",
+      "notes": "title mentions 3 extra filters; shown shipping $65.00",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920014622855",
+      "source": "ebay",
+      "notes": "shown shipping $11.18",
+      "flags": []
+    }
+  ]
+}
