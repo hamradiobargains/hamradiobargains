@@ -1,0 +1,163 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-16",
+  "ran_at": "2026-12-16T05:56:31-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since prior eham drop ran_at 2026-12-15T05:53:16-05:00 (highest public ad then 630011). 2 eHam page loads (classifieds index pages 1-2, browsing as Guest/signed out, no challenge). Page 1 = ads 630026-630036 (posted 2026-12-15); page 2 = ads 630016-630025 (dated 2026-12-14 but not publicly listed at the 12-15 run, so first covered now). Ad 630030 does not appear in the public listing (likely not yet publicly listed); not opened, not dropped. Ads 630012-630015 would be on page 3 - outside this run's page-1-or-2 scope, not scanned. Ad 630036 is one ad with four priced items, dropped as four entries sharing one URL. Skipped: 630033 tower (no maker), 630032 prop-pitch rotor (no maker/model), 630027 G-1000DXA controller (no price, 'make reasonable offer'), 630026 programming cable, 630025 Retekess and 630023 Sony ICF-2010 (consumer SW radios), 630022 Hallicrafters station (no price), 630020 Alpha transformer (part), 630017 WANTED. Comps (cap 6): ledger hits FT-891, FTDX101D, FLEX-6600M, AT4K; eBay sold searches TS-50S, FTDX3000. No comps run for ATAS-120A, FTM-500D, FTM-200D, Baofeng 1701, TH-F6A, Harris RF-3200T, Drake SW-2, SCS DR-7400 (over cap).",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630036",
+      "site": "eham",
+      "title": "Yaesu FT-891 LNIB (multi-item ad 'Yaesu v/uhf hf mobiles')",
+      "price": 550.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "Listed as LNIB; $550 + shipping (shipping amount not stated). Ad also lists ATAS-120A, FTM-500D, FTM-200D as separate items.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630036",
+      "site": "eham",
+      "title": "Yaesu ATAS-120A LNIB (multi-item ad 'Yaesu v/uhf hf mobiles')",
+      "price": 325.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "Listed as LNIB; $325 + shipping (amount not stated). Same ad as FT-891.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630036",
+      "site": "eham",
+      "title": "Yaesu FTM-500D (multi-item ad 'Yaesu v/uhf hf mobiles')",
+      "price": 500.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "No condition stated; $500 + shipping (amount not stated). Same ad as FT-891.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630036",
+      "site": "eham",
+      "title": "Yaesu FTM-200D (multi-item ad 'Yaesu v/uhf hf mobiles')",
+      "price": 250.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "No condition stated; $250 + shipping (amount not stated). Same ad as FT-891.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630035",
+      "site": "eham",
+      "title": "Baofeng 1701 DMR HT + Raspberry Pi-Star setup",
+      "price": 90.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "Bundle: Baofeng 1701 DMR 144/435 radio with battery eliminator, factory accessories, plus Pi-Star. 'Two months old like new'. $90 shipped.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630034",
+      "site": "eham",
+      "title": "Kenwood TH-F6A 144/220/440 FM Tri-bander w/ box and accessories",
+      "price": 300.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "'Radio works as it should. No issues.' Includes PG-4P cable, BT-13, EMC-3, SMC-34, PG-3J, 4x PB-42L, antenna, AC adapter, manual, box. $300 or BO, cash only, NO SHIPPING (local, Columbia MD).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630031",
+      "site": "eham",
+      "title": "Flex 6600M 100w HF Transceiver with LCD",
+      "price": 2699.0,
+      "shipping": 87.0,
+      "found_at": "2026-12-16",
+      "condition_notes": "'Mint condition'; SmartSDR+ paid until 7/2/2027; license, mic, original packaging. $2699 + $87 shipped CONUS.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630029",
+      "site": "eham",
+      "title": "Harris RF-3200T 125W 'Suitcase Transceiver' w/ RF-3281T tuner",
+      "price": 1899.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "Complete suitcase system: RF-3200 transceiver, RF-3281T auto tuner, internal AC/DC supply, wire antenna, mic, throw cord, ground strap/rod. No condition problems stated. $1899 + shipping (amount not stated).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630028",
+      "site": "eham",
+      "title": "Yaesu FTDX 101D",
+      "price": 2500.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "'Great condition', 'Like new in the box'. $2500 shipped.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630024",
+      "site": "eham",
+      "title": "Drake SW-2 receiver",
+      "price": 175.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "'Great condition', 'Very few tink scuffs' (sic), 'All functions work properly'; SSB/AM/CW; wall-wart supply included. $175 shipped. (Posted 2026-12-14, first publicly visible this run.)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630021",
+      "site": "eham",
+      "title": "Palstar AT4K antenna tuner",
+      "price": 675.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "'AS NEW', NO BOX. $675 OBO + shipping (seller says UPS ground quote $107; not set as shipping). Pickup Tampa. (Posted 2026-12-14, first publicly visible this run.)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630019",
+      "site": "eham",
+      "title": "Kenwood TS-50",
+      "price": 450.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "Bought new 2000, used one weekend then boxed; 'getting good signal reports'; mic, manual, DC cord, box. $450 + shipping (amount not stated). (Posted 2026-12-14, first publicly visible this run.)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630018",
+      "site": "eham",
+      "title": "Yaesu FTDX 3000 no RF out",
+      "price": 350.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "Sold as-is, non working: no RF output, receive works. Pickup only (seller says >$100 to ship). (Posted 2026-12-14, first publicly visible this run.)",
+      "work_flag": "Being sold as is, non working. No RF output",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630016",
+      "site": "eham",
+      "title": "SCS P4 Dragon DR-7400 Pactor Modem",
+      "price": 900.0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "'Mint condition'; CD, manual, USB and DIN-8 cables. $900 includes shipping within Canada only (seller in Canada); other countries shipping extra. PayPal only. (Posted 2026-12-14, first publicly visible this run.)",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
