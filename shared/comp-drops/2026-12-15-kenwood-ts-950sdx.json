@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TS-950SDX",
+  "slug": "kenwood-ts-950sdx",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-950sdx' page 1: 1 kept (THIN): 257889416264 1,200.00 (2026-12-12, shipping 300.00). Best-offer-accepted dropped: 377588084835 (574.95, also Parts Only, 'INOP'). Parts-only dropped: same item. Excluded as a different model: Kenwood TS-950S 267833616041 (500.00, 2026-11-07). Ledger entry was thin (count 1, 2026-09-16). Ad 1787185: 'about 1600$US, but price maybe yours', defect stated by seller: 7 MHz band works only on receive, no transmit; shipment by Nova Poshta/post (cost not stated; recorded 0).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787185",
+    "site": "qth",
+    "ask": 1600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1200.0,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257889416264",
+      "source": "ebay",
+      "notes": "title: Kenwood TRIO TS-950SDX Digital HF Transceiver 100W; shown shipping $300.00",
+      "flags": []
+    }
+  ]
+}
