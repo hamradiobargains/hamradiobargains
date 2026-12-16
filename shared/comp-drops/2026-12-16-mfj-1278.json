@@ -1,0 +1,65 @@
+{
+  "model": "MFJ-1278",
+  "slug": "mfj-1278",
+  "searched_at": "2026-12-16T17:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search \"MFJ 1278\", page 1. 5 kept. Dropped 1 best-offer-accepted, 1 parts-only (title \"Parts/Repair\"). Excluded 5 MFJ-1278B sales as a different model. Small bimodal set: by the half/1.5x rule 4 of 5 kept comps flag as OUTLIER ($15 x2, $44.99, $60 vs medians of the rest $27.50-$42.50); only $40 is clean. Two $15 sales are the same seller/title (possible duplicate).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/147732549373",
+    "site": "ebay",
+    "ask": 49.99,
+    "shipping": 18.23
+  },
+  "comps": [
+    {
+      "price": 40.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327423522918",
+      "source": "ebay",
+      "notes": "Title: \"TESTED\". Or Best Offer (not accepted). Shipping $14.85.",
+      "flags": []
+    },
+    {
+      "price": 44.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198630403228",
+      "source": "ebay",
+      "notes": "OUTLIER: $44.99 vs $27.50 median of the rest. Or Best Offer (not accepted). Shipping $8.59.",
+      "flags": []
+    },
+    {
+      "price": 60.0,
+      "sold_date": "2026-10-20",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/227487405363",
+      "source": "ebay",
+      "notes": "OUTLIER: $60 vs $27.50 median of the rest. Title: \"Brand New NOS\". Or Best Offer (not accepted). Shipping $12.70.",
+      "flags": []
+    },
+    {
+      "price": 15.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237069391249",
+      "source": "ebay",
+      "notes": "OUTLIER: $15 vs $42.50 median of the rest. Buy It Now. Shipping $12.70. Same seller and title as 237069397960.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 15.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237069397960",
+      "source": "ebay",
+      "notes": "OUTLIER: $15 vs $42.50 median of the rest. Buy It Now. Shipping $10.70. Same seller and title as 237069391249.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    }
+  ]
+}
