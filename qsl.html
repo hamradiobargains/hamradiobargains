@@ -1344,6 +1344,7 @@ footer{border-top:1px solid var(--border);margin-top:36px;padding-top:18px;text-
       $('receiveLine').textContent='A QSL card for you from '+state.fromCall;
       $('receiveCard').innerHTML=cardHTML(); fitCard($('receiveCard').querySelector('.qsl'));
       document.title='QSL Card from '+state.fromCall+' — HamRadioBargains';
+      updateEmail();
       if(packedVals){
         // Packed links carry no names/addresses — pull both FCC records
         // now and re-render the received card as each one lands.
