@@ -1,0 +1,34 @@
+{
+  "model": "Ten-Tec 307 Speaker",
+  "slug": "ten-tec-307-speaker",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'ten-tec 307 speaker' page 1: 2 kept (THIN, median 132.50, the two prices are far apart so both are flagged OUTLIER against each other). Excluded as different models: Ten-Tec 307B 128093331563 (119.00, 2026-10-04), 940 and 961 speaker/power supplies. Best-offer-accepted dropped: 0. Parts-only dropped: 0 of the 307 (two 961 Parts Only excluded as different model). Ad: As New, $120 shipped USA only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787197",
+    "site": "qth",
+    "ask": 120,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 180.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206742819049",
+      "source": "ebay",
+      "notes": "OUTLIER: price 180.00 vs median 85.00 of the other kept comps; title: Ten-Tec 307 Vintage Ham Radio External Speaker (excellent); shown shipping $40.85",
+      "flags": []
+    },
+    {
+      "price": 85.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287666995599",
+      "source": "ebay",
+      "notes": "OUTLIER: price 85.00 vs median 180.00 of the other kept comps; title: TEN-TEC 307 SPEAKER BLACK; free delivery shown",
+      "flags": []
+    }
+  ]
+}
