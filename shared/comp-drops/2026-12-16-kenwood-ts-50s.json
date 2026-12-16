@@ -1,0 +1,79 @@
+{
+  "model": "Kenwood TS-50S",
+  "slug": "kenwood-ts-50s",
+  "searched_at": "2026-12-16T05:56:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ad says 'Kenwood ts-50'; ledger only has KENWOOD TS-50S, so treated as a ledger miss (identity not certain) and searched eBay sold for 'kenwood ts-50s'. Kept 7 unit sales. Dropped 1 best-offer-accepted (117564838037, $300, also Parts Only); dropped 2 parts-only (800788191557 $174.49, 800677656443 $399.60). Excluded accessories/boards/knobs/batteries/kits. 1 OUTLIER kept: $815 (880012449440) vs ~$375 median of the rest.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630019",
+    "site": "eham",
+    "ask": 450.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 399.99,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128224267744",
+      "source": "ebay",
+      "notes": "Buy It Now; +$25.44 shipping",
+      "flags": []
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117554442324",
+      "source": "ebay",
+      "notes": "Buy It Now; 'IN BOX'; +$15.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 329.95,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377633642707",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not accepted); w/ mic & power cable; +$24.95 shipping",
+      "flags": []
+    },
+    {
+      "price": 815.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880012449440",
+      "source": "ebay",
+      "notes": "OUTLIER: $815 vs ~$375 median of the rest. Buy It Now; 'Excellent Condition'; +$26.22 shipping",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-11-03",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/237145620811",
+      "source": "ebay",
+      "notes": "'or Best Offer' (not accepted); 'IN BOX'; +$57.19 shipping",
+      "flags": []
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117486839636",
+      "source": "ebay",
+      "notes": "Buy It Now; 'works great looks fair'; free shipping",
+      "flags": []
+    },
+    {
+      "price": 469.0,
+      "sold_date": "2026-10-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/377578410447",
+      "source": "ebay",
+      "notes": "Auction, 15 bids; title 'Brand New'; free shipping",
+      "flags": []
+    }
+  ]
+}
