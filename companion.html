@@ -865,6 +865,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             <div class="search-row">
               <input id="callInput" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. JA1NUT" maxlength="12" />
               <button type="submit" class="btn" id="lookupBtn">Look it up</button>
+              <button type="button" class="btn-ghost" id="lookupClearBtn">Clear</button>
             </div>
           </form>
           <div class="message" id="message" role="status" aria-live="polite"></div>
@@ -1602,6 +1603,36 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             });
         }
         form.addEventListener('submit', function (e) { e.preventDefault(); lookup(input.value); });
+        /* Clear on the lookup card: blank the card, drop the worked-before
+           box and the Log-this button, and take the contact line off the
+           map — the station session is over. */
+        function clearLookup() {
+          input.value = '';
+          LAST = null;
+          MAP_SPOT = null;
+          wrap.classList.remove('show');
+          $('logThisBox').classList.remove('show');
+          hideMessage();
+          $('qCall').textContent = '';
+          $('qPhrase').textContent = 'License on file with the FCC for:';
+          $('qName').textContent = '';
+          $('qAddr1').textContent = '';
+          $('qAddr2').textContent = '';
+          $('qClass').textContent = '';
+          $('qGrid').textContent = '';
+          $('qSince').textContent = '';
+          $('qExpires').textContent = '';
+          var lb = $('qLicBanner'); lb.className = 'lic-banner'; lb.innerHTML = '';
+          $('qDist').style.display = 'none';
+          $('qBeam').style.display = 'none';
+          $('qNote').style.display = 'none';
+          setPrev(null);
+          try { renderWorkedBefore(''); } catch (e) {}
+          if (MAP) MAP.clearContact();
+          try { renderDesk(); } catch (e) {}
+          input.focus();
+        }
+        $('lookupClearBtn').addEventListener('click', clearLookup);
         /* Newbie default look: the lookup card opens on W1AW's own card,
            so a first-time visitor sees what a worked lookup looks like.
            The map keeps its world view: the default look is dissociated
@@ -1781,10 +1812,14 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             gc('companion-log-add');
           }
           saveLog(); renderLog(); resetFormForNext();
+          if (MAP) MAP.clearContact();
           $('fCall').focus();
         });
         $('nowBtn').addEventListener('click', stampNow);
-        $('clearFormBtn').addEventListener('click', resetFormForNext);
+        $('clearFormBtn').addEventListener('click', function () {
+          resetFormForNext();
+          if (MAP) MAP.clearContact();
+        });
         $('cancelEditBtn').addEventListener('click', resetFormForNext);
         $('logThisBtn').addEventListener('click', function () {
           if (!LAST) return;
@@ -4020,6 +4055,10 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
                 contactPt = { lat: la, lon: lo, label: label || '' };
                 drawContact(!noFitOnce);
                 noFitOnce = false;
+              },
+              clearContact: function () {
+                contactPt = null;
+                drawContact(false);
               },
               stationMoved: function () {
                 drawStation();
