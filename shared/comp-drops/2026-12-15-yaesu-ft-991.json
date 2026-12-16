@@ -1,0 +1,61 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Named extra (task prompt ruling): QTH 1783910 Yaesu '991' $600 firm treated as the ORIGINAL FT-991; comps target FT-991 only, filed under 'Yaesu FT-991', never FT-991A. Ad was NO LONGER LIVE when worked ('The ad number you specified, 1783910, is no longer in our system'); one FT-991 sold search run anyway as instructed (ledger had a hit, count 5 / 2026-12-03, search run because the ad was gone and cap allowed). eBay sold search page 1: 5 kept (median 776.66), solid. Excluded as different model, not counted as comps: all FT-991A sales; FT-991M 318849980696 (900.00, 2026-11-20, Japan model, kept separate); FT-991 instruction manual 192037858843 (17.95); FT-4800 386551145957; accessories. Best-offer-accepted dropped: 0. Parts-only dropped: 0. Read Description: 0. No OUTLIERs. Judge against these FT-991 comps, never FT-991A figures.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 990.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "shown shipping $39.99",
+      "flags": []
+    },
+    {
+      "price": 586.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128169070600",
+      "source": "ebay",
+      "notes": "shown shipping $45.00",
+      "flags": []
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "shown shipping $139.86",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800686253602",
+      "source": "ebay",
+      "notes": "shown shipping $20.27",
+      "flags": []
+    },
+    {
+      "price": 782.13,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227509624770",
+      "source": "ebay",
+      "notes": "title: 2016 American Version Model FT-991; shown shipping $30.00",
+      "flags": []
+    }
+  ]
+}
