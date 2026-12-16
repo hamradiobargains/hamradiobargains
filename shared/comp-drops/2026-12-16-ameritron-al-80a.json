@@ -1,0 +1,34 @@
+{
+  "model": "Ameritron AL-80A",
+  "slug": "ameritron-al-80a",
+  "searched_at": "2026-12-16T14:59:33-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1, signed in; results-matching-fewer-words section ignored. Dropped 1 best-offer-accepted (336922498171 $499.99, also labelled Parts Only). Left out Heathkit SB-1000 listing (840202234754, different model) and accessories (relay, LED kit, manual, small parts). Thin: 2 comps. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787218",
+    "site": "qth",
+    "ask": 900.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 999.0,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307263078789",
+      "source": "ebay",
+      "notes": "or Best Offer listing (not best-offer-accepted); title: 'POWERS UP BIG TUBE INSIDE - NO HUMMING'; +$98.71 delivery",
+      "flags": []
+    },
+    {
+      "price": 899.0,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287761033751",
+      "source": "ebay",
+      "notes": "title: TESTED and WORKING with EIMAC 3-500Z TUBE; +$100.39 delivery",
+      "flags": []
+    }
+  ]
+}
