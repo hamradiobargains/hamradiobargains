@@ -1,0 +1,27 @@
+{
+  "model": "Collins KWM-2",
+  "slug": "collins-kwm-2",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'collins kwm-2' page 1: 1 kept comp (THIN): 128237479520 750.00 (2026-12-07) KWM-2 with 516F-2 power supply. KWM-2A sales kept separate (different model; many KWM-2A sales on the page, not comped here; the ledger has a separate 'COLLINS KWM-2A' entry). Best-offer-accepted dropped: 940092773113 (599.00, 2026-11-18), 117459223973 (494.99, 2026-10-22, also Parts Only), 117220136252 (489.99, 2026-10-10, also Parts Only). Parts-only dropped: 117223335550 (500.00, 2026-10-21), 198690195347 (875.00, 2026-10-10, 'station package'), plus the two parts-only BOA above. Accessories/PS/filters excluded. Ad 1787150: seller says radio operates 100% and quotes 'I am selling for parts due to age of radio' (UNCERTAIN wording), $750 picked up or packed free and shipped (shipping not itemized; recorded 0).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787150",
+    "site": "qth",
+    "ask": 750,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 750.0,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128237479520",
+      "source": "ebay",
+      "notes": "title: COLLINS KWM-2 HAM Tube Transceiver and 516F-2 Power Supply; shown shipping $50.00",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
