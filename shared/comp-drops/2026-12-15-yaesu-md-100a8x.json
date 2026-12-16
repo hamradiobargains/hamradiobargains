@@ -1,0 +1,304 @@
+{
+  "model": "Yaesu MD-100A8X",
+  "slug": "yaesu-md-100a8x",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu md-100a8x' page 1: 32 kept (median 125.50). Best-offer-accepted dropped: 8 (840166381632, 800860504502, 336848034955, 336848103014, 336749871939, 840139915467, 336859148068; 198739436863 at 45.00). Parts-only dropped: 1 (336848128580, 49.99, 'Parts READ Lot'). Excluded: mic holders/replacement parts (840177519187 and others under 20.00), Yaesu M-70 listings (135392984214 102.08 and 126047207565 126.39, different model sold as MD-100A8X successor). Per-comp OUTLIER flags are computed against the median of the other kept comps. Ad: Yaesu MD-100 A8X dynamic microphone, $79 + $8.99 shipping, 'Nice Shape', includes 8 pin cable.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787179",
+    "site": "qth",
+    "ask": 79,
+    "shipping": 8.99
+  },
+  "comps": [
+    {
+      "price": 99.0,
+      "sold_date": "2026-12-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117567972237",
+      "source": "ebay",
+      "notes": "shown shipping $8.72",
+      "flags": []
+    },
+    {
+      "price": 134.99,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198799389106",
+      "source": "ebay",
+      "notes": "shown shipping $19.76",
+      "flags": []
+    },
+    {
+      "price": 189.0,
+      "sold_date": "2026-06-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/397591836409",
+      "source": "ebay",
+      "notes": "OUTLIER: price 189.00 vs median 125.00 of the other kept comps; sold date shown as JUN 1, 2026 although listed in a Dec-ordered page; free delivery shown",
+      "flags": []
+    },
+    {
+      "price": 145.0,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800994959497",
+      "source": "ebay",
+      "notes": "shown shipping $22.50",
+      "flags": []
+    },
+    {
+      "price": 85.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327485336081",
+      "source": "ebay",
+      "notes": "shown shipping $6.77",
+      "flags": []
+    },
+    {
+      "price": 139.99,
+      "sold_date": "2026-12-02",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287742653309",
+      "source": "ebay",
+      "notes": "shown shipping $14.00",
+      "flags": []
+    },
+    {
+      "price": 149.95,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327210328514",
+      "source": "ebay",
+      "notes": "free delivery shown",
+      "flags": []
+    },
+    {
+      "price": 125.99,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398415907441",
+      "source": "ebay",
+      "notes": "shown shipping $40.00",
+      "flags": []
+    },
+    {
+      "price": 113.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147694878790",
+      "source": "ebay",
+      "notes": "shown shipping $10.42",
+      "flags": []
+    },
+    {
+      "price": 149.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800769452812",
+      "source": "ebay",
+      "notes": "shown shipping $7.28",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128187132890",
+      "source": "ebay",
+      "notes": "shown shipping $15.70",
+      "flags": []
+    },
+    {
+      "price": 134.99,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840088026025",
+      "source": "ebay",
+      "notes": "shown shipping $19.76",
+      "flags": []
+    },
+    {
+      "price": 135.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237100452983",
+      "source": "ebay",
+      "notes": "shown shipping $25.00",
+      "flags": []
+    },
+    {
+      "price": 145.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257839594185",
+      "source": "ebay",
+      "notes": "shown shipping $21.50",
+      "flags": []
+    },
+    {
+      "price": 129.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377607173795",
+      "source": "ebay",
+      "notes": "shown shipping $40.00",
+      "flags": []
+    },
+    {
+      "price": 134.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198708603911",
+      "source": "ebay",
+      "notes": "shown shipping $19.76",
+      "flags": []
+    },
+    {
+      "price": 94.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257814695956",
+      "source": "ebay",
+      "notes": "shown shipping $9.49",
+      "flags": []
+    },
+    {
+      "price": 80.0,
+      "sold_date": "2026-10-24",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/237129448021",
+      "source": "ebay",
+      "notes": "shown shipping $20.00",
+      "flags": []
+    },
+    {
+      "price": 95.99,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257812852148",
+      "source": "ebay",
+      "notes": "shown shipping $9.49",
+      "flags": []
+    },
+    {
+      "price": 134.99,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178385232116",
+      "source": "ebay",
+      "notes": "shown shipping $19.76",
+      "flags": []
+    },
+    {
+      "price": 102.5,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128101882749",
+      "source": "ebay",
+      "notes": "shown shipping $15.70",
+      "flags": []
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178457051181",
+      "source": "ebay",
+      "notes": "shown shipping $18.50",
+      "flags": []
+    },
+    {
+      "price": 110.0,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327366870143",
+      "source": "ebay",
+      "notes": "shown shipping $8.72",
+      "flags": []
+    },
+    {
+      "price": 135.0,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117422182633",
+      "source": "ebay",
+      "notes": "shown shipping $10.63",
+      "flags": []
+    },
+    {
+      "price": 80.0,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206564199813",
+      "source": "ebay",
+      "notes": "shown shipping $15.18",
+      "flags": []
+    },
+    {
+      "price": 95.0,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278371762465",
+      "source": "ebay",
+      "notes": "shown shipping $15.43",
+      "flags": []
+    },
+    {
+      "price": 99.95,
+      "sold_date": "2026-09-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278366098139",
+      "source": "ebay",
+      "notes": "shown shipping $8.72",
+      "flags": []
+    },
+    {
+      "price": 168.37,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267740519130",
+      "source": "ebay",
+      "notes": "shown shipping $57.41",
+      "flags": []
+    },
+    {
+      "price": 141.32,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188908572167",
+      "source": "ebay",
+      "notes": "shown shipping $56.49",
+      "flags": []
+    },
+    {
+      "price": 95.95,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840150714652",
+      "source": "ebay",
+      "notes": "shown shipping $8.22",
+      "flags": []
+    },
+    {
+      "price": 105.5,
+      "sold_date": "2026-10-23",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/800803390001",
+      "source": "ebay",
+      "notes": "shown shipping $25.00",
+      "flags": []
+    },
+    {
+      "price": 30.0,
+      "sold_date": "2026-11-25",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/840166161233",
+      "source": "ebay",
+      "notes": "OUTLIER: price 30.00 vs median 125.99 of the other kept comps; title: Desktop Microphone, 8-Pin Cardioid w/ Tone Control Filter; listing was 'or Best Offer' (not marked accepted); shown shipping $7.73",
+      "flags": []
+    }
+  ]
+}
