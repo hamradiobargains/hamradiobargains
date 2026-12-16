@@ -1,0 +1,22 @@
+{
+  "model": "Kenwood TS-870S",
+  "slug": "kenwood-ts-870s",
+  "searched_at": "2026-12-15T18:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 677.77, count 5, ledger date 2026-11-16 — ledger hit — individual sales behind the median are not auditable from this file. Ledger date is 29 days old (inside the 30-day window). Ad title says 'TS-870F' but the body says 'Kenwood TS-870S' with serial 70800012, PS-430 and SP-930, so identity treated as TS-870S. The ad is a BUNDLE (hand mic, power cord, PS-430 power supply with OEM cable, SP-930 speaker, manual), $1000 plus shipping from 94659 (amount not stated; recorded 0); the ledger median is the radio alone.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787171",
+    "site": "qth",
+    "ask": 1000,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 677.77,
+    "low": 511.9,
+    "high": 800.0,
+    "count": 5,
+    "date": "2026-11-16"
+  }
+}
