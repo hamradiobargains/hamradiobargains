@@ -1,0 +1,224 @@
+{
+  "model": "Yaesu FT5DR",
+  "slug": "yaesu-ft5dr",
+  "searched_at": "2026-12-16T19:00:58-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Kept 22, median 312.0. Search yaesu ft5dr, page 1. FT5DR kept separate from FT5D (ledger has a FT5D entry; identity not treated as equal). Best-offer-accepted dropped: 7 (940084331409 375.00 2026-11-17; 168822529838, 168822483258, 168820782044 each 249.99 2026-10-28 (three identical listings); 407312041925 250.00 2026-10-24; 137815590385 324.99 2026-10-05; 137786736343 289.00 2026-10-05). Also excluded: FT-5D 407154479534 (Best offer accepted 300.00 2026-11-26, FT-5D not FT5DR); 227550889362 (303.00 2026-10-08, title FT5D/FT5DR with SD card plus MARS mod, model ambiguous). Parts-only: 0. Read Description: 0. Accessories excluded by title filter (batteries/cases/antennas/cables); a sale whose title mentions a case or cable before the price could have been missed by that filter. Two comps carry MARS-mod title wording: 398146665461 kept (flag modified), 227550889362 excluded.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787255",
+    "site": "qth",
+    "ask": 375,
+    "shipping": 10
+  },
+  "comps": [
+    {
+      "price": 459.95,
+      "sold_date": "2026-12-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/398146665461",
+      "source": "ebay",
+      "notes": "OUTLIER: more than 1.5x the median (305.00) of the other kept comps; title says w/ MARS MOD; Buy It Now; free shipping",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 434.95,
+      "sold_date": "2026-12-07",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/394762091838",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 329,
+      "sold_date": "2026-12-07",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/820441326913",
+      "source": "ebay",
+      "notes": "Complete in box + charger; Buy It Now or Best Offer (not marked accepted); free shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 288,
+      "sold_date": "2026-12-06",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/336922456641",
+      "source": "ebay",
+      "notes": "7 bids; shipping 5.99",
+      "flags": []
+    },
+    {
+      "price": 250,
+      "sold_date": "2026-12-02",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/880172402014",
+      "source": "ebay",
+      "notes": "1 bid; shipping 19.22",
+      "flags": []
+    },
+    {
+      "price": 399,
+      "sold_date": "2026-12-01",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/237129674326",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 319,
+      "sold_date": "2026-11-22",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/137925610343",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); shipping 8.03",
+      "flags": []
+    },
+    {
+      "price": 320,
+      "sold_date": "2026-11-19",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/940087173284",
+      "source": "ebay",
+      "notes": "19 bids; shipping 7.48",
+      "flags": []
+    },
+    {
+      "price": 300,
+      "sold_date": "2026-11-18",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/900099851346",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 6.41",
+      "flags": []
+    },
+    {
+      "price": 303,
+      "sold_date": "2026-11-15",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/206677772205",
+      "source": "ebay",
+      "notes": "19 bids; free shipping",
+      "flags": []
+    },
+    {
+      "price": 439.95,
+      "sold_date": "2026-11-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/116013892569",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 325,
+      "sold_date": "2026-11-09",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/940060353828",
+      "source": "ebay",
+      "notes": "31 bids; shipping 7.48",
+      "flags": []
+    },
+    {
+      "price": 302,
+      "sold_date": "2026-11-09",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/940060309859",
+      "source": "ebay",
+      "notes": "27 bids; shipping 7.48",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-11-01",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/147649356719",
+      "source": "ebay",
+      "notes": "New Sealed US; title lists FT5DR FT5D; Buy It Now or Best Offer (not marked accepted); shipping 14.15",
+      "flags": []
+    },
+    {
+      "price": 330,
+      "sold_date": "2026-11-01",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/840059735919",
+      "source": "ebay",
+      "notes": "and accessories per title; 2 bids; shipping 8.30",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 379.99,
+      "sold_date": "2026-10-29",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/880044183102",
+      "source": "ebay",
+      "notes": "New Sealed US; title lists FT5DR FT5D; Buy It Now or Best Offer (not marked accepted); free shipping",
+      "flags": []
+    },
+    {
+      "price": 202.5,
+      "sold_date": "2026-10-23",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/117470374779",
+      "source": "ebay",
+      "notes": "24 bids; free shipping",
+      "flags": []
+    },
+    {
+      "price": 280,
+      "sold_date": "2026-10-18",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/880009152124",
+      "source": "ebay",
+      "notes": "little use, in original box, with extras; 2 bids; shipping 8.30",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 250,
+      "sold_date": "2026-10-16",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/227569203068",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 4.80",
+      "flags": []
+    },
+    {
+      "price": 259.99,
+      "sold_date": "2026-09-27",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/287606852248",
+      "source": "ebay",
+      "notes": "with drop-in charger; Buy It Now; shipping 10.87",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 200,
+      "sold_date": "2026-09-22",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/158326240203",
+      "source": "ebay",
+      "notes": "title lists FT5DR FT5D, 5W Bluetooth Black; 1 bid; shipping 9.49",
+      "flags": []
+    },
+    {
+      "price": 305,
+      "sold_date": "2026-09-22",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/158311292082",
+      "source": "ebay",
+      "notes": "title lists FT5DR FT5D, 5W Bluetooth Black; 2 bids; shipping 9.49",
+      "flags": []
+    }
+  ]
+}
