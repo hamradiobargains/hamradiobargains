@@ -1,0 +1,85 @@
+{
+  "model": "Kenwood TS-940S",
+  "slug": "kenwood-ts-940s",
+  "searched_at": "2026-12-17T17:57:48-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (above 'Results matching fewer words'). 7 kept. Dropped 2 best-offer-accepted (840116097281 mars mod $600; READ DESCRIPTION Parts Only $350), dropped 5 parts-only (117561963477 not fully tested; 198747553986 not fully tested; 800914478647 untested as is; 960200595956 doesn't power up; needs PS repair $475). Excluded as different model: TS-940SAT / TS-940S AT units (Dec 8 Parts Only $425; Sep 22 $649.99; Nov 4 TS 940AT for parts). Excluded boards, filters, manuals, batteries, VS-1, other models. Prices bimodal (~$265-375 vs ~$1,100-1,400); OUTLIER flags set per the half/1.5x rule on: $265.00, $265.00, $1,400.00, $1,290.00, $1,100.00.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/128257061575",
+    "site": "ebay",
+    "ask": 500.59,
+    "shipping": 160.99
+  },
+  "comps": [
+    {
+      "price": 375.0,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377710444101",
+      "source": "ebay",
+      "notes": "Auction, 17 bids. Title: Vintage 1985 Kenwood TS-940S Ham Radio Transceiver. Shipping $38.63.",
+      "flags": []
+    },
+    {
+      "price": 265.0,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198845322669",
+      "source": "ebay",
+      "notes": "OUTLIER: $265.00 vs ~$737.50 median of the other kept comps. Auction, 15 bids. Shipping $139.86.",
+      "flags": []
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178394128222",
+      "source": "ebay",
+      "notes": "Fixed price, or Best Offer listing (not best-offer-accepted). Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 265.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206725543273",
+      "source": "ebay",
+      "notes": "OUTLIER: $265.00 vs ~$737.50 median of the other kept comps. Buy It Now. Title says 'Tech Special, please read below' - needs work, specifics not in title.",
+      "flags": [
+        "faulty"
+      ]
+    },
+    {
+      "price": 1400.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900005600013",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,400.00 vs ~$375.00 median of the other kept comps. Fixed price, or Best Offer listing (not best-offer-accepted). Includes MC-60 mic per title. Shipping $94.61.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1290.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128008695202",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,290.00 vs ~$375.00 median of the other kept comps. Fixed price, or Best Offer listing (not best-offer-accepted); shown $1,096.50 with coupon. Title: Serviced Working, w/ Mic & AC Cord. Located in Japan, free shipping, includes import fees.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1100.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178546441890",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,100.00 vs ~$375.00 median of the other kept comps. Buy It Now. Title: + Box (A+ cosmetics, one owner). Shipping $211.85.",
+      "flags": []
+    }
+  ]
+}
