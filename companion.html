@@ -1012,6 +1012,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         </div>
         <p class="hint" id="fileLinkStatus" style="display:none; margin-top:10px;"></p>
         <p class="hint" id="logStoreLine" style="margin-top:10px;"></p>
+        <p class="hint" id="backupLine" style="margin-top:10px; display:none;"></p>
         <p class="hint" id="logStatus" style="margin-top:12px;"></p>
         <p class="hint" id="transferHint" style="margin-top:8px;">Your transfer file is made on this device and opened by you on the other one. Nothing is uploaded anywhere: there is no server and no account behind it.</p>
         <div class="table-wrap">
@@ -1726,6 +1727,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         function renderLog() {
           var body = $('logBody');
           $('logCount').textContent = entries.length;
+          noteBackupLine();
           $('emptyLog').style.display = entries.length ? 'none' : '';
           var unsent = 0;
           entries.forEach(function (x) { if (!x.qslSent) unsent++; });
@@ -1923,6 +1925,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           a.click();
           document.body.removeChild(a);
           setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+          try { window.localStorage.setItem(BACKUP_KEY, JSON.stringify({ ts: Date.now(), count: entries.length })); } catch (e) {}
+          noteBackupLine();
           gc('companion-adif-export');
         });
         $('importBtn').addEventListener('click', function () { $('importFile').click(); });
@@ -2102,6 +2106,32 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         });
         /* ---------- Log durability: protected storage + a file on this computer ---------- */
         var persistAsked = false;
+        var BACKUP_KEY = 'hrbLogBackup';
+        function readBackupStamp() {
+          try { return JSON.parse(window.localStorage.getItem(BACKUP_KEY) || 'null'); } catch (e) { return null; }
+        }
+        function noteBackupLine() {
+          var el = $('backupLine');
+          if (!el) return;
+          if (!entries.length) { el.style.display = 'none'; return; }
+          var st = readBackupStamp();
+          el.style.display = '';
+          if (!st || !st.ts) {
+            el.textContent = 'Backup check: no ADIF backup yet. This log lives only in this browser, so export a copy while it is small: the Export ADIF button above saves a file you can load into LoTW or any logbook.';
+            return;
+          }
+          var d = new Date(st.ts);
+          var when = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + (d.getFullYear() !== new Date().getFullYear() ? ', ' + d.getFullYear() : '');
+          var fresh = entries.length - (st.count || 0);
+          if (fresh <= 0) {
+            el.textContent = 'Backup check: last ADIF backup ' + when + ' \u2014 every contact in this log is in that export.';
+            return;
+          }
+          var days = Math.floor((Date.now() - st.ts) / 86400000);
+          var msg = 'Backup check: last ADIF backup ' + when + ' \u2014 ' + fresh + (fresh === 1 ? ' contact' : ' contacts') + ' logged since.';
+          if (fresh >= 5 || days >= 7) msg += ' Worth a fresh export: the button above takes two seconds.';
+          el.textContent = msg;
+        }
         function noteStoreLine() {
           var el = $('logStoreLine');
           if (!el) return;
