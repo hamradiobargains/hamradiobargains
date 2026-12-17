@@ -1,0 +1,76 @@
+{
+  "model": "Yaesu FT-1000MP",
+  "slug": "yaesu-ft-1000mp",
+  "searched_at": "2026-12-17T14:55:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-1000mp', page 1 only, fewer-words section ignored. Ledger miss: YAESU FT-1000MP latest 2026-11-15 (32 days old). Kept 6 comps of the original FT-1000MP (Mark-V / MK V units excluded as a different model; manuals, boards, units, fan, power supply, speaker, TCXO and IC parts excluded). Dropped 1 best-offer-accepted (item 900128188402, $699.95, also listed Parts Only). Dropped 0 other parts-only. OUTLIER: $174.99 (1-bid auction, item 940080813729) vs ~$700 median for the rest. 3 citurlo auctions with identical titles flagged possible_duplicate.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787338",
+    "site": "qth",
+    "ask": 700.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 699.99,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267702117229",
+      "source": "ebay",
+      "notes": "Fixed price, listed 'or Best Offer' (not marked best offer accepted). Shipping +$155.65. Title: Yaesu FT-1000MP HF Ham Radio Transceiver Black LSB USB CW AM",
+      "flags": []
+    },
+    {
+      "price": 174.99,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940080813729",
+      "source": "ebay",
+      "notes": "OUTLIER: $174.99 vs ~$700 median for the rest. Auction, 1 bid. Shipping +$33.64. Same seller (citurlo) and same title 'YAESU FT-1000MP HF ALL MODE TRANSCEIVER EXCEPTIONAL' as items 257827763104 and 940037231790 - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 610.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257827763104",
+      "source": "ebay",
+      "notes": "Auction, 21 bids. Shipping +$33.64. Same seller (citurlo) and title as items 940080813729 and 940037231790 - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 620.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940037231790",
+      "source": "ebay",
+      "notes": "Auction, 35 bids. Shipping +$33.90. Same seller (citurlo) and title as items 940080813729 and 257827763104 - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 800.0,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327383574565",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$105.55. Title: yaesu ft 1000mp",
+      "flags": []
+    },
+    {
+      "price": 774.99,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198659008271",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$59.87.",
+      "flags": []
+    }
+  ]
+}
