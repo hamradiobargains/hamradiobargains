@@ -637,7 +637,13 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       body.compact section[aria-label="Listen to your own signal"],
       body.compact #satPassCard, body.compact section[aria-label="Callsign lookup"],
       body.compact .desk-card, body.compact footer{ display:none !important; }
-      body.compact #potaCard{ display:block !important; }
+      .compact-bar{ display:none; }
+      body.compact .compact-bar{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:14px; }
+      .compact-bar .cb-label{ color:var(--muted); font-size:13.5px; }
+      .cmp-toggle{ background:var(--card-bg); color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:8px 14px; font-size:14px; cursor:pointer; }
+      .cmp-toggle.on{ color:var(--text); border-color:var(--accent); }
+      .cmp-toggle .cb-box{ display:inline-block; width:11px; height:11px; border:1.5px solid currentColor; border-radius:3px; margin-right:7px; vertical-align:-1px; }
+      .cmp-toggle.on .cb-box{ background:var(--accent); border-color:var(--accent); }
     </style>
   </head>
   <body>
@@ -674,6 +680,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <p class="hint" id="homeStatus">Beam headings from: Burlington, NC (our home QTH)</p>
           <p class="my-lic" id="myLicLine"></p>
         </div>
+      </div>
+
+      <div class="compact-bar" id="compactBar" aria-label="Spot lists shown in compact view">
+        <span class="cb-label">Spot lists:</span>
+        <button type="button" class="cmp-toggle on" id="cmpPotaBtn" aria-pressed="true"><span class="cb-box"></span>POTA activators</button>
+        <button type="button" class="cmp-toggle on" id="cmpDxBtn" aria-pressed="true"><span class="cb-box"></span>DX spots</button>
       </div>
 
       <section class="card prop-card" aria-label="Propagation conditions">
@@ -1071,6 +1083,14 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         function $(id) { return document.getElementById(id); }
         var COMPACT_KEY = 'hrbCompact';
         function compactOn() { return document.body.classList.contains('compact'); }
+        var cmpSpots = (function () {
+          try {
+            var v = JSON.parse(window.localStorage.getItem('hrbCompactSpots') || 'null');
+            if (v && typeof v.pota === 'boolean' && typeof v.dx === 'boolean') return v;
+          } catch (e) {}
+          return { pota: true, dx: true };
+        })();
+        function saveCmpSpots() { try { window.localStorage.setItem('hrbCompactSpots', JSON.stringify(cmpSpots)); } catch (e) {} }
         function esc(s) {
           return String(s == null ? '' : s)
             .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -2425,6 +2445,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           $('potaUpdated').textContent = 'Updated ' + pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()) + ' UTC';
         }
         function refreshPota() {
+          if (compactOn() && !cmpSpots.pota) return;
           fetchJson(POTA_URL).then(function (d) {
             if (!Array.isArray(d)) { potaSpots = []; renderPota(); return; }
             potaSpots = d.filter(function (sp) {
@@ -4159,19 +4180,28 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         })();
 
         /* ---------- Compact view ---------- */
+        function paintCmpToggles() {
+          var pb = $('cmpPotaBtn'), db = $('cmpDxBtn');
+          if (pb) { pb.classList.toggle('on', !!cmpSpots.pota); pb.setAttribute('aria-pressed', cmpSpots.pota ? 'true' : 'false'); }
+          if (db) { db.classList.toggle('on', !!cmpSpots.dx); db.setAttribute('aria-pressed', cmpSpots.dx ? 'true' : 'false'); }
+        }
         function setCompact(on, skipSave) {
           document.body.classList.toggle('compact', !!on);
           var btn = $('compactBtn');
           if (btn) btn.textContent = on ? 'Full view' : 'Compact view';
           if (!skipSave) { try { window.localStorage.setItem(COMPACT_KEY, on ? '1' : '0'); } catch (e) {} }
           var dxT = $('mapDxToggle');
+          paintCmpToggles();
           if (on) {
-            /* Both spot lists show in compact, whatever the map tick boxes
-               say: the DX feed only refreshes while its tick is on, so the
-               tick is borrowed (and handed back on the way out). */
-            if (dxT) { dxT.setAttribute('data-compact-was', dxT.checked ? '1' : '0'); dxT.checked = true; }
+            /* The spot lists follow the compact bar's own ticks, not the map
+               tick boxes: the DX feed only refreshes while its tick is on,
+               so the tick is borrowed (and handed back on the way out). */
+            if (dxT) { dxT.setAttribute('data-compact-was', dxT.checked ? '1' : '0'); dxT.checked = !!cmpSpots.dx; }
             syncDxCard();
-            dxSetEnabled(true);
+            if (cmpSpots.dx) dxSetEnabled(true);
+            var pc = $('potaCard');
+            if (pc) pc.style.display = cmpSpots.pota ? '' : 'none';
+            if (cmpSpots.pota) refreshPota();
             boltHold = true;
             if (boltSock) { try { boltSock.close(); } catch (e) {} }
           } else {
@@ -4189,6 +4219,28 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         (function () {
           var btn = $('compactBtn');
           if (btn) btn.addEventListener('click', function () { setCompact(!compactOn()); });
+          var pb = $('cmpPotaBtn');
+          if (pb) pb.addEventListener('click', function () {
+            cmpSpots.pota = !cmpSpots.pota;
+            saveCmpSpots(); paintCmpToggles();
+            if (compactOn()) {
+              var pc = $('potaCard');
+              if (pc) pc.style.display = cmpSpots.pota ? '' : 'none';
+              if (cmpSpots.pota) refreshPota();
+            }
+          });
+          var db = $('cmpDxBtn');
+          if (db) db.addEventListener('click', function () {
+            cmpSpots.dx = !cmpSpots.dx;
+            saveCmpSpots(); paintCmpToggles();
+            if (compactOn()) {
+              var dxT = $('mapDxToggle');
+              if (dxT) dxT.checked = !!cmpSpots.dx;
+              syncDxCard();
+              if (cmpSpots.dx) dxSetEnabled(true);
+            }
+          });
+          paintCmpToggles();
           var fromUrl = /[?&]compact(=1)?(&|$)/.test(window.location.search);
           var stored = false;
           try { stored = window.localStorage.getItem(COMPACT_KEY) === '1'; } catch (e) {}
