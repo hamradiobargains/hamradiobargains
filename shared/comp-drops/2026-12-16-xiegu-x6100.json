@@ -1,0 +1,168 @@
+{
+  "model": "Xiegu X6100",
+  "slug": "xiegu-x6100",
+  "searched_at": "2026-12-16T19:00:58-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Kept 16, median 392.5. Search xiegu x6100, page 1 (87 results, mostly accessories). Best-offer-accepted dropped: 5 (226886710819 425.00 2026-05-03; 227558745875 450.00 2026-10-24; 147594272302 550.00 2026-10-06; 147573354450 449.97 2026-09-22; 137809963704 230.00 2026-10-03). Parts-only dropped: 1 (307191785054 400.00 2026-09-25, Plus Extras Parts Only). Read Description: 0. Excluded accessories (XPA125B, antennas, brackets, cables, noise filters, amps, boxes). OUTLIERS flagged: 195044204997 (659.00) and 313992275435 (595.00), both Brand New. Note listing 226886710819 sold 2026-05-03 appears on the page but was dropped (Best offer accepted).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787244",
+    "site": "qth",
+    "ask": 400,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 659,
+      "sold_date": "2026-12-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/195044204997",
+      "source": "ebay",
+      "notes": "OUTLIER: more than 1.5x the median (385.00) of the other kept comps; Brand New; Buy It Now or Best Offer (not marked accepted); free shipping; 3.6 inch screen",
+      "flags": []
+    },
+    {
+      "price": 595,
+      "sold_date": "2026-12-11",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/313992275435",
+      "source": "ebay",
+      "notes": "OUTLIER: more than 1.5x the median (385.00) of the other kept comps; Brand New; Buy It Now; free shipping; 3.6 inch screen",
+      "flags": []
+    },
+    {
+      "price": 250,
+      "sold_date": "2026-12-06",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/128236103088",
+      "source": "ebay",
+      "notes": "1 bid; pre-owned, with accessories, perfect condition per title; shipping 16.32",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-12-02",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/227644296663",
+      "source": "ebay",
+      "notes": "Buy It Now; with accessories, pre-owned, perfect condition per title; shipping 25.00",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 375,
+      "sold_date": "2026-11-30",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/198834538415",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); shipping 14.08",
+      "flags": []
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-11-18",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/198769699179",
+      "source": "ebay",
+      "notes": "excellent, with box; Buy It Now; shipping 29.84",
+      "flags": []
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-11-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327449688522",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 470,
+      "sold_date": "2026-11-13",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/227602260580",
+      "source": "ebay",
+      "notes": "15 bids; free shipping",
+      "flags": []
+    },
+    {
+      "price": 400,
+      "sold_date": "2026-11-01",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/257827048467",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); title says plus Ununs; free shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-10-31",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/227591370331",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 424.95,
+      "sold_date": "2026-10-18",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/366727766371",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 14.95",
+      "flags": []
+    },
+    {
+      "price": 385,
+      "sold_date": "2026-10-06",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/287622490700",
+      "source": "ebay",
+      "notes": "excellent condition per title; Buy It Now or Best Offer (not marked accepted); free shipping",
+      "flags": []
+    },
+    {
+      "price": 375,
+      "sold_date": "2026-10-02",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/960002256498",
+      "source": "ebay",
+      "notes": "with hand mic; Buy It Now or Best Offer (not marked accepted); shipping 2.99",
+      "flags": []
+    },
+    {
+      "price": 330,
+      "sold_date": "2026-09-28",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/307202249889",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); shipping 10.99",
+      "flags": []
+    },
+    {
+      "price": 363,
+      "sold_date": "2026-09-27",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/158322548840",
+      "source": "ebay",
+      "notes": "7 bids; includes external PS; shipping 20.00",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 345,
+      "sold_date": "2026-09-26",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/117420398883",
+      "source": "ebay",
+      "notes": "with hand mic; 4 bids; shipping 17.90",
+      "flags": []
+    }
+  ]
+}
