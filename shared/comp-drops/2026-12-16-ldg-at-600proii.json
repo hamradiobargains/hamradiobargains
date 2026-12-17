@@ -1,0 +1,147 @@
+{
+  "model": "LDG AT-600ProII",
+  "slug": "ldg-at-600proii",
+  "searched_at": "2026-12-16T19:00:58-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Kept 14, median 284.5. Search ldg at-600proii, page 1. Best-offer-accepted dropped: 0. Parts-only dropped: 1 (178568220938 75.00, 2026-10-09). Read Description: 0. Excluded AC adapter 363670744921. 307321636588 may be a duplicate/relist of 307328811233 (same title, date, price), kept both and flagged.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787253",
+    "site": "qth",
+    "ask": 325,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 255,
+      "sold_date": "2026-12-13",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/336927942703",
+      "source": "ebay",
+      "notes": "5 bids; shipping 21.24",
+      "flags": []
+    },
+    {
+      "price": 275,
+      "sold_date": "2026-12-11",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/128222177542",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 15.08",
+      "flags": []
+    },
+    {
+      "price": 265,
+      "sold_date": "2026-12-10",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/307328811233",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); with Icom cable for pwr/ctl; shipping 24.39",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 265,
+      "sold_date": "2026-12-10",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/307321636588",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); identical title/date/price to 307328811233, no shipping shown on results page; with Icom cable",
+      "flags": [
+        "possible_duplicate",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 275,
+      "sold_date": "2026-12-02",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/327482384293",
+      "source": "ebay",
+      "notes": "Buy It Now; with power cable; shipping 20.00",
+      "flags": []
+    },
+    {
+      "price": 280,
+      "sold_date": "2026-11-15",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/206700973002",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); shipping 10.71",
+      "flags": []
+    },
+    {
+      "price": 289,
+      "sold_date": "2026-11-01",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/327391909365",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 9.21",
+      "flags": []
+    },
+    {
+      "price": 299.95,
+      "sold_date": "2026-10-29",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/327425046351",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 419.95,
+      "sold_date": "2026-10-27",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/880017023657",
+      "source": "ebay",
+      "notes": "600W Automatic Antenna Tuner G1N; Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 399.95,
+      "sold_date": "2026-10-24",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327261442715",
+      "source": "ebay",
+      "notes": "NEW OPEN BOX; Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 275,
+      "sold_date": "2026-10-23",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/168799447958",
+      "source": "ebay",
+      "notes": "EXCELLENT WORKS; Buy It Now or Best Offer (not marked accepted); shipping 17.15",
+      "flags": []
+    },
+    {
+      "price": 299,
+      "sold_date": "2026-10-20",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/327391724926",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 9.21",
+      "flags": []
+    },
+    {
+      "price": 290,
+      "sold_date": "2026-10-14",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/880012006605",
+      "source": "ebay",
+      "notes": "excellent, with box; Buy It Now; shipping 38.41",
+      "flags": []
+    },
+    {
+      "price": 469.95,
+      "sold_date": "2026-09-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/117056871656",
+      "source": "ebay",
+      "notes": "OUTLIER: 469.95 is more than 1.5x the median (280.00) of the other kept comps; authorized USA LDG dealer, Brand New, Buy It Now, free shipping",
+      "flags": []
+    }
+  ]
+}
