@@ -1,0 +1,27 @@
+{
+  "model": "LDG YT-100",
+  "slug": "ldg-yt-100",
+  "searched_at": "2026-12-16T19:00:58-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Kept 1, median 145.0 (thin). Search ldg yt-100, page 1. Thin: 1 kept comp. Best-offer-accepted dropped: 2 (327371116552 130.00 2026-09-26; 900147658181 53.81 2026-12-05, 1 bid). Parts-only: 0. Read Description: 0. Excluded: radio-to-tuner cable 800328815890 (16.99); FT-857 + YT-100 bundle 336911461350 (1250.00, 31 bids, radio is the major part).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787248",
+    "site": "qth",
+    "ask": 125,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 145,
+      "sold_date": "2026-11-16",
+      "condition": "Not stated on results page",
+      "url": "https://www.ebay.com/itm/257854091132",
+      "source": "ebay",
+      "notes": "with radio control cable, box and manual; Buy It Now or Best Offer (not marked accepted); shipping 7.93",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
