@@ -1,0 +1,170 @@
+{
+  "model": "Xiegu X6100",
+  "slug": "xiegu-x6100",
+  "searched_at": "2026-12-17T05:56:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (XIEGU X6100 latest date 2026-10-06, older than 30 days). eBay sold search page 1 (no 'fewer words' section on page). 16 kept. Dropped 5 best-offer-accepted (226886710819, 227558745875, 147594272302, 137809963704, 147573354450). Dropped 1 parts-only (307191785054, $400 'Parts Only'). Excluded accessories (amps, brackets, cables, mics, keys, cases, kits, guides, antennas). OUTLIERS: $659 (195044204997) and $595 (313992275435), both brand-new units, vs ~$385 median of the rest. 128236103088 and 227644296663 share an identical title (possible same unit relisted).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630038",
+    "site": "eham",
+    "ask": 400.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 659.0,
+      "sold_date": "2026-12-13",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/195044204997",
+      "source": "ebay",
+      "notes": "OUTLIER: $659 vs ~$385 median of the other kept comps (new unit). Fixed price 'or Best Offer' (not best-offer-accepted). Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 595.0,
+      "sold_date": "2026-12-11",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/313992275435",
+      "source": "ebay",
+      "notes": "OUTLIER: $595 vs ~$385 median of the other kept comps (new unit). Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 250.0,
+      "sold_date": "2026-12-06",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/128236103088",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title 'XIEGU X-6100 with accesories, Pre-owned. Perfect condition.' Shipping +$16.32. Identical title to 227644296663 (sold 2026-12-02).",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227644296663",
+      "source": "ebay",
+      "notes": "Buy It Now. Title 'with accesories'. Shipping +$25.00. Identical title to 128236103088 (sold 2026-12-06).",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198834538415",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). Shipping +$14.08.",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198769699179",
+      "source": "ebay",
+      "notes": "Buy It Now. Title '+ Box (excellent)'. Shipping +$29.84.",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-11-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327449688522",
+      "source": "ebay",
+      "notes": "Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 470.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227602260580",
+      "source": "ebay",
+      "notes": "Auction, 15 bids. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257827048467",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). Title 'Plus Ununs'. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-10-31",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/227591370331",
+      "source": "ebay",
+      "notes": "Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 424.95,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366727766371",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$14.95.",
+      "flags": []
+    },
+    {
+      "price": 385.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287622490700",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). Title 'excellent condition!'. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960002256498",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). w/ hand mic. Shipping +$2.99.",
+      "flags": []
+    },
+    {
+      "price": 330.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307202249889",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). Shipping +$10.99.",
+      "flags": []
+    },
+    {
+      "price": 363.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158322548840",
+      "source": "ebay",
+      "notes": "Auction, 7 bids. Title 'includes external PS'. Shipping +$20.00.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 345.0,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117420398883",
+      "source": "ebay",
+      "notes": "Auction, 4 bids. w/ hand mic. Shipping +$17.90.",
+      "flags": []
+    }
+  ]
+}
