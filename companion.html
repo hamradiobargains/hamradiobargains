@@ -4244,7 +4244,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           var fromUrl = /[?&]compact(=1)?(&|$)/.test(window.location.search);
           var stored = false;
           try { stored = window.localStorage.getItem(COMPACT_KEY) === '1'; } catch (e) {}
-          if (fromUrl || stored) setCompact(true, true);
+          /* The map and clock pop-outs (?view=map / ?view=clock) are the same
+             page in another window: compact never applies there, or the
+             popped-out card itself would be hidden and the window blank. */
+          var popView = document.documentElement.classList.contains('map-view') || document.documentElement.classList.contains('clock-view');
+          if (!popView && (fromUrl || stored)) setCompact(true, true);
         })();
 
         /* ---------- Init ---------- */
