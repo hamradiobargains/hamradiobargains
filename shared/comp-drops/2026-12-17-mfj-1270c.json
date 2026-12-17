@@ -1,0 +1,25 @@
+{
+  "model": "MFJ-1270C",
+  "slug": "mfj-1270c",
+  "searched_at": "2026-12-17T17:57:48-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (above 'Results matching fewer words'). 1 kept - thin. Dropped 1 parts-only (206538011712 untested, $29.00). Excluded 1 firmware EPROM (accessory; was also best-offer-accepted). Dropped 0 best-offer-accepted units.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/336947008604",
+    "site": "ebay",
+    "ask": 30.0,
+    "shipping": 14.36
+  },
+  "comps": [
+    {
+      "price": 38.95,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178561694305",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: MFJ 1270C TNC2 Packet Radio Controller. Free shipping.",
+      "flags": []
+    }
+  ]
+}
