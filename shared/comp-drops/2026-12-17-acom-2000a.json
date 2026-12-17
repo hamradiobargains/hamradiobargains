@@ -1,0 +1,25 @@
+{
+  "model": "ACOM 2000A",
+  "slug": "acom-2000a",
+  "searched_at": "2026-12-17T17:57:48-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (above 'Results matching fewer words'). 1 kept - thin. Dropped 0 best-offer-accepted, 0 parts-only. Ledger ACOM 2000A entry (count 1, 2026-10-26, $2400) appears to be this same sale.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/820494007137",
+    "site": "ebay",
+    "ask": 6212.0,
+    "shipping": 282.0
+  },
+  "comps": [
+    {
+      "price": 2400.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860080902092",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: GREAT CONDITION!! TESTED. Shipping $113.60.",
+      "flags": []
+    }
+  ]
+}
