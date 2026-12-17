@@ -1,0 +1,61 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-16T19:00:58-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Kept 5, median 776.66. Search yaesu ft-991, page 1. Original FT-991 only. Excluded: FT-991A sales (FT-991A is a different model; ledger entry kept separate), FT-991M Japan model 318849980696 (900.00, 2026-11-20 - model identity not certain to equal FT-991, kept separate), FT-991 manual 192037858843, SP-10 speaker 127933306828, side rails 287707894934, EQ 266929541497, USB linker 353073632221. Best-offer-accepted dropped: 0 FT-991 sales. Parts-only: 0. Read Description: 0. QTH 1783910 (Yaesu \"991\", $600 firm) was no longer live when worked; per the stored task prompt it is treated as the ORIGINAL FT-991 and the search targets the original FT-991 only. The ledger already had a FT-991 hit; this search was run as instructed because the ad was gone and the cap allowed.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 990,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "Buy It Now; with manuals; shipping 39.99",
+      "flags": []
+    },
+    {
+      "price": 586,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128169070600",
+      "source": "ebay",
+      "notes": "4 bids; shipping 45.00",
+      "flags": []
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "25 bids; with manuals; shipping 139.86",
+      "flags": []
+    },
+    {
+      "price": 650,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800686253602",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); with manuals; shipping 20.27",
+      "flags": []
+    },
+    {
+      "price": 782.13,
+      "sold_date": "2026-09-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227509624770",
+      "source": "ebay",
+      "notes": "American version, working; listed 899.00 or Best Offer, shown price 782.13 (not marked Best offer accepted); shipping 30.00",
+      "flags": []
+    }
+  ]
+}
