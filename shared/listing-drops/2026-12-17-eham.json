@@ -1,0 +1,53 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-17",
+  "ran_at": "2026-12-17T05:56:15-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since prior eham drop ran_at 2026-12-16T05:56:31-05:00. 2 eHam page loads of the classifieds index (pages 1-2, browsing as Guest/signed out) plus 1 ad page (630037). A Cloudflare 'Performing security verification' interstitial appeared on the first load and cleared on its own after a ~10s wait with no interaction; no further challenges. New since last run: 630037-630041. Page 2 = 630020-630029, all covered previously. Ad 630030 still does not appear in the public listing (not yet public); not opened, not dropped. 630031 (Flex 6600M, dropped 12-16) no longer appears in the public listing. Skipped: 630037 AnyTone AT-588 220 MHz (no asking price stated; 'shipping included'). Comps: ledger hit Kenwood TS-430S; eBay sold searches Xiegu X6100 (ledger stale, 2026-10-06), Johnson Viking Valiant (no ledger entry for Valiant I), M2 6M HO Loop (no ledger entry).",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630041",
+      "site": "eham",
+      "title": "Viking Valient",
+      "price": 500.0,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "E.F. Johnson Viking Valiant AM transmitter 'with all support accessories as pictured'. 'Never used in other modes. Unmodified as far as I know.' $500 or best offer, pick up only (DC area). Posted 2026-12-16.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630040",
+      "site": "eham",
+      "title": "Set of M2 6M HO Loops and Phasing cable",
+      "price": 500.0,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "Set of 2 M2 6M HO loops bought February from DX Engineering plus phasing cable; seller says 'All new'. $500 plus actual shipping (amount not stated). Posted 2026-12-16.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630039",
+      "site": "eham",
+      "title": "Kenwood Ts-430s",
+      "price": 350.0,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "'Excellent working and physical condition. Everything works as it should.' Includes power cord and mic. $350 plus actual shipping (amount not stated). Posted 2026-12-16.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630038",
+      "site": "eham",
+      "title": "Selling: Xiegu x6100 & accessories",
+      "price": 400.0,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "Radio 'in original box with power & mic', asking ~$400 (approximate); POTA/SOTA accessories ~$50 extra, not included in price. Prefers local (mid-Willamette Valley), will ship for extra (amount not stated). Seller notes failed attempts to run it with amps. Posted 2026-12-16.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
