@@ -1,0 +1,146 @@
+{
+  "model": "Yaesu FTM-400XDR",
+  "slug": "yaesu-ftm-400xdr",
+  "searched_at": "2026-12-17T17:57:48-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (above 'Results matching fewer words'). Trigger listing is titled FTM-400XDR/DE; FTM-400XDR and FTM-400XDR/DE treated as the same model. 14 kept (3 Brand New, 1 Open Box, 10 Pre-Owned). Dropped 5 best-offer-accepted (800957085677, 117516327790, 900057380309, 840105282278 'Lot', 287681286804 'No Head Unit'). Dropped 0 parts-only. Excluded FTM-510DR, radio boxes, MARS-mod item. Two comps flagged possible_duplicate (327413370835 / 257777100214). Outliers: none.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/940176483488",
+    "site": "ebay",
+    "ask": 600.0,
+    "shipping": 51.49
+  },
+  "comps": [
+    {
+      "price": 397.02,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287756747461",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping $40.81; import fees due prior to delivery.",
+      "flags": []
+    },
+    {
+      "price": 445.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366827527005",
+      "source": "ebay",
+      "notes": "Fixed price, or Best Offer listing (not best-offer-accepted). Title FTM-400XDR/DE. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 340.0,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198786140048",
+      "source": "ebay",
+      "notes": "Buy It Now. Title ends \"(please read)\" - details not in title. Shipping $39.01.",
+      "flags": []
+    },
+    {
+      "price": 399.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128151241043",
+      "source": "ebay",
+      "notes": "Fixed price, or Best Offer listing (not best-offer-accepted). USA version. Shipping $12.68.",
+      "flags": []
+    },
+    {
+      "price": 350.99,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117468301469",
+      "source": "ebay",
+      "notes": "Auction, 33 bids. Shipping $25.00.",
+      "flags": []
+    },
+    {
+      "price": 420.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327413370835",
+      "source": "ebay",
+      "notes": "Fixed price, or Best Offer listing (not best-offer-accepted). Shipping $32.00. Identical title to 257777100214 (sold 2026-10-05 at $450) - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 420.0,
+      "sold_date": "2026-10-17",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/206629562059",
+      "source": "ebay",
+      "notes": "Buy It Now. eBay condition Brand New; title says \"(excellent)\". Shipping $41.93.",
+      "flags": []
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137815645286",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping $19.80.",
+      "flags": []
+    },
+    {
+      "price": 460.0,
+      "sold_date": "2026-10-12",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/198701599671",
+      "source": "ebay",
+      "notes": "Buy It Now. Title says \"(new)\". Shipping $41.93.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257777100214",
+      "source": "ebay",
+      "notes": "Fixed price, or Best Offer listing (not best-offer-accepted). Shipping $17.15. Identical title to 327413370835 (sold 2026-10-20 at $420) - possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-09-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/178506175246",
+      "source": "ebay",
+      "notes": "Buy It Now. Title says \"(new)\". Shipping $41.93.",
+      "flags": []
+    },
+    {
+      "price": 406.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158331339651",
+      "source": "ebay",
+      "notes": "Fixed price, or Best Offer listing (not best-offer-accepted). Title FTM-400XDR/DE, APRS GPS. Shipping $9.49.",
+      "flags": []
+    },
+    {
+      "price": 469.99,
+      "sold_date": "2026-09-25",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/377501076090",
+      "source": "ebay",
+      "notes": "Buy It Now. Title FTM-400XDR/DE Black. Shipping $9.95.",
+      "flags": []
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267787620302",
+      "source": "ebay",
+      "notes": "Buy It Now. Title mentions MH-48 mic. Shipping $15.44.",
+      "flags": []
+    }
+  ]
+}
