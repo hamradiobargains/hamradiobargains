@@ -1,0 +1,61 @@
+{
+  "model": "Elecraft KAT500",
+  "slug": "elecraft-kat500",
+  "searched_at": "2026-12-17T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'elecraft kat500', page 1, 10 sold results, 5 kept. Dropped: Best-offer-accepted 3 (257878143795 649.99 2026-12-15; 920139881444 649.95 2026-11-16; 147612589838 1100.00 2026-10-02 Brand New); Parts Only 0; Read Description 0. Excluded accessories: FTDI cable 154321713855, dust cover 323676683150. Ad is a 7-month-old unit, ask 1050 shipped.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787298",
+    "site": "qth",
+    "ask": 1050,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 699.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257865906272",
+      "source": "ebay",
+      "notes": "BIN or Best Offer (not marked accepted); ship 65.76; title: Functioning",
+      "flags": []
+    },
+    {
+      "price": 725,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147668499731",
+      "source": "ebay",
+      "notes": "BIN; ship 23.75",
+      "flags": []
+    },
+    {
+      "price": 725,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147661094052",
+      "source": "ebay",
+      "notes": "BIN; ship 23.75",
+      "flags": []
+    },
+    {
+      "price": 799,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366772365352",
+      "source": "ebay",
+      "notes": "BIN; ship 8.69; title: Automatic Antenna Tuner L3",
+      "flags": []
+    },
+    {
+      "price": 749,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920058677315",
+      "source": "ebay",
+      "notes": "BIN or Best Offer (not marked accepted); ship 29.75; title: 3-Antenna",
+      "flags": []
+    }
+  ]
+}
