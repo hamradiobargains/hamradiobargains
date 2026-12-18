@@ -1,0 +1,253 @@
+{
+  "model": "Icom IC-718",
+  "slug": "icom-ic-718",
+  "searched_at": "2026-12-18T17:59:41-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (51 results, no 'fewer words' items used). Kept 23 unit sales. Dropped 7 best-offer-accepted unit sales (900170059851, 128212780107, 900091048949, 860096270096, 860086507800, 336812523310, 189057738562 - the last also Parts Only). Dropped 4 parts-only units (198853327126, 860210128811, 237104709428, 198639963793). Excluded 17 parts/accessories (knobs, encoder, boards, CR-338 TCXOs, UT-106 modules, fan, buttons, ribbon set, handle/feet, scrap main board). 'IC-718DSP' titles kept as IC-718 with UT-106 DSP installed (flagged option_installed).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/138014095883",
+    "site": "ebay",
+    "ask": 400.0,
+    "shipping": 16.2
+  },
+  "comps": [
+    {
+      "price": 365.0,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900161257277",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ Power Cable. Untested. +$9.00 shipping.",
+      "flags": [
+        "as_is"
+      ]
+    },
+    {
+      "price": 499.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287764199555",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: MINT CONDITION HAM BAND ONLY. +$22.52 shipping.",
+      "flags": []
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278375721479",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ Hand Microphone. +$50.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900099632503",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Nice Icom IC-718 HF Ham Radio Transceiver DSP. Same title and price as 257852475509 (sold 2026-11-14) - possible relist. +$14.58 shipping.",
+      "flags": [
+        "option_installed",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 499.95,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327331081795",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: IC-718DSP ... with DSP, Fully Tested. Free shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 560.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206677855042",
+      "source": "ebay",
+      "notes": "Auction, 29 bids. Title: With MARS mod. Free shipping.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 548.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820186009477",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: with MARS MOD, Working. +$25.12 shipping.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257852475509",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Nice Icom IC-718 HF Ham Radio Transceiver DSP. Same title and price as 900099632503 (sold 2026-11-18) - possible relist. +$14.58 shipping.",
+      "flags": [
+        "option_installed",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 460.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307272256648",
+      "source": "ebay",
+      "notes": "Buy It Now. +$21.49 shipping.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237158566602",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: USED WORKING W/DSP /CW FILTER. +$22.57 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 369.99,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336872697333",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Tested. +$19.22 shipping.",
+      "flags": []
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366750379138",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: with Tripp Lite PR-20 Power Supply. +$86.72 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 365.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800822310779",
+      "source": "ebay",
+      "notes": "Auction, 27 bids. Title: In Good Shape With The Box. +$35.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 405.0,
+      "sold_date": "2026-10-25",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/860080270754",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ LCD Screen Mic Power Cable Manual. Same title as best-offer-accepted 860096270096 (sold 2026-10-31, dropped) - possible relist. +$32.67 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327394327336",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: EXCELLENT USED CONDITION, +Manual. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267817413372",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Works Please Read Description. +$32.65 shipping.",
+      "flags": []
+    },
+    {
+      "price": 517.5,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178524565015",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: with Proff Installed UT106 DSP includes man. Free shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 599.99,
+      "sold_date": "2026-10-09",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/178456935621",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ Optional DSP & Handle MARS MOD 30KHz to 30MHz. Similar title to parts-only 198639963793 (sold 2026-09-26, dropped) - possible relist. Free shipping.",
+      "flags": [
+        "option_installed",
+        "modified",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 499.95,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227533284245",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: with mic. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 382.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336792231373",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: working, with Microphone and DC power cable. +$95.50 shipping.",
+      "flags": []
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237100283216",
+      "source": "ebay",
+      "notes": "Auction, 7 bids. Title: has extra filters installed great shape. +$14.42 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398404642970",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: IN EXCELLENT USED CONDITION. +$11.99 shipping.",
+      "flags": []
+    },
+    {
+      "price": 485.0,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117412724108",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Mint Condition - Fully Tested - Includes UT-106 module. +$50.83 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
