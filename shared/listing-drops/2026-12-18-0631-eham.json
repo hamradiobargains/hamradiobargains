@@ -1,0 +1,64 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-18",
+  "ran_at": "2026-12-18T06:31:23-05:00",
+  "ran_by": "claude",
+  "notes": "Manual re-run after the 05:52 scheduled run (2026-12-18-eham.json) was blocked by Cloudflare; that file is left untouched, so this drop carries a time suffix. Window: since prior successful eham drop ran_at 2026-12-17T05:56:15-05:00. 1 eHam page load (classifieds index page 1, browsing as Guest/signed out). A Cloudflare 'Performing security verification' interstitial appeared and cleared on its own after one ~10s wait with no interaction; no further challenges. No ad pages opened (index shows full ad text); page 2 not needed (page 1 reached back to 630037, already covered). New since last run: 630042-630051. Skipped: 630047 Kenwood SM-220 (marked SOLD), 630042 (Wanted ad). Ad numbers 630043, 630044, 630046 do not appear in the public listing (not public or removed); not opened, not dropped. Comps: ledger hit Elecraft KPA500; eBay sold searches Elecraft K3/100 (ledger stale, 2026-11-09), K3S/100 (ledger stale/count 1), QRP Labs QMX+ (ledger has QMX only), VK3YNG MK4 sniffer (no ledger entry).",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630051",
+      "site": "eham",
+      "title": "ELECRAFT KPA500 Linear Amplifier - Read",
+      "price": 1649.0,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "$1649 delivered. Seller: turns on, switches bands, goes into OPR mode but no output; previous owner thinks bad PIN diode, 'or something else'. HV 73.9V / 69.2 in TX, current 0 or .5A. Pitched as a tech/repair unit.",
+      "work_flag": "turns on, switches bands, goes into OPR mode...but no output (previous owner thinks a bad PIN diode)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630050",
+      "site": "eham",
+      "title": "Elecraft K3S/100 TRANSCEIVER # 10691 WOW !",
+      "price": 3699.0,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "$3699 delivered. Serial 10691, 100W, loaded: KAT3A tuner, KRX3A sub RX, 9 filters total, TCXO, KBPF3, 2 KSYN3A, KIO3B, KXV3B. 'Feels like a new radio'. Seller may remove options to reduce price. Includes power cord and manual.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630049",
+      "site": "eham",
+      "title": "Elecraft K3/100 TRANSCEIVER # 8767 - WOW",
+      "price": 1799.0,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "$1799 delivered ($300 less without the tuner). Serial 8767, 100W, KAT3 tuner, KRX3 sub RX, 2.8 SSB and 400 CW filters (4 total), KIO3, KXV3, firmware 5.67. 'Works as it should. Great condition.' Local pickup ok.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630048",
+      "site": "eham",
+      "title": "VK3YNG MK4 Sniffer",
+      "price": 300.0,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "$300 shipped to lower 48. VHF direction-finding receiver, 120 MHz and 144 MHz bands, used for club fox hunts. 'The unit works as it should.'",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630045",
+      "site": "eham",
+      "title": "QMX+ by QRPLabs - factory assembled",
+      "price": 240.0,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "$240, which the ad says includes $10 shipping in CONUS. Factory assembled QMX+ with GPS option, 'absolutely brand new', never on the air.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
