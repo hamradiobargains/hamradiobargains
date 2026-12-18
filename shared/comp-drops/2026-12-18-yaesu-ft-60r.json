@@ -1,0 +1,432 @@
+{
+  "model": "Yaesu FT-60R",
+  "slug": "yaesu-ft-60r",
+  "searched_at": "2026-12-18T17:59:41-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (105 results, mostly batteries/chargers/accessories, which were excluded). Kept 42 unit sales. Dropped 9 best-offer-accepted (336915416983, 840167701841, 128201822438, 327421657499, 168849959247, 147658887990, 237074171416, 920028491660, 198642144168). Dropped 2 parts-only (327495916680 $85 As-Is, 900162931158 $35 no power). Left out: 168835357439 titled 'FT-60' (no R), 920150172287 'FT-60R/E' (variant unclear), 278365704274 two radios for $299 (QTY-2 bundle), and FT-50R / FT-65R sales (different models). Several kept sales include batteries/chargers/speaker mics (flagged extras_included). OUTLIERS flagged (6): 307272110092 $269.99 vs ~$129.90; 396329493770 $211.95 vs ~$129.90; 407337346524 $250.00 vs ~$129.90; 205887005691 $290.00 vs ~$129.90; 880056546600 $200.00 vs ~$129.90; 278445669266 $199.99 vs ~$129.90.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840232326280",
+    "site": "ebay",
+    "ask": 124.95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 170.0,
+      "sold_date": "2026-12-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900161315549",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: with antenna, charger and owners manual. Same title as 960296440289 (sold 2026-12-14). +$9.00 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-12-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840220903909",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: + Extras and NEW Battery, Desktop Charger, AA Case. Near-identical title/price to 840220864072 same day. Free shipping.",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-12-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840220864072",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: + Extras and NEW Battery, Desktop Charger. Near-identical title/price to 840220903909 same day. Free shipping.",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 129.9,
+      "sold_date": "2026-12-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/960296440289",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: with antenna, charger and owners manual. Same title as 900161315549 (sold 2026-12-16). +$25.80 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 99.9,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147715742564",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: WITH NEW BATTERY AND USED FAST CHARGER. +$14.90 shipping.",
+      "flags": []
+    },
+    {
+      "price": 165.0,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940138259155",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: + Extras. +$14.36 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 269.99,
+      "sold_date": "2026-11-29",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307272110092",
+      "source": "ebay",
+      "notes": "OUTLIER: $269.99 vs ~$129.90 median of the rest. Buy It Now. Title: w/ SSM-17A, FNB-V67LI Extended & FBA-25A AA Battery. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 211.95,
+      "sold_date": "2026-11-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/396329493770",
+      "source": "ebay",
+      "notes": "OUTLIER: $211.95 vs ~$129.90 median of the rest. Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 140.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800953264837",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ Charger Box Manual + SMA-24 Antenna. +$7.28 shipping.",
+      "flags": []
+    },
+    {
+      "price": 99.0,
+      "sold_date": "2026-11-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327467133374",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: with AA battery tray. +$7.27 shipping.",
+      "flags": []
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-11-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327466931488",
+      "source": "ebay",
+      "notes": "Buy It Now. +$8.72 shipping.",
+      "flags": []
+    },
+    {
+      "price": 162.5,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940084327436",
+      "source": "ebay",
+      "notes": "Auction, 6 bids. +$21.13 shipping.",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-11-14",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/267842555828",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Yaesu FT 60R handheld transceiver. +$26.23 shipping.",
+      "flags": []
+    },
+    {
+      "price": 250.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407337346524",
+      "source": "ebay",
+      "notes": "OUTLIER: $250.00 vs ~$129.90 median of the rest. Buy It Now. Title: w/ Extra Battery, Speaker Mic & CHIRP Cable. +$6.90 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 95.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168848554385",
+      "source": "ebay",
+      "notes": "Buy It Now. +$8.03 shipping.",
+      "flags": []
+    },
+    {
+      "price": 95.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168848547277",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ Antenna, Box, Manual. +$8.03 shipping.",
+      "flags": []
+    },
+    {
+      "price": 155.01,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227596236203",
+      "source": "ebay",
+      "notes": "Auction, 6 bids. Title: Antenna Battery charger. +$8.30 shipping.",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336875441336",
+      "source": "ebay",
+      "notes": "Buy It Now. Title ends 'READ'. Same title as 336875435574 (sold 2026-11-02). +$9.99 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336875435574",
+      "source": "ebay",
+      "notes": "Buy It Now. Title ends 'READ'. Same title as 336875441336 (sold 2026-11-03). +$9.99 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 135.5,
+      "sold_date": "2026-11-01",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/117486993991",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. +$10.42 shipping.",
+      "flags": []
+    },
+    {
+      "price": 290.0,
+      "sold_date": "2026-10-31",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/205887005691",
+      "source": "ebay",
+      "notes": "OUTLIER: $290.00 vs ~$129.90 median of the rest. Buy It Now. Title: with goodies. All New in Box. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 119.99,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147654727387",
+      "source": "ebay",
+      "notes": "Buy It Now. Title ends 'READ'. Same title as best-offer-accepted 147658887990 (2026-10-31, dropped). +$10.63 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 79.95,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267828344769",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ antenna. +$9.99 shipping.",
+      "flags": []
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880056546600",
+      "source": "ebay",
+      "notes": "OUTLIER: $200.00 vs ~$129.90 median of the rest. Buy It Now. Title: CIB Bundle. +$9.49 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 180.45,
+      "sold_date": "2026-10-27",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/358793549944",
+      "source": "ebay",
+      "notes": "Buy It Now. +$19.95 shipping.",
+      "flags": []
+    },
+    {
+      "price": 189.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206639773393",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Prog cable + Extras (nice). +$12.00 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 177.7,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147594584904",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Ni-MH. +$10.87 shipping.",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940018992316",
+      "source": "ebay",
+      "notes": "Buy It Now. +$12.68 shipping.",
+      "flags": []
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278445669266",
+      "source": "ebay",
+      "notes": "OUTLIER: $199.99 vs ~$129.90 median of the rest. Buy It Now. Title: With Accessories. +$10.63 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 85.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178257613772",
+      "source": "ebay",
+      "notes": "Buy It Now. +$8.55 shipping.",
+      "flags": []
+    },
+    {
+      "price": 142.5,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117447359702",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Title: MARS Mod excellent condition. +$12.68 shipping.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 99.85,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278426892720",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: No Charger. +$3.50 shipping.",
+      "flags": []
+    },
+    {
+      "price": 132.5,
+      "sold_date": "2026-10-06",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327383706239",
+      "source": "ebay",
+      "notes": "Auction, 21 bids. +$10.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 120.5,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178537579136",
+      "source": "ebay",
+      "notes": "Auction, 7 bids. +$7.28 shipping.",
+      "flags": []
+    },
+    {
+      "price": 89.1,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206593708347",
+      "source": "ebay",
+      "notes": "Buy It Now. +$7.95 shipping.",
+      "flags": []
+    },
+    {
+      "price": 179.0,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398434709487",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: MARS/CAP/GMRS unlocked. +$7.93 shipping.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 79.0,
+      "sold_date": "2026-09-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178514298194",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Title: With Charger Works. +$28.50 shipping.",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237078695052",
+      "source": "ebay",
+      "notes": "Buy It Now. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 137.5,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117423221072",
+      "source": "ebay",
+      "notes": "Auction, 13 bids. Title: + SSM 17A Speaker Mic + Extras. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 121.5,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257753603364",
+      "source": "ebay",
+      "notes": "Auction, 7 bids. +$14.36 shipping.",
+      "flags": []
+    },
+    {
+      "price": 128.99,
+      "sold_date": "2026-09-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398398164965",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ Manual Antenna Mic. +$8.72 shipping.",
+      "flags": []
+    },
+    {
+      "price": 170.0,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206564199823",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: + Extras (nice). +$16.86 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
