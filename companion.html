@@ -136,6 +136,20 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .cond-poor{ background:rgba(230,90,80,.14); color:#e66a5e; }
       .prop-foot{ color:var(--muted); font-size:13px; margin:14px 0 0; }
 
+      /* ---------- Digital desk ---------- */
+      #digiCard{ margin-top:20px; }
+      .digi-links{ display:flex; flex-wrap:wrap; gap:8px; margin:2px 0 6px; }
+      .digi-chip{
+        display:inline-block; border:1px solid var(--border); background:var(--bg);
+        color:var(--text); border-radius:999px; padding:7px 14px; font-size:14px; font-weight:700;
+      }
+      .digi-chip:hover{ border-color:var(--accent); text-decoration:none; }
+      .digi-tiles{
+        display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:16px;
+      }
+      @media (max-width:900px){ .digi-tiles{ grid-template-columns:repeat(3,1fr); } }
+      @media (max-width:560px){ .digi-tiles{ grid-template-columns:repeat(2,1fr); } }
+
       /* ---------- Lightning panel ---------- */
       .bolt-card{ margin-top:20px; }
       .bolt-dot{ display:inline-block; width:9px; height:9px; border-radius:50%; background:#8fa1a8; margin-right:6px; vertical-align:1px; }
@@ -632,7 +646,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
          Hidden cards also sleep: their timers check compactOn() and the
          lightning socket is held closed while compact is on. */
       body.compact .site-header p{ display:none; }
-      body.compact .prop-card, body.compact .bolt-card, body.compact #wcCard,
+      body.compact .prop-card, body.compact #digiCard, body.compact .bolt-card, body.compact #wcCard,
       body.compact #mapCard, body.compact .plan-card,
       body.compact section[aria-label="Listen to your own signal"],
       body.compact #satPassCard, body.compact section[aria-label="Callsign lookup"],
@@ -708,6 +722,24 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <tbody id="propBandsBody"></tbody>
         </table>
         <p class="prop-foot">Numbers from NOAA's Space Weather Prediction Center, the same readings the classic solar banners republish. The band guide is a plain reading of those numbers, not a promise: your antenna and your local noise always get a vote.</p>
+      </section>
+      <section class="card" id="digiCard" aria-label="Digital desk">
+        <div class="prop-head">
+          <div>
+            <h2>Digital desk</h2>
+            <p class="sub" style="margin:0;">The FT8 and FT4 side of the hobby: the software that runs it, and which bands are carrying it right now.</p>
+          </div>
+          <span class="prop-updated" id="digiUpdated"></span>
+        </div>
+        <div class="digi-links">
+          <a class="digi-chip" href="https://wsjtx.github.io/wsjtx/index.html" target="_blank" rel="noopener">WSJT-X download</a>
+          <a class="digi-chip" href="https://gridtracker.org" target="_blank" rel="noopener">GridTracker</a>
+          <a class="digi-chip" href="https://hamapps.com" target="_blank" rel="noopener">JTAlert</a>
+          <a class="digi-chip" href="https://pskreporter.info" target="_blank" rel="noopener">PSK Reporter map</a>
+        </div>
+        <p class="prop-statement" id="digiStatement">Connecting to the digital activity feed&hellip;</p>
+        <div class="digi-tiles" id="digiTiles" style="display:none;"></div>
+        <p class="prop-foot">Live reception reports from PSK Reporter, the volunteer network that collects FT8 and FT4 spots from thousands of stations and republishes them as they happen. The counts are reports heard worldwide since the card connected, building to a full rolling 15-minute window: a busy band here is a band worth trying, not a promise it is open to anywhere in particular. If the feed ever goes quiet, this card keeps the links and says so, plainly.</p>
       </section>
         <section class="card bolt-card" aria-label="Lightning near your station">
         <div class="prop-head">
@@ -1056,6 +1088,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
     </div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/mqtt@5.18.0/dist/mqtt.min.js" integrity="sha256-9akR3eOdIOQAdtKg1HtNx3g11yF1SI+60dRxtsFypxs=" crossorigin=""></script>
     <script>
       (function () {
         var HOME = { lat: 36.10, lon: -79.44 };
@@ -3006,6 +3039,171 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         boltConnect();
         setInterval(function () { if (!compactOn()) boltRender(); }, 15000);
 
+        /* ---------- Digital desk: live FT8/FT4 activity (PSK Reporter MQTT) ----------
+           PSK Reporter republishes every reception report it receives as an
+           MQTT message on mqtt.pskreporter.info (port 1886 is MQTT over
+           secure WebSockets, no account, no key). Topics run
+           pskr/filter/v2/<band>/<mode>/<sender>/<receiver>/... and each
+           payload is one spot as JSON ({b: band, md: mode, t: unix seconds,
+           sc/rc: callsigns, ...}). This card subscribes to the FT8 and FT4
+           topics for 160m through 6m and simply counts reports per band
+           over a rolling 15-minute window: which bands are carrying digital
+           traffic right now. The activity is global, not station-specific,
+           so the feed may run in the W1AW demo; it fires no station-set or
+           lookup events. Compact view: this card is NOT a compact member —
+           setCompact holds the connection closed with no retries while
+           compact is on (the lightning pattern), and the map/clock pop-outs
+           never connect. If the stream cannot connect or drops, the card
+           degrades quietly to its links row with one plain note. */
+        var DIGI_BANDS = ['160m', '80m', '60m', '40m', '30m', '20m', '17m', '15m', '12m', '10m', '6m'];
+        var DIGI_MODES = ['FT8', 'FT4'];
+        var DIGI_WINDOW_MS = 15 * 60 * 1000;
+        var digiTimes = {};      // band -> { FT8: [receipt ms...], FT4: [...] }
+        var digiClient = null;
+        var digiState = 'idle';  // idle | connecting | live | down | held
+        var digiRetryMs = 0;
+        var digiRetryTimer = null;
+        var digiHold = false;    // compact view / pop-out: connection held closed, no retries
+        var digiGcDone = false;
+        var digiMsgCount = 0;
+        var digiLiveSince = 0;   // first connect (ms): the stream has no backfill, so counts only cover the time since then until the 15-minute window fills
+
+        function digiNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+        function digiClock() {
+          var d = new Date();
+          function p(n) { return (n < 10 ? '0' : '') + n; }
+          return p(d.getUTCHours()) + ':' + p(d.getUTCMinutes()) + ':' + p(d.getUTCSeconds()) + ' UTC';
+        }
+        function digiPrune() {
+          var cut = Date.now() - DIGI_WINDOW_MS;
+          for (var b in digiTimes) {
+            for (var m in digiTimes[b]) {
+              digiTimes[b][m] = digiTimes[b][m].filter(function (t) { return t >= cut; });
+            }
+          }
+        }
+        function digiCount(band, mode) {
+          var slot = digiTimes[band];
+          if (!slot) return 0;
+          var a = slot[mode], cut = Date.now() - DIGI_WINDOW_MS, n = 0;
+          for (var i = 0; i < a.length; i++) { if (a[i] >= cut) n++; }
+          return n;
+        }
+        function digiOnSpot(topic, payload) {
+          var band = null, mode = null;
+          var parts = String(topic || '').split('/');
+          if (parts.length >= 5) { band = parts[3]; mode = parts[4]; }
+          if (payload) {
+            try {
+              var j = JSON.parse(payload);
+              if (j) {
+                if (j.b) band = String(j.b);
+                if (j.md) mode = String(j.md);
+              }
+            } catch (e) {}
+          }
+          if (!band || DIGI_BANDS.indexOf(band) < 0) return;
+          if (mode !== 'FT8' && mode !== 'FT4') return;
+          var slot = digiTimes[band] || (digiTimes[band] = { FT8: [], FT4: [] });
+          slot[mode].push(Date.now());
+          digiMsgCount++;
+          if (digiMsgCount % 500 === 0) digiPrune();
+        }
+        function digiRender() {
+          var stEl = $('digiStatement'), upEl = $('digiUpdated'), tiles = $('digiTiles');
+          if (!stEl) return;
+          if (digiState !== 'live') {
+            if (tiles) tiles.style.display = 'none';
+            if (upEl) upEl.textContent = '';
+            stEl.textContent = digiState === 'down'
+              ? 'Live digital activity is unavailable right now. The links above are the way in; the bands are still out there.'
+              : 'Connecting to the digital activity feed\u2026';
+            return;
+          }
+          digiPrune();
+          if (upEl) upEl.textContent = 'Updated ' + digiClock();
+          var html = '', best = null, bestN = 0, total = 0;
+          for (var i = 0; i < DIGI_BANDS.length; i++) {
+            var b = DIGI_BANDS[i];
+            var f8 = digiCount(b, 'FT8'), f4 = digiCount(b, 'FT4'), n = f8 + f4;
+            total += n;
+            if (n > bestN) { bestN = n; best = b; }
+            html += '<div class="prop-tile"><div class="k">' + b + '</div><div class="v">' + digiNum(n) + '</div><div class="t">FT8 ' + digiNum(f8) + ' \u00B7 FT4 ' + digiNum(f4) + '</div></div>';
+          }
+          if (tiles) { tiles.innerHTML = html; tiles.style.display = 'grid'; }
+          var digiElapsedMin = digiLiveSince ? (Date.now() - digiLiveSince) / 60000 : 0;
+          var digiWindow = digiElapsedMin >= 15
+            ? 'In the last 15 minutes'
+            : 'Since this card connected ' + (digiElapsedMin < 1 ? 'less than a minute ago' : Math.floor(digiElapsedMin) + (Math.floor(digiElapsedMin) === 1 ? ' minute ago' : ' minutes ago'));
+          stEl.innerHTML = total
+            ? digiWindow + ', <strong>' + best + '</strong> is carrying the most digital traffic: ' + digiNum(bestN) + ' FT8 and FT4 reports heard there, out of ' + digiNum(total) + ' across all eleven bands.'
+            : 'The feed is live but quiet so far: no FT8 or FT4 reports counted yet.';
+        }
+        function digiScheduleRetry() {
+          if (digiHold || digiRetryTimer) return;
+          digiRetryMs = digiRetryMs ? Math.min(digiRetryMs * 2, 60000) : 5000;
+          digiRetryTimer = setTimeout(function () { digiRetryTimer = null; digiConnect(); }, digiRetryMs);
+        }
+        function digiConnect() {
+          if (digiHold) { digiState = 'held'; return; }
+          if (digiClient) return;
+          if (typeof mqtt === 'undefined' || !mqtt || typeof mqtt.connect !== 'function') {
+            /* The client library itself failed to load: links row only, no retry storm. */
+            digiState = 'down'; digiRender(); return;
+          }
+          digiState = 'connecting'; digiRender();
+          var client;
+          try {
+            client = mqtt.connect('wss://mqtt.pskreporter.info:1886', {
+              clientId: 'hrb-companion-' + Math.random().toString(36).slice(2) + Date.now().toString(36),
+              reconnectPeriod: 0,
+              connectTimeout: 20000,
+              clean: true
+            });
+          } catch (e) { digiState = 'down'; digiRender(); digiScheduleRetry(); return; }
+          digiClient = client;
+          client.on('connect', function () {
+            digiState = 'live';
+            if (!digiLiveSince) digiLiveSince = Date.now();
+            digiRetryMs = 0;
+            var topics = [];
+            for (var i = 0; i < DIGI_BANDS.length; i++)
+              for (var j = 0; j < DIGI_MODES.length; j++)
+                topics.push('pskr/filter/v2/' + DIGI_BANDS[i] + '/' + DIGI_MODES[j] + '/#');
+            try { client.subscribe(topics, { qos: 0 }); } catch (e) {}
+            if (!digiGcDone) { digiGcDone = true; gc('companion-digital-desk'); }
+            digiRender();
+          });
+          client.on('message', function (topic, payload) {
+            try { digiOnSpot(topic, payload ? payload.toString() : ''); } catch (e) {}
+          });
+          client.on('error', function () { try { client.end(true); } catch (e) {} });
+          client.on('close', function () {
+            if (digiClient !== client) return;
+            digiClient = null;
+            if (digiHold) { digiState = 'held'; return; }
+            digiState = 'down';
+            digiRender();
+            digiScheduleRetry();
+          });
+        }
+        function digiStop() {
+          if (digiRetryTimer) { clearTimeout(digiRetryTimer); digiRetryTimer = null; }
+          if (digiClient) {
+            var c = digiClient; digiClient = null;
+            try { c.end(true); } catch (e) {}
+          }
+          digiState = 'held';
+        }
+        /* The map and clock pop-outs are this same page in another window,
+           where this card is never shown: never connect there. */
+        if (document.documentElement.classList.contains('map-view') || document.documentElement.classList.contains('clock-view')) {
+          digiHold = true; digiState = 'held';
+        } else {
+          digiConnect();
+        }
+        setInterval(function () { if (!compactOn()) digiRender(); }, 15000);
+
         /* ---------- Amateur satellites (TLE + SGP4) ----------
            Positions come from two-line element sets run through the
            satellite.js SGP4 propagator (self-hosted beside this page).
@@ -4204,6 +4402,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             if (cmpSpots.pota) refreshPota();
             boltHold = true;
             if (boltSock) { try { boltSock.close(); } catch (e) {} }
+            digiHold = true;
+            digiStop();
           } else {
             if (dxT) { dxT.checked = dxT.getAttribute('data-compact-was') !== '0'; dxT.removeAttribute('data-compact-was'); }
             syncDxCard();
@@ -4212,6 +4412,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             boltHold = false;
             boltRetryMs = 0;
             boltConnect();
+            digiHold = false;
+            digiRetryMs = 0;
+            digiConnect();
             try { window.dispatchEvent(new Event('resize')); } catch (e) {}
           }
           try { gc(on ? 'companion-compact-on' : 'companion-compact-off'); } catch (e) {}
