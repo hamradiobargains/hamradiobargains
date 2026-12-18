@@ -739,7 +739,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         </div>
         <p class="prop-statement" id="digiStatement">Connecting to the digital activity feed&hellip;</p>
         <div class="digi-tiles" id="digiTiles" style="display:none;"></div>
-        <p class="prop-foot">Live reception reports from PSK Reporter, the volunteer network that collects FT8 and FT4 spots from thousands of stations and republishes them as they happen. The counts are reports heard worldwide in the last 15 minutes: a busy band here is a band worth trying, not a promise it is open to anywhere in particular. If the feed ever goes quiet, this card keeps the links and says so, plainly.</p>
+        <p class="prop-foot">Live reception reports from PSK Reporter, the volunteer network that collects FT8 and FT4 spots from thousands of stations and republishes them as they happen. The counts are reports heard worldwide since the card connected, building to a full rolling 15-minute window: a busy band here is a band worth trying, not a promise it is open to anywhere in particular. If the feed ever goes quiet, this card keeps the links and says so, plainly.</p>
       </section>
         <section class="card bolt-card" aria-label="Lightning near your station">
         <div class="prop-head">
@@ -3066,6 +3066,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         var digiHold = false;    // compact view / pop-out: connection held closed, no retries
         var digiGcDone = false;
         var digiMsgCount = 0;
+        var digiLiveSince = 0;   // first connect (ms): the stream has no backfill, so counts only cover the time since then until the 15-minute window fills
 
         function digiNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
         function digiClock() {
@@ -3130,9 +3131,13 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             html += '<div class="prop-tile"><div class="k">' + b + '</div><div class="v">' + digiNum(n) + '</div><div class="t">FT8 ' + digiNum(f8) + ' \u00B7 FT4 ' + digiNum(f4) + '</div></div>';
           }
           if (tiles) { tiles.innerHTML = html; tiles.style.display = 'grid'; }
+          var digiElapsedMin = digiLiveSince ? (Date.now() - digiLiveSince) / 60000 : 0;
+          var digiWindow = digiElapsedMin >= 15
+            ? 'In the last 15 minutes'
+            : 'Since this card connected ' + (digiElapsedMin < 1 ? 'less than a minute ago' : Math.floor(digiElapsedMin) + (Math.floor(digiElapsedMin) === 1 ? ' minute ago' : ' minutes ago'));
           stEl.innerHTML = total
-            ? 'In the last 15 minutes, <strong>' + best + '</strong> is carrying the most digital traffic: ' + digiNum(bestN) + ' FT8 and FT4 reports heard there, out of ' + digiNum(total) + ' across all eleven bands.'
-            : 'The feed is live but quiet this quarter hour: no FT8 or FT4 reports in the window yet.';
+            ? digiWindow + ', <strong>' + best + '</strong> is carrying the most digital traffic: ' + digiNum(bestN) + ' FT8 and FT4 reports heard there, out of ' + digiNum(total) + ' across all eleven bands.'
+            : 'The feed is live but quiet so far: no FT8 or FT4 reports counted yet.';
         }
         function digiScheduleRetry() {
           if (digiHold || digiRetryTimer) return;
@@ -3159,6 +3164,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           digiClient = client;
           client.on('connect', function () {
             digiState = 'live';
+            if (!digiLiveSince) digiLiveSince = Date.now();
             digiRetryMs = 0;
             var topics = [];
             for (var i = 0; i < DIGI_BANDS.length; i++)
