@@ -1,0 +1,63 @@
+{
+  "model": "Yaesu FT3DR",
+  "slug": "yaesu-ft3dr",
+  "searched_at": "2026-12-17T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft3dr', page 1, 44 sold results, 5 kept (radios only; about 38 are batteries, chargers, speaker mic, antennas, clips, an APRS board). Dropped: Best-offer-accepted 1 (960092179830 295.95, 2026-11-13); Parts Only 0; Read Description 0. Two kept sales are titled 'FT3DR FT3D ... Box Japan Tested' (Japan-market units): 137999164483 (175.00, 1 bid) and 287437999419 (325.00). Ledger entry YAESU FT3DR was 2026-11-08 (39 days, stale).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787319",
+    "site": "qth",
+    "ask": 325,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 175,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137999164483",
+      "source": "ebay",
+      "notes": "1 bid; ship 15.00; title: FT3DR FT3D ... Box Japan Tested",
+      "flags": []
+    },
+    {
+      "price": 330,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198772848017",
+      "source": "ebay",
+      "notes": "BIN; ship 15.93; title: US version, excellent",
+      "flags": []
+    },
+    {
+      "price": 275,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960188239915",
+      "source": "ebay",
+      "notes": "BIN or Best Offer (not marked accepted); ship 12.00; title: Extra Battery, Charger",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 255,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned (11 product ratings)",
+      "url": "https://www.ebay.com/itm/206669113764",
+      "source": "ebay",
+      "notes": "11 bids; ship 20.00",
+      "flags": []
+    },
+    {
+      "price": 325,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287437999419",
+      "source": "ebay",
+      "notes": "BIN; ship 12.25; title: FT3DR FT3D ... Box Japan Tested",
+      "flags": []
+    }
+  ]
+}
