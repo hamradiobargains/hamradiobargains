@@ -156,6 +156,8 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 </div>
 <div class="sectionlabel">MY HUNT LIST</div>
     <div id="homeHunt"><p class="sub" style="margin:0">Nothing hunted yet. Look a model up in the Checker and tap “Add to hunt list” — its fair value will ride here.</p></div>
+    <div class="sectionlabel" id="huntAlertsLabel" style="display:none">YOUR HUNT ALERTS</div>
+    <div id="homeHuntAlerts"></div>
     <div class="sectionlabel">THE FOUR WAYS TO BUY RIGHT</div>
     <div id="homeCats"></div>
     <div class="sectionlabel">PASS IT ON</div>
@@ -215,7 +217,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 29 · Dec 11, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 30 · Dec 18, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -619,6 +621,65 @@ function renderHunt(){
   });
 }
 
+// Your Hunt Alerts (added Dec 18, 2026): the full text of every hunt
+// alert this phone has been sent, recommendation included. A push
+// truncates on the lock screen and its tap now lands here in the app,
+// so the readable copy lives in this list. The pipeline publishes one
+// feed per subscriber at /app/alerts/<subscription id>.json; the app
+// knows its own OneSignal subscription id. Any failure, or no alerts
+// yet, leaves the section hidden.
+var huntAlertsStarted = false;
+function huntAlertWhen(ts){
+  try {
+    var d = new Date(ts);
+    if (isNaN(d)) return "";
+    return d.toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric", timeZone: "America/New_York"}) + " · " +
+      d.toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"});
+  } catch (e) { return ""; }
+}
+function renderHuntAlerts(){
+  if (huntAlertsStarted) return;
+  huntAlertsStarted = true;
+  var tries = 0;
+  function attempt(){
+    var OSref = window.__OneSignal || null;
+    if (!OSref && typeof OS !== "undefined") OSref = OS;
+    var id = null;
+    try { id = OSref && OSref.User && OSref.User.PushSubscription ? OSref.User.PushSubscription.id : null; } catch (e) {}
+    if (!id){
+      if (++tries < 8) setTimeout(attempt, 1500);
+      return;
+    }
+    fetch("https://hamradiobargains.com/app/alerts/" + encodeURIComponent(id) + ".json?cb=" + Date.now(), {cache: "no-store"})
+      .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(doc){
+        var alerts = (doc && doc.alerts) || [];
+        if (!alerts.length) return;
+        var label = document.getElementById("huntAlertsLabel");
+        var box = document.getElementById("homeHuntAlerts");
+        if (!label || !box) return;
+        box.innerHTML = alerts.slice(0, 10).map(function(a){
+          var html = '<div class="card">';
+          html += '<div class="name" style="font-size:17px;font-weight:800;margin-bottom:4px">' + esc(a.model_display) + '</div>';
+          html += '<p style="color:var(--gray);line-height:1.55;font-size:15px;margin:0">Listed at ' + money(a.ask) + ' · Fair value ' + money(a.fv_median) + '</p>';
+          var rec = "";
+          if (a.offer_high != null && a.ask != null && Number(a.ask) <= Number(a.offer_high)) rec = "That ask is already past the 25% below line, so if you want it, move on it.";
+          else if (a.offer_low != null && a.offer_high != null) rec = "Our call: offer around " + money(Math.round(a.offer_low)) + "–" + money(Math.round(a.offer_high)) + ".";
+          if (a.needs_work) rec += (rec ? " " : "") + "Listed as needs work.";
+          if (rec) html += '<div class="offerrange">' + esc(rec) + '</div>';
+          var when = huntAlertWhen(a.ts);
+          if (when) html += '<p class="sub" style="margin:10px 0 0;font-size:13px">' + esc(when) + '</p>';
+          if (a.listing_url) html += '<div class="btnrow"><a class="btn" href="' + esc(a.listing_url) + '" target="_blank" rel="noopener">View listing</a></div>';
+          html += '</div>';
+          return html;
+        }).join("");
+        label.style.display = "";
+      })
+      .catch(function(){});
+  }
+  attempt();
+}
+
 function dealCard(d){
   var tagMap = {deal: "DEAL", tech: "TECH SPECIAL", second: "SECOND LOOK", obo: "OR BEST OFFER"};
   var html = '<div class="card deal ' + d.cat + (d.soldDate ? ' sold' : '') + '">';
@@ -723,7 +784,7 @@ function getJSON(path){
 function load(){
   var failed = false;
   getJSON("/comps.json").then(function(d){
-    comps = d; renderModels(); renderHunt();
+    comps = d; renderModels(); renderHunt(); renderHuntAlerts();
     wireSearch("homeSearch", "homeSuggest", function(name){ document.getElementById("chkSearch").value = name; showTab("checker"); openChecker(name); });
     wireSearch("chkSearch", "chkSuggest", function(name){ openChecker(name); });
   }).catch(function(){ failed = true; });
