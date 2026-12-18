@@ -1,0 +1,96 @@
+{
+  "model": "Icom IC-746",
+  "slug": "icom-ic-746",
+  "searched_at": "2026-12-18T15:07:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1, exact model IC-746 (non-PRO) units only; IC-746PRO sales, accessories, boards, face panel, crystal, filters, manuals, mics and power supplies excluded. Ledger had ICOM IC-746 count 9 / 2026-12-02 but the trigger listing reads 'ICOM - 746' with no PRO designation, so identity was not certain and the ledger was not used. 8 kept. Dropped 3 best-offer-accepted (307318681021 $499, 920149578774 $550, 820276933664 $475). Dropped 1 parts-only (820151485808 $165.50, for parts or repair). No outliers. Two possible-duplicate pairs flagged.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787373",
+    "site": "qth",
+    "ask": 400.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 499.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307312999231",
+      "source": "ebay",
+      "notes": "Title: ICOM IC-746 HF/50/144 MHz All-Mode Transceiver 100W Tested. Fixed price, or Best Offer (not best-offer-accepted). +$50.00 delivery. Same title and price as 307318681021 (sold 2026-12-06, best offer accepted, dropped) — possibly the same unit relisted.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 595.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366797874607",
+      "source": "ebay",
+      "notes": "Title: ICOM IC-746 HF/50/144 MHz All-Mode Transceiver 100W Tested. Buy It Now. +$39.41 delivery. Same title as 307312999231 / 307318681021 but different item-number series.",
+      "flags": []
+    },
+    {
+      "price": 429.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940080859028",
+      "source": "ebay",
+      "notes": "Title: icom ic 746 transceiver. Buy It Now. +$104.45 delivery.",
+      "flags": []
+    },
+    {
+      "price": 425.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237202065987",
+      "source": "ebay",
+      "notes": "Title: icom ic 746 transceiver. Buy It Now. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 449.99,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880133381083",
+      "source": "ebay",
+      "notes": "Title: Icom IC-746 HF 6 2 Meter Transceiver C MY OTHER HAM RADIO... Buy It Now. +$151.87 delivery. Same title and price as 840123678600 (sold 2026-11-17).",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 449.99,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840123678600",
+      "source": "ebay",
+      "notes": "Title: Icom IC-746 HF 6 2 Meter Transceiver C MY OTHER HAM RADIO... Buy It Now. +$54.87 delivery. Same title and price as 880133381083 (sold 2026-11-19).",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 525.0,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267830494252",
+      "source": "ebay",
+      "notes": "Title: Icom IC-746 All Mode Transceiver Ham Radio-with 3 extra filters. Fixed price, or Best Offer (not best-offer-accepted). +$65.00 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920014622855",
+      "source": "ebay",
+      "notes": "Title: Icom IC-746 HF/VHF Radio Transceiver with Handheld Microphone. Fixed price, or Best Offer (not best-offer-accepted). +$11.18 delivery.",
+      "flags": []
+    }
+  ]
+}
