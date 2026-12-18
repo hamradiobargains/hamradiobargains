@@ -1,0 +1,38 @@
+{
+  "model": "Elecraft K2/100",
+  "slug": "elecraft-k2-100",
+  "searched_at": "2026-12-18T17:59:41-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (4 results above 'fewer words'). Kept 2 (thin). Dropped 1 best-offer-accepted (137359885946, $1,950 K2 w/ KAT100). Left out 960025514738 ($900 'elecraft k2 100watt amp and kat 100 watt antenna tuner') - title reads like the KPA100 amp/KAT100 tuner modules, not clearly a complete K2/100 transceiver. Dropped 0 parts-only. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/327515103361",
+    "site": "ebay",
+    "ask": 1699.0,
+    "shipping": 40.85
+  },
+  "comps": [
+    {
+      "price": 800.0,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880096613668",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: ELECRAFT K2/100 TRANSCEIVER LOADED WITH OPTIONS EXELLENT CONDITION. +$19.90 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 810.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117499363539",
+      "source": "ebay",
+      "notes": "Auction, 33 bids. Title: K2/100 w/ SSB, AUX I/O, 160m, NB. Free shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
