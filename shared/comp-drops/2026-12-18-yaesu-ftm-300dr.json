@@ -1,0 +1,74 @@
+{
+  "model": "Yaesu FTM-300DR",
+  "slug": "yaesu-ftm-300dr",
+  "searched_at": "2026-12-18T17:59:41-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (17 results). Kept 6 sales whose titles name FTM-300DR. Dropped 5 best-offer-accepted (920208083111 and 287602510929 FTM-300DR; 860129173607, 168770061248, 227569046476 FTM-300D). Dropped 0 parts-only. Left out 2 sales titled only 'FTM-300D' (267866365311 $270, 800994509682 $349.95) - strict model identity, the ledger lists FTM-300D separately and I am not treating them as the same model without Leo's call. Excluded 4 accessories/parts (radio case, control panel assembly $299.99, GPS unit, SCU-47 cable). No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/206778089755",
+    "site": "ebay",
+    "ask": 385.95,
+    "shipping": 9.49
+  },
+  "comps": [
+    {
+      "price": 375.0,
+      "sold_date": "2026-12-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880203120956",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: FTM-300DR Dual Band 144/430MHz FM Ham Radio Transceiver Bluetooth LCD. +$9.49 shipping.",
+      "flags": []
+    },
+    {
+      "price": 425.99,
+      "sold_date": "2026-12-11",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/287789890545",
+      "source": "ebay",
+      "notes": "Buy It Now. Title names both FTM-300D and FTM-300DR. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 297.01,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327418733358",
+      "source": "ebay",
+      "notes": "Auction, 8 bids. +$10.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 311.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880015261054",
+      "source": "ebay",
+      "notes": "Auction, 23 bids. Title: (NO DC CABLE). Same title as 178551488361 (sold 2026-10-13) - possible relist. +$10.99 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 270.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178551488361",
+      "source": "ebay",
+      "notes": "Auction, 19 bids. Title: (NO DC CABLE). Same title as 880015261054 (sold 2026-10-23) - possible relist. +$10.99 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 220.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920017937334",
+      "source": "ebay",
+      "notes": "Buy It Now. +$15.43 shipping.",
+      "flags": []
+    }
+  ]
+}
