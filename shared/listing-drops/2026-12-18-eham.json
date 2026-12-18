@@ -1,0 +1,8 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-18",
+  "ran_at": "2026-12-18T05:52:41-05:00",
+  "ran_by": "claude",
+  "notes": "eHam blocked this run. Window would have been since prior eham drop ran_at 2026-12-17T05:56:15-05:00. 1 eHam page load (classifieds index, signed out). Cloudflare 'Performing security verification' interstitial appeared; no interaction. After ~10s it showed 'Verification successful. Waiting for www.eham.net to respond', but the page still had not loaded after more than a minute (Ray ID a6bd9ef189f582f6). Stopped all eHam work per the rules: no reload, no further loads. No listings scanned, so no candidates, no comp searches.",
+  "listings": []
+}
