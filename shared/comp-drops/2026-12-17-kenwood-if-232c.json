@@ -1,0 +1,72 @@
+{
+  "model": "Kenwood IF-232C",
+  "slug": "kenwood-if-232c",
+  "searched_at": "2026-12-17T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood if-232c', page 1, 12 sold results, 6 kept. Dropped: Best-offer-accepted 1 (820230979871 20.00, 2026-10-12, 1 bid); Parts Only 0; Read Description 0. Excluded: 5 FTDI/USB CAT cables (166396839395, 116419882831, 154219426719, 166396839771, 126252246817). Wide spread (24.99 to 120.00) driven by condition and extras.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787290",
+    "site": "qth",
+    "ask": 40,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 24.99,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298677157050",
+      "source": "ebay",
+      "notes": "OUTLIER: below 0.5x the median ($75.99) of the other kept comps. BIN or Best Offer (not marked accepted); ship 7.28; title: untested, no cables",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267851123101",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median ($39.99) of the other kept comps. BIN or Best Offer (not marked accepted); ship 10.00; title: Plus IC-10 Chipset Kit, Complete",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 39.99,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168889118296",
+      "source": "ebay",
+      "notes": "BIN or Best Offer (not marked accepted); free delivery; title: in original Box",
+      "flags": []
+    },
+    {
+      "price": 39.95,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198308849872",
+      "source": "ebay",
+      "notes": "BIN; free delivery; 12 product ratings; title: W Power & NOS DIN Connector",
+      "flags": []
+    },
+    {
+      "price": 120,
+      "sold_date": "2026-10-17",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/147018671083",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median ($39.99) of the other kept comps. BIN or Best Offer (not marked accepted); free delivery; title: never used",
+      "flags": []
+    },
+    {
+      "price": 75.99,
+      "sold_date": "2026-10-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/168765316875",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median ($39.99) of the other kept comps. BIN or Best Offer (not marked accepted); ship 12.68; title: in original Box, Manual",
+      "flags": []
+    }
+  ]
+}
