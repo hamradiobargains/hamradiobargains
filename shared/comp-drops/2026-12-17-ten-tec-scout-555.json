@@ -1,0 +1,83 @@
+{
+  "model": "Ten-Tec Scout 555",
+  "slug": "ten-tec-scout-555",
+  "searched_at": "2026-12-17T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'ten-tec scout 555', page 1, 24 sold results, 7 kept (transceivers only; band modules, mics, power cable excluded as accessories, about 14). Dropped: Best-offer-accepted 1 (227615611315 200.00, 2026-11-15, one 20m module); Parts Only 2 (117520918313 349.00 2026-11-14 'Transceiver with 5 Band Modules Parts Only'; 327394796351 175.00 2026-10-23 'FOR PARTS OR REPAIR no modules'); Read Description 0. Band-module counts vary widely between sales, which drives the spread. Comps cover the Scout 555 transceiver only; the ad is a station (555 + 9 modules + 937 supply + 307 speaker + 705 mic, package 1250; 418 amplifier separate) and no comps were run for the 937, 307, 705 or 418. Ledger entry TEN-TEC SCOUT 555 was 2026-11-11 (36 days, stale).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787230",
+    "site": "qth",
+    "ask": 1250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 329,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117559539024",
+      "source": "ebay",
+      "notes": "1 bid; ship 20.91; title: Ten-Tec Scout Transceiver with 2 Band Modules",
+      "flags": []
+    },
+    {
+      "price": 510,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237163906834",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median ($334.50) of the other kept comps. 2 bids; ship 20.56; title: with 9 different bands, microphone, manual",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 339.99,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940046056934",
+      "source": "ebay",
+      "notes": "2 bids; ship 28.15; title: with 80M, 40M, 17M and 10M band modules",
+      "flags": []
+    },
+    {
+      "price": 297.49,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128129372675",
+      "source": "ebay",
+      "notes": "BIN; list price struck from 349.99; ship 15.23; title: 40 Meter w/ Power Supply VIDEO",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 600,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267808449406",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the median ($334.50) of the other kept comps. BIN or Best Offer (not marked accepted); ship 35.00; title: with 160m, 6 other band modules",
+      "flags": []
+    },
+    {
+      "price": 310,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188930691714",
+      "source": "ebay",
+      "notes": "6 bids; ship 25.00",
+      "flags": []
+    },
+    {
+      "price": 385.58,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307250582731",
+      "source": "ebay",
+      "notes": "3 bids; shipping estimate 64.55; located in United Kingdom; price shown in USD; title: TenTec 555 Scout HF transceiver - unique and rare",
+      "flags": []
+    }
+  ]
+}
