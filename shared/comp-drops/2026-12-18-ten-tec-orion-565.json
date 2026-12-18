@@ -1,0 +1,25 @@
+{
+  "model": "Ten-Tec Orion 565",
+  "slug": "ten-tec-orion-565",
+  "searched_at": "2026-12-18T17:59:41-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (5 results). Kept 1 - thin. Dropped 2 parts-only (377578093554 Orion 565AT $499 as-is untested; 237131531400 Orion 565AT w/RX366 $925) - both are also the 565AT variant, not the plain 565. Excluded 407179255224 front panel assembly ($249.99, part, Parts Only) and 153266548415 CAT cable (accessory). Dropped 0 best-offer-accepted. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/327514859024",
+    "site": "ebay",
+    "ask": 999.95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 600.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206706622424",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Ten-Tec Orion 565 Ham Radio Transceiver (very nice). +$96.71 shipping.",
+      "flags": []
+    }
+  ]
+}
