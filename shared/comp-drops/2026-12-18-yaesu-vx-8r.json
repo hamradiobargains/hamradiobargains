@@ -1,0 +1,96 @@
+{
+  "model": "Yaesu VX-8R",
+  "slug": "yaesu-vx-8r",
+  "searched_at": "2026-12-18T17:59:41-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (64 results, mostly batteries/chargers/cables/parts, which were excluded). Kept 8 unit sales. Dropped 1 best-offer-accepted unit (336827913972 $275). Dropped 0 parts-only units (one parts-only FBA-39 battery case excluded as an accessory). Left out 117549459505 VX-8DR ($338.33) - different model. Excluded FGPS-2/MH-74 GPS mic kits (307328909025, 257732280605) as accessories.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/307342232229",
+    "site": "ebay",
+    "ask": 249.95,
+    "shipping": 8.0
+  },
+  "comps": [
+    {
+      "price": 295.0,
+      "sold_date": "2026-12-06",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/137963179621",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Used With Accessories Works. +$14.89 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 219.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900110430446",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Radio Battery and Antenna Only. Similar title to 900040798845 (sold 2026-10-28). +$12.00 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 300.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840085941136",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: w/ Charger. +$15.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 229.99,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900040798845",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Radio Only. Similar title to 900110430446 (sold 2026-11-24). +$14.00 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 279.99,
+      "sold_date": "2026-10-27",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/117485362802",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. +$10.42 shipping.",
+      "flags": []
+    },
+    {
+      "price": 357.0,
+      "sold_date": "2026-10-18",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/117455457211",
+      "source": "ebay",
+      "notes": "Auction, 15 bids. +$10.99 shipping.",
+      "flags": []
+    },
+    {
+      "price": 399.99,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287604629935",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: MH-74 GPS Mic Box Cable Manuals Extras. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 309.99,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377557379877",
+      "source": "ebay",
+      "notes": "Buy It Now. +$4.95 shipping.",
+      "flags": []
+    }
+  ]
+}
