@@ -1,0 +1,262 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-17",
+  "ran_at": "2026-12-17T18:46:29-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-17 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-16-extras.json, ran_at 2026-12-16T18:46:37-05:00): 2026-12-17-eham.json (05:56; no eHam extras named, no eHam page opened), 2026-12-17-qth.json (14:52; extras list), 2026-12-17-ebay.json (17:57; over-cap picks named, only one with an item number). Previous extras drop's CARRIED OVER (placed first): 1787274, 1787280, 1787230, 1787272, 1787226. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991, comps filed under 'Yaesu FT-991' only, placed right after the carry-overs. Queue (32): 5 carry-overs, 1783910, 25 QTH extras from the 12-17 qth drop in listed order, 1 eBay over-cap pick with an item number (900177980893). BACKLOG CARRY from previous drop: none. Worked (triaged): 23 ads = 1787274, 1787280, 1787230, 1787272, 1787226, 1783910, 1787310, 1787298, 1787328, 1787326, 1787332, 1787319, 1787347, 1787330, 1787287, 1787286, 1787297, 1787289, 1787288, 1787337, 1787290, 1787343, 1787341. Live 22, gone 1 (1783910, 'no longer in our system'). Skipped: 1787226 (no asking price named, pickup only). Ledger hits, no search: 6 (Yaesu FT-817 median 687.5 count 14 2026-12-11 for 1787328; Collins KWM-2A median 849.0 count 5 2026-12-04 for 1787332; MFJ-989C median 239.5 count 18 2026-12-01 for 1787347; SharkRF M1KE median 275.0 count 3 2026-12-02 for 1787297 and 1787289; Radioddity QT80 median 259.95 count 3 2026-11-19 for 1787288; Bird 43 median 199.97 count 14 2026-11-28 for 1787343). eBay sold searches used: 15 of 15 (SunSDR2 DX 1 kept thin; Hammarlund HQ-180A 2 thin; Ten-Tec Scout 555 7; K1EL K46 0; Yaesu FT-991 5 (ad gone, run as instructed); Henry 2K Classic 0; Elecraft KAT500 5; Xiegu G90 26; Yaesu FT3DR 5; Tigertronics SignaLink USB 29; Alpha HOA Buster 1 thin; mAT-K100 0; Mirage B-34-G 4; Kenwood IF-232C 6; Heil iCM 5). 21 comp files written (15 search + 6 ledger), including empty-comps files for the 0-result searches (K46, Henry 2K Classic, mAT-K100). Not comped, no usable sold comps: 1787272 (K46), 1787310 (Henry 2K Classic; search returned no amplifier sales), 1787286 (mAT-K100), 1787226 (skipped, no price). Cross-posts: 1787297 and 1787289 are both SharkRF M1KE ($310 and $260 shipped), no serials shown, different texts and call signs: possible cross-post, both kept. Price changes since the 12-17 qth drop: 1787328 now $435 shipped (drop said $425); 1787287 now $175 shipped CONUS (drop said $250); 1787286 now $130 shipped (drop said $180). Outliers (kept and flagged OUTLIER in their comp files): Ten-Tec Scout 555 237163906834 (510.00, 9-module package) and 267808449406 (600.00, 7 modules); Xiegu G90 186199985986 (583.00, Brand New); Tigertronics SignaLink USB 327365891107 (38.00); Mirage B-34-G 117466595790 (50.00); Kenwood IF-232C 298677157050 (24.99), 267851123101 (79.99), 147018671083 (120.00), 168765316875 (75.99); Heil iCM 267859261225 (52.00) and 298730668709 (57.00). UNCERTAIN / caveats: 1787332 ad shows two prices ('$325' and '$750, shipping'), 750 used; 1787347 '150.00 shipping' could mean shipped or plus shipping; 1787274 title says PENDING FUNDS (sale status, ad still live); SunSDR2 DX comp is a single Brand New China import (thin); FT-991 comps are the original FT-991 only (FT-991A and FT-991M excluded); Xiegu G90 comps mix new and used and include one sale titled '11 Meter Mod' (flagged modified, 158218770949); FT3DR comps include 2 Japan-market units; HQ-180A, HOA Buster comps thin. Ad 1787328 notes it is an FT-817 with an ND manual and no 60 m; ledger FT-817 used. Transmit-modification wording in the ads: none seen in the 23 ads. Method: QTH ads read same-origin in Leo's Chrome (fetched, about 4.5 s apart); eBay sold searches loaded one at a time in Chrome signed in as 'Hi Leo', page 1 only, no challenge or CAPTCHA seen; eBay item page 900177980893 opened once (live, 500.00 + 155.65 shipping, Used, seller 97.5% positive with 447 ratings, passes the seller rule); eHam not opened; no seller contacted. Comp-file searched_at values are the file-build time. found_at = date of the source drop that named the extra (2026-12-16 carry-overs, 2026-12-14 for 1783910, 2026-12-17 for the rest). Timestamps -05:00 (EST). CARRIED OVER: 1787295, 1787296, 1787294, 1787331, 1787329, 1787320, 1787339, 1787193 (QTH counter IDs; not opened this run because the 15-search cap was reached and each needs a sold search), and https://www.ebay.com/itm/900177980893 (Kenwood TS-440S with auto antenna tuner and KMC-43s mic, Used, ask 500.00 plus 155.65 shipping, live and seller rule passed; carried because model identity is uncertain between TS-440S and TS-440SAT so no ledger hit could be taken and the search cap was reached). BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787274",
+      "site": "qth",
+      "title": "SunSDR2 DX Gen 3 (Expert Electronics) - FS/FT, title says PENDING FUNDS",
+      "price": 1000,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "live. Title: 'HF - FS FT SunSDR DX Gen 3 PENDING FUNDS'. Seller: 'I have a Gen 3 SunSDR2 DX in great condition both operationally and cosmetically that needs a new home. At 81 years old I need to trim the radios down. As far as trades I would consider anything from Flex. I am asking for $1000 shipped insured by UPS. Sorry, no foreign shipping.' Submitted and last edited 12/16/26. comps: expert-electronics-sunsdr2-dx, 1 kept (Brand New China import, thin), median 1879.29",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787280",
+      "site": "qth",
+      "title": "Hammarlund HQ-180A receiver (estate)",
+      "price": 165,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "live. Seller: 'Nice radio, from estate of an SK, neighbor boiught the house and this was stored inside. I tested all the tubes and replaced several, did an RF alignment and have been using it on and off for several days. Crystal calibrator works fine, getting nice reception on it.' Ask $165 plus shipping (packed weight about 45, shipping cost not stated; shipping field 0 = unknown). comps: hammarlund-hq-180a, 2 kept (thin), median 140.69",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787230",
+      "site": "qth",
+      "title": "Ten-Tec Scout 555 complete station: 555 + 9 modules + 937 supply + 307 speaker + 705 mic (418 amp separate)",
+      "price": 1250,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "live. Seller: 'All equipment in Excellent condition and works great. Non smoking no pet home.' Individual prices: $350 for the 555, $75 each module, $125 supply, $125 speaker, $100 mic, $550 for the 418 amplifier. Package for radio, nine modules, supply, speaker and mic is $1250; amp with the radio $500. Shipping extra at cost (shipping field 0 = unknown). Buyer of the radio has first right of refusal on the amp. comps: ten-tec-scout-555, 7 kept, median 339.99 (Scout transceiver only; 2 OUTLIER; no comps for 937/307/705/418)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787272",
+      "site": "qth",
+      "title": "K1EL K46 CW Modem, new, never used",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "live. Seller: 'New Never Used - K46 CW Modem Assembled Tested with K46 Tilt Stand'. Seller says out of stock at K1EL, would cost $265.50 shipped plus tax from them; shipped CONUS for $200 (seller's statement, not a comp). not comped: eBay sold search 'k1el k46 cw modem' returned 0 sold results (comps: k1el-k46, 0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787226",
+      "site": "qth",
+      "title": "JK Yagis (JK-402T, JK Mid Tri, JK Warc) and 2x Yaesu G-2800 rotors with RT-21 controllers, all new in boxes",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-12-16",
+      "condition_notes": "live. Seller: 'All unused in boxes ... Pick-up only in Crockett, Tx. Please call to discuss.' No price in the ad. not comped: skipped, no asking price named (and pickup only)",
+      "work_flag": "no price named",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (treated as the ORIGINAL FT-991 per Leo's ruling) - $600 firm",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system); ask 600 firm is from the task prompt. comps: yaesu-ft-991, 5 kept, median 776.66 (original FT-991 only; FT-991A and FT-991M excluded; search run because the ad was gone, as instructed)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787310",
+      "site": "qth",
+      "title": "Henry 2K Classic HF amplifier",
+      "price": 1400,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Henry 2K Classic, clean inside and out. Replaced the filter caps with Kemet 500vdc capacitors, new Penta Labs 3-500zg tubes, tested on all bands, including 12 17 meters. Works great.' $1400 cash, PayPal F&F, Venmo or Zelle; pickup at seller QTH, or possible delivery by UShip for an additional fee, East Coast only, or arrange own shipping (shipping field 0 = unknown). not comped: eBay sold search 'henry 2k classic' returned no amplifier sales (comps: henry-2k-classic, 0 kept); ledger has only HENRY 2KD CLASSIC (a different model, 1 sale at 1845.00)",
+      "work_flag": "Seller replaced filter caps and 3-500Z tubes (maintenance, no transmit modification wording)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787298",
+      "site": "qth",
+      "title": "Elecraft KAT500 automatic antenna tuner, 7 months old",
+      "price": 1050,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'MINT KAT500 TUNER - 7 MO OLD ... PURCHASED NEW, FACTORY BUILT, TO MATCH MY KPA500 AMP ... COST $1154.95 ASKING $1050.00 SHIPPED AND INSURED ... SHIPPED IN FACTORY BOX. INCLUDES SPIRAL, LAY FLAT MANUAL AND CABLE'. Last edited 12/17/26. comps: elecraft-kat500, 5 kept, median 725.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787328",
+      "site": "qth",
+      "title": "Yaesu FT-817 'Nice Shape' with power cord, mic, battery tray, manual",
+      "price": 435,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'FOR SALE Yaesu FT-817. Nice Shape, Comes with Power Cord, Microphone, Battery Tray and Manual. USA Sales and Shipping Only. $435 Shipped ... Sold as is no return ... The manual that i have for it is a FT-817nd. Also the FT-817 does not do 60 Meters.' Price now 435 (qth drop said 425). Ledger identity: original FT-817 (not ND). ledger hit: yaesu-ft-817, median 687.5, count 14, ledger date 2026-12-11",
+      "work_flag": "Sold as is no return.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787326",
+      "site": "qth",
+      "title": "Xiegu G90 BRAND NEW with new rear guard and display stand",
+      "price": 435,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'XIEGU G90 BRAND NEW. You get everything that came in the box. You also get a New rear guard and New Display stand. Serial number is VAMB10534. USA Sales and Shipping Only. $435 Shipped ... Sold as is no return.' comps: xiegu-g90, 26 kept, median 382.50 (used and new sales mixed; 1 OUTLIER)",
+      "work_flag": "Sold as is no return.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787332",
+      "site": "qth",
+      "title": "Collins KWM-2A with 516F-2 power supply",
+      "price": 750,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Collins KWM-2A 12155 Clean Chassis Just came back from Howard Mill shop, Replace 2 6146 tubes Replace 4 Capacitors Replace 40 Meter cristal 10155 Replace 1 Screen resistors Power 80,40,20,15 100 wts 10 90 Wts Power supply 516F-2 New cap s and new tub Price. $325 Price. $750, shipping Payment Zelle, Sold as-is due to age, Serious inquires ONLY'. UNCERTAIN: ad shows two prices ('$325' and '$750, shipping'); 750 taken from the qth drop (drop said $750 plus shipping); the $325 may be the supply or radio-only price. Shipping field 0 = unknown. ledger hit: collins-kwm-2a, median 849, count 5, ledger date 2026-12-04",
+      "work_flag": "Sold as-is due to age; UNCERTAIN price wording ($325 / $750)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787319",
+      "site": "qth",
+      "title": "Yaesu FT3DR dual-band HT with 4 batteries, desk charger, soft case, box, manual",
+      "price": 325,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Yaesu FT3DR Dual Band HT. Comes with 4 Batteries, Desk Charger, Soft Case, Box, and Manual. Asking $325 pickup'. Shipping not offered/stated in ad (shipping field 0 = unknown). comps: yaesu-ft3dr, 5 kept, median 275.00 (2 of the 5 are Japan-market units)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787347",
+      "site": "qth",
+      "title": "MFJ-989C manual antenna tuner (from a silent key)",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Nice MFJ 989C tuner, what can I say MFJ made some cool stuff. This is from a silent key that took care of his stuff. 150.00 shipping.' UNCERTAIN: wording could mean $150 shipped or $150 plus shipping (qth drop said plus shipping); shipping field 0 = unknown. ledger hit: mfj-989c, median 239.5, count 18, ledger date 2026-12-01",
+      "work_flag": "UNCERTAIN whether $150 includes shipping",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787330",
+      "site": "qth",
+      "title": "Tigertronics SignaLink USB, brand new never used, open box, SLCAB6PM 6-pin Mini-DIN cable",
+      "price": 95,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Brand New Never Used Open Box. Ordered for a Yaesu FT-891, sold radio before using. Configured for 6PM (SLCAB6PM) ... Includes SignaLink USB (unused), sealed SLCAB6PM 6-pin Mini-DIN-to-RJ-45 cable, ... CD, manual box w/ foam. Shipping only to CONUS locations only, All sales are final NO Returns, NO refunds.' $95 shipped. comps: tigertronics-signalink-usb, 29 kept, median 77.00 (1 OUTLIER)",
+      "work_flag": "All sales are final NO Returns, NO refunds.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787287",
+      "site": "qth",
+      "title": "Alpha Antenna HOA Buster (gutter antenna) with ground radial kit",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Had it up for almost a year ... got ratted out and they came down on me to remove it ... these go for $250 new and I will let this one go for just $175 which will include CONUS shipping ... Includes a ground radial kit that normally costs $40. No returns'. Price now 175 shipped (qth drop said 250). comps: alpha-antenna-hoa-buster, 1 kept (thin), median 151.77",
+      "work_flag": "No returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787286",
+      "site": "qth",
+      "title": "mAT-Tuner mAT-K100 auto tuner, 'virtually brand new'",
+      "price": 130,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'This is a virtually brand new antenna tuner ... These go for about $180 new and I will let this one go for just $130 including CONUS Shipping. We can discuss payment and it is no return only'. Price now 130 shipped (qth drop said 180). not comped: eBay sold search 'mat-tuner mat-k100' returned 0 sold results (comps: mat-tuner-mat-k100, 0 kept)",
+      "work_flag": "no return only",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787297",
+      "site": "qth",
+      "title": "SharkRF M1KE handheld digital mode radio",
+      "price": 310,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Bought this and just haven't got around to ever using it. Turned it on twice ... Comes with everything as you normally get it. $310 shipped and insured'. Possible cross-post with 1787289 (same model, different text and seller call sign, no serials shown); both kept. ledger hit: sharkrf-m1ke, median 275, count 3, ledger date 2026-12-02",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787289",
+      "site": "qth",
+      "title": "SharkRF M1KE - Reduced",
+      "price": 260,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'M1KE, excellent condition, less than 12 cycles on the battery, I just don't use it. $260 Shipped, USA or Canada'. Possible cross-post with 1787297 (same model, no serials shown); both kept. ledger hit: sharkrf-m1ke, median 275, count 3, ledger date 2026-12-02 (comp file filed once under the first ad)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787288",
+      "site": "qth",
+      "title": "Radioddity QT-80 10 meter all mode transceiver, opened, 'very new'",
+      "price": 235,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'OPENED. 80WATTS PEP SSB. VERY NEW, USED COUPLE TIMES, IN PULSE BUY AT DAYTON HAMFEST. INCLUDES ALL THAT IT CAME WITH ... $235.00 SHIPPED, POSTAL MONEY ORDER FOR PAYMENT'. 10 meter radio (ad title 'HF TRCVRS'); no transmit-modification wording. ledger hit: radioddity-qt-80 (ledger key RADIODDITY QT80), median 259.95, count 3, ledger date 2026-11-19",
+      "work_flag": "10 meter all-mode radio; seller says opened and used a couple of times",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787337",
+      "site": "qth",
+      "title": "Mirage B-34-G 2 meter amplifier",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: '2 meter amplifier. 1 to 8 watts in and 30 to 35 watts output. Gasfet preamp. SSB FM operation. Looks and works like new. 100.00 shipped CONUS'. comps: mirage-b-34-g, 4 kept, median 107.50 (1 OUTLIER)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787290",
+      "site": "qth",
+      "title": "Kenwood IF-232C interface",
+      "price": 40,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'This is a very nice clean used unit. I will let it go for just $40 shipped CONUS.' comps: kenwood-if-232c, 6 kept, median 57.99 (4 OUTLIER, wide spread)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787343",
+      "site": "qth",
+      "title": "Bird 43 wattmeter, Type N connectors",
+      "price": 180,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Good condition. Fully functional. Type N connectors. $180 shipped CONUS.' (no elements listed in the ad). ledger hit: bird-43, median 199.97, count 14, ledger date 2026-11-28",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787341",
+      "site": "qth",
+      "title": "Heil iCM BG microphone for Icom (8-pin foster plug), 1 year old",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Seller: 'Heil iCM BG High Performance Microphone For Icom Only Transceivers. 1 Year old. Attached 8 Heilwire terminating in an Icom 8-Pin foster plug with 1/4 PTT pigtail. $120 Shipped'. comps: heil-icm, 5 kept, median 115.00 (2 OUTLIER)",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
