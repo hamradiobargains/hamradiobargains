@@ -1,0 +1,49 @@
+{
+  "model": "Icom IC-9100",
+  "slug": "icom-ic-9100",
+  "searched_at": "2026-12-19T14:59:22-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "3 kept (thin-ish). Dropped 2 best-offer-accepted (327401891358 $1,499.99; 128088680339 $1,440), dropped 1 parts-only (237188901555 $444, For Parts or Repair). Excluded 1 accessory (FL-430/FL-431 roofing filter). OUTLIER: $2,911.94 Japan-located TX-modified unit vs ~$1,574 for the rest. Ledger entry ICOM IC-9100 (count 4) dated 2026-11-14 is older than 30 days, so searched.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787470",
+    "site": "qth",
+    "ask": 1200.0,
+    "shipping": 35.0
+  },
+  "comps": [
+    {
+      "price": 2911.94,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366624432622",
+      "source": "ebay",
+      "notes": "OUTLIER: $2,911.94 vs ~$1,574 for the rest. Located in Japan; title says HF 430MHz 100W EME D-STAR, TX Modified; Buy It Now; +$200.00 delivery; page also showed $2,811.94 with coupon",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 1447.0,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840129007161",
+      "source": "ebay",
+      "notes": "Title: D-STAR + FL-431 filter + box; Buy It Now; free delivery",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1700.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267803207692",
+      "source": "ebay",
+      "notes": "Title: w/ D-STAR module; or Best Offer (not accepted); +$110.00 delivery",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
