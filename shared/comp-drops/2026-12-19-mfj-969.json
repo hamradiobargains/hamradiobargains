@@ -1,0 +1,157 @@
+{
+  "model": "MFJ-969",
+  "slug": "mfj-969",
+  "searched_at": "2026-12-19T17:58:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "dropped 1 best-offer-accepted (327411623231), dropped 4 parts-only (900153825757 UNTESTED $19, 267853152890 'Parts Repair' $100, 307284372299 $85, 860036666769 'Untested For Parts' $70). Excluded 1 replacement drive part. Three $245 sales by identical title flagged possible_duplicate (could be one seller with several units). OUTLIERS flagged: $77, $70.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/147736517963",
+    "site": "ebay",
+    "ask": 199.98,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 132.5,
+      "sold_date": "2026-12-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227657100611",
+      "source": "ebay",
+      "notes": "auction, 13 bids; +$19.22 shipping",
+      "flags": []
+    },
+    {
+      "price": 245.0,
+      "sold_date": "2026-12-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227663200548",
+      "source": "ebay",
+      "notes": "free delivery; same title/price as 227599571219 and 327215355559",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 189.99,
+      "sold_date": "2026-12-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128225677182",
+      "source": "ebay",
+      "notes": "+$26.48 shipping",
+      "flags": []
+    },
+    {
+      "price": 245.0,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227599571219",
+      "source": "ebay",
+      "notes": "free delivery; same title/price as 227663200548 and 327215355559",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 77.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336925238894",
+      "source": "ebay",
+      "notes": "OUTLIER: $77 vs ~$182.495 median for the rest; auction, 11 bids; 'with Original Box'; +$15.53 shipping",
+      "flags": []
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137973810607",
+      "source": "ebay",
+      "notes": "+$9.49 shipping",
+      "flags": []
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117551424738",
+      "source": "ebay",
+      "notes": "'w/ Manual Tested'; +$15.02 shipping",
+      "flags": []
+    },
+    {
+      "price": 205.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287719567096",
+      "source": "ebay",
+      "notes": "+$25.42 shipping",
+      "flags": []
+    },
+    {
+      "price": 159.99,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327467240081",
+      "source": "ebay",
+      "notes": "title says WORKS; +$24.99 shipping",
+      "flags": []
+    },
+    {
+      "price": 245.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327215355559",
+      "source": "ebay",
+      "notes": "free delivery; same title/price as 227663200548 and 227599571219",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940030988559",
+      "source": "ebay",
+      "notes": "auction, 1 bid",
+      "flags": []
+    },
+    {
+      "price": 199.0,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900011644165",
+      "source": "ebay",
+      "notes": "title says TESTED",
+      "flags": []
+    },
+    {
+      "price": 70.0,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257794511331",
+      "source": "ebay",
+      "notes": "OUTLIER: $70 vs ~$182.495 median for the rest; auction, 10 bids",
+      "flags": []
+    },
+    {
+      "price": 140.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327392778628",
+      "source": "ebay",
+      "notes": "",
+      "flags": []
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147350030845",
+      "source": "ebay",
+      "notes": "",
+      "flags": []
+    }
+  ]
+}
