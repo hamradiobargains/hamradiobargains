@@ -1,0 +1,34 @@
+{
+  "model": "Elecraft K2/100",
+  "slug": "elecraft-k2-100",
+  "searched_at": "2026-12-19T05:54:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin — 2 kept comps (ledger miss: ELECRAFT K2/100 latest 2026-11-09, older than 30 days). dropped 1 best-offer-accepted ($1,950 K2 100W + KAT100, 2026-10-14). Left out 1: 'elecraft k2 100watt amp and kat 100 watt antenna tuner' $900 (2026-10-06) — title reads like the KPA100 amp + KAT100 tuner rather than a complete K2/100 radio; not certain it is the unit. Ignored 'Results matching fewer words'. Note trigger listing includes KAT100 tuner and many options.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630070",
+    "site": "eham",
+    "ask": 1696.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 800.0,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880096613668",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: 'loaded with options, excellent condition'. +$19.90 shipping.",
+      "flags": []
+    },
+    {
+      "price": 810.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117499363539",
+      "source": "ebay",
+      "notes": "Auction, 33 bids. Title lists SSB, AUX I/O, 160m, NB options. Free shipping.",
+      "flags": []
+    }
+  ]
+}
