@@ -1,0 +1,61 @@
+{
+  "model": "Kantronics KAM Plus",
+  "slug": "kantronics-kam-plus",
+  "searched_at": "2026-12-19T17:58:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "dropped 1 best-offer-accepted (257820588433), dropped 1 parts-only (128196818427, $20). Excluded: KAM 5.0 with KAM Plus enhancement board (227421267205, $50 - base unit is a KAM, not a KAM Plus) and an RS-232 cable set. OUTLIERS flagged: $80, $20.55.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/168937861459",
+    "site": "ebay",
+    "ask": 47.5,
+    "shipping": 8.72
+  },
+  "comps": [
+    {
+      "price": 63.05,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237036261907",
+      "source": "ebay",
+      "notes": "card also showed $69.29 next to the $63.05 price; +$10.97 shipping",
+      "flags": []
+    },
+    {
+      "price": 80.0,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398247198768",
+      "source": "ebay",
+      "notes": "OUTLIER: $80 vs ~$49.025 median for the rest; 'Power Tested'; +$10.63 shipping",
+      "flags": []
+    },
+    {
+      "price": 35.0,
+      "sold_date": "2026-10-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128095070908",
+      "source": "ebay",
+      "notes": "+$18.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 70.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206434729140",
+      "source": "ebay",
+      "notes": "Version 8.0P w/ Box; +$9.99 shipping",
+      "flags": []
+    },
+    {
+      "price": 20.55,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147577602784",
+      "source": "ebay",
+      "notes": "OUTLIER: $20.55 vs ~$66.525 median for the rest; auction, 1 bid; +$6.77 shipping",
+      "flags": []
+    }
+  ]
+}
