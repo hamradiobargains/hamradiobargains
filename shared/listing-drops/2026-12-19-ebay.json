@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-19",
+  "ran_at": "2026-12-19T17:59:17-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page, Buy It Now filter, sorted Time: newly listed, page 1 only (all marked NEW LISTING; window since previous ebay run 2026-12-18T17:59:41-05:00). Signed in as Leo, no challenges. Seller rule: 12 checked, 8 passed; skipped Yaesu FT-250R 801062013587 ($99.99, seller 100% but only 6 ratings), AEA PK232MBX 287807339396 ($25) and Kenwood TM-241A 287807401055 ($59.99) (seller mlundy111, 168 ratings but no positive-feedback percentage shown - could not verify), Icom IC-V86 840235182242 ($135, seller 90.5%). 8 candidates (cap reached), 1 ledger hit (AL-811H), 7 eBay sold comp searches (IC-275H - ledger count 1, 2026-08-22; TM-741 - ledger has only TM-741A; MFJ-969 - ledger 2026-11-04, stale; Yaesu SP-2000 - ledger 2026-10-29, stale; KAM Plus - ledger has only KAM / KAM-XL; DJ-W70 - not in ledger; DX-60B - ledger has only DX-60A). Not picked: Parts Only units (Kenwood TS-520, TS-140S, Yaesu FT-470, Sonar BR-21, Palomar 225, Heathkit HW-202, HG-10B, Collins KWM-2/KWM-2A/516F-2/PM-2/312B-4 AS-IS lots, Hammarlund HQ-129-X, Icom IC-2AT, Galaxy DX99V), auction (Icom UT-102), receivers (Yaesu FRG-7000, Icom IC-R71A, IC-R3, Heathkit GR-54, Radio Shack DX-394, SDR dongles), CB/10m export gear (Stryker, Galaxy, AnyTone ARES II, Radtel RT-20SDR), accessories/parts/test gear/kits (filters, knobs, PCBs, Rigrunner/MFJ power panels, MFJ-931, meters, Bird element, RigExpert Stick 230, dummy load, coax switch, QRP kit, Heil Pro-Set Plus headset), and over the 8 cap (West Mountain RIGblaster Nomic 287807374671 $27 - seller not checked).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/287807575470",
+      "site": "ebay",
+      "title": "AMERITRON MODEL AL-811H AMPLIFIER, HAM RADIO, GOOD CONDITION, PRE-OWNED",
+      "price": 975.75,
+      "shipping": 63.36,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Used; title says good condition; or Best Offer; ships from Grand Junction, CO",
+      "work_flag": "",
+      "seller_feedback": "100% (1692 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860247632512",
+      "site": "ebay",
+      "title": "Icom IC-275H 144MHz All-Mode Ham Radio Transceiver w/ PS-55 Power Supply & Mic",
+      "price": 999.0,
+      "shipping": 27.38,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Used; includes PS-55 power supply and mic; or Best Offer",
+      "work_flag": "",
+      "seller_feedback": "100% (175 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/407444481098",
+      "site": "ebay",
+      "title": "KENWOOD TM-741 with triplexes",
+      "price": 375.0,
+      "shipping": 15.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Used; titled TM-741 (item specifics model 'KENWOOD TM-741'), 144/220/440 MHz; triplexer(s) included per title; or Best Offer",
+      "work_flag": "",
+      "seller_feedback": "99.9% (32289 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147736517963",
+      "site": "ebay",
+      "title": "MFJ-969 Deluxe Versa Tuner II, 300 Watt Manual Antenna Tuner, Roller Inductor",
+      "price": 199.98,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Used; free shipping; or Best Offer",
+      "work_flag": "",
+      "seller_feedback": "100% (123 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227669406692",
+      "site": "ebay",
+      "title": "Yaesu Vertex Standard SP-2000 external Speaker ham radio",
+      "price": 149.99,
+      "shipping": 15.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Used; seller notes: good used condition with minor wear, no cables or accessories included",
+      "work_flag": "",
+      "seller_feedback": "99.5% (5642 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/168937861459",
+      "site": "ebay",
+      "title": "Kantronics KAM Plus Terminal Node Controller TNC HF/VHF AM/FM Desktop",
+      "price": 47.5,
+      "shipping": 8.72,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Used; or Best Offer",
+      "work_flag": "",
+      "seller_feedback": "100% (51 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147736435366",
+      "site": "ebay",
+      "title": "Alinco DJ-W70 VHF/UHF Dual Band FM Ham Radio Transceiver LCD Screen USB Type-C",
+      "price": 84.0,
+      "shipping": 12.68,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Open box",
+      "work_flag": "",
+      "seller_feedback": "100% (1024 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227669471393",
+      "site": "ebay",
+      "title": "Vintager Heathkit DX-60B HF AM/CW HAM Radio Transmitter",
+      "price": 110.0,
+      "shipping": 22.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "eBay condition Used; seller notes: \"AS PICTURED.\"",
+      "work_flag": "AS PICTURED",
+      "seller_feedback": "99.8% (6372 ratings)"
+    }
+  ]
+}
