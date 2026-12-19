@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TM-741",
+  "slug": "kenwood-tm-741",
+  "searched_at": "2026-12-19T17:58:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin - 1 kept comp. dropped 1 parts-only (198702230143, 'KENWOOD TM-741 with triplexer', Parts Only, $270 auction). Strict model identity: listing is titled TM-741, so TM-741A unit sales were left out (198737357698 TM-741A w/ mic $285 Oct 22; 840097227706 TM-741A Parts Only 'Needs Work' $175). Accessories/modules/parts/box excluded. 0 best-offer-accepted unit sales (the 2 best-offer-accepted results were a 144 MHz module and a TM-741A box, accessories anyway). Leo may want to decide whether TM-741 and TM-741A should be priced together.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/407444481098",
+    "site": "ebay",
+    "ask": 375.0,
+    "shipping": 15.0
+  },
+  "comps": [
+    {
+      "price": 525.0,
+      "sold_date": "2026-10-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128132983627",
+      "source": "ebay",
+      "notes": "title 'kenwood TM-741 tri band radio'; fixed price; free delivery",
+      "flags": []
+    }
+  ]
+}
