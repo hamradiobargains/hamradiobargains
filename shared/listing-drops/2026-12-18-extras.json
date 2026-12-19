@@ -1,0 +1,251 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-18",
+  "ran_at": "2026-12-18T18:46:46-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-18 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-17-extras.json, ran_at 2026-12-17T18:46:29-05:00): 2026-12-18-eham.json (05:52, blocked by Cloudflare, no listings), 2026-12-18-0631-eham.json (06:31, no extras named), 2026-12-18-qth.json (14:52, extras list), 2026-12-18-ebay.json (17:59, over-cap picks named WITHOUT item numbers). Previous extras drop's CARRIED OVER placed first: 1787295, 1787296, 1787294, 1787331, 1787329, 1787320, 1787339, 1787193 and https://www.ebay.com/itm/900177980893. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991, filed under 'Yaesu FT-991' only, placed right after the carry-overs (it was already in dropped-urls from the 12-17 sweep and is not appended again). Queue (29): 9 carry-overs, 1783910, 19 QTH extras from the 12-18 qth drop in listed order (1787370, 1787396, 1787374, 1787401, 1787379, 1787404, 1787406, 1787407, 1787361, 1787375, 1787376, 1787377, 1787380, 1787355, 1787354, 1787371, 1787368, 1787365, 1787388) and 0 eHam/eBay extras with usable IDs. Worked (triaged): 22 = 1787295, 1787296, 1787294, 1787331, 1787329, 1787320, 1787339, 1787193, 900177980893, 1783910, 1787370, 1787396, 1787374, 1787401, 1787379, 1787404, 1787406, 1787407, 1787361, 1787375, 1787376, 1787377. Live 20, gone 2 (1787294 Drake W4 wattmeter; 1783910 FT-991). Skipped: none. Ledger hits, no search: 3 (Yaesu FT-991 median 776.66 count 5 2026-12-03 for 1783910; Yaesu FTX-1 Optima median 1699.88 count 3 2026-11-19 for 1787370; Elecraft KX3 median 1459.88 count 10 2026-11-27 for 1787404, radio alone, ad is a KX3+KPA100 package). eBay sold searches used: 15 of 15 (Yaesu M-90D 10 kept; Heil PR-20 6; MFJ-1026 10; MFJ-4716 1 thin; Yaesu FT-4X 8; Timewave DSP-59+ 3; Kenwood TS-440SAT 1 thin; Flex Aurora AU-520M 0; Yaesu FTM-510DR 4; Alpha 6 0; SGC-2000 0; Tarheel Little Pro-HP 1 thin; QRP Labs QDX 1 thin; Zero Five 10-80 vertical 0; Alinco DR-235T 3). 18 comp files written (15 search + 3 ledger), including empty-comps files for the 0-result searches (Aurora, Alpha 6, SGC-2000, Zero-5). Not comped: 1787294 (gone), 1787193 (no model number named). Cross-posts: none; 1787375/1787376/1787377 are three separate radios from one seller (KM5VK). Price changes since the 12-17 qth drop: 1787295 now $150 shipped (drop said $200). Outliers (kept and flagged OUTLIER in their comp files): mfj-1026 198685476245 (49.00); yaesu-ft-4x 336943966811 (30.00); yaesu-m-90d 406119088385 (204.61); yaesu-m-90d 880113071581 (50.00); yaesu-m-90d 126121484148 (204.00); yaesu-m-90d 117449579288 (83.00). UNCERTAIN / caveats: 900177980893 title says TS-440S but includes auto antenna tuner (searched as TS-440SAT, one thin comp; ledger TS-440S median 304.0 count 18 2026-12-01 and TS-440SAT median 400.0 count 7 2026-11-04 also exist; seller's description text was not readable); FT-4X comps mix FT-4X and FT-4XR titles; PR-20 comps include some PR-20UT titles; 1787401 Alpha 6 has a non-original plate transformer and spare-tube caveats (in work_flag); Tarheel comp is a single truncated-title sale; KX3 ledger figure excludes the KPA100 in the package. Transmit-modification wording in the ads: none seen. Method: QTH ads opened one at a time in Leo's Chrome tab and read via document text a few seconds apart; the batch same-origin fetch approach was blocked by the browser tool so each ad was opened by navigation; eBay item page 900177980893 opened once; eBay sold searches loaded one at a time at 12+ second spacing in Chrome signed in as 'Hi Leo', page 1 only, no challenge or CAPTCHA seen; eHam not opened; no seller contacted. Comp-file searched_at values are the file-build time. found_at = date of the source drop that named the extra (2026-12-17 for carry-overs, 2026-12-14 for 1783910, 2026-12-18 for the rest). Timestamps -05:00 (EST). The 12-18 eBay drop's over-cap picks (Daiwa CNW-419 $250, Elecraft SP4 speaker $399.99, MFJ-971 $89, Kenwood TH-75A $89, Kenwood TH-205AT $67.75, Yaesu SP-5 $49.95) carry no item numbers and could not be queued. CARRIED OVER: 1787380, 1787355, 1787354, 1787371, 1787368, 1787365, 1787388 (QTH counter IDs; not opened this run because the 15-search cap was reached). BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787295",
+      "site": "qth",
+      "title": "Yaesu M-90D Microphone Like New",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Ad: 'These go new for almost $200, here is your chance to get one in like new condition for just $150 and that includes shipping to CONUS. Sold AS-IS with no returns.' Price now $150 shipped (12-17 drop recorded $200). comps: 2026-12-18-yaesu-m-90d, 10 kept, median 154.50",
+      "work_flag": "Sold AS-IS with no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787296",
+      "site": "qth",
+      "title": "Heil PR-20 Mic",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Ad: '$75 free shipping and insurance, xlr cable included.' No condition wording. comps: 2026-12-18-heil-pr-20, 6 kept, median 71.49",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787294",
+      "site": "qth",
+      "title": "Drake W4 wattmeter",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "no longer live ('The ad number you specified, 1787294, is no longer in our system'). Item/ask from the 12-17 qth drop. not comped: ad gone",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787331",
+      "site": "qth",
+      "title": "MFJ-1026 Deluxe Noise Canceling Signal Enhancer",
+      "price": 180,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Ad: 'Price: $180.00 Shipped | Cond: Very Good / Clean (MFJ Box)'; includes whip, 12V wall-wart, cable, spare fuses, box. 'Shipping only to CONUS... All sales are final NO Returns, NO refunds.' comps: 2026-12-18-mfj-1026, 10 kept, median 125.00",
+      "work_flag": "All sales are final, NO returns, NO refunds",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787329",
+      "site": "qth",
+      "title": "MFJ-4716 6-Position Desktop/Remote Coax Antenna Switch",
+      "price": 95,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Ad: 'Price: $95.00 Shipped | Cond: Very Good / Clean'; switch unit only (no remote head, power supply, or cables). 'All sales are final NO Returns, NO refunds.' comps: 2026-12-18-mfj-4716, 1 kept, median 84.75 (thin)",
+      "work_flag": "All sales are final, NO returns, NO refunds",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787320",
+      "site": "qth",
+      "title": "Yaesu FT-4X HTs (2)",
+      "price": 65,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Ad: 'I have (2) Yaesu FT-4X Dual Band HTs' Both are in excellent condition, Comes w/ Battery, Antenna, Desk Charger, soft case, Manual, and Box. Asking $65 each or $110 for both'. comps: 2026-12-18-yaesu-ft-4x, 8 kept, median 100.00. UNCERTAIN: FT-4X vs FT-4XR identity in comps (see comp file notes)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787339",
+      "site": "qth",
+      "title": "Timewave DSP-59+",
+      "price": 85,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. Ad: 'Noise reduction and notch filter. Effective, works great. 85.00 shipped CONUS PayPal or Zelle.' comps: 2026-12-18-timewave-dsp-59-plus, 3 kept, median 95.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787193",
+      "site": "qth",
+      "title": "Alpha-Delta 160/80/40 trap dipole",
+      "price": 110,
+      "shipping": 0,
+      "found_at": "2026-12-17",
+      "condition_notes": "live (ad last edited 12/18/26). Ad: 'in good condition and is rated for 1kW... about 100 feet long... $110 shipped to any mainland US zipcode.' not comped: ad names no model number (Alpha-Delta trap dipole only), so no exact-model comp search was run",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.ebay.com/itm/900177980893",
+      "site": "ebay",
+      "title": "Kenwood TS-440S HF Ham Radio Transceiver Auto Antenna Tuner KMC-43s Microphone",
+      "price": 500,
+      "shipping": 155.65,
+      "found_at": "2026-12-17",
+      "condition_notes": "live. eBay: Used, Buy It Now, US $500.00 + US $155.65 USPS Ground Advantage, Phoenix AZ, seller does not accept returns; listed in the last 3 days. Seller sc13_44 97.5% positive, 447 ratings - passes seller rule. comps: 2026-12-18-kenwood-ts-440sat, 1 kept, median 389.99 (thin). UNCERTAIN: title says TS-440S but includes auto antenna tuner (SAT feature); searched as TS-440SAT, see comp file",
+      "work_flag": "Seller does not accept returns; description text not readable by the sweep (condition wording limited to 'Used')",
+      "seller_feedback": "97.5% positive (447 ratings), seller sc13_44"
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (treated as original FT-991 per task ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live ('The ad number you specified, 1783910, is no longer in our system'). Ask recorded as $600 firm. ledger hit, yaesu-ft-991 ledger median 776.66 count 5 date 2026-12-03 (original FT-991 only, never FT-991A)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787370",
+      "site": "qth",
+      "title": "Yaesu FTX-1 Optima with extras",
+      "price": 1850,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'FTX1 OPTIMA WITH EXTRAS SLIGHTLY USED ... less than 6 months old ... never used or installed add ons (NeBula desk stand, FGPS-5 GPS, SPG1 guard, SCU-66 5ft and SCU-66L 10ft cables, custom cover)... firm on my price for $1850.00 with shipping included lower 48... sale final no returns... TRADE FOR A NICE FTDX10 WITH BOX PLUS SOME CASH'. ledger hit, yaesu-ftx-1-optima ledger median 1699.88 count 3 date 2026-11-19",
+      "work_flag": "sale final no returns; offered in trade for a FTDX10 plus cash",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787396",
+      "site": "qth",
+      "title": "Flex Aurora AU-520M with options",
+      "price": 8750,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'AU-520M with GPSDO option and SmartSDR+ with Early Access License good until June of 2027. Purchased in June of 2026... Warranty can be transferred to new owner for $99... $8,750.00 plus shipping and insurance cost... No trades. No returns.' Shipping amount not stated (recorded 0). comps: 2026-12-18-flex-aurora-au-520m, 0 kept - not comped: no usable sold comps",
+      "work_flag": "No returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787374",
+      "site": "qth",
+      "title": "Yaesu FTM-510DR C4FM dualband mobile",
+      "price": 475,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'USED 2 WEEKS... purchased 11/24/26 NEW, never mounted... open box... asking 475.00 obo plus shipped via pirateship... no returns due to parts swappers.' Shipping amount not stated (recorded 0). comps: 2026-12-18-yaesu-ftm-510dr, 4 kept, median 420.50",
+      "work_flag": "no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787401",
+      "site": "qth",
+      "title": "Alpha 6 6m amplifier with spare tube",
+      "price": 3395,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: super rare Alpha 6 6M legal limit amp, serial #12 of ~12 made; 'When I got it several years ago it was brand new never used but missing the plate transformer. A Hammond/Peter Dahl transformer was sourced and it works flawlessly'; Svetlana 4CX1600B tube plus spare NOS GU-91B (needs gettering, silicone chimney would need fabricating); 'Price is $3395 with spare tube pick up'; shipping possible but pickup preferred. comps: 2026-12-18-alpha-6, 0 kept - not comped: no usable sold comps",
+      "work_flag": "Replacement (non-original) plate transformer fitted: 'a Hammond/Peter Dahl transformer was sourced and it works flawlessly'; spare tube needs a new silicone chimney and gettering before use",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787379",
+      "site": "qth",
+      "title": "SGC 2000 Station (SGC-2000, PowerTalk, PowerClear, 500W amp, speaker, SGC-230 tuner, whip)",
+      "price": 3500,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'Very nice condition with no known issues. $3500'; includes power cables, microphone and original manuals. Shipping not stated (recorded 0). comps: 2026-12-18-sgc-2000, 0 kept - not comped: no usable sold comps",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787404",
+      "site": "qth",
+      "title": "Elecraft KX3 and KPA100 amplifier package",
+      "price": 2000,
+      "shipping": 50,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'mint KX3 with Autotuner, also battery charger kit new not installed, Elecraft key, all cables... Rarely used, with mint Elecraft KPA100 amplifier. Basic model... without the tuner option... matching Heil headphone and mike headset... $2000... $50 to help with shipping and insurance. No PayPal.' ledger hit, 2026-12-18-elecraft-kx3 ledger median 1459.88 count 10 (ledger is for the KX3 alone; package includes KPA100)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787406",
+      "site": "qth",
+      "title": "Tarheel Designs Little PRO-HP Portable antenna kit",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'basically new... set it up once in my apartment and it was not a good fit. To much local interference. Will sell for $ 600 shipped to your conus address... Pic is factory stock photo.' comps: 2026-12-18-tarheel-little-pro-hp, 1 kept, median 565.25 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787407",
+      "site": "qth",
+      "title": "QRP Labs QDX Digital Modes Transceiver (rev 3a low band)",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'rev 3a low band (80 to 20 m) radio with the PTT jack to key an external amplifier. Works as it should. $75 shipped.' comps: 2026-12-18-qrp-labs-qdx, 1 kept, median 50.00 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787361",
+      "site": "qth",
+      "title": "Zero-5 10-80 Vertical (43 ft)",
+      "price": 500,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live (last edited 12/18/26). Ad: 'Took out of box and assembled new 2 weeks ago... New condition, cost $950 new. $500 pick up only Bradenton, Fl.' Pickup only, shipping 0. comps: 2026-12-18-zero-five-10-80-vertical, 0 kept - not comped: no usable sold comps",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787375",
+      "site": "qth",
+      "title": "Alinco DR-235T MK3 220 MHz mobile #1 (used like new)",
+      "price": 230,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'radio#1 is used like new 230.00 to your door plus shipping obo... no returns, due to parts swappers.' Shipping amount not stated (recorded 0). One of three same-model radios by KM5VK (#1 used, #2 and #3 new sealed $250). comps: 2026-12-18-alinco-dr-235t, 3 kept, median 195.00",
+      "work_flag": "no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787376",
+      "site": "qth",
+      "title": "Alinco DR-235T MK3 220 MHz mobile #2 (new sealed)",
+      "price": 250,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'radio #2 & #3 are new sealed in blue plastic 250.00 plus shipping... no returns'. Same seller and same model as 1787375, a separate radio (not a cross-post). comps: 2026-12-18-alinco-dr-235t, 3 kept, median 195.00",
+      "work_flag": "no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787377",
+      "site": "qth",
+      "title": "Alinco DR-235T MK3 220 MHz mobile #3 (new sealed)",
+      "price": 250,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'radio #2 & #3 are new sealed in blue plastic 250.00 plus shipping... no returns'. Same seller and same model as 1787375, a separate radio (not a cross-post). comps: 2026-12-18-alinco-dr-235t, 3 kept, median 195.00",
+      "work_flag": "no returns",
+      "seller_feedback": ""
+    }
+  ]
+}
