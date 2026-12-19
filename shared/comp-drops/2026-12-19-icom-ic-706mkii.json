@@ -1,0 +1,101 @@
+{
+  "model": "Icom IC-706MKII",
+  "slug": "icom-ic-706mkii",
+  "searched_at": "2026-12-19T05:54:40-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "9 kept comps (ledger miss: ICOM IC-706MKII latest 2026-10-21, older than 30 days). Exact model only — excluded plain IC-706 and IC-706MKIIG listings. dropped 3 best-offer-accepted (2 of them also parts-only); dropped 2 further parts-only. Left out accessories/parts: remote head, manuals, PA unit, crystal, UT-106, latch. No outliers (median of kept ~490).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630054",
+    "site": "eham",
+    "ask": 690.0,
+    "shipping": 25.0
+  },
+  "comps": [
+    {
+      "price": 636.62,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366779629410",
+      "source": "ebay",
+      "notes": "Buy It Now; located in Japan; +$100.00 shipping, includes import fees.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257842626866",
+      "source": "ebay",
+      "notes": "Buy It Now; includes UT-102 voice module. +$25.00 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 480.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117523259014",
+      "source": "ebay",
+      "notes": "Buy It Now; with HM-118N DTMF mic. +$20.91 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 575.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237156344494",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing (not best offer accepted); comes with mic and power cord. +$18.75 shipping.",
+      "flags": []
+    },
+    {
+      "price": 385.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206627811089",
+      "source": "ebay",
+      "notes": "Auction, 11 bids. +$25.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 510.0,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206610744133",
+      "source": "ebay",
+      "notes": "Auction, 11 bids. +$25.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 490.0,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860021052175",
+      "source": "ebay",
+      "notes": "Auction, 52 bids. +$20.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 575.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267779210266",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing (not best offer accepted); with mic. +$12.64 shipping.",
+      "flags": []
+    },
+    {
+      "price": 425.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307204362594",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing (not best offer accepted). Free shipping.",
+      "flags": []
+    }
+  ]
+}
