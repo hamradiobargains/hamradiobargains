@@ -1,0 +1,25 @@
+{
+  "model": "MFJ-4716",
+  "slug": "mfj-4716",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 1 results on page 1. Kept 1, median 84.75, low 84.75, high 84.75; THIN (under 3). Dropped: Best offer accepted 0 (none); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 0 (none). Read Description sales: none seen. Single comp only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787329",
+    "site": "qth",
+    "ask": 95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 84.75,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880196398201",
+      "source": "ebay",
+      "notes": "shipping shown 12.68; fixed price or Best Offer (not marked accepted)",
+      "flags": []
+    }
+  ]
+}
