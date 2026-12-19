@@ -1,0 +1,22 @@
+{
+  "model": "Palstar AT4K",
+  "slug": "palstar-at4k",
+  "searched_at": "2026-12-19T14:59:22-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 629.99, count 3, ledger date 2026-11-26 — ledger hit — individual sales behind the median are not auditable from this file",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787457",
+    "site": "qth",
+    "ask": 675.0,
+    "shipping": 0.0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 629.99,
+    "low": 404.96,
+    "high": 849.95,
+    "count": 3,
+    "date": "2026-11-26"
+  }
+}
