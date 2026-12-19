@@ -1,0 +1,43 @@
+{
+  "model": "Timewave DSP-59+",
+  "slug": "timewave-dsp-59-plus",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 7 results on page 1. Kept 3, median 95.00, low 79.99, high 109.00. Dropped: Best offer accepted 1 (128169590926 $89.00); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 3 (336944188897 $279.00, 168110645423 $400.00, 407291249735 $299.99). Read Description sales: none seen. eBay dropped the plus sign in the search title; the three excluded sales are Yaesu speaker + DSP-59Y bundles (different unit).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787339",
+    "site": "qth",
+    "ask": 85,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 95,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298640408160",
+      "source": "ebay",
+      "notes": "shipping shown 11.95; fixed price or Best Offer (not marked accepted); SN 45180",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377337103194",
+      "source": "ebay",
+      "notes": "shipping shown 7.28; fixed price or Best Offer (not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 109,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188640947710",
+      "source": "ebay",
+      "notes": "shipping shown 15.70; fixed price; sold with AC supply",
+      "flags": []
+    }
+  ]
+}
