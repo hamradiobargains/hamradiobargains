@@ -1,0 +1,22 @@
+{
+  "model": "MFJ-998",
+  "slug": "mfj-998",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped - median 450.0, count 6, ledger date 2026-11-28 - ledger hit - individual sales behind the median are not auditable from this file | Trigger ad 1787464 (MFJ-998 1500W IntelliTuner, $550 including insured shipping to the lower 48) says 'Sold As-Is.' alongside 'No known problems'.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787464",
+    "site": "qth",
+    "ask": 550,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 450,
+    "low": 375,
+    "high": 750,
+    "count": 6,
+    "date": "2026-11-28"
+  }
+}
