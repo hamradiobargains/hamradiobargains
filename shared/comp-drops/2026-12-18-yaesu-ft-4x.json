@@ -1,0 +1,92 @@
+{
+  "model": "Yaesu FT-4X",
+  "slug": "yaesu-ft-4x",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 10 results on page 1. Kept 8, median 100.00, low 30.00, high 129.95. Dropped: Best offer accepted 2 (920131237310 $139.99, 880011418490 $89.99); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 0 (none). Read Description sales: none seen. IDENTITY NOTE: most sold titles say FT-4XR, some FT-4X; ledger carries FT-4XR (count 5, 2026-11-17, 31 days old, stale). Ad says FT-4X dual band; treated as same dual-band HT but not certain - keep separate from FT-4XR ledger. Ad ask is $65 each or $110 for both.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787320",
+    "site": "qth",
+    "ask": 65,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 30,
+      "sold_date": "2026-12-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336943966811",
+      "source": "ebay",
+      "notes": "OUTLIER: 30.00 vs median 100.00 of the other kept comps; shipping shown 13.17; 1 bid",
+      "flags": []
+    },
+    {
+      "price": 109.85,
+      "sold_date": "2026-12-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/397163186155",
+      "source": "ebay",
+      "notes": "shipping shown 5.00; fixed price",
+      "flags": []
+    },
+    {
+      "price": 100,
+      "sold_date": "2026-12-05",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/840167639459",
+      "source": "ebay",
+      "notes": "shipping shown 7.73; fixed price or Best Offer (not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 129.95,
+      "sold_date": "2026-12-02",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/113067311927",
+      "source": "ebay",
+      "notes": "shipping free; fixed price",
+      "flags": []
+    },
+    {
+      "price": 128.99,
+      "sold_date": "2026-11-27",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307285762389",
+      "source": "ebay",
+      "notes": "shipping free; fixed price; title: FT-4X FT-4XR USA Model",
+      "flags": []
+    },
+    {
+      "price": 100,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198727289458",
+      "source": "ebay",
+      "notes": "shipping shown 8.71; fixed price or Best Offer (not marked accepted); sold with dual-band Slim Jim antenna",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 80,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128052612611",
+      "source": "ebay",
+      "notes": "shipping shown 12.00; fixed price",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137737025883",
+      "source": "ebay",
+      "notes": "shipping shown 8.72; fixed price; sold with SSM-17B speaker mic",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
