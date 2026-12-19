@@ -1,0 +1,61 @@
+{
+  "model": "Yaesu SP-2000",
+  "slug": "yaesu-sp-2000",
+  "searched_at": "2026-12-19T17:58:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "dropped 1 best-offer-accepted (227583450757), dropped 1 parts-only (840212653696, Parts Only, $158.50 auction). Excluded 1 manual lot (FT-2000D/SP-2000 manuals). Two kept comps are international sellers with high shipping.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/227669406692",
+    "site": "ebay",
+    "ask": 149.99,
+    "shipping": 15.0
+  },
+  "comps": [
+    {
+      "price": 191.57,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327224705221",
+      "source": "ebay",
+      "notes": "seller in Ireland (RADIO_TRADER_IRELAND); +$127.71 shipping, import fees",
+      "flags": []
+    },
+    {
+      "price": 229.88,
+      "sold_date": "2026-10-29",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/327118749715",
+      "source": "ebay",
+      "notes": "located in United Kingdom; +$132.92 shipping estimate",
+      "flags": []
+    },
+    {
+      "price": 249.99,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189034690928",
+      "source": "ebay",
+      "notes": "+$60.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 165.0,
+      "sold_date": "2026-10-04",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/278420656719",
+      "source": "ebay",
+      "notes": "+$21.22 shipping",
+      "flags": []
+    },
+    {
+      "price": 199.0,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168621602109",
+      "source": "ebay",
+      "notes": "'VERY NICE Condition'; +$19.80 shipping",
+      "flags": []
+    }
+  ]
+}
