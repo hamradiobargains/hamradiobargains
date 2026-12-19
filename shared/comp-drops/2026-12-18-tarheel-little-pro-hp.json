@@ -1,0 +1,25 @@
+{
+  "model": "Tarheel Designs Little Pro-HP",
+  "slug": "tarheel-little-pro-hp",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 1 results on page 1. Kept 1, median 565.25, low 565.25, high 565.25; THIN (under 3). Dropped: Best offer accepted 0 (none); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 0 (none). Read Description sales: none seen. Single comp; title truncated on the results page, kit contents not verified against the ad's 'Portable Kit'. THIN.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787406",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 565.25,
+      "sold_date": "2026-12-10",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/156531206074",
+      "source": "ebay",
+      "notes": "shipping free; fixed price",
+      "flags": []
+    }
+  ]
+}
