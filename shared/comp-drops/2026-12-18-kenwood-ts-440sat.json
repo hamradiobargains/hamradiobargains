@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TS-440SAT",
+  "slug": "kenwood-ts-440sat",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 2 results on page 1. Kept 1, median 389.99, low 389.99, high 389.99; THIN (under 3). Dropped: Best offer accepted 0 (none); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 1 (127905512229 $63.99). Read Description sales: none seen. UNCERTAIN identity: listing title says 'TS-440S ... Auto Antenna Tuner KMC-43s Microphone'; the built-in auto tuner is the SAT feature, so searched as TS-440SAT, but the seller title says TS-440S so it could be an S with an external tuner. Ledger TS-440S (count 18, median 304.0, 2026-12-01) and TS-440SAT (count 7, median 400.0, 2026-11-04, stale) both exist.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/900177980893",
+    "site": "ebay",
+    "ask": 500,
+    "shipping": 155.65
+  },
+  "comps": [
+    {
+      "price": 389.99,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128163650092",
+      "source": "ebay",
+      "notes": "shipping shown 29.03; fixed price",
+      "flags": []
+    }
+  ]
+}
