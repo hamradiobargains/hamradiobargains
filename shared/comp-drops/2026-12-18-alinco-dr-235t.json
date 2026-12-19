@@ -1,0 +1,43 @@
+{
+  "model": "Alinco DR-235T MK3",
+  "slug": "alinco-dr-235t",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 6 results on page 1. Kept 3, median 195.00, low 145.00, high 225.00. Dropped: Best offer accepted 1 (307289507360 $195.00); parts/for parts/untested-parts 1 (840131995878 $149.99); as-is 0 (none); not the unit or accessory/bundle 1 (157782498536 $36.32). Read Description sales: none seen. Other queued ads for this model: https://swap.qth.com/view_ad.php?counter=1787376 ($250 new sealed, plus shipping) and https://swap.qth.com/view_ad.php?counter=1787377 ($250 new sealed, plus shipping); same seller (KM5VK), three separate radios (#1 used like new $230, #2 and #3 new sealed $250), not cross-posts. Ledger ALINCO DR-235T had count 2 (miss).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787375",
+    "site": "qth",
+    "ask": 230,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 225,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840177450329",
+      "source": "ebay",
+      "notes": "shipping shown 16.78; fixed price or Best Offer (not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 145,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147668470049",
+      "source": "ebay",
+      "notes": "shipping free; fixed price; title does not say MKIII - MK version unconfirmed",
+      "flags": []
+    },
+    {
+      "price": 195,
+      "sold_date": "2026-09-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198655826470",
+      "source": "ebay",
+      "notes": "shipping shown 9.49; fixed price; title: MKIII, Unused",
+      "flags": []
+    }
+  ]
+}
