@@ -1,0 +1,45 @@
+{
+  "model": "Elecraft P3",
+  "slug": "elecraft-p3",
+  "searched_at": "2026-12-19T05:55:25-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "3 kept comps (ledger miss: ELECRAFT P3 latest 2026-11-15, older than 30 days). dropped 2 best-offer-accepted ($425.25 2026-11-09; $879 2026-11-06). dropped 0 parts-only units (parts-only results were boards/couplers, excluded as accessories). Left out accessories: W2/P3 couplers, input board, KXV3A, VGA option module, Y cable. No outliers. Trigger listing is a non-working unit (shuts off after 1-2 s).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630059",
+    "site": "eham",
+    "ask": 339.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 525.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147680475802",
+      "source": "ebay",
+      "notes": "Buy It Now; with manual and cables. +$24.75 shipping.",
+      "flags": []
+    },
+    {
+      "price": 569.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327363664428",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing (not best offer accepted); #549, 'works great', with cables. +$32.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 639.99,
+      "sold_date": "2026-09-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/127926377811",
+      "source": "ebay",
+      "notes": "Buy It Now; with VGA option. +$52.52 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
