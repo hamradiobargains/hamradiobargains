@@ -1,0 +1,108 @@
+{
+  "model": "Yaesu M-90D",
+  "slug": "yaesu-m-90d",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 11 results on page 1. Kept 10, median 154.50, low 50.00, high 204.61. Dropped: Best offer accepted 0 (none); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 1 (176356994464 $34.00). Read Description sales: none seen. Listing ask $150 shipped CONUS (the 12-17 drop recorded $200). New-unit sales include Japan-market sellers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787295",
+    "site": "qth",
+    "ask": 150,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 204.61,
+      "sold_date": "2026-12-07",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/406119088385",
+      "source": "ebay",
+      "notes": "OUTLIER: 204.61 vs median 130.00 of the other kept comps; shipping free; fixed price; Japan seller, price includes import fees",
+      "flags": []
+    },
+    {
+      "price": 128.81,
+      "sold_date": "2026-12-03",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/135392985780",
+      "source": "ebay",
+      "notes": "shipping shown 40.00; fixed price; Japan seller, price includes import fees",
+      "flags": []
+    },
+    {
+      "price": 50,
+      "sold_date": "2026-11-13",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/880113071581",
+      "source": "ebay",
+      "notes": "OUTLIER: 50.00 vs median 179.00 of the other kept comps; shipping shown 8.68; fixed price or Best Offer (not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 204,
+      "sold_date": "2026-11-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/126121484148",
+      "source": "ebay",
+      "notes": "OUTLIER: 204.00 vs median 130.00 of the other kept comps; shipping shown 9.63; fixed price; shown $204.00, page also shows $173.40 with coupon; recorded $204.00",
+      "flags": []
+    },
+    {
+      "price": 179,
+      "sold_date": "2026-11-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/237061456527",
+      "source": "ebay",
+      "notes": "shipping shown 15.00; fixed price or Best Offer (not marked accepted); Japan seller, price includes import fees",
+      "flags": []
+    },
+    {
+      "price": 130,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198739632119",
+      "source": "ebay",
+      "notes": "shipping free; 16 bids",
+      "flags": []
+    },
+    {
+      "price": 111.78,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336859411917",
+      "source": "ebay",
+      "notes": "shipping shown 15.00; 3 bids; MS-90D mic sold with MS-90MS stand kit and boom stand",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 183.38,
+      "sold_date": "2026-10-20",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/137106384108",
+      "source": "ebay",
+      "notes": "shipping shown 36.00; fixed price; JP version",
+      "flags": []
+    },
+    {
+      "price": 83,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117449579288",
+      "source": "ebay",
+      "notes": "OUTLIER: 83.00 vs median 179.00 of the other kept comps; shipping shown 21.13; 7 bids; title lists built-in low cut filter",
+      "flags": []
+    },
+    {
+      "price": 184,
+      "sold_date": "2026-10-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/267124528871",
+      "source": "ebay",
+      "notes": "shipping free; fixed price",
+      "flags": []
+    }
+  ]
+}
