@@ -1,0 +1,70 @@
+{
+  "model": "Heil PR-20",
+  "slug": "heil-pr-20",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 7 results on page 1. Kept 6, median 71.49, low 52.00, high 95.00. Dropped: Best offer accepted 0 (none); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 1 (326547089896 $55.99). Read Description sales: none seen. Some titles say PR-20UT (the unbalanced-output variant); kept as PR-20 family, identity between PR-20 and PR-20UT not separated - treat with care.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787296",
+    "site": "qth",
+    "ask": 75,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 80,
+      "sold_date": "2026-11-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117306296137",
+      "source": "ebay",
+      "notes": "shipping shown 10.00; fixed price or Best Offer (not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 77.99,
+      "sold_date": "2026-10-28",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/407257881330",
+      "source": "ebay",
+      "notes": "shipping free; fixed price; PR-20UT variant in title",
+      "flags": []
+    },
+    {
+      "price": 64.99,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960092867772",
+      "source": "ebay",
+      "notes": "shipping shown 7.99; fixed price",
+      "flags": []
+    },
+    {
+      "price": 52,
+      "sold_date": "2026-10-27",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/237134383862",
+      "source": "ebay",
+      "notes": "shipping shown 10.42; 5 bids; PR-20UT variant in title",
+      "flags": []
+    },
+    {
+      "price": 95,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/276126347602",
+      "source": "ebay",
+      "notes": "shipping free; fixed price",
+      "flags": []
+    },
+    {
+      "price": 59.99,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158299737192",
+      "source": "ebay",
+      "notes": "shipping shown 9.99; fixed price",
+      "flags": []
+    }
+  ]
+}
