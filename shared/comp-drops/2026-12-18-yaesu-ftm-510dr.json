@@ -1,0 +1,54 @@
+{
+  "model": "Yaesu FTM-510DR",
+  "slug": "yaesu-ftm-510dr",
+  "searched_at": "2026-12-18T19:00:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (sold, completed, newest first), signed in as Leo, no challenge. 5 results on page 1. Kept 4, median 420.50, low 410.00, high 549.00. Dropped: Best offer accepted 0 (none); parts/for parts/untested-parts 0 (none); as-is 0 (none); not the unit or accessory/bundle 1 (327413370835 $420.00). Read Description sales: none seen. Ledger FTM-510DR was count 6, median 512.5, 2026-11-01 (stale, over 30 days). Ad ask $475 obo plus shipping (amount not stated), shipping recorded 0.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787374",
+    "site": "qth",
+    "ask": 475,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 549,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880121808291",
+      "source": "ebay",
+      "notes": "shipping free; fixed price; sold with ASP, FVS-2 voice module and SCU-56 cable",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 415,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900129816100",
+      "source": "ebay",
+      "notes": "shipping shown 6.95; 13 bids",
+      "flags": []
+    },
+    {
+      "price": 426,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198739635299",
+      "source": "ebay",
+      "notes": "shipping free; 27 bids",
+      "flags": []
+    },
+    {
+      "price": 410,
+      "sold_date": "2026-10-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307236823157",
+      "source": "ebay",
+      "notes": "shipping shown 25.00; 21 bids; Brand New listing with Bluetooth BU-5 and FVS-2 in title",
+      "flags": []
+    }
+  ]
+}
