@@ -1,0 +1,130 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-19",
+  "ran_at": "2026-12-19T05:52:35-05:00",
+  "ran_by": "claude",
+  "notes": "Window: prior eham drop (2026-12-18) was blocked with zero listings, so covered since the 2026-12-17 run (ran_at 2026-12-17T05:56:15-05:00); last eham URL previously dropped was 630051. Browsed signed OUT ('Welcome Guest'); no Cloudflare challenge. 2 eHam page loads (classifieds home page 1 and page 2, newest first), ~25s apart; did not open individual ads, no search form, no sold searches, no seller/callsign pages. Ads seen 630054-630076 (630068, 630074, 630075 not shown on the public pages). Skipped: 630076 K3 VFO knobs, 630073 K3S/P3 manual, 630072 KREF3 TCXO, 630060 K3 knobs (accessories/parts); 630064 W6LVP loop (free, no price); 630063 E.F. Johnson directional coupler and 630062 Hallicrafters R-274-FRR (antiques; R-274 pickup only, New Mexico); 630058, 630057 (WTB). Comps: KPA500 ledger hit; eBay sold searches for K2/100, IC-706MKII, P3, IC-737A, TS-940S/AT (candidate cap reached). No comps run for RT-21 Prop Pitch HD, TM-742A, SP4, Tarheel Little Pro-HP, FT857 (cap; FT857 model identity also unclear).",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630071",
+      "site": "eham",
+      "title": "Green Heron RT-21 Prop Pitch HD Controller",
+      "price": 629.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "Listed NEW (Green Heron RT-21 Prop Pitch HD digital rotator controller); $629 delivered. Seller notes it also works with a regular rotor like a Yaesu.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630070",
+      "site": "eham",
+      "title": "Elecraft K2/100 Transceiver + KPA100 WOW",
+      "price": 1696.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "K2/100 #5413 with KAT100 tuner; options: 160m module, KNB2 NB, audio filter + RTC, KSB2 SSB, KIO2, K2/100 integration kit, W8FGU fixed audio output board; hand mic, cables, manuals, W8FGU repair/calibration invoice. $1696 delivered. Bundle includes KAT100 tuner. Seller: 'I am a K3 guy, so I will do my best to let you know what I know.'",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630069",
+      "site": "eham",
+      "title": "For Sale: Kenwood TM-742A Tri Band 144/220/440MHz",
+      "price": 750.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "PRICE IS IN CANADIAN DOLLARS: asking $750 CAD, reasonable offers considered; located Edmonton, Alberta, Canada; shipping not stated. Tri-band 144/220/440 with optional 220 module, CTCSS decoder, remote panel + separation cables, DTMF mic. Seller says tested, LCD bright with working backlight.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630067",
+      "site": "eham",
+      "title": "Elecraft SP4 Speaker for K4 - NEW IN BOX",
+      "price": 389.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "Brand new in box; $389 delivered.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630066",
+      "site": "eham",
+      "title": "ELECRAFT KPA500 Linear Amplifier - # 0108 - Nice",
+      "price": 2299.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "S/N 0108; set for 220V, comes with fuses and 110V cord for change-over; amp, both power cords, fuses, manual. $2299 delivered.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630065",
+      "site": "eham",
+      "title": "FOR SALE: Tarheel Designs Little PRO-HP Portable",
+      "price": 600.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "'Basically new', set up once indoors. $600 shipped CONUS. Photo is factory stock photo.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630061",
+      "site": "eham",
+      "title": "Icom 737A Transceiver",
+      "price": 395.0,
+      "shipping": 48.5,
+      "found_at": "2026-12-19",
+      "condition_notes": "IC-737A, 100W, general coverage RX, built-in tuner; mic, manual, power cord. $395 plus $48.50 shipping.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630059",
+      "site": "eham",
+      "title": "ELECRAFT P3 PANADAPTER # 114 Read",
+      "price": 339.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "$339 delivered. Seller: turns on for a second or two then shuts off; swapping the rear input board made it work, so problem is in the board where the power plug connects.",
+      "work_flag": "Almost works - turns on for a second..sometimes 2 seconds, then shuts off; previous owner said it worked great last time he used it 2 years ago",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630056",
+      "site": "eham",
+      "title": "TS940SAT",
+      "price": 650.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "Kenwood TS-940S/AT; seller says fully functional RX/TX, auto tuner, meter, display. LOCAL PICKUP ONLY, Queens NY.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630055",
+      "site": "eham",
+      "title": "FT857",
+      "price": 475.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "Yaesu FT-857 (ad does not say whether FT-857 or FT-857D). $475 firm including shipping. Line in the display.",
+      "work_flag": "Worked great last time I used it: does have line in the display",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630054",
+      "site": "eham",
+      "title": "ICOM IC-706 MK II",
+      "price": 690.0,
+      "shipping": 25.0,
+      "found_at": "2026-12-19",
+      "condition_notes": "IC-706MKII (seller says NOT a MKIIG) with new-in-box OPC-581 separation cable, HM-103 mic, manual, power cord. Very nice cosmetics, works as it should per seller. $690 plus $25 shipping/insurance.",
+      "work_flag": "sold AS-IS NO RETURNS and no guarantees or warranties of any kind",
+      "seller_feedback": ""
+    }
+  ]
+}
