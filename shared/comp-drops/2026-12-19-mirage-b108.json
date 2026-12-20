@@ -1,0 +1,61 @@
+{
+  "model": "Mirage B108",
+  "slug": "mirage-b108",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'mirage b108', completed+sold, sorted by end date recent first, page 1 only, Leo signed in, no challenge.  Kept 5 comps (median 92.00, low 43.37, high 130.00). Solid (3+). Dropped 2 Best-offer-accepted sale(s): 198842744348 $119.95, 198717957798 $150.00. Dropped 2 parts-only/for-repair sale(s): 287538935225 $44.72 (Parts Repair Untested), 128123118888 $29.95 (Tested AS-IS READ Parts Only). Dropped 1 Read-Description/Read-Detail sale(s): 198660165470 $107.77 (Tested Transmit, Read Detail). OUTLIER(s) kept and flagged: 307299646481, 237067997832. Trigger ad 1787354 asks $100, shipping $15.00.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787354",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 15
+  },
+  "comps": [
+    {
+      "price": 92,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960106378181",
+      "source": "ebay",
+      "notes": "shipping shown: $8.03 delivery; title: Mirage B108 2M RF Amplifier Preamp 10W-80W SSB/FM Antenna I/O",
+      "flags": []
+    },
+    {
+      "price": 81,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227630322912",
+      "source": "ebay",
+      "notes": "shipping shown: $25.00 delivery; title: Mirage B108 2-Meter VHF RF Power Amplifier 10W In 80W Out Works as tested.",
+      "flags": []
+    },
+    {
+      "price": 43.37,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307299646481",
+      "source": "ebay",
+      "notes": "OUTLIER: price is below 0.5x the median of the other kept comps (110.06). shipping shown: $5.99 delivery; title: Mirage B108 2M VHF Ham Radio Linear Amplifier 10W-80W Preamp SSB/FM Gilroy CA Pre-Owned (listing was fixed price or Best Offer, not marked accepted)",
+      "flags": []
+    },
+    {
+      "price": 128.11,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/318850729991",
+      "source": "ebay",
+      "notes": "shipping shown: $15.06 delivery; title: Mirage B-108 2 Meter VHF 10W-80W Linear Amplifier Preamp Frank Brickle AB2KT",
+      "flags": []
+    },
+    {
+      "price": 130,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237067997832",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median of the other kept comps (86.50). shipping shown: $12.00 delivery; title: Mirage B108 2-Meter VHF Linear Amplifier (144-148 MHz) 10W In / 80W Out",
+      "flags": []
+    }
+  ]
+}
