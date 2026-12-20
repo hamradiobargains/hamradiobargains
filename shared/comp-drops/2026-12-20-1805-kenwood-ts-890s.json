@@ -1,0 +1,36 @@
+{
+  "model": "Kenwood TS-890S",
+  "slug": "kenwood-ts-890s",
+  "searched_at": "2026-12-20T18:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (Kenwood TS-890S); thin - only 2 unit sales on page 1, rest were mics, cables and accessories (excluded). Dropped 0 best-offer-accepted, 0 parts-only. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/237262796320",
+    "site": "ebay",
+    "ask": 3799.99,
+    "shipping": 32.43
+  },
+  "comps": [
+    {
+      "price": 3495.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117493428620",
+      "source": "ebay",
+      "notes": "Buy It Now; title: \"KENWOOD TS-890S HF TRANSCEIVER & ASTRON RS-35M - GOOD CONDITION\"; bundle includes Astron RS-35M power supply; free delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 2998.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117455377653",
+      "source": "ebay",
+      "notes": "Buy It Now; title says MINT CONDITION; free delivery",
+      "flags": []
+    }
+  ]
+}
