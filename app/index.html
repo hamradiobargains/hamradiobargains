@@ -217,7 +217,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 30 · Dec 18, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 31 · Dec 20, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -629,6 +629,47 @@ function renderHunt(){
 // knows its own OneSignal subscription id. Any failure, or no alerts
 // yet, leaves the section hidden.
 var huntAlertsStarted = false;
+var huntAlertsAll = [];
+function huntAlertKey(a){ return String(a.listing_url || "") + "|" + String(a.ts || ""); }
+function dismissedHuntAlerts(){
+  try { return JSON.parse(localStorage.getItem("hrb.dismissedHuntAlerts.v1") || "[]"); } catch (e) { return []; }
+}
+function dismissHuntAlert(key){
+  var d = dismissedHuntAlerts();
+  if (d.indexOf(key) < 0){ d.push(key); try { localStorage.setItem("hrb.dismissedHuntAlerts.v1", JSON.stringify(d)); } catch (e) {} }
+  paintHuntAlerts();
+}
+function paintHuntAlerts(){
+  var label = document.getElementById("huntAlertsLabel");
+  var box = document.getElementById("homeHuntAlerts");
+  if (!label || !box) return;
+  var dismissed = dismissedHuntAlerts();
+  var visible = huntAlertsAll.filter(function(a){ return dismissed.indexOf(huntAlertKey(a)) < 0; }).slice(0, 10);
+  if (!visible.length){ box.innerHTML = ""; label.style.display = "none"; return; }
+  box.innerHTML = visible.map(function(a){
+    var html = '<div class="card">';
+    html += '<div class="name" style="font-size:17px;font-weight:800;margin-bottom:4px">' + esc(a.model_display) + '</div>';
+    html += '<p style="color:var(--gray);line-height:1.55;font-size:15px;margin:0">Listed at ' + money(a.ask) + ' · Fair value ' + money(a.fv_median) + '</p>';
+    var rec = "";
+    if (a.offer_high != null && a.ask != null && Number(a.ask) <= Number(a.offer_high)) rec = "That ask is already past the 25% below line, so if you want it, move on it.";
+    else if (a.offer_low != null && a.offer_high != null) rec = "Our call: offer around " + money(Math.round(a.offer_low)) + "–" + money(Math.round(a.offer_high)) + ".";
+    if (a.needs_work) rec += (rec ? " " : "") + "Listed as needs work.";
+    if (rec) html += '<div class="offerrange">' + esc(rec) + '</div>';
+    var when = huntAlertWhen(a.ts);
+    if (when) html += '<p class="sub" style="margin:10px 0 0;font-size:13px">' + esc(when) + '</p>';
+    html += '<div class="btnrow">';
+    if (a.listing_url) html += '<a class="btn" href="' + esc(a.listing_url) + '" target="_blank" rel="noopener">View listing</a>';
+    html += '<button type="button" class="btn hunt-dismiss" data-key="' + esc(huntAlertKey(a)) + '" style="opacity:.7">Dismiss</button>';
+    html += '</div>';
+    html += '</div>';
+    return html;
+  }).join("");
+  label.style.display = "";
+  var btns = box.querySelectorAll(".hunt-dismiss");
+  for (var i = 0; i < btns.length; i++){
+    btns[i].addEventListener("click", function(){ dismissHuntAlert(this.getAttribute("data-key")); });
+  }
+}
 function huntAlertWhen(ts){
   try {
     var d = new Date(ts);
@@ -653,27 +694,8 @@ function renderHuntAlerts(){
     fetch("https://hamradiobargains.com/app/alerts/" + encodeURIComponent(id) + ".json?cb=" + Date.now(), {cache: "no-store"})
       .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function(doc){
-        var alerts = (doc && doc.alerts) || [];
-        if (!alerts.length) return;
-        var label = document.getElementById("huntAlertsLabel");
-        var box = document.getElementById("homeHuntAlerts");
-        if (!label || !box) return;
-        box.innerHTML = alerts.slice(0, 10).map(function(a){
-          var html = '<div class="card">';
-          html += '<div class="name" style="font-size:17px;font-weight:800;margin-bottom:4px">' + esc(a.model_display) + '</div>';
-          html += '<p style="color:var(--gray);line-height:1.55;font-size:15px;margin:0">Listed at ' + money(a.ask) + ' · Fair value ' + money(a.fv_median) + '</p>';
-          var rec = "";
-          if (a.offer_high != null && a.ask != null && Number(a.ask) <= Number(a.offer_high)) rec = "That ask is already past the 25% below line, so if you want it, move on it.";
-          else if (a.offer_low != null && a.offer_high != null) rec = "Our call: offer around " + money(Math.round(a.offer_low)) + "–" + money(Math.round(a.offer_high)) + ".";
-          if (a.needs_work) rec += (rec ? " " : "") + "Listed as needs work.";
-          if (rec) html += '<div class="offerrange">' + esc(rec) + '</div>';
-          var when = huntAlertWhen(a.ts);
-          if (when) html += '<p class="sub" style="margin:10px 0 0;font-size:13px">' + esc(when) + '</p>';
-          if (a.listing_url) html += '<div class="btnrow"><a class="btn" href="' + esc(a.listing_url) + '" target="_blank" rel="noopener">View listing</a></div>';
-          html += '</div>';
-          return html;
-        }).join("");
-        label.style.display = "";
+        huntAlertsAll = (doc && doc.alerts) || [];
+        paintHuntAlerts();
       })
       .catch(function(){});
   }
