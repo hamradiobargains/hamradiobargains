@@ -1,0 +1,61 @@
+{
+  "model": "Nissei DG-503",
+  "slug": "nissei-dg-503",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'dg-503 swr watt meter', completed+sold, sorted by end date recent first, page 1 only, Leo signed in, no challenge.  Kept 5 comps (median 146.29, low 93.00, high 150.00). Solid (3+). Dropped 5 Best-offer-accepted sale(s): 800965649781 $116.00, 117519725463 $140.00, 137910948141 $139.99, 407248012419 $51.25, 366680347781 $141.50. Sales titled DG-503 MAX / DG-503MAX kept out as a possibly different model (the ad text says 'DG-503 MAX' but its title says DG-503): 800731140525 $203.29 (2026-09-28, +$34.99), 407285544964 $90.67 (2026-10-18, +$26.13) Trigger ad 1787388 (DG-503 / DG-503 MAX in its text) asks $140 shipped in the US; ad says 'Push button mod was done.' Ad title says DG-503 but its text says DG-503 MAX; MAX-titled sales were kept out as possibly different, and comps are DG-503-titled.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787388",
+    "site": "qth",
+    "ask": 140,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 150,
+      "sold_date": "2026-12-18",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/264901166713",
+      "source": "ebay",
+      "notes": "shipping shown: free; title: NISSEI DG-503 1.6-525Mhz Digital SWR/WATT Meter RF power meter Short Wave Meter",
+      "flags": []
+    },
+    {
+      "price": 93,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800962342069",
+      "source": "ebay",
+      "notes": "shipping shown: $7.93 delivery; title: NISSEI DG-503 Digital SWR/Watt Meter RF Power Meter",
+      "flags": []
+    },
+    {
+      "price": 150,
+      "sold_date": "2026-10-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/366211021455",
+      "source": "ebay",
+      "notes": "shipping shown: $13.00 delivery; title: NISSE DG-503 Digital LCD 3.5 SWR/Watt Meter HF 1.6-60MHz & VHF/UHF 125-525MHz",
+      "flags": []
+    },
+    {
+      "price": 102.5,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117419136397",
+      "source": "ebay",
+      "notes": "shipping shown: $14.20 delivery; title: NISSEI DG-503 Digital SWR/Watt Meter 1.6-525MHz 200W 12V Back-Lit LCD",
+      "flags": []
+    },
+    {
+      "price": 146.29,
+      "sold_date": "2026-01-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/127551457061",
+      "source": "ebay",
+      "notes": "shipping shown: $22.99 delivery; title: NISSEI DG-503 1.6-525Mhz Digital SWR/WATT Meter RF power meter Short Wave Meter",
+      "flags": []
+    }
+  ]
+}
