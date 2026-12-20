@@ -1,0 +1,251 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-19",
+  "ran_at": "2026-12-19T18:46:37-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-19 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-18-extras.json, ran_at 2026-12-18T18:46:46-05:00): 2026-12-19-eham.json (05:52), 2026-12-19-qth.json (14:52, extras list), 2026-12-19-ebay.json (17:59, one over-cap item with an item number). Previous extras drop's CARRIED OVER placed first: 1787380, 1787355, 1787354, 1787371, 1787368, 1787365, 1787388. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only (it is already in dropped-urls from the 12-17 sweep and is not appended again). It was placed right after the carry-overs. Queue (25): 7 carry-overs, 1783910, 16 fresh QTH extras from the 12-19 qth drop in listed order (1787456, 1787480, 1787479, 1787464, 1787411, 1787410, 1787415, 1787432, 1787431, 1787436, 1787416, 1787487, 1787452, 1787446, 1787461, 1787489), 0 eHam extras (every eHam URL in the 12-19 eham drop is already in dropped-urls, so all were skipped), and 1 eBay extra (West Mountain RIGblaster Nomic 287807374671, $27, over-cap item). Worked (triaged): 22 = 1787380, 1787355, 1787354, 1787371, 1787368, 1787365, 1787388, 1783910, 1787456, 1787480, 1787479, 1787464, 1787411, 1787410, 1787415, 1787432, 1787431, 1787436, 1787416, 1787487, 1787452, 1787446. Live 20, gone 2 (1787380 Alinco DR-CS25T; 1783910 FT-991). Skipped: none. Ledger hits, no search: 5 (Yaesu FT-991 median 776.66 count 5 2026-12-03 for 1783910; FLEXRADIO FLEX-6400 median 1500 count 3 2026-12-11 for 1787480 [ad is modified, ledger is stock]; MFJ-998 median 450 count 6 2026-11-28 for 1787464; ELECRAFT KPA500 median 2395 count 15 2026-11-25 for 1787411; KENWOOD SP-31 median 100.49 count 6 2026-12-02 for 1787487). eBay sold searches used: 15 of 15 (Icom IC-2730A 5 kept; Mirage B108 5 kept; Elecraft P3 2 kept thin; Yaesu SP-107P 0; Powermaster 2 0; Nissei DG-503 5 kept; Kenwood TS-590 -> filed as TS-590S 4 kept; FLEX-5000A 0 kept (only a Parts Only sale); Maestro B 1 thin; Maestro A 0; Palstar HF-Auto 1 thin; Elecraft K2/100 3 kept; Green Heron RT-21 1 thin; Elecraft SP4 0; Samlex SEC-1223 12 kept). 20 comp files written (15 search + 5 ledger), including empty-comps files for the 0-kept searches; three names carry an HHMM prefix because the deal runs already wrote same-day files (elecraft-p3, elecraft-k2-100, elecraft-kpa500). Not comped: 1787380 (gone), 1787452 (ad names no model number). Cross-posts: 1787431 = eHam 630070 (serial #5413 in both), 1787411 = eHam 630066 (serial #0108 in both), 1787371 = eHam 630059 (#114 in both); possible cross-posts without serials: 1787436 / eHam 630071, 1787416 / eHam 630067. The eHam ones were already in dropped-urls and were not opened. Price changes since the drops: 1787388 now $140 shipped (12-18 drop said $150). Outliers (kept and flagged OUTLIER in their comp files): samlex-sec-1223 800813664823 (183.70), 227605244337 (157.49), 147518361161 (135.00), 358483624620 (211.87); mirage-b108 307299646481 (43.37), 237067997832 (130.00). UNCERTAIN / caveats: 1787456 TS-590 identity (S vs SG not stated; comps are TS-590S only; seller mentions buying the SG; flagged a prior owner's lost-connection-on-transmit remark); 1787480 Flex 6400 is modified with a built-in Windows PC and no ATU (ledger is for stock units); 1787464 'Sold As-Is.' with 'No known problems'; 1787371 P3 is non-working per seller, comps are working units (thin, 2); 1787388 'Push button mod was done' (DG-503 vs DG-503 MAX naming mixed in the ad); 1787436 comp is a plain RT-21 not the Prop Pitch HD; 1787431 comps are mostly basic K2/100 sales, not the KAT100/option package; Elecraft P3 results had 6 'P3 + W2 wattmeter coupler Open Box' listings at $99-$161 left out as coupler/accessory listings. Transmit-modification wording in the ads: none seen. Method: QTH ads opened one at a time in Leo's Chrome tab, read via document text a few seconds apart; eBay sold searches loaded one at a time at well over 15 s spacing in Chrome signed in as 'Hi Leo', page 1 only, no challenge or CAPTCHA seen; eHam not opened; no seller contacted. Comp-file searched_at values are the file-build time. found_at = date of the source drop that named the extra (2026-12-18 for carry-overs, 2026-12-14 for 1783910, 2026-12-19 for the rest). Timestamps -05:00 (EST). CARRIED OVER: 1787461, 1787489 (QTH counter IDs), https://www.ebay.com/itm/287807374671 (not opened this run because the 15-search cap was reached; eBay item still needs liveness, seller-rule check and a RIGblaster Nomic sold search). BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787380",
+      "site": "qth",
+      "title": "Alinco DR-CS25T 220 MHz new with RT Systems kit",
+      "price": 330,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "no longer live. QTH says 'The ad number you specified, 1787380, is no longer in our system.' Ask recorded in the 12-18 qth drop: $330, new with RT Systems kit, no returns. not comped: ad gone (no search run).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787355",
+      "site": "qth",
+      "title": "Icom IC-2730A dual band mobile",
+      "price": 250,
+      "shipping": 25,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'ICOM IC-2730A for sale. Comes with Box, remote cable, microphone, power cable, mobile mounting bracket and manual. $250 plus $25 shipping to lower 48.' comps: icom-ic-2730a, 5 kept, median 369.95.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787354",
+      "site": "qth",
+      "title": "Mirage B108 2 meter amp",
+      "price": 100,
+      "shipping": 15,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: '80 watts out with preamp. Asking $100 shipping conus. Shipping cost $15.00'. comps: mirage-b108, 5 kept, median 92.00.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787371",
+      "site": "qth",
+      "title": "Elecraft P3 Panadapter #114 - Read",
+      "price": 339,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'Almost works..read $339 delivered'; local pickup also fine. comps: elecraft-p3, 2 kept, median 547.00 (file 2026-12-19-1857-elecraft-p3; thin, comps are working units). Same unit as eHam 630059 (#114), already in dropped-urls.",
+      "work_flag": "Almost works..read ... I just bought this p3. Previous owner said it worked great last time he used it 2 years ago. It turns on for a second..sometimes 2 seconds,then shuts off. I swapped the rear - input board,and it worked fine,so problem is in the board where power plug connects. Probably a $2 part ? If you are a tech guy,this is probably a simple repair.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787368",
+      "site": "qth",
+      "title": "Yaesu SP-107P speaker / phone patch",
+      "price": 110,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'nice near mint yaesu SP-107P speaker / phone patch for the Cream Color yaesu FT-107 line of options. This is in excellent condition and has the cables. Asking $110. plus shipping.' (shipping amount not stated, recorded 0). comps: yaesu-sp-107p, 0 kept (empty comps file); no exact SP-107P sold results on eBay page 1.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787365",
+      "site": "qth",
+      "title": "Powermaster 2 3KW digital watt meter",
+      "price": 425,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad: 'Excellent condition Powermaster 2 digital watt meter with 3 kw coupler and Kenwood And blue digits with cables and manual ... $425. Shipped / insured Very nice meter'. comps: powermaster-2, 0 kept (empty comps file); no exact sold results on eBay page 1.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787388",
+      "site": "qth",
+      "title": "DG-503 Digital LCD 3.5\" SWR/Watt meter",
+      "price": 140,
+      "shipping": 0,
+      "found_at": "2026-12-18",
+      "condition_notes": "live. Ad (last edited 12/18/26): 'Meter works great. Like new ... Includes the original box and power cord ... $140.00 shipped to anywhere in the US only.' Price now $140 shipped (12-18 drop said $150). comps: nissei-dg-503, 5 kept, median 146.29.",
+      "work_flag": "Push button mod was done.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (treated as original FT-991 per task ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live. QTH says 'The ad number you specified, 1783910, is no longer in our system.' Ask recorded earlier: $600 firm. ledger hit (yaesu-ft-991 median 776.66, count 5, ledger date 2026-12-03). No extra FT-991 sold search run (cap used by live ads). Judge against FT-991 comps only, never FT-991A.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787456",
+      "site": "qth",
+      "title": "Kenwood TS-590 (S vs SG not stated)",
+      "price": 525,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'FS Kenwood TS-590 Nice radio. Have pics. Picked up the anniversary 590SG so extra to my needs. Rig works great. ... $525 shipped east of Mississippi and $545 to the west.' comps: kenwood-ts-590s, 4 kept, median 700.00 (filed under Kenwood TS-590S; identity UNCERTAIN, S vs SG not stated, no ledger hit taken).",
+      "work_flag": "One note. Previous owner reported a lost connection on transmit. He was using a MC-60. I have not witnessed any mic issues and using traditional hand mic.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787480",
+      "site": "qth",
+      "title": "Flex 6400 built in Windows PC",
+      "price": 1400,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Flex 6400 no ATU works great looks great.' Located in Killen, Alabama; pickup offered, shipping not stated. ledger hit (flexradio-flex-6400 median 1500, count 3, ledger date 2026-12-11). Ledger is for stock units.",
+      "work_flag": "This has been modified somewhat . It has a windows 11 mini pc 16gb 512gb hard drive built into the case. (no ATU) UNCERTAIN whether this counts as needs-work; it is a hardware modification, not a transmit modification.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787479",
+      "site": "qth",
+      "title": "Flex 5000A with second receiver and tuner",
+      "price": 900,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Flex 5000a with second receiver and tuner. excellent condition. firewire card included. $900.00'. comps: flexradio-flex-5000a, 0 kept (empty comps file); the only page-1 sale was a Parts Only listing.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787464",
+      "site": "qth",
+      "title": "MFJ-998 1500 Watt IntelliTuner",
+      "price": 550,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'excellent condition and works correctly. No known problems. Includes power adapter and Original MFJ Manual ... $550, including shipping (with insured) to the lower 48 ... Sold As-Is. Checks must clear before shipping.' ledger hit (mfj-998 median 450, count 6, ledger date 2026-11-28).",
+      "work_flag": "Sold As-Is.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787411",
+      "site": "qth",
+      "title": "Elecraft KPA500 #0108",
+      "price": 2299,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Super nice amp that puts out over 500 watts easily. This amp is set for 220v, but comes with fuses and a 110v power cord ... $2299 delivered'. Same unit as eHam 630066 (#0108), already in dropped-urls. ledger hit (elecraft-kpa500 median 2395, count 15, ledger date 2026-11-25) (file 2026-12-19-1858-elecraft-kpa500).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787410",
+      "site": "qth",
+      "title": "Flex Maestro B with extras",
+      "price": 800,
+      "shipping": 20,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'very good condition Flex maestro B ... zero trouble. Running the latest firmware. Includes Maestro, protective plastic cover, hinged feet, original flex hand mic, a/c wall wart, battery pack and padded gator case'. Shipping to Con US $20. comps: flexradio-maestro-b, 1 kept, median 775.00 (thin, 1 sale).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787415",
+      "site": "qth",
+      "title": "Flex Maestro A",
+      "price": 650,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Good condition, working Flex Maestro A. Comes with tilt feet, hard cover, microphone and power supply. $650'. comps: flexradio-maestro-a, 0 kept (empty comps file); no Maestro A sold results on eBay page 1.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787432",
+      "site": "qth",
+      "title": "Palstar HF Auto Tuner",
+      "price": 1050,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Excellent Palstar HF Auto in Excellent condition. Cosmetic 8.5/10 couple minor scuffs ... $1,050 plus UPS' (shipping amount not stated, recorded 0). comps: palstar-hf-auto, 1 kept, median 1298.00 (thin, 1 sale).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787431",
+      "site": "qth",
+      "title": "Elecraft K2/100 + KPA100 #5413",
+      "price": 1696,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'wonderful K2/100 and KAT100 Tuner setup. # 5413 $1696 delivered' with 160m module, KNB2, audio filter + RTC, KSB2, KIO2, K2/100 integration kit, W8FGU fixed audio output board; 'W8FGU Invoice for repair and calibration'. Same radio as eHam 630070 (#5413), a confirmed cross-post already in dropped-urls. comps: elecraft-k2-100, 3 kept, median 810.00 (file 2026-12-19-1858-elecraft-k2-100).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787436",
+      "site": "qth",
+      "title": "Green Heron RT-21 Prop Pitch HD controller NEW",
+      "price": 629,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'RT-21 Prop Pitch HD Digital Rotator Controller - NEW $629 DELIVERED'. Possible cross-post of eHam 630071 (same price, no serial shown). comps: green-heron-rt-21, 1 kept, median 142.50 (thin; comp is a plain RT-21, not the HD version).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787416",
+      "site": "qth",
+      "title": "Elecraft SP4 speaker for K4 new in box",
+      "price": 389,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Brand new in box ... $389 delivered'. Possible cross-post of eHam 630067 (same price, no serial shown). comps: elecraft-sp4, 0 kept (empty comps file); no SP4 sold results on eBay page 1.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787487",
+      "site": "qth",
+      "title": "Kenwood SP-31 filtered desk speaker",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Nice condition ... A few very light scratches on top cover, hard to see. $120 shipped east of Mississippi.' ledger hit (kenwood-sp-31 median 100.49, count 6, ledger date 2026-12-02).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787452",
+      "site": "qth",
+      "title": "Alpha-Delta 160/80/40 trap dipole",
+      "price": 110,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'in good condition and is rated for 1kW ... It is only about 100 feet long ... $110 shipped to any mainland US zipcode.' not comped: ad does not name a model number, so no exact-model search was possible.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787446",
+      "site": "qth",
+      "title": "Samlex SEC-1223 23A 13.8V power supply",
+      "price": 95,
+      "shipping": 0,
+      "found_at": "2026-12-19",
+      "condition_notes": "live. Ad: 'Excellent operating condition, good condition cosmetically... a few small mounting holes in top of case ... $95.00 shipped if paid by Zelle or PayPal friends and family.' comps: samlex-sec-1223, 12 kept, median 89.59.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
