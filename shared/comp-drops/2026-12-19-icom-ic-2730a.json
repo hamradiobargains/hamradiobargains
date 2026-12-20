@@ -1,0 +1,63 @@
+{
+  "model": "Icom IC-2730A",
+  "slug": "icom-ic-2730a",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-2730a', completed+sold, sorted by end date recent first, page 1 only, Leo signed in, no challenge.  Kept 5 comps (median 369.95, low 201.00, high 400.00). Solid (3+). Dropped 1 as-is sale(s): 257896333903 $319.99 (Icom IC-2730A Dual Band Mobile Radio 144/440MHz 50W Tested Working As-Is). IC-2730B sales (e.g. 940178037766 $305.00 BOA) and accessories (mics, brackets, faceplate, LCD, cables) left out. Trigger ad 1787355 asks $250 + $25 shipping, no condition problems stated.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787355",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 25
+  },
+  "comps": [
+    {
+      "price": 369.95,
+      "sold_date": "2026-12-10",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/115895620049",
+      "source": "ebay",
+      "notes": "shipping shown: free; title: Icom IC-2730A Dual-Band 50W VHF/UHF Mobile HAM Radio",
+      "flags": []
+    },
+    {
+      "price": 201,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940148131828",
+      "source": "ebay",
+      "notes": "shipping shown: free; title: Icom IC-2730A Dual Band VHF/UHF 50W Mobile Radio Transceiver",
+      "flags": []
+    },
+    {
+      "price": 400,
+      "sold_date": "2026-10-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/267790768738",
+      "source": "ebay",
+      "notes": "shipping shown: $28.55 delivery; title: NEW Icom IC-2730A Transceiver Dual-Band Mobile Radio 118-174 and 375-550 MHz 50W",
+      "flags": []
+    },
+    {
+      "price": 389,
+      "sold_date": "2026-09-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/117425844366",
+      "source": "ebay",
+      "notes": "shipping shown: $20.00 delivery; title: Icom Ic-2730A Brand New Mars Mod by Gigaparts Full Warranty",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-09-26",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/287528953401",
+      "source": "ebay",
+      "notes": "shipping shown: free; title: Icom IC-2730A Transceiver Open Box",
+      "flags": []
+    }
+  ]
+}
