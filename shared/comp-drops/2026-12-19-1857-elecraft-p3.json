@@ -1,0 +1,34 @@
+{
+  "model": "Elecraft P3",
+  "slug": "elecraft-p3",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'elecraft p3', completed+sold, sorted by end date recent first, page 1 only, Leo signed in, no challenge.  Kept 2 comps (median 547.00, low 525.00, high 569.00). Thin (fewer than 3 kept). Dropped 2 Best-offer-accepted sale(s): 327426574028 $879.00, 206731137968 $400.00. Dropped 1 parts-only/for-repair sale(s): 327386886604 $11.99 (Input board - as-is (Parts Only)). Excluded as accessories/not the unit: 6 listings at $156.64-$161.49 titled P3 Panadapter + W2 Wattmeter coupler Open Box (327412871518, 327364281358, 327258103509, 327372604989, 327169836635 and 327395293370 $99 Parts Only READ); P3 VGA Option Module 327364278322 $299; K3 KXV3A I/O 327335241268 $180.49 BOA; K3 with P3 and SP3 bundle 900054140734 $1795. Trigger ad 1787371 is a NON-WORKING unit per the seller ('turns on for a second..sometimes 2 seconds, then shuts off'); the comps below are working-unit sales. Thin: 2 kept. Ledger has ELECRAFT P3 median 549.99 count 11 dated 2026-11-15 (outside the 30-day window today). The 6 excluded 'P3 + W2 Wattmeter coupler Open Box' listings look like coupler/accessory listings, not the unit.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787371",
+    "site": "qth",
+    "ask": 339,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 525,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147680475802",
+      "source": "ebay",
+      "notes": "shipping shown: $24.75 delivery; title: Elecraft P3 Panadapter -With Manual and Cables",
+      "flags": []
+    },
+    {
+      "price": 569,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327363664428",
+      "source": "ebay",
+      "notes": "shipping shown: $32.00 delivery; title: Elecraft P3 Panadapter - # 549 Works great with cables CA",
+      "flags": []
+    }
+  ]
+}
