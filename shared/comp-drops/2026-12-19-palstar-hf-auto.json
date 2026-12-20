@@ -1,0 +1,25 @@
+{
+  "model": "Palstar HF-Auto",
+  "slug": "palstar-hf-auto",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'palstar hf-auto', completed+sold, sorted by end date recent first, page 1 only, Leo signed in, no challenge.  Kept 1 comps (median 1298.00, low 1298.00, high 1298.00). Thin (fewer than 3 kept). Thin: 1 kept. Trigger ad 1787432 asks $1,050 plus UPS (amount not stated, recorded 0). Ledger PALSTAR HF-AUTO median 1324 count 2 dated 2026-10-24 (stale).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787432",
+    "site": "qth",
+    "ask": 1050,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1298,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880189964088",
+      "source": "ebay",
+      "notes": "shipping shown: $36.96 delivery; title: PALSTAR HF AUTO 1800 Watts Automatic Antenna Tuner Base G2U",
+      "flags": []
+    }
+  ]
+}
