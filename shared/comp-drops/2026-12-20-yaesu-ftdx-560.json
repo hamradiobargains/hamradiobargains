@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu FTdx-560",
+  "slug": "yaesu-ftdx-560",
+  "searched_at": "2026-12-20T18:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (Yaesu FTdx-560): thin - 1 comp. Dropped 0 best-offer-accepted, 0 parts-only.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/287808953214",
+    "site": "ebay",
+    "ask": 525.0,
+    "shipping": 47.0
+  },
+  "comps": [
+    {
+      "price": 125.0,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860004928893",
+      "source": "ebay",
+      "notes": "auction, 1 bid; title: \"YAESU FTDX-560 Amateur HF Transceiver 1960s / 70's HAM RADIO\"; shipping +$72.95",
+      "flags": []
+    }
+  ]
+}
