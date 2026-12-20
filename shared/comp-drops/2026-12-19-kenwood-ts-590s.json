@@ -1,0 +1,52 @@
+{
+  "model": "Kenwood TS-590S",
+  "slug": "kenwood-ts-590s",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-590', completed+sold, sorted by end date recent first, page 1 only, Leo signed in, no challenge.  Kept 4 comps (median 700.00, low 630.00, high 850.00). Solid (3+). Dropped 4 Best-offer-accepted sale(s): 147664993361 $749.99, 366607419718 $700.00, 298739374036 $500.00, 227537286085 $699.00. Dropped 1 parts-only/for-repair sale(s): 267821713752 $473.75 (Untested As-Is (Parts Only)). 11 sold TS-590SG units (>= $300) on page 1 were left out as a different model. IDENTITY UNCERTAIN: trigger ad 1787456 says only 'TS-590' ($525 shipped east of Mississippi, $545 west) and the seller mentions having picked up the 'anniversary 590SG' as the replacement, so the ad is probably the original TS-590S but the ad does not say; TS-590SG sales were kept out. Ledger has KENWOOD TS-590S median 799.95 count 9 (2026-11-20) and TS-590SG median 1199.99 count 9 (2026-12-05); no ledger hit taken because identity is not certain.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787456",
+    "site": "qth",
+    "ask": 525,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 649.99,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407325171510",
+      "source": "ebay",
+      "notes": "shipping shown: $25.00 delivery; title: Kenwood TS-590S HF/50MHz Dual Band All Mode DSP USB Ham Transceiver Black WORKS",
+      "flags": []
+    },
+    {
+      "price": 850,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860072729391",
+      "source": "ebay",
+      "notes": "shipping shown: $3.85 delivery; title: Kenwood TS-590S HF/50MHz Ham Radio Transceiver 100W",
+      "flags": []
+    },
+    {
+      "price": 630,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137861785716",
+      "source": "ebay",
+      "notes": "shipping shown: free; title: kenwood ts 590 s transceiver",
+      "flags": []
+    },
+    {
+      "price": 750,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237081944386",
+      "source": "ebay",
+      "notes": "shipping shown: $3.85 delivery; title: Kenwood TS-590S HF/50MHz Ham Radio Transceiver 100W",
+      "flags": []
+    }
+  ]
+}
