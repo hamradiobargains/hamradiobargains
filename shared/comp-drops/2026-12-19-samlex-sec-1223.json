@@ -1,0 +1,124 @@
+{
+  "model": "Samlex SEC-1223",
+  "slug": "samlex-sec-1223",
+  "searched_at": "2026-12-19T18:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'samlex sec-1223', completed+sold, sorted by end date recent first, page 1 only, Leo signed in, no challenge.  Kept 12 comps (median 89.59, low 51.00, high 211.87). Solid (3+). Dropped 3 Best-offer-accepted sale(s): 128205903038 $85.50, 147641538464 $135.00, 128114896100 $149.00. Dropped 1 parts-only/for-repair sale(s): 237190937463 $39.99 (Samlex SEC-1223 Power Supply Untested (Parts Only)). OUTLIER(s) kept and flagged: 800813664823, 227605244337, 147518361161, 358483624620. Left out: SEC-1223BBM (battery backup, a different model) 111802128165 $239.95 and 318258058133 $140.97 (title SEC-1223B...), racks/panels/radio bundles, and non-Samlex PS-20 395290740989. Trigger ad 1787446 asks $95 shipped (Zelle/PayPal F&F), used with a few small mounting holes in the case. Many kept comps are new/open-box units, which is why several are flagged as outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787446",
+    "site": "qth",
+    "ask": 95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 183.7,
+      "sold_date": "2026-12-18",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/800813664823",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median of the other kept comps (89.00). shipping shown: free; title: Samlex America SEC-1223 13.8 VDC 23A AC-DC Power Supply",
+      "flags": []
+    },
+    {
+      "price": 81,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327494627729",
+      "source": "ebay",
+      "notes": "shipping shown: $6.41 delivery; title: Samlex switching power supply SEC-1223",
+      "flags": []
+    },
+    {
+      "price": 157.49,
+      "sold_date": "2026-12-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/227605244337",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median of the other kept comps (89.00). shipping shown: $12.00 delivery; title: Samlex SEC-1223 23A 13.8VDC Switching Power Supply - Black",
+      "flags": []
+    },
+    {
+      "price": 51,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327469385227",
+      "source": "ebay",
+      "notes": "shipping shown: $6.41 delivery; title: Samlex switching power supply SEC-1223",
+      "flags": []
+    },
+    {
+      "price": 89,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117498434613",
+      "source": "ebay",
+      "notes": "shipping shown: $20.00 delivery; title: Samlex Switching Power Supply (SEC-1223)",
+      "flags": []
+    },
+    {
+      "price": 119.99,
+      "sold_date": "2026-11-02",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/237152752772",
+      "source": "ebay",
+      "notes": "shipping shown: $12.00 delivery; title: Samlex SEC-1223 23A 13.8VDC Switching Power Supply - Black Open Box",
+      "flags": []
+    },
+    {
+      "price": 89,
+      "sold_date": "2026-10-29",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/147654820179",
+      "source": "ebay",
+      "notes": "shipping shown: $14.50 delivery; title: Samlex SEC-1223 23A 13.8VDC Switching Power Supply - Black",
+      "flags": []
+    },
+    {
+      "price": 84.59,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206533617749",
+      "source": "ebay",
+      "notes": "shipping shown: $12.50 delivery; title: Samlex SEC-1223 23A 13.8VDC Switching Power Supply (WBP019739)",
+      "flags": []
+    },
+    {
+      "price": 60,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366157614693",
+      "source": "ebay",
+      "notes": "shipping shown: $15.00 delivery; title: Samlex SEC-1223 23A 13.8VDC Switching Power Supply - Black",
+      "flags": []
+    },
+    {
+      "price": 90.17,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336788306648",
+      "source": "ebay",
+      "notes": "shipping shown: $15.65 delivery; title: Samlex SEC-1223 23A 13.8VDC Switching Power Supply - Black",
+      "flags": []
+    },
+    {
+      "price": 135,
+      "sold_date": "2026-10-13",
+      "condition": "Open box",
+      "url": "https://www.ebay.com/itm/147518361161",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median of the other kept comps (89.00). shipping shown: $14.36 delivery; title: Samlex SEC-1223 23A 13.8VDC Switching Power Supply - Black Open Box",
+      "flags": []
+    },
+    {
+      "price": 211.87,
+      "sold_date": "2026-09-21",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/358483624620",
+      "source": "ebay",
+      "notes": "OUTLIER: price is above 1.5x the median of the other kept comps (89.00). shipping shown: free; title: SAMLEX SEC-1223 POWER SUPPLY",
+      "flags": []
+    }
+  ]
+}
