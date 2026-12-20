@@ -1,0 +1,36 @@
+{
+  "model": "Kenwood TS-890S",
+  "slug": "kenwood-ts-890s",
+  "searched_at": "2026-12-20T14:57:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-890s', page 1 only (20 results before 'Results matching fewer words', ignored). 2 kept comps - thin. Dropped 0 best-offer-accepted, 0 parts-only. Other 18 results were accessories (mics, DC cords, CAT cables, manual, amp keying cables, dust cover). No outliers. Trigger listing title says 'TS-890' (Kenwood's model is TS-890S). Ledger TS-890S entry dated 2026-11-12 (older than 30 days), so this was a ledger miss.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787523",
+    "site": "qth",
+    "ask": 3295.0,
+    "shipping": 75.0
+  },
+  "comps": [
+    {
+      "price": 3495.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117493428620",
+      "source": "ebay",
+      "notes": "Title: KENWOOD TS-890S HF TRANSCEIVER & ASTRON RS-35M - GOOD CONDITION. Buy It Now, free delivery. Includes an Astron RS-35M power supply.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 2998.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117455377653",
+      "source": "ebay",
+      "notes": "Title: KENWOOD TS-890S HF TRANSCEIVER MINT CONDITION. Buy It Now, free delivery.",
+      "flags": []
+    }
+  ]
+}
