@@ -217,7 +217,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 31 · Dec 20, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 32 · Dec 20, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -634,9 +634,22 @@ function huntAlertKey(a){ return String(a.listing_url || "") + "|" + String(a.ts
 function dismissedHuntAlerts(){
   try { return JSON.parse(localStorage.getItem("hrb.dismissedHuntAlerts.v1") || "[]"); } catch (e) { return []; }
 }
+var lastDismissedKey = null;
+var undoTimer = null;
 function dismissHuntAlert(key){
   var d = dismissedHuntAlerts();
   if (d.indexOf(key) < 0){ d.push(key); try { localStorage.setItem("hrb.dismissedHuntAlerts.v1", JSON.stringify(d)); } catch (e) {} }
+  lastDismissedKey = key;
+  if (undoTimer) clearTimeout(undoTimer);
+  undoTimer = setTimeout(function(){ lastDismissedKey = null; paintHuntAlerts(); }, 10000);
+  paintHuntAlerts();
+}
+function undoLastDismiss(){
+  if (!lastDismissedKey) return;
+  var d = dismissedHuntAlerts().filter(function(k){ return k !== lastDismissedKey; });
+  try { localStorage.setItem("hrb.dismissedHuntAlerts.v1", JSON.stringify(d)); } catch (e) {}
+  lastDismissedKey = null;
+  if (undoTimer) clearTimeout(undoTimer);
   paintHuntAlerts();
 }
 function paintHuntAlerts(){
@@ -645,8 +658,10 @@ function paintHuntAlerts(){
   if (!label || !box) return;
   var dismissed = dismissedHuntAlerts();
   var visible = huntAlertsAll.filter(function(a){ return dismissed.indexOf(huntAlertKey(a)) < 0; }).slice(0, 10);
-  if (!visible.length){ box.innerHTML = ""; label.style.display = "none"; return; }
-  box.innerHTML = visible.map(function(a){
+  if (!visible.length && !lastDismissedKey){ box.innerHTML = ""; label.style.display = "none"; return; }
+  var undoBar = "";
+  if (lastDismissedKey) undoBar = '<div class="card" style="display:flex;align-items:center;justify-content:space-between;gap:10px"><span style="font-size:15px">Alert dismissed.</span><button type="button" class="btn" id="huntUndoBtn">Undo</button></div>';
+  box.innerHTML = undoBar + visible.map(function(a){
     var html = '<div class="card">';
     html += '<div class="name" style="font-size:17px;font-weight:800;margin-bottom:4px">' + esc(a.model_display) + '</div>';
     html += '<p style="color:var(--gray);line-height:1.55;font-size:15px;margin:0">Listed at ' + money(a.ask) + ' · Fair value ' + money(a.fv_median) + '</p>';
@@ -669,6 +684,8 @@ function paintHuntAlerts(){
   for (var i = 0; i < btns.length; i++){
     btns[i].addEventListener("click", function(){ dismissHuntAlert(this.getAttribute("data-key")); });
   }
+  var undoBtn = document.getElementById("huntUndoBtn");
+  if (undoBtn) undoBtn.addEventListener("click", undoLastDismiss);
 }
 function huntAlertWhen(ts){
   try {
