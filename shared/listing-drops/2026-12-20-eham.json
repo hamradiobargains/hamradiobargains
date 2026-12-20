@@ -1,0 +1,8 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-20",
+  "ran_at": "2026-12-20T05:52:56-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since the 2026-12-19 eham run (ran_at 2026-12-19T05:52:35-05:00); last eham ad previously seen 630076. Browsed signed OUT ('Welcome Guest'). A Cloudflare 'Just a moment' wait page appeared on the first load and cleared by itself (no challenge control, nothing solved). 2 eHam page loads, ~30s apart: classifieds home page 1 (newest first), then ad 630079 (to check for a price). Page 2 not loaded because page 1 already reached ads covered on 2026-12-19. No search form, no sold searches, no seller/callsign pages. Only new public ad: 630079 'RANGER -69 100 WATT BASE PLUS RADIO 10-12 MTRS' (2026-12-19), skipped: no asking price stated ('see what these go for on eBay'); also a 10-12 m export-style radio. Ad numbers 630077 and 630078 not shown on the public pages (not opened). Zero candidates, so no comp searches this run.",
+  "listings": []
+}
