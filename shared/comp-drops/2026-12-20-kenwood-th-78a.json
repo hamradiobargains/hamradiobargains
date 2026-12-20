@@ -1,0 +1,56 @@
+{
+  "model": "Kenwood TH-78A",
+  "slug": "kenwood-th-78a",
+  "searched_at": "2026-12-20T18:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (Kenwood TH-78A). Dropped 3 best-offer-accepted (407401906666 $70, 840059043170 $185, 147653121021 $100), dropped 1 parts-only (407385759116 lot of 2, as-is parts/repair). Excluded batteries/battery cases and 2 Kenwood TH-78 (no A) sales (388979432276, 407181804570) as a different model. 1 OUTLIER flagged: 336861853174 $34.99 vs $195 median of the rest. 188837135468 has the identical title to the trigger listing 840237218469 - possibly the same unit relisted.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840237218469",
+    "site": "ebay",
+    "ask": 189.0,
+    "shipping": 8.03
+  },
+  "comps": [
+    {
+      "price": 195.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840152795255",
+      "source": "ebay",
+      "notes": "Buy It Now; title: \"Kenwood TH-78A Handheld Radio 144/430 MHz LI-ION Battery Included\"; shipping +$6.77",
+      "flags": []
+    },
+    {
+      "price": 195.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188837135468",
+      "source": "ebay",
+      "notes": "Buy It Now; title identical to trigger listing 840237218469 (\"...New Capacitors\") - possibly the same unit relisted; shipping +$8.03",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 34.99,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336861853174",
+      "source": "ebay",
+      "notes": "OUTLIER: $34.99 vs ~$195 for the rest. Buy It Now; title: \"Kenwood TH-78A Dual Band FM Handheld DTSS & Message Paging System Japan\"; shipping +$13.65 (includes import fees)",
+      "flags": []
+    },
+    {
+      "price": 158.99,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168675756544",
+      "source": "ebay",
+      "notes": "Buy It Now; title: \"Working Kenwood TH-78A ... w/ Speaker Mic & Manuals\"; shipping +$4.95",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
