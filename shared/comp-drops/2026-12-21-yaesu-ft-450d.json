@@ -1,0 +1,162 @@
+{
+  "model": "Yaesu FT-450D",
+  "slug": "yaesu-ft-450d",
+  "searched_at": "2026-12-21T17:58:51-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-450d', page 1 (92 results, mostly accessories). Kept 15. Dropped 6 best-offer-accepted (860204465664, 840166292897, 307275267334, 900054272458, 117443879888, 178516612102). Dropped 2 parts-only (198781484612 'Parts Only' $300 untested as-is; 278375724556 'Parts Only' $450). Excluded accessories/manuals (mics, cables, FC-40 tuner, manuals, SCU-17). No outliers. 840222420894 and 840211429555 flagged possible_duplicate (identical title and price).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/336954275247",
+    "site": "ebay",
+    "ask": 500.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 600.0,
+      "sold_date": "2026-12-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307344770265",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'w/ Mic, DC Cable'. Shipping $90.00.",
+      "flags": []
+    },
+    {
+      "price": 449.99,
+      "sold_date": "2026-12-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840222420894",
+      "source": "ebay",
+      "notes": "Fixed price. Same title and price as 840211429555 (sold 2026-12-11) — possibly the same unit relisted. Shipping $29.97.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 405.0,
+      "sold_date": "2026-12-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820458565471",
+      "source": "ebay",
+      "notes": "Auction, 25 bids. Title: 'Working?? - UNTESTED'. Shipping $22.84.",
+      "flags": [
+        "as_is"
+      ]
+    },
+    {
+      "price": 449.99,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840211429555",
+      "source": "ebay",
+      "notes": "Fixed price. Same title and price as 840222420894 (sold 2026-12-17) — possibly the same unit relisted. Shipping $29.97.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 500.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287747100620",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'w/extras and MARS mod'. Shipping $9.49.",
+      "flags": [
+        "modified",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 425.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840139895796",
+      "source": "ebay",
+      "notes": "Fixed price. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 479.99,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407321914887",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $27.34.",
+      "flags": []
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880047802191",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $15.60.",
+      "flags": []
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800802793945",
+      "source": "ebay",
+      "notes": "Auction, 6 bids. Shipping $40.00.",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336841540488",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Good Working'. Shipping $23.00.",
+      "flags": []
+    },
+    {
+      "price": 535.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298717472486",
+      "source": "ebay",
+      "notes": "Auction, 21 bids. Title: 'with case and interface'. Shipping $19.06.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 498.0,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/397860936804",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Tested'. Shipping $82.50.",
+      "flags": []
+    },
+    {
+      "price": 412.0,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168700811582",
+      "source": "ebay",
+      "notes": "Auction, 12 bids. Shipping $26.68.",
+      "flags": []
+    },
+    {
+      "price": 415.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336805861975",
+      "source": "ebay",
+      "notes": "Fixed price. Title: 'Clean and Tested - Last Version'. Shipping $25.55.",
+      "flags": []
+    },
+    {
+      "price": 435.0,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168685420342",
+      "source": "ebay",
+      "notes": "Auction, 21 bids. Shipping $20.00.",
+      "flags": []
+    }
+  ]
+}
