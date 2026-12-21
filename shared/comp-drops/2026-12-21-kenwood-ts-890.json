@@ -1,0 +1,36 @@
+{
+  "model": "Kenwood TS-890",
+  "slug": "kenwood-ts-890",
+  "searched_at": "2026-12-21T05:54:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss: 'KENWOOD TS-890' latest date 2026-10-30 (older than 30 days). eBay sold search 'Kenwood TS-890', page 1 only, ignoring 'Results matching fewer words'. thin — 2 kept comps, both titled TS-890S (the listing says TS-890; Kenwood's US model is the TS-890S — Leo/Archie to confirm identity). Most page-1 results were accessories (mics, DC cords, CAT cables, manuals, cables) and were left out. dropped 0 best-offer-accepted, dropped 0 parts-only among actual radios (the best-offer-accepted and parts-only sales on page 1 were MC-60A mics, excluded as accessories). No outliers. Both comps are probably the same sales already behind the ledger's TS-890 / TS-890S entries.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630081",
+    "site": "eham",
+    "ask": 3295.0,
+    "shipping": 75.0
+  },
+  "comps": [
+    {
+      "price": 3495.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117493428620",
+      "source": "ebay",
+      "notes": "KENWOOD TS-890S HF TRANSCEIVER & ASTRON RS-35M - GOOD CONDITION. Buy It Now. Free delivery. Includes Astron RS-35M power supply.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 2998.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117455377653",
+      "source": "ebay",
+      "notes": "KENWOOD TS-890S HF TRANSCEIVER MINT CONDITION. Buy It Now. Free delivery.",
+      "flags": []
+    }
+  ]
+}
