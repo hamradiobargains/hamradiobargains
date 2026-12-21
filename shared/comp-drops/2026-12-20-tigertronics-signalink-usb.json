@@ -1,0 +1,22 @@
+{
+  "model": "Tigertronics SignaLink USB",
+  "slug": "tigertronics-signalink-usb",
+  "searched_at": "2026-12-20T19:10:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped - median 70.0, count 43, ledger date 2026-12-16 - ledger hit - individual sales behind the median are not auditable from this file. Ad bundles the SignaLink USB with cable SLCAB6PM ('69.00 shipped').",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787522",
+    "site": "qth",
+    "ask": 69,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 70,
+    "low": 38,
+    "high": 120,
+    "count": 43,
+    "date": "2026-12-16"
+  }
+}
