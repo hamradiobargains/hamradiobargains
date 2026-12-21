@@ -1,0 +1,70 @@
+{
+  "model": "Icom SP-41",
+  "slug": "icom-sp-41",
+  "searched_at": "2026-12-20T19:10:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-20. eBay sold search 'Icom SP-41' (page 1, sold+completed, sorted by newest ended), Leo's Chrome signed in, no challenge. Result: 6 kept (solid), median 234.49, low 197.0, high 269.38. Dropped: 1 Best-offer-accepted, 0 parts-only/for-repair, 0 'Read Description'. Dropped Best-offer-accepted: 960123199934 $259.00 (2026-11-10). Excluded SP-41 dust cover 324014016793 and unrelated Kenwood/Shimano SP41/OT-SP41 sales. Comps are plain new SP-41 units; the QTH ad is an SP-41 with PHITS upgrade kit (new in box), so the kit is not reflected in these comps.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787505",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 229.98,
+      "sold_date": "2026-12-17",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/226202869969",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery",
+      "flags": []
+    },
+    {
+      "price": 197,
+      "sold_date": "2026-12-11",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/820444280556",
+      "source": "ebay",
+      "notes": "Buy It Now; title 'Japan New'; +$35.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 269.38,
+      "sold_date": "2026-12-07",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/136551085735",
+      "source": "ebay",
+      "notes": "Buy It Now; +$49.50 delivery",
+      "flags": []
+    },
+    {
+      "price": 239,
+      "sold_date": "2026-11-30",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/177976203526",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery",
+      "flags": []
+    },
+    {
+      "price": 239.95,
+      "sold_date": "2026-11-16",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/376771087038",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery",
+      "flags": []
+    },
+    {
+      "price": 205.99,
+      "sold_date": "2026-11-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/236872714337",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); title 'Genuine ... Japan'; +$37.40 delivery",
+      "flags": []
+    }
+  ]
+}
