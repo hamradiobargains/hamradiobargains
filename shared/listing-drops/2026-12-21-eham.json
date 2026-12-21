@@ -1,0 +1,31 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-21",
+  "ran_at": "2026-12-21T05:53:48-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since the 2026-12-20 eham run (ran_at 2026-12-20T05:52:56-05:00). Browsed signed OUT ('Welcome Guest'). 1 eHam page load: classifieds home page 1 (newest first); ad text was complete on the list page so no individual ads opened; page 2 not loaded since page 1 already reached 2026-12-18 ads. No search form, no sold searches, no seller/callsign pages. New in window: 630082 (Icom ID-5100A) and 630081 (Kenwood TS-890), both dropped. Also on page 1 for the first time: 630080 'Uniden SDS 200' scanner (dated 2026-12-19, not shown on last run's page) — skipped, general scanner, not ham gear. No blocks or challenges on eHam or eBay.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630082",
+      "site": "eham",
+      "title": "Icom ID 5100A Dual Band",
+      "price": 375.0,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "Seller: 'Very nice, fully functional'. Includes OEM hand mic, DC cord, remote cable, MBF-4 body mount, printed manual. No original box; MBA-2 head mount not included. $375 packed/shipped/insured CONUS ($350 local cash, Denver CO). Posted 2026-12-20.",
+      "work_flag": "I do not have the original box/packing or the MBA-2 Mount for the head",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630081",
+      "site": "eham",
+      "title": "Kenwood TS-890 Transceiver",
+      "price": 3295.0,
+      "shipping": 75.0,
+      "found_at": "2026-12-21",
+      "condition_notes": "Seller: 'excellent', with box, manual and power cord; hand mic available. $3295 plus $75 shipping. Posted 2026-12-20.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
