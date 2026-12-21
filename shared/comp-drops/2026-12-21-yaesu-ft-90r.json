@@ -1,0 +1,56 @@
+{
+  "model": "Yaesu FT-90R",
+  "slug": "yaesu-ft-90r",
+  "searched_at": "2026-12-21T17:58:51-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-90r', page 1 (25 results, many accessories). Kept 4. Dropped 1 best-offer-accepted (407385761780 $80, also 'As-Is'). Dropped 5 parts-only (168853644956 $168.65, 307257690343 $75, 307247837815 $50, 900035406929 $100, 307257581848 $40 — all labeled Parts Only). Excluded accessories (mics, cables, power plugs). OUTLIERS: with only 4 kept prices the spread trips the rule three times — 267854751250 $285 and 267850431629 $285 (each >1.5x the $174.99 median of the others) and 267847604455 $100 (<half the $285 median of the others). The two $285 sales share title, price and shipping with each other and with the trigger listing 267878712235 — flagged possible_duplicate; the same unit may have sold twice and been relisted, so treat them with care.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/267878712235",
+    "site": "ebay",
+    "ask": 285.0,
+    "shipping": 9.49
+  },
+  "comps": [
+    {
+      "price": 285.0,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267854751250",
+      "source": "ebay",
+      "notes": "OUTLIER: $285 vs $174.99 median of the other kept comps. Fixed price. Same title, price and $9.49 shipping as 267850431629 (sold 2026-11-22) and as the trigger listing 267878712235 — possibly the same unit relisted. Shipping $9.49.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 285.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267850431629",
+      "source": "ebay",
+      "notes": "OUTLIER: $285 vs $174.99 median of the other kept comps. Fixed price. Same title, price and $9.49 shipping as 267854751250 (sold 2026-11-29) and as the trigger listing 267878712235 — possibly the same unit relisted. Shipping $9.49.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267847604455",
+      "source": "ebay",
+      "notes": "OUTLIER: $100 vs $285 median of the other kept comps. Fixed price. Title: '(Tested Working)'. Shipping $10.87.",
+      "flags": []
+    },
+    {
+      "price": 174.99,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407336621524",
+      "source": "ebay",
+      "notes": "Fixed price. Shipping $15.65.",
+      "flags": []
+    }
+  ]
+}
