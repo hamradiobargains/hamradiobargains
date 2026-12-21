@@ -217,7 +217,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 32 · Dec 20, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 33 · Dec 21, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -572,6 +572,7 @@ function renderHistoryChecker(name){
   var H = comps && comps.history_models && comps.history_models[name];
   if (!H){ box.innerHTML = ""; return; }
   var n = H.count || 0;
+  var disp = H.display || name;
   var html = '<div class="card">';
   html += '<div class="klabel">PRICE HISTORY</div>';
   html += '<div style="font-size:21px;font-weight:700;margin-top:6px">' + esc(name) + '</div>';
@@ -583,11 +584,11 @@ function renderHistoryChecker(name){
   else if (n >= 2) html += '<div class="stat"><span class="klabel">SALES SPAN</span><b>' + fmtMon(H.oldest) + " – " + fmtMon(H.newest) + '</b></div>';
   html += '</div>';
   if (n >= 3){
-    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">Price history — the big figure is the median of the recorded sales we logged for this model (' + fmtMon(H.oldest) + ' – ' + fmtMon(H.newest) + '). None of them is recent enough for us to publish a current figure, so treat this as history, not a live price.</p>';
+    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">We’re still gathering current sales on the ' + disp + '. The ones on file run from ' + fmtMon(H.oldest) + ' to ' + fmtMon(H.newest) + ', and even the newest is too old to call a fair price. So treat the numbers above as history: a rough guide to what it has traded for, not what it’s worth today. When a current sale lands, this card becomes a fair value.</p>';
   } else if (n === 2){
-    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">Price history — only 2 recorded sales so far: ' + money(H.low) + ' and ' + money(H.high) + ' (' + fmtMon(H.oldest) + ' – ' + fmtMon(H.newest) + '), and neither is recent enough for us to publish a current figure. Treat this as a rough guide from history, not a live price.</p>';
+    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">We’re still gathering current sales on the ' + disp + '. Only 2 sales are on file so far, ' + money(H.low) + ' and ' + money(H.high) + ' (' + fmtMon(H.oldest) + ' – ' + fmtMon(H.newest) + '), and neither is new enough to call a fair price. Treat them as a rough guide from history, not what it’s worth today. When a current sale lands, this card becomes a fair value.</p>';
   } else {
-    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">Price history — only 1 recorded sale so far: ' + money(H.low) + ' (' + fmtDay(H.newest) + '), not recent enough for us to publish a current figure. Treat this as history, not a live price.</p>';
+    html += '<p style="color:var(--gray);font-size:13.5px;margin:12px 0 0">We’re still gathering current sales on the ' + disp + '. Only 1 sale is on file so far, ' + money(H.low) + ' (' + fmtDay(H.newest) + '), and one old sale can’t set a fair price. Treat it as a rough guide from history, not what it’s worth today. When a current sale lands, this card becomes a fair value.</p>';
   }
   html += '</div>';
   box.innerHTML = html;

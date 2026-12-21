@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:53:36+00:00",
+ "updated": "2026-12-21T11:20:07-05:00",
  "source": "HamRadioBargains sold-comp ledger \u2014 genuine sold listings from eHam, QTH, eBay and site deals, plus the eHam comp archive. Prices are asking prices at sale; best offers may differ.",
  "models": {
   "4O3A ANTENNA GENIUS 8X2": {
@@ -11894,6 +11894,24 @@
     }
    ]
   },
+  "PALSTAR BT1500A": {
+   "latest": {
+    "date": "2026-10-03",
+    "median": 595.0,
+    "low": 595.0,
+    "high": 650.0,
+    "count": 3
+   },
+   "history": [
+    {
+     "date": "2026-10-03",
+     "median": 595.0,
+     "low": 595.0,
+     "high": 650.0,
+     "count": 3
+    }
+   ]
+  },
   "PALSTAR DL2K": {
    "latest": {
     "date": "2026-08-14",
@@ -18061,15 +18079,17 @@
    "high": 618.0,
    "count": 2,
    "oldest": "2016-02-15",
-   "newest": "2020-08-25"
+   "newest": "2020-08-25",
+   "display": "Alpha 4510A"
   },
   "ICOM IC-745": {
    "median": 385.0,
    "low": 295.0,
    "high": 475.0,
-   "count": 21,
+   "count": 23,
    "oldest": "2003-03-16",
-   "newest": "2023-04-04"
+   "newest": "2024-01-11",
+   "display": "Icom IC-745"
   },
   "ICOM IC-756": {
    "median": 450.0,
@@ -18077,15 +18097,8 @@
    "high": 600.0,
    "count": 3,
    "oldest": "2018-11-26",
-   "newest": "2021-01-31"
-  },
-  "PALSTAR BT1500A": {
-   "median": 585.0,
-   "low": 475.0,
-   "high": 600.0,
-   "count": 9,
-   "oldest": "2014-04-18",
-   "newest": "2024-06-05"
+   "newest": "2021-01-31",
+   "display": "Icom IC-756"
   }
  }
 }

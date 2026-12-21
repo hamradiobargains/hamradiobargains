@@ -893,20 +893,21 @@ compHigh: m.hist.high
 }];
 showResult(pseudo, m.key);
 const n = m.hist.count;
+const disp = m.hist.display || m.key;
 document.getElementById('result-query-label').textContent = 'Price history for';
 let note;
 if (n >= 3) {
 document.getElementById('result-range-label').textContent = 'Price range';
 document.getElementById('result-median-label').textContent = 'Median price';
-note = 'Price history \u2014 the recorded sales we logged for this model run ' + fmtMonth(m.hist.oldest) + ' \u2013 ' + fmtMonth(m.hist.newest) + ', and none of them is recent enough for us to publish a current figure. Treat the numbers above as history, not a live price.';
+note = 'We\u2019re still gathering current sales on the ' + disp + '. The ones on file run from ' + fmtMonth(m.hist.oldest) + ' to ' + fmtMonth(m.hist.newest) + ', and even the newest is too old to call a fair price. So treat the numbers above as history: a rough guide to what it has traded for, not what it\u2019s worth today. When a current sale lands, this card becomes a fair value.';
 } else if (n === 2) {
 document.getElementById('result-range-label').textContent = 'The two recorded sales';
 document.getElementById('result-median-label').textContent = 'Midpoint';
-note = 'Price history \u2014 only 2 recorded sales so far: ' + fmtMoney(m.hist.low) + ' and ' + fmtMoney(m.hist.high) + ' (' + fmtMonth(m.hist.oldest) + ' \u2013 ' + fmtMonth(m.hist.newest) + '), and neither is recent enough for us to publish a current figure. Treat this as a rough guide from history, not a live price.';
+note = 'We\u2019re still gathering current sales on the ' + disp + '. Only 2 sales are on file so far, ' + fmtMoney(m.hist.low) + ' and ' + fmtMoney(m.hist.high) + ' (' + fmtMonth(m.hist.oldest) + ' \u2013 ' + fmtMonth(m.hist.newest) + '), and neither is new enough to call a fair price. Treat them as a rough guide from history, not what it\u2019s worth today. When a current sale lands, this card becomes a fair value.';
 } else {
 document.getElementById('result-range-label').textContent = 'Recorded sale';
 document.getElementById('result-median-label').textContent = 'Only sale recorded';
-note = 'Price history \u2014 only 1 recorded sale so far: ' + fmtMoney(m.hist.low) + ' (' + fmtDate(m.hist.newest) + '), not recent enough for us to publish a current figure. Treat this as history, not a live price.';
+note = 'We\u2019re still gathering current sales on the ' + disp + '. Only 1 sale is on file so far, ' + fmtMoney(m.hist.low) + ' (' + fmtDate(m.hist.newest) + '), and one old sale can\u2019t set a fair price. Treat it as a rough guide from history, not what it\u2019s worth today. When a current sale lands, this card becomes a fair value.';
 }
 document.getElementById('result-note').textContent = note;
 var fxH = document.getElementById('result-fx');
