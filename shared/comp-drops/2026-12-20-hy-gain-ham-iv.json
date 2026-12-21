@@ -1,0 +1,52 @@
+{
+  "model": "Hy-Gain HAM-IV",
+  "slug": "hy-gain-ham-iv",
+  "searched_at": "2026-12-20T19:10:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-20. eBay sold search 'Hy-Gain HAM-IV rotator' (page 1, sold+completed, sorted by newest ended), Leo's Chrome signed in, no challenge. Result: 4 kept (solid), median 439.99, low 340.0, high 550.0. Dropped: 3 Best-offer-accepted, 1 parts-only/for-repair, 0 'Read Description'. Dropped Best-offer-accepted complete-system sales: 900008944042 $399.00 (2026-12-16), 137900227061 $349.95 (2026-12-13), 407302374419 $430.49 (2026-10-22, open box). Dropped parts-only: 287688154777 $180.00 (2026-10-31, 'Lot 0046', Parts Only). Controller-only / plug / cap / cable sales excluded (227581889971 $89.99, 377643305844 $69.99, 178454219914 $64.99 BO accepted, 820163183693 $39.99, 125802254589, plugs). All kept comps are dated Oct 2026 (older than 30 days), so the ledger HAM-IV entry (median 379.99, count 5, 2026-10-31) was stale. The QTH ad is a HAM-IV with professionally rebuilt unit and control (never reinstalled), 75 ft of cable and surge protector, local pickup Fort Wayne IN, $100 cash.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1781890",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 499.99,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188941340822",
+      "source": "ebay",
+      "notes": "Buy It Now; complete rotor with controller as titled; +$44.87 delivery",
+      "flags": []
+    },
+    {
+      "price": 340,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940046834415",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted; card shows $340.00 with $425.00 struck through); 'Rotator System, TailTwister Direction Control'; +$49.95 delivery",
+      "flags": []
+    },
+    {
+      "price": 550,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287639787734",
+      "source": "ebay",
+      "notes": "Buy It Now or Best Offer (not marked accepted); 'Antenna Rotator System, W/ Direction Controller Plus'; +$49.95 delivery",
+      "flags": []
+    },
+    {
+      "price": 379.99,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128112892677",
+      "source": "ebay",
+      "notes": "Buy It Now; 'HAM IV ROTOR ROTATOR'; +$31.38 delivery; seller ham_stuff 99.9% (13.6K)",
+      "flags": []
+    }
+  ]
+}
