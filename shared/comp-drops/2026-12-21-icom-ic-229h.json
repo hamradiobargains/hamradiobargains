@@ -1,0 +1,49 @@
+{
+  "model": "Icom IC-229H",
+  "slug": "icom-ic-229h",
+  "searched_at": "2026-12-21T17:58:51-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-229h', page 1 (8 results). Kept 3. Dropped 4 best-offer-accepted (860184539906 $99.99, 198871878115 $99.00, 128222540489 $78.00, 237156199733 $99.95). Dropped 0 parts-only. Excluded 1 accessory (Icom HM-228 mic). OUTLIER: 860000388069 $25 auction (1 bid) vs ~$94 for the rest. Thin once the outlier is set aside (2 non-outlier comps).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/257909586562",
+    "site": "ebay",
+    "ask": 75.0,
+    "shipping": 7.28
+  },
+  "comps": [
+    {
+      "price": 87.98,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336844791510",
+      "source": "ebay",
+      "notes": "Fixed price. Title: '+ Mic (works well)'. Shipping $6.60.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880002109930",
+      "source": "ebay",
+      "notes": "Fixed price. Title: '+ Mic (works well)'. Shipping $17.61.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 25.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/860000388069",
+      "source": "ebay",
+      "notes": "OUTLIER: $25 vs ~$94 for the other two kept comps. Auction, 1 bid. Title: 'w/ Mic'. Shipping $10.87.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
