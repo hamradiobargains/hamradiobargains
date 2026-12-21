@@ -1,0 +1,15 @@
+{
+  "model": "Yaesu FTM-400XD",
+  "slug": "yaesu-ftm-400xd",
+  "searched_at": "2026-12-21T17:58:51-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ftm-400xd', page 1 (8 results). Kept 0 — no exact-model FTM-400XD sale survived. Dropped 1 best-offer-accepted (117503054612 FTM-400XD $380). Dropped 1 parts-only (147617838413 control head only, for parts). Left out as different models (strict identity): 4 FTM-400XDR sales (327413370835 $420, 137815645286 $249.99, 257777100214 $450, 267787620302 $400), 1 FTM-400XDE (206607329918 $319.30 auction), 1 FTM-510DR. Thin — no usable comps. Note: the trigger listing's title says FTM-400XD but its item specifics say 'FTM-400 XDR', so the exact model is uncertain; ledger has YAESU FTM-400XDR (count 18, 2026-12-05) but it was not used because identity is not certain.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/860253819367",
+    "site": "ebay",
+    "ask": 450.0,
+    "shipping": 0
+  },
+  "comps": []
+}
