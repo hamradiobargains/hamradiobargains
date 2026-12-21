@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-21",
+  "ran_at": "2026-12-21T17:58:51-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, pages 1-2 (60/page). Previous ebay listing drop is 2026-11-01 (ran_at 2026-11-01T17:58:00-05:00), so the nominal window is long; only the newest two pages were scanned. Signed in as Leo, no challenges. 8 candidates picked (cap reached), all passed the seller feedback rule, none in dropped-urls.json. Ledger: 0 hits (IC-229H 2026-11-05, FT-450D 2026-11-07, FT-90R 2026-11-18 entries older than 30 days; IC-775DSP count 1; FTM-400XD count 2; FTM-400XDR not used because the listing's model is uncertain; FT-3185, FT-411E, TM-721G not in ledger) -> 8 eBay sold searches. Not picked: scanners/receivers (Icom R2, R6, IC-R5, IC-PCR1500, Grundig Satellit 700, RSPduo, USRP B200), DPR/commercial radios (IC-DPR4/DPR30/DPR7S, Kenwood NX-1200, Harris TV transmitter), CB/10m export radios (Stryker SR-447HPC2, President Ronald), parts-only units (Xiegu X5105, IC-Q7A, IC-731S, Fatboy amp, Tornado amp, AEA MBA-RO, Heathkit HD-1250), kits/unbranded ((tr)uSDX, Midnight Design Phaser kits, QRP Z-match), accessories (Yaesu ATBK-100, Collins lamp holders, Kenwood cases/hybrid, MFJ-1116/MFJ-1112 DC outlet panels, Icom OPC581 cable, UT-75 unit, Ten-Tec 555 module, Heathkit SB-600+HP-23-A combo, JRC NVA-319 speaker for SW receivers, commercial antennas/RF parts).",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/257909586562",
+      "site": "ebay",
+      "title": "Icom IC-229H Ham Radio 144MHz 2-Meter FM Mobile Transceiver Only (No Mic) Japan",
+      "price": 75.0,
+      "shipping": 7.28,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. Transceiver only, no mic (per title). or Best Offer. Seller does not accept returns. Ships from Euclid, OH.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (294 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/336954275247",
+      "site": "ebay",
+      "title": "Yaesu HF/50MHz Transceiver FT-450D Ham Radio",
+      "price": 500.0,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. Seller notes: 'Working, no issues to note.' Free shipping. Seller does not accept returns. Ships from Bella Vista, AR.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.2% (9908 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860253819367",
+      "site": "ebay",
+      "title": "Yaesu FTM-400XD Mobile Transceiver",
+      "price": 450.0,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. Seller notes: 'Working, no issues to note.' Title says FTM-400XD but item specifics say model 'FTM-400 XDR' — exact model uncertain. Free shipping. Seller does not accept returns. Ships from Bella Vista, AR.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.2% (9908 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287810617296",
+      "site": "ebay",
+      "title": "Yaesu FT-3185 VHF FM Ham Radio Transceiver w/ ASP CPU-1 VHF Band",
+      "price": 250.0,
+      "shipping": 15.79,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. Includes ASP CPU-1 (per title). 85 W per item specifics. or Best Offer. Seller does not accept returns. Ships from Troy, MO.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (15 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/377753653579",
+      "site": "ebay",
+      "title": "Yaesu FT-411E 2 Meter FM Handheld Ham Radio Transceiver with Case",
+      "price": 79.95,
+      "shipping": 14.45,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. With case (per title). or Best Offer. Seller does not accept returns. Ships from Leander, TX.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "97.8% (276 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366897290931",
+      "site": "ebay",
+      "title": "Untested KENWOOD TM-721G 144/430MHz FM Dual Band Amateur Radio Transceiver Black",
+      "price": 201.77,
+      "shipping": 85.0,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. Untested (per title). Ships from Japan via eBay SpeedPAK Expedited. 30-day returns, buyer pays return shipping.",
+      "work_flag": "Untested",
+      "seller_feedback": "100% (259 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840239826546",
+      "site": "ebay",
+      "title": "Icom IC-775DSP Ham Radio Transceiver + HM-36 Mic! MINT & COOL! PERFECT!",
+      "price": 1400.0,
+      "shipping": 71.5,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. Includes HM-36 mic. Seller notes: 'Outstanding Condition! Completely Rebuilt By Our Brilliant tech!' 30-day returns, buyer pays return shipping. Ships from Holly, MI.",
+      "work_flag": "",
+      "seller_feedback": "99.7% (11128 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267878712235",
+      "site": "ebay",
+      "title": "Yaesu FT-90R Mini Micro Dual Band Ham Radio Transceiver 144 & 440 MHz VHF/UHF",
+      "price": 285.0,
+      "shipping": 9.49,
+      "found_at": "2026-12-21",
+      "condition_notes": "Used. or Best Offer. 30-day returns, seller pays return shipping. Ships from Gainesville, FL. Same title/price/shipping as two FT-90R listings sold 2026-11-22 and 2026-11-29 (267850431629, 267854751250) — possibly the same seller relisting.",
+      "work_flag": "",
+      "seller_feedback": "99.3% (932 ratings)"
+    }
+  ]
+}
