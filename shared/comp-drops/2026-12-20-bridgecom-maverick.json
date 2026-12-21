@@ -1,0 +1,25 @@
+{
+  "model": "BridgeCom Maverick",
+  "slug": "bridgecom-maverick",
+  "searched_at": "2026-12-20T19:10:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-20. eBay sold search 'BridgeCom Maverick' (page 1, sold+completed, sorted by newest ended), Leo's Chrome signed in, no challenge. Result: 1 kept (thin), median 225.0, low 225.0, high 225.0. Dropped: 0 Best-offer-accepted, 0 parts-only/for-repair, 0 'Read Description'. Only one SOLD result on page 1 (all other cards were non-sold sponsored/unrelated items). THIN: 1 comp. THIN.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787461",
+    "site": "qth",
+    "ask": 275,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 225,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168714877605",
+      "source": "ebay",
+      "notes": "Auction, 1 bid; title: BridgeCom Maverick BCS-200 Dual Band DMR Bluetooth 1000CH 7W/6W Radio; shipping +$12.00 delivery; seller ditto-head 100% (484)",
+      "flags": []
+    }
+  ]
+}
