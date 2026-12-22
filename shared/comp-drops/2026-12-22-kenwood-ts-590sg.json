@@ -1,0 +1,75 @@
+{
+  "model": "Kenwood TS-590SG",
+  "slug": "kenwood-ts-590sg",
+  "searched_at": "2026-12-22T05:57:38-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-590sg', page 1 (13 results). Kept 6. Dropped 4 best-offer-accepted ($1,100, $1,000, $1,500, $500), 0 parts-only; excluded 3 non-units (2 manuals, 1 amp cable). Identity note: eHam 630094 title says 'TS599SG' but body says 'A clean 590SG' — treated as TS-590SG; because of that title mismatch the ledger entry (KENWOOD TS-590SG, count 9, 2026-12-05) was not used and a fresh eBay search was run.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630094",
+    "site": "eham",
+    "ask": 950.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 1150.0,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840201083330",
+      "source": "ebay",
+      "notes": "or Best Offer listing, not marked accepted; shipping +$87.30",
+      "flags": []
+    },
+    {
+      "price": 1075.0,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206732798483",
+      "source": "ebay",
+      "notes": "auction, 15 bids; shipping +$54.95",
+      "flags": []
+    },
+    {
+      "price": 1295.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327487876352",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping +$44.00",
+      "flags": []
+    },
+    {
+      "price": 1545.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287595147150",
+      "source": "ebay",
+      "notes": "bundle w/ MC-60A mic, SO-3 TCXO, boxed; shipping free",
+      "flags": [
+        "extras_included",
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1200.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227579193201",
+      "source": "ebay",
+      "notes": "w/ LDG KT-100 automatic antenna tuner; or Best Offer listing, not marked accepted; shipping +$100.00",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1275.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128086799583",
+      "source": "ebay",
+      "notes": "or Best Offer listing, not marked accepted; shipping free",
+      "flags": []
+    }
+  ]
+}
