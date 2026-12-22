@@ -1,0 +1,45 @@
+{
+  "model": "Swan 700CX",
+  "slug": "swan-700cx",
+  "searched_at": "2026-12-21T19:00:34-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1, 'Swan 700CX' (7 results). Kept 3 (solid). Dropped: 1 parts-only (377644133933, $220.00 Nov 14, 'Clean Untested'). Left out: 2 operations manuals, 1 screw set. No Best-offer-accepted sales; no outliers. The $510 sale is titled 'SSB-16B Special' (UNCERTAIN whether a variant). Trigger QTH 1787631 (N1MAA, MA): $450 picked up, shipping by arrangement; ad title says 'Swan 700CX -Mostly Restored-', body says '700XX'; ad notes weak/odd output on 40 meters.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787631",
+    "site": "qth",
+    "ask": 450,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 299.99,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned; auction, 1 bid; title 'Excellent Condition 500+ Watts'",
+      "url": "https://www.ebay.com/itm/287765591283",
+      "source": "ebay",
+      "notes": "Auction final bid. Shipping +$69.99.",
+      "flags": []
+    },
+    {
+      "price": 510.0,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned; auction, 25 bids; title 'SSB-16B Special ... 400+ Watts'",
+      "url": "https://www.ebay.com/itm/287712387974",
+      "source": "ebay",
+      "notes": "Auction final bid. Title says 'SSB-16B Special' (possible factory/modded variant, UNCERTAIN). Shipping +$69.99.",
+      "flags": []
+    },
+    {
+      "price": 600.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned; 'With Power Supply And Working'; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/820203950311",
+      "source": "ebay",
+      "notes": "Includes power supply per title. Shipping +$80.00.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
