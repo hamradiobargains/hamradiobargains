@@ -1,0 +1,108 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-22",
+  "ran_at": "2026-12-22T05:57:38-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since the 2026-12-21 eham run (ran_at 2026-12-21T05:53:48-05:00). Browsed signed OUT ('Welcome Guest'). 3 eHam page loads, paced: classifieds page 1, page 2 (reached 630082/older, already dropped), and ad 630085 opened from the list because its list text was truncated. No search form, no sold searches, no seller/callsign pages. New in window: ads 630083-630095. Skipped: 630095 (wanted ad, Rohn tower base), 630091 Kenwood TS-590SG (text 'Not available', no price), 630087 Elecraft KXV3B option board (option board, not a candidate category), 630083 ham radio stand (furniture). eBay sold comps run for 6 models (Elecraft K3/100 covers both K3 listings 630092 and 630084); KDK FM-2030 (630090) and Leixen VV-898 (630093) dropped without comp searches because of the 5-6 candidate cap. No blocks or challenges on eHam or eBay.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630094",
+      "site": "eham",
+      "title": "TS599SG",
+      "price": 950.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Title says 'TS599SG' but body says 'A clean 590SG' (treated as Kenwood TS-590SG). Seller: 'Works as it should', comes with everything in original box. $950; shipping not stated. Posted 2026-12-21.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630093",
+      "site": "eham",
+      "title": "Leixen VV-898 2 m/70 cm dual band mobile $30+S/H",
+      "price": 30.0,
+      "shipping": 13.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Base VV-898 (not 898S/SP). Seller tested 20 Dec, 'Works perfectly', 'a little scratched'. $30 plus ~$13 USPS flat-rate shipping (seller's approximate figure). Posted 2026-12-21.",
+      "work_flag": "a little scratched from being in my truck",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630092",
+      "site": "eham",
+      "title": "Elecraft K3/100  TRANSCEIVER # 679",
+      "price": 935.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "S/N 679, 100W, 2.7 SSB filter, KIO3, KXV3A, TCXO option, firmware 5.67, power cord. 'Works as it should', 'Good condition', but 'needs some TLC to make it look better'. $935 delivered. No ATU listed. Posted 2026-12-20.",
+      "work_flag": "needs some TLC to make it look better",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630090",
+      "site": "eham",
+      "title": "FOR SALE: KDK MODEL 2030 2M TRANSCEIVER",
+      "price": 45.0,
+      "shipping": 20.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "KDK FM-2030 vintage 2m 5/25W from SK estate. 'Tested OK on transmit & Receive'. Includes mic, DC cord, mobile mount, original manual. $45 plus $20 shipping. Posted 2026-12-20.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630089",
+      "site": "eham",
+      "title": "Elecraft KAT3 Antenna Tuner K3 K3S",
+      "price": 348.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "KAT3 internal auto tuner for K3/K3S, 'Pulled from a working K3'. $348 delivered ($30 less with trade of buyer's KANT3 board). Posted 2026-12-20.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630088",
+      "site": "eham",
+      "title": "SteppIR Urban Beam",
+      "price": 2700.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used SteppIR Urban Beam, never put up by this seller; all new boots, clamps, shrink tubes. Includes SDA-2000 controller and power supply. $2700 shipped CONUS. Posted 2026-12-20.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630086",
+      "site": "eham",
+      "title": "ELECRAFT P3 PANADAPTER # ns",
+      "price": 466.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Elecraft P3 with standard K3 hookup cables, 'Works great', 'Very Good condition'. No VGA option mentioned. $466 delivered. Posted 2026-12-20.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630085",
+      "site": "eham",
+      "title": "Yaesu FT-2980 VHF 80W Transceiver <=$200 OTD",
+      "price": 175.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Yaesu FT-2980 (R suffix not stated), lightly used (~20 power-ons). Has mounting bracket and manual, no original box. Photo is a stock web photo. $175 plus '<= $25 (probably less)' USPS flat-rate shipping (exact amount not stated, recorded as 0). Posted 2026-12-20.",
+      "work_flag": "I have never had occasion to TX on this other than Low Power!",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630084",
+      "site": "eham",
+      "title": "Elecraft K3/100  TRANSCEIVER # 2601",
+      "price": 1409.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "S/N 2601, 100W, with tuner (ad says \"100 W TUNER\" and lists \"KPA3\" in the title line; tuner model not named), 2.7 SSB filter, KIO3, KXV3, firmware 5.67, power cord. 'Works as it should', 'Good condition'. $1409 delivered with tuner; $1109 delivered without tuner. Posted 2026-12-20.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
