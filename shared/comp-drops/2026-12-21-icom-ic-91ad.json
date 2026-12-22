@@ -1,0 +1,63 @@
+{
+  "model": "Icom IC-91AD",
+  "slug": "icom-ic-91ad",
+  "searched_at": "2026-12-21T19:00:34-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1, 'Icom IC-91AD' (26 results, mostly batteries/chargers). Kept 5 radio sales. Dropped: 3 Best-offer-accepted (307315105244 $175.00 Dec 6; 940137580834 $105.00 Dec 2; 198671081397 $99.99 Sep 28). Left out: 18 accessory sales (batteries, AC/car chargers, antenna, cable). One OUTLIER: 147627895899 $299.99 (new/open box, 2.1x the median of the others). Median of 5 = 149.99. Trigger QTH 1787623 (WB9ZPY): $350 shipped for a bundle — radio, antenna, HM-131 speaker-mic, RT Systems software with cable, AA battery holder, AC charger, 12 V car charger.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787623",
+    "site": "qth",
+    "ask": 350,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 135.0,
+      "sold_date": "2026-12-17",
+      "condition": "Pre-Owned; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/237252494426",
+      "source": "ebay",
+      "notes": "Shipping +$9.49.",
+      "flags": []
+    },
+    {
+      "price": 115.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned; 'W/ New Battery'; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/940132250135",
+      "source": "ebay",
+      "notes": "Shipping +$7.93.",
+      "flags": []
+    },
+    {
+      "price": 179.99,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned; 'Device Only'",
+      "url": "https://www.ebay.com/itm/388657028016",
+      "source": "ebay",
+      "notes": "Shown price $179.99 (struck-through $299.99). Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 299.99,
+      "sold_date": "2026-10-13",
+      "condition": "Open Box; title 'NEW'; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/147627895899",
+      "source": "ebay",
+      "notes": "OUTLIER: 2.1x the median (142.50) of the other kept comps; new/open-box unit. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned; 'W/ Charger & Battery'",
+      "url": "https://www.ebay.com/itm/178546367836",
+      "source": "ebay",
+      "notes": "Free delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
