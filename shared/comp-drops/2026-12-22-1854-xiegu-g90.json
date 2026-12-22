@@ -1,0 +1,22 @@
+{
+  "model": "Xiegu G90",
+  "slug": "xiegu-g90",
+  "searched_at": "2026-12-22T18:54:32-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 375.0, count 68, ledger date 2026-12-11 — ledger hit — individual sales behind the median are not auditable from this file. QTH 1787647: Xiegu G90 with cooling stand, bhi dual inline DSP filter and CE-19 interface, $470 for everything plus shipping (amount not stated, recorded 0).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787647",
+    "site": "qth",
+    "ask": 470,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 375,
+    "low": 260,
+    "high": 539,
+    "count": 68,
+    "date": "2026-12-11"
+  }
+}
