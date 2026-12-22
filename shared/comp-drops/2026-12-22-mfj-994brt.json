@@ -1,0 +1,36 @@
+{
+  "model": "MFJ-994BRT",
+  "slug": "mfj-994brt",
+  "searched_at": "2026-12-22T18:51:45-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'MFJ-994BRT' (sold+completed, page 1): 2 kept, thin. Median 361.98 of 2 (374.96 and 349.00). Excluded: 189011187823 (MFJ-994B IntelliTuner, a different model, parts-only 95.00, Sep 29, listed here for the record only), MFJ-5124I interface cables (accessories). 0 best-offer-accepted dropped. Ad wording: 'literally new', bought Feb 2024, sent back to MFJ for repair late Dec 2024 (warranty; MFJ replaced a couple of diodes, returned Mar 2025), not used since; shipping not stated, recorded 0.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787644",
+    "site": "qth",
+    "ask": 425,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 374.96,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257859016386",
+      "notes": "MFJ-994BRT TUNER, AUTO, REMOTE, 600W (USED) with MFJ-4117 (title also lists an MFJ-4117, item not identified); Buy It Now; free delivery; seller mfjenterprises73",
+      "flags": [
+        "extras_included"
+      ],
+      "source": "ebay"
+    },
+    {
+      "price": 349,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960146466855",
+      "notes": "MFJ-994BRT HF 600 Watt Remote Automatic Antenna Tuner L3; Buy It Now; shipping +15.43 delivery; free returns",
+      "flags": [],
+      "source": "ebay"
+    }
+  ]
+}
