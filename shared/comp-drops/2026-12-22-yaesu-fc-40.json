@@ -1,0 +1,43 @@
+{
+  "model": "Yaesu FC-40",
+  "slug": "yaesu-fc-40",
+  "searched_at": "2026-12-22T17:58:38-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu fc-40', page 1 (7 results). 3 kept. Dropped 1 best-offer-accepted (366855762921, shown $155). Dropped 0 parts-only. Left out 3 control-cable accessories. Outlier: 177732837654 $341.96 vs ~$159 for the other two.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/147740377473",
+    "site": "ebay",
+    "ask": 274.0,
+    "shipping": 18.04
+  },
+  "comps": [
+    {
+      "price": 159.95,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198788486751",
+      "source": "ebay",
+      "notes": "Buy It Now; title: 'NO CONTROL CABLE'; +$15.36 shipping",
+      "flags": []
+    },
+    {
+      "price": 341.96,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/177732837654",
+      "source": "ebay",
+      "notes": "OUTLIER: $341.96 vs ~$159 median of the rest; Buy It Now (shown $341.96 with $379.95 struck through); free shipping",
+      "flags": []
+    },
+    {
+      "price": 157.5,
+      "sold_date": "2026-10-04",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327370302800",
+      "source": "ebay",
+      "notes": "auction, 7 bids; title: '(Unused Open Box)'; +$32.74 shipping",
+      "flags": []
+    }
+  ]
+}
