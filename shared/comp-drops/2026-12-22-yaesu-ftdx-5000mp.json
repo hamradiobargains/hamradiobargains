@@ -1,0 +1,63 @@
+{
+  "model": "Yaesu FTDX-5000MP",
+  "slug": "yaesu-ftdx-5000mp",
+  "searched_at": "2026-12-22T14:56:45-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (YAESU FTDX-5000MP latest 2026-11-16, older than 30 days). eBay sold page 1: 10 results, 5 kept. Excluded: 3 FTDX5000MP Limited sales (different model; two item numbers 880170952051/840175173226 look like the same $2,499.99 listing), 1 dust cover (accessory). Dropped 1 best-offer-accepted (336828041694, $2,025, also labeled Parts Only). No outliers ($3,000 is exactly 1.5x the $2,000 median of the others, not above). Prices as shown, shipping in comp notes.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787648",
+    "site": "qth",
+    "ask": 2100.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 2185.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267832766736",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted); title: Works All Bands Full Output; +$128.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 2000.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800886414087",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted); title: w/ SM-5000 Station Monitor; +$78.84 delivery",
+      "flags": []
+    },
+    {
+      "price": 2000.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800802882002",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted); title mentions sm5000; +$75.76 delivery",
+      "flags": []
+    },
+    {
+      "price": 1935.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960075702840",
+      "source": "ebay",
+      "notes": "auction, 3 bids; title: OUTSTANDING CONDITION; +$222.77 delivery",
+      "flags": []
+    },
+    {
+      "price": 3000.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206564199819",
+      "source": "ebay",
+      "notes": "Buy It Now; title: + Mic (very nice); +$209.34 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
