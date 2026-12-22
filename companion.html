@@ -679,7 +679,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
 
       <div class="station-alert" id="stationAlert" role="button" tabindex="0" title="Go to the station setup">
         New here? Set your station first.
-        <span class="sub">Enter your callsign and your grid square in the Your station box below. Beam headings, the band plan, DX spots and the log all run off your station, and it stays on this device only.</span>
+        <span class="sub">Beam headings, band plan, DX spots and the log all run off your station, and it stays on this device only. Enter your callsign and grid square below. <a href="/companion-guide/#getting-started">Setting up your station &rarr;</a></span>
       </div>
 
       <div class="strip">
@@ -725,7 +725,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <thead><tr><th>Bands</th><th>Day</th><th>Night</th></tr></thead>
           <tbody id="propBandsBody"></tbody>
         </table>
-        <p class="prop-foot">Numbers from NOAA's Space Weather Prediction Center, the same readings the classic solar banners republish. The band guide is a plain reading of those numbers, not a promise: your antenna and your local noise always get a vote.</p>
+        <p class="prop-foot">Readings from NOAA's Space Weather Prediction Center, read plainly. Not a promise: your antenna and your local noise always get a vote. <a href="/companion-guide/#propagation">Reading the sun &rarr;</a></p>
       </section>
       <section class="card" id="digiCard" aria-label="Digital desk">
         <div class="prop-head">
@@ -743,7 +743,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         </div>
         <p class="prop-statement" id="digiStatement">Connecting to the digital activity feed&hellip;</p>
         <div class="digi-tiles" id="digiTiles" style="display:none;"></div>
-        <p class="prop-foot">Live reception reports from PSK Reporter, the volunteer network that collects FT8 and FT4 spots from thousands of stations and republishes them as they happen. The counts are reports heard worldwide since the card connected, building to a full rolling 15-minute window: a busy band here is a band worth trying, not a promise it is open to anywhere in particular. If the feed ever goes quiet, this card keeps the links and says so, plainly.</p>
+        <p class="prop-foot">Live FT8 and FT4 reception reports from PSK Reporter, collected by thousands of volunteer stations. Counts build to a rolling 15-minute window: a busy band is worth trying, not a promise it is open to you. If the feed goes quiet, the card says so and keeps the links. <a href="/companion-guide/#digital-desk">How the digital desk works &rarr;</a></p>
       </section>
         <section class="card bolt-card" aria-label="Lightning near your station">
         <div class="prop-head">
@@ -761,12 +761,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <div class="prop-tile"><div class="k">Within 25 miles</div><div class="v" id="boltC25">0</div><div class="t">last 30 min</div></div>
           <div class="prop-tile"><div class="k">Within 50 miles</div><div class="v" id="boltC50">0</div><div class="t">last 30 min</div></div>
         </div>
-        <p class="prop-foot">Strikes are located by the Blitzortung.org volunteer detector network: hams and weather folks running their own receivers, and each position reaches this page a few seconds after the strike. Tick Lightning on the map below to see the strikes themselves. It is a community feed, not an official safety service: if you can hear thunder, lightning is already close enough to matter, whatever this card says.</p>
+        <p class="prop-foot">Strikes located by the Blitzortung.org volunteer network, seconds after each strike. Not an official safety service: if you can hear thunder, lightning is already close enough to matter. <a href="/companion-guide/#lightning">Lightning, in plain English &rarr;</a></p>
       </section>
         <section class="card" id="wcCard" aria-label="World clocks">
         <a class="clock-back" href="companion.html">&larr; Back to the full Companion</a>
         <h2>World clock</h2>
-        <p class="sub">Local time where the DX is. The big clock up top stays UTC, because the log speaks UTC; these are for knowing whether it is breakfast or midnight on the other end. Day faces are ivory, night faces are dark.</p>
+        <p class="sub">Local time where the DX is. The big clock stays UTC, because the log speaks UTC. Ivory faces are day, dark are night.</p>
         <p class="clock-popout-row"><a class="btn-ghost" href="companion.html?view=clock" target="_blank" rel="noopener">Open the world clock on its own screen</a></p>
         <div class="wcw-wall">
           <div class="wcw-crown"></div>
@@ -776,7 +776,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <section class="card map-card" id="mapCard" aria-label="Live map">
         <a class="map-back" href="companion.html">&larr; Back to the full Companion</a>
         <h2>Live map</h2>
-        <p class="sub">Your station, the station you are working, and the great-circle path between you. The yellow pins are the POTA activators on the air right now; click one to work it, same as the list above. Tick DX spots and the orange pins are the latest DX cluster spots, worked the same way, and those same spots list themselves under the activators above, so you can work them straight from the list too. Tick Satellites and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint. Tick Lightning and the little yellow bolts are strikes from the last 30 minutes. Tick Grid squares and the map draws the Maidenhead grid, the squares hams trade on FT8 and chase for awards, with finer squares and their names as you zoom in. Tick Zones, or just pick CQ or ITU beside it, and the map outlines that zone system and numbers each zone, the zones contests and awards are scored by. Zone boundaries from HB9HIL's open data. Tick Aurora and the map shades NOAA's aurora forecast for the next half hour, where the northern and southern lights are likely to show. Tick Moon and the map marks the spot where the moon is directly overhead, shades the half of the earth where the moon is up, and hovering its marker tells the distance, how much of it is lit, and where it sits in your own sky, the numbers moonbounce operators steer by.</p>
+        <p class="sub">Your station, the station you are working, and the path between you. Pins and layers for POTA activators, DX spots, satellites, lightning, grids, zones, aurora and the moon: tick them on, click a pin to work it. <a href="/companion-guide/#map">Everything the map can show &rarr;</a></p>
         <div class="map-toggles">
           <label><input type="checkbox" id="mapPinsToggle" /> POTA pins</label>
           <label><input type="checkbox" id="mapSessionToggle" /> Session paths</label>
@@ -809,7 +809,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       </div>
         <section class="card plan-card" aria-label="Band plan by license class">
         <h2>Band plan</h2>
-        <p class="sub">US frequencies by license class. Tick a band to see its plan; your picks stay on this device. The color shows the lowest license that can transmit on that slice, and the scale under each bar marks the exact edges. Tap a shown band for the details.</p>
+        <p class="sub">US frequencies by license class. Tick a band to see its plan; picks stay on this device. Color is the lowest class that can transmit on that slice. <a href="/companion-guide/#band-plan">The band plan, your way &rarr;</a></p>
         <div class="plan-legend">
           <span><span class="sw sw-t"></span>Technician and up</span>
           <span><span class="sw sw-g"></span>General and up</span>
@@ -819,11 +819,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <div id="planRows"></div>
         <p class="plan-note"><strong>60 meters:</strong> General and up, on four fixed channels (centers 5332, 5348, 5373 and 5405 kHz) plus a small shared segment at 5351.5–5366.5 kHz. Power there is tightly limited, so check the rules before you transmit.</p>
         <p class="plan-note"><strong>6 m, 2 m and 70 cm:</strong> every license class, Technician included, has full privileges. On 6 meters, 50.0–50.1 MHz is CW only.</p>
-        <p class="prop-foot">US privileges under FCC Part 97, checked against the ARRL allocations chart. The Advanced class, no longer issued, sits between General and Extra on 80, 40, 20 and 15 meters. CW is allowed anywhere you hold privileges. This chart is a guide; the rule book wins.</p>
+        <p class="prop-foot">US privileges under FCC Part 97, per the ARRL chart. The Advanced class, no longer issued, sits between General and Extra on 80, 40, 20 and 15 meters. CW is allowed anywhere you hold privileges. A guide; the rule book wins.</p>
       </section>
         <section class="card" aria-label="Listen to your own signal">
         <h2>Hear yourself on a distant receiver</h2>
-        <p class="sub">Call CQ, then tune one of these receivers and listen for your own signal coming back. If you hear yourself in Utah but not in Maine, the band is open that way. Each link opens that receiver's own page in a new tab; tune it to your frequency and listen.</p>
+        <p class="sub">Call CQ, then tune one of these receivers and listen for your own signal coming back. Hear yourself in Utah but not Maine, and the band is open that way. <a href="/companion-guide/#websdr">Hearing yourself from far away &rarr;</a></p>
         <div class="websdr-groups">
           <div class="websdr-group">
             <h3>United States</h3>
@@ -854,7 +854,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             </ul>
           </div>
         </div>
-        <p class="prop-foot">These receivers are run by other hams and listed in the public WebSDR directory at <a href="http://websdr.org/" target="_blank" rel="noopener">websdr.org</a>. A receiver can be busy or offline; if one does not load, try another in the same direction.</p>
+        <p class="prop-foot">Run by other hams, listed at <a href="http://websdr.org/" target="_blank" rel="noopener">websdr.org</a>. One can be busy or offline; if it does not load, try another in the same direction.</p>
       </section>
         <section class="card satpass-card" id="satPassCard" aria-label="Next satellite passes for your station" style="display:none;">
         <div class="prop-head">
@@ -865,7 +865,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <span class="prop-updated" id="satPassUpdated"></span>
         </div>
         <div class="satpass-list" id="satPassList"></div>
-        <p class="prop-foot">Passes are figured on this device from the same orbital elements that draw the satellites on the map above, published by CelesTrak's amateur group. A bird with no live elements never appears here. The elevation is the highest the pass will climb over your station.</p>
+        <p class="prop-foot">Figured on this device from CelesTrak's amateur elements. A bird with no live elements never appears. Elevation is the highest the pass will climb. <a href="/companion-guide/#satellites">Next satellite passes &rarr;</a></p>
       </section>
         <section class="card pota-card" id="potaCard" aria-label="Parks on the Air activators on the air now">
         <div class="pota-head">
@@ -887,7 +887,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <span class="pota-updated" id="dxUpdated"></span>
         </div>
         <div class="pota-list" id="dxList"><p class="pota-quiet">Loading DX spots&hellip;</p></div>
-        <p class="hint">Tap a spot to look the station up and set up the log form with their frequency and mode. The list follows the DX spots tick on the map above: tick it and the spots list themselves here, same as the activators above.</p>
+        <p class="hint">Tap a spot to look the station up and set up the log form. This list follows the map's DX spots tick, same as the activators above. <a href="/companion-guide/#dx-spots">DX spots and the ones you have worked &rarr;</a></p>
       </section>
         <section class="card" aria-label="Callsign lookup">
           <h2>Look up a station</h2>
@@ -940,7 +940,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         </section>
         <section class="card desk-card" aria-label="After the QSO desk">
         <h2>&ldquo;Good on QRZ&rdquo;: after the QSO</h2>
-        <p class="sub">The QSO ends and they say they are good on QRZ. You do not have to leave this page to finish the job: everything here opens in a new tab, and the Companion stays right where you left it.</p>
+        <p class="sub">They say they are good on QRZ. You do not have to leave this page to finish the job: everything opens in a new tab, and the Companion stays where you left it.</p>
         <p class="desk-now">Station in front of you: <strong id="deskCall">none yet</strong></p>
         <div class="desk-btns">
           <a class="btn desk-btn" id="deskQrz" href="https://www.qrz.com/" target="_blank" rel="noopener">Open QRZ</a>
@@ -1074,7 +1074,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <p class="hint" id="logStoreLine" style="margin-top:10px;"></p>
         <p class="hint" id="backupLine" style="margin-top:10px; display:none;"></p>
         <p class="hint" id="logStatus" style="margin-top:12px;"></p>
-        <p class="hint" id="transferHint" style="margin-top:8px;">Your transfer file is made on this device and opened by you on the other one. Nothing is uploaded anywhere: there is no server and no account behind it.</p>
+        <p class="hint" id="transferHint" style="margin-top:8px;">Made on this device, opened by you on the other one. Nothing is uploaded anywhere: no server, no account behind it.</p>
         <div class="table-wrap">
           <table>
             <thead>
@@ -1084,10 +1084,10 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           </table>
           <p class="empty-log" id="emptyLog">Nothing logged yet. Work a station, look them up, and log it here.</p>
         </div>
-        <p class="log-note">Straight talk: this log lives in this browser on this computer. Closing the browser never touches it, but clearing the browser's site data can erase it, and Safari drops stored data for sites you stop visiting. That is why this page asks the browser to protect the log (see the storage check above), why Chrome and Edge can keep a copy in a real file on your computer, and why the ADIF export still matters: export after a session, load it into LoTW or your regular logbook, and that file is yours and works everywhere.</p>
+        <p class="log-note">Straight talk: this log lives in this browser. Closing the browser never touches it, but clearing site data can erase it, and Safari drops data for sites you stop visiting. Export an ADIF after a session: that file is yours and works everywhere. <a href="/companion-guide/#privacy">Your log and your privacy &rarr;</a></p>
       </section>
 <footer>
-        US license details come from the FCC&rsquo;s public amateur radio records, served by Callook. Records for Canada, Australia, Germany and the Czech Republic come from HamDB; country, zone and reference-point data for all callsigns come from HamQTH&rsquo;s DXCC tables. Your log never leaves this browser unless you export it.
+        US license details come from the FCC&rsquo;s public records, served by Callook. Other records (Canada, Australia, Germany, Czech Republic) come from HamDB; country, zone and reference data from HamQTH&rsquo;s DXCC tables. Your log never leaves this browser unless you export it.
       </footer>
     </div>
 

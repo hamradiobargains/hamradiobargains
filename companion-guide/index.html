@@ -77,7 +77,7 @@
 
   <p>This guide walks through the page top to bottom, in plain language. If you only read one section, read Getting Started. The rest you can pick up as you need it.</p>
 
-  <h2>Getting started: set your station</h2>
+  <h2 id="getting-started">Getting started: set your station</h2>
 
   <ol>
     <li>Open the <a href="https://hamradiobargains.com/companion.html">Station Companion</a>.</li>
@@ -88,65 +88,81 @@
 
   <p>Here is the part worth understanding: <strong>your station is stored on this device only</strong>, in your browser. It is never sent to us and there is no server holding it. That is why the page can be free with no account. It also means each device keeps its own copy, so if you set your station on the shack computer, your phone will still open on the W1AW demo until you set it there too, or carry it over with the transfer file described further down.</p>
 
-  <h2>Your license, counting down</h2>
+  <h2 id="license">Your license, counting down</h2>
 
   <p>Once your callsign is set, the station box looks your license up and shows when it expires. Inside the last stretch it tells you plainly that the renewal window is open, because the FCC lets you renew starting 90 days before expiration. Losing track of a renewal date is an easy, expensive mistake; here it sits on the page you already open every day. Our <a href="https://hamradiobargains.com/dont-lose-your-callsign/">Don&rsquo;t Lose Your Callsign</a> page covers the renewal window and the grace period in full.</p>
 
-  <h2>Propagation today</h2>
+  <h2 id="propagation">Propagation today</h2>
 
   <p>The propagation panel reads the day&rsquo;s numbers from NOAA&rsquo;s Space Weather Prediction Center: solar flux, sunspot count, and the A and K indices. Under the numbers is a band table with a plain reading of conditions for day and night, band by band.</p>
 
   <p>Read it the way the panel itself puts it: the numbers are a guide, not a promise. Your antenna and your local noise always get a vote. The panel refreshes its readings on its own while the page sits open, so the K index you see in the evening is not the one from breakfast.</p>
 
-  <h2>Lightning near your station</h2>
+  <h2 id="digital-desk">The digital desk</h2>
+
+  <p>The digital desk is the FT8 and FT4 side of the hobby: links to the software that runs it (WSJT-X, GridTracker, JTAlert and the PSK Reporter map), and a live read on which bands are carrying it right now.</p>
+
+  <p>Under the links sit live reception reports from PSK Reporter, the volunteer network that collects FT8 and FT4 spots from thousands of stations and republishes them as they happen. The counts are reports heard worldwide since the card connected, building to a full rolling 15-minute window: a busy band here is a band worth trying, not a promise it is open to anywhere in particular. If the feed ever goes quiet, this card keeps the links and says so, plainly.</p>
+
+  <h2 id="lightning">Lightning near your station</h2>
 
   <p>This is the panel to read before you decide whether the antenna stays connected. It listens to a live stream of lightning strikes and watches the ones near your station from the last 30 minutes. You do not get a map of raw dots to interpret first: you get a verdict in plain English, whether your wire should stay connected or come off, with the nearest strike&rsquo;s distance and direction behind it.</p>
 
   <p>The page updates itself while it sits open. A new strike appears the moment it is reported, and as a storm moves away the old strikes age out of the 30 minute window, so the verdict walks itself back to safe on its own. One honest rule is built in: if the lightning feed ever fails, the panel says nothing rather than guess. A silent lightning panel means the data stopped, never that the sky is clear.</p>
 
-  <h2>DX spots, and the ones you have already worked</h2>
+  <h2 id="dx-spots">DX spots, and the ones you have already worked</h2>
 
   <p>The spots list shows current DX cluster spots with the beam heading and distance figured from your station, so you know where to point before you tune. POTA activators list themselves alongside, and you can work a station straight from either list into the lookup and the log.</p>
 
   <p>The quiet trick is the pills. Because your log lives in the same page, the spots know what you have already worked. A station you have in the log wears a worked-before pill, including whether you worked it on this band. No account made that happen, and your log never left your machine to do it.</p>
 
-  <h2>The band plan, your way</h2>
+  <h2 id="band-plan">The band plan, your way</h2>
 
   <p>The band plan shows US frequencies by license class, colored by the lowest license that can use each segment, and it knows your class once your station is set. At the top is a row of tick boxes, one per band from 160 through 10 meters, plus All and None shortcuts.</p>
 
   <p>Tick only the bands you want to see. Most hams know their regular bands cold; the plan earns its keep for the band you do not work much, so tick that one and leave the rest off. Your picks are remembered on this device, so the plan opens the way you left it.</p>
 
-  <h2>Hear yourself on a distant receiver</h2>
+  <h2 id="websdr">Hear yourself on a distant receiver</h2>
 
   <p>Right after the band plan sits a row of distant receivers you can listen through from your browser: 13 of them, grouped across the United States, Europe, and South and Central America. Call CQ, open one in the direction you are aiming, tune it to your frequency, and listen for your own signal coming back.</p>
 
   <p>It answers a question the propagation chart can only guess at. If you hear yourself in Utah but not in Maine, the band is open that way, tonight, from your antenna. Each link opens that receiver&rsquo;s own page in a new tab, so the Companion stays put. The receivers are run by other hams and listed in the public directory at websdr.org; one can be busy or offline, and when that happens, pick another in the same direction.</p>
 
-  <h2>The map</h2>
+  <h2 id="map">The map</h2>
 
   <p>The map is drawn around your station, with the night side of the earth shaded gently so you can see the grayline at a glance. Across the top is a row of tick boxes, and the map only shows the layers you tick: DX spots as pins, POTA activators, satellites in flight with their ground tracks, lightning strikes from the last 30 minutes, grid squares, CQ or ITU zones, the aurora forecast, and the moon.</p>
 
+  <p>Here is the full tour, layer by layer. Your station, the station you are working, and the great-circle path between you are always on it. The yellow pins are the POTA activators on the air right now; click one to work it, same as from the activator list on the page.</p>
+
+  <p>Tick <strong>DX spots</strong> and the orange pins are the latest DX cluster spots, worked the same way, and those same spots list themselves under the activators on the page, so you can work them straight from the list too. Tick <strong>Satellites</strong> and the violet dots are amateur satellites in flight, each with its ground track: dotted gray where it has been, solid violet where it is headed. Hover for the next pass over your station, click one for its coverage footprint.</p>
+
+  <p>Tick <strong>Lightning</strong> and the little yellow bolts are strikes from the last 30 minutes: that is how you see the strikes themselves, the same ones the lightning panel is counting. Tick <strong>Grid squares</strong> and the map draws the Maidenhead grid, the squares hams trade on FT8 and chase for awards, with finer squares and their names as you zoom in.</p>
+
+  <p>Tick <strong>Zones</strong>, or just pick CQ or ITU beside it, and the map outlines that zone system and numbers each zone, the zones contests and awards are scored by. Zone boundaries from HB9HIL&rsquo;s open data. Tick <strong>Aurora</strong> and the map shades NOAA&rsquo;s aurora forecast for the next half hour, where the northern and southern lights are likely to show. Tick <strong>Moon</strong> and the map marks the spot where the moon is directly overhead, shades the half of the earth where the moon is up, and hovering its marker tells the distance, how much of it is lit, and where it sits in your own sky, the numbers moonbounce operators steer by.</p>
+
   <p>Two buttons earn their space. <strong>Open the map on its own screen</strong> gives the map a full window of its own, handy on a second monitor while the rest of the page stays on the first. The world clock pops out the same way: a paneled wall of 36 framed clocks, west to east around the world, each face ivory in that city's daytime and dark at its night, so the wall itself shows you where the sun is. Popped out, the wall sizes itself to your screen, so all 36 clocks fit the window with no scrolling, large on a shack monitor and stepped down on a phone, and it refits itself if you resize the window. It reads from across the room, while the clock on the main page stays on UTC, because the log speaks UTC.</p>
 
-  <h2>Next satellite passes</h2>
+  <h2 id="satellites">Next satellite passes</h2>
 
   <p>Tick <strong>Satellites</strong> on the map and a second card appears: the next workable satellite passes over your station for the next 24 hours, in your local time, figured on your device. Each pass carries the frequencies you need, uplink and downlink, with any tone, and the elevation figure is the highest the pass will climb over your station. A pass time without frequencies is a schedule; with them, it is a plan. Untick Satellites and the card tucks itself away again.</p>
 
-  <h2>Look up a station</h2>
+  <h2 id="lookup">Look up a station</h2>
 
   <p>Type a callsign in the lookup card and the page pulls the record: US records from the FCC, with fuller records for several other countries. Buttons under the result aim themselves at the station in front of you, so the station you just worked is one tap from its usual reference pages. When you open the Companion fresh, the lookup card opens on W1AW&rsquo;s own record, so a first-time visitor sees what a worked lookup looks like.</p>
 
-  <h2>Your log</h2>
+  <h2 id="log">Your log</h2>
 
   <p>The log lives at the bottom of the page and in your browser. Work a station from the spots or the lookup and the entry is mostly filled in for you; finish it and save. The log holds the usual fields, call, name, band, mode, reports, grid, QTH and your QSL sent date, and it accumulates without a limit.</p>
 
   <p>When you want the log somewhere else, it exports as standard ADIF, and ADIF imports back in. Buttons under the log will also hand it to the common online logbooks. The log is yours in the most literal sense: it sits on your machine, and ADIF export is how it outlives any one program, including this one.</p>
 
-  <h2>Your log and your privacy</h2>
+  <h2 id="privacy">Your log and your privacy</h2>
 
   <p>Everything on this page follows one rule: your data stays on your device. Your station, your band plan picks and your whole log live in your browser&rsquo;s storage on the machine you are using. There is no account, so there is nothing of yours on a server to be lost, sold or shut down.</p>
 
   <p>To move between devices, use the transfer file. The <strong>Move my Companion to another device</strong> controls in the log section write one small file holding your station and your log together. Carry it to the phone or the laptop, bring it in there, and you are set up exactly as you left it. Importing <strong>merges</strong>: entries already on the new device are kept, gaps get filled in, and nothing is ever wiped. Keep a copy of that file somewhere safe and you hold your own backup.</p>
+
+  <p>The log itself deserves the straight talk the page gives it: it lives in this browser on this computer. Closing the browser never touches it, but clearing the browser&rsquo;s site data can erase it, and Safari drops stored data for sites you stop visiting. That is why the page asks the browser to protect the log (the storage check under the log), why Chrome and Edge can keep a copy in a real file on your computer, and why the ADIF export still matters: export after a session, load it into LoTW or your regular logbook, and that file is yours and works everywhere.</p>
 
   <div class="note">
     <p><strong>One caution that follows from the design:</strong> because everything lives in the browser, clearing your browser&rsquo;s site data clears your station and log with it. Export an ADIF or save a transfer file now and then, the same way you would back up any log worth keeping.</p>
@@ -154,7 +170,7 @@
 
   <p>The log card keeps an eye on this for you. Every time you export an ADIF, the page remembers the date and how many contacts were in that export, and a <strong>Backup check</strong> line under the log tells you where you stand: no backup yet, every contact covered, or how many contacts you have logged since the last export. It only starts nudging when you are five or more contacts behind, or the backup is a week old. Nothing about the stamp leaves your device. It lives in the same browser storage as the log itself.</p>
 
-  <h2>The tools row</h2>
+  <h2 id="tools">The tools row</h2>
 
   <p>Under the map sits a row of house tiles, the rest of this site one tap away, each opening in a new tab so the Companion never navigates away. Directly under the tiles sit the satellite passes, POTA activators and DX spots, so the live lists are one short scroll from the top of the page:</p>
 
@@ -168,11 +184,11 @@
     <li><strong><a href="https://hamradiobargains.com/silent-key/">Silent Key Guide</a></strong>: free, gentle help for a ham&rsquo;s family, when it is needed.</li>
   </ul>
 
-  <h2>Put it on your phone or desktop</h2>
+  <h2 id="install">Put it on your phone or desktop</h2>
 
   <p>The Companion is installable as a web app, so it can live on your home screen or taskbar like any other app while staying the same free page underneath. On a phone, open it in your browser and use the browser&rsquo;s Add to Home Screen option (in Safari on an iPhone, through the Share button). On a desktop browser, look for the install icon in the address bar. It opens straight into the page, station already set.</p>
 
-  <h2>Compact view: clock, spots and log</h2>
+  <h2 id="compact">Compact view: clock, spots and log</h2>
 
   <p>The full page is built for the shack. Compact view is built for everywhere else: a small second screen beside the rig, or a phone on a picnic table at a park activation.</p>
 
@@ -182,7 +198,7 @@
 
   <p>Your ticks and your compact choice are remembered on that device, so the phone opens the way you left it. If you want a bookmark that lands straight in compact view, use <strong>hamradiobargains.com/companion.html?compact</strong>. One tap on <strong>Full view</strong> brings the whole page back, exactly as you left it.</p>
 
-  <h2>If something looks wrong</h2>
+  <h2 id="troubleshooting">If something looks wrong</h2>
 
   <ul>
     <li><strong>The page shows W1AW and Newington.</strong> That is the demo doing its job. Set your station and it never comes back on that device.</li>
@@ -193,7 +209,7 @@
     <li><strong>The popped-out map or clock still shows the browser&rsquo;s address bar.</strong> Press F11 in Firefox for true full screen. It is the difference between a window and a wall.</li>
   </ul>
 
-  <h2>Why it will still be here</h2>
+  <h2 id="why">Why it will still be here</h2>
 
   <p>We will close with the sentence that sits at the top of the Companion itself, because it is the whole idea in one breath:</p>
 
