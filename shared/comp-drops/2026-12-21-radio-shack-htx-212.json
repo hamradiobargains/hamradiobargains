@@ -1,0 +1,79 @@
+{
+  "model": "Radio Shack HTX-212",
+  "slug": "radio-shack-htx-212",
+  "searched_at": "2026-12-21T19:00:34-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1, 'Radio Shack HTX-212' (21 results). A first search, 'Realistic HTX-212', returned 0 exact matches (sellers list these as Radio Shack/RadioShack), so it was re-run under the Radio Shack name; both searches count against the cap. Realistic HTX-212 = Radio Shack HTX-212 (same radio). Kept 7. Dropped: 1 Best-offer-accepted (840192458462, $79.00 Dec 7); 3 parts-only (327468243009 $39.99 'Read Description' Dec 11; 900127086509 $49.99 'Untested' Dec 2; 206692488642 $39.99 'Parts or Repair' Nov 12) — 1 'Read Description' sale. Left out: HTX-242 sales (different model, 7), 1 Cobra adapter cable, 2 HTX-212 microphones (19-1125). One OUTLIER: 167740374576 $89.00 (1.7x the median of the others). Median of 7 kept = 53.62. Trigger eBay 940183010782: seller darrellsubaru 100% positive (3462 ratings), Used, BIN $100.00, shipping $10.62 UPS Ground, no returns, Jonesborough TN.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/940183010782",
+    "site": "ebay",
+    "ask": 100,
+    "shipping": 10.62
+  },
+  "comps": [
+    {
+      "price": 89.0,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/167740374576",
+      "source": "ebay",
+      "notes": "OUTLIER: 1.7x the median (51.81) of the other kept comps. Shipping +$18.68.",
+      "flags": []
+    },
+    {
+      "price": 69.0,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned, title 'Works Great!'",
+      "url": "https://www.ebay.com/itm/206625394254",
+      "source": "ebay",
+      "notes": "Shipping +$12.68.",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237113451409",
+      "source": "ebay",
+      "notes": "Shipping +$12.70.",
+      "flags": []
+    },
+    {
+      "price": 69.99,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned; fixed price 'or Best Offer' (not marked accepted)",
+      "url": "https://www.ebay.com/itm/178068252322",
+      "source": "ebay",
+      "notes": "Shipping +$14.85.",
+      "flags": []
+    },
+    {
+      "price": 53.62,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned; title says no mounting bracket",
+      "url": "https://www.ebay.com/itm/298702133855",
+      "source": "ebay",
+      "notes": "Shipping +$9.49.",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298702128218",
+      "source": "ebay",
+      "notes": "Shipping +$9.49. Same seller (a-28) as 298702133855, separate unit sold same day.",
+      "flags": []
+    },
+    {
+      "price": 49.95,
+      "sold_date": "2026-09-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257733447895",
+      "source": "ebay",
+      "notes": "Shipping +$8.30.",
+      "flags": []
+    }
+  ]
+}
