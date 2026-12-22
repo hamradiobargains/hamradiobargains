@@ -1,0 +1,25 @@
+{
+  "model": "QRP Labs QDX",
+  "slug": "qrp-labs-qdx",
+  "searched_at": "2026-12-21T19:00:34-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1, 'QRP Labs QDX' (3 results). Kept 1 (thin). Dropped: 1 parts-only (257902287905, $125.00 Dec 18, 'Parts Only', also Best Offer). Left out: 1 PTT keying cable. Trigger QTH 1787628 (KE2AA): '12 volt version 3a', bands 80/60/40/30/20 m, $75 shipped, listing edited 12/21.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787628",
+    "site": "qth",
+    "ask": 75,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 50.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned; 'QDX with enclosure by QRP Labs'; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/168700789718",
+      "source": "ebay",
+      "notes": "Shipping +$7.60. Thin: single comp.",
+      "flags": []
+    }
+  ]
+}
