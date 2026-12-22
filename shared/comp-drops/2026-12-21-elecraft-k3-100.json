@@ -1,0 +1,27 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-21T19:00:34-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1, 'Elecraft K3/100' (3 results). Kept 1 (thin). Dropped: 1 best-offer-accepted (327448594086, $1,199.00 Nov 16, K3/100 #7538); 1 parts-only/for-repair (198772848023, $800.00 Nov 5). The only kept sale is a LOADED unit with an unspecified option set. Note for Archie: the sale 327448594086 was by seller k6ro-amg, same callsign as the trigger ad's seller (K6RO). FYI only (not used): comps.json holds an older K3/100 entry, median 1199.49, count 16, dated 2026-11-09 (older than 30 days, so no ledger hit). Trigger QTH 1787588 (K6RO), K3/100 SER #679, $935 delivered, KIO3/KXV3A/2.7 filter, firmware 5.67.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787588",
+    "site": "qth",
+    "ask": 935,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1650.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned; title '# 3924 100 Watt - LOADED'; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "Title says LOADED (options included, not itemized). Shipping +$80.00. Thin: single comp.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
