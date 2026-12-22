@@ -1,0 +1,142 @@
+{
+  "model": "Astron RS-20M",
+  "slug": "astron-rs-20m",
+  "searched_at": "2026-12-21T19:00:34-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1, 'Astron RS-20M' (36 results; eBay's page also returned RS-20A sales). This one search served both the RS-20M and RS-20A ads (one search against the cap; RS-20A comps are filed in 2026-12-21-astron-rs-20a.json). RS-20M: kept 14. Dropped: 2 Best-offer-accepted (257832836738 $79.95 Nov 13; 327262112579 $99.99 Oct 10). Left out: 1 RM-20M (rack model, different), 1 SL-15SM. One OUTLIER: 128105335714 $26.00 (0.29x the median of the others). Median of 14 = 94.98. Trigger QTH 1787589 (K6THQ, West Covina CA): RS20M $119.00 'new/original Box', plus shipping, prefers local.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787589",
+    "site": "qth",
+    "ask": 119,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 69.0,
+      "sold_date": "2026-12-19",
+      "condition": "Pre-Owned; auction, 1 bid",
+      "url": "https://www.ebay.com/itm/198864310666",
+      "source": "ebay",
+      "notes": "Auction final bid. Shipping +$23.94.",
+      "flags": []
+    },
+    {
+      "price": 69.99,
+      "sold_date": "2026-12-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307323551169",
+      "source": "ebay",
+      "notes": "Shipping +$70.75.",
+      "flags": []
+    },
+    {
+      "price": 99.95,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/327493857982",
+      "source": "ebay",
+      "notes": "Shipping +$20.00.",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206713776514",
+      "source": "ebay",
+      "notes": "Shipping +$20.84.",
+      "flags": []
+    },
+    {
+      "price": 100.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned; auction, 1 bid",
+      "url": "https://www.ebay.com/itm/227625349359",
+      "source": "ebay",
+      "notes": "Auction final bid. Shipping +$9.49.",
+      "flags": []
+    },
+    {
+      "price": 109.95,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned; 'Tested Powers On'; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/168831703408",
+      "source": "ebay",
+      "notes": "Shipping +$6.95.",
+      "flags": []
+    },
+    {
+      "price": 99.95,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned; 'Tested and Working'",
+      "url": "https://www.ebay.com/itm/278420434595",
+      "source": "ebay",
+      "notes": "Shipping +$24.97.",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-11-22",
+      "condition": "Open Box; 'with Box'",
+      "url": "https://www.ebay.com/itm/237195048312",
+      "source": "ebay",
+      "notes": "Shipping +$15.95.",
+      "flags": []
+    },
+    {
+      "price": 79.99,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned; 'WORKS'",
+      "url": "https://www.ebay.com/itm/227515595025",
+      "source": "ebay",
+      "notes": "Shipping +$24.99.",
+      "flags": []
+    },
+    {
+      "price": 129.99,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/407169698775",
+      "source": "ebay",
+      "notes": "Page showed $129.99 and '$123.49 with coupon'; recorded the $129.99 shown. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/366721416682",
+      "source": "ebay",
+      "notes": "Shipping +$24.99.",
+      "flags": []
+    },
+    {
+      "price": 70.0,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned; fixed price or Best Offer (not marked accepted)",
+      "url": "https://www.ebay.com/itm/327405361298",
+      "source": "ebay",
+      "notes": "Shipping +$10.63. Seller has 18 ratings.",
+      "flags": []
+    },
+    {
+      "price": 26.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned; auction, 2 bids",
+      "url": "https://www.ebay.com/itm/128105335714",
+      "source": "ebay",
+      "notes": "OUTLIER: 0.29x the median (90.00) of the other kept comps; auction final bid, no condition detail in title. Shipping +$37.65.",
+      "flags": []
+    },
+    {
+      "price": 90.0,
+      "sold_date": "2026-09-24",
+      "condition": "Pre-Owned; 'very nice' with box",
+      "url": "https://www.ebay.com/itm/178517033496",
+      "source": "ebay",
+      "notes": "Shipping +$55.05.",
+      "flags": []
+    }
+  ]
+}
