@@ -1,0 +1,251 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-21",
+  "ran_at": "2026-12-21T18:46:33-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-21 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-20-extras.json, ran_at 2026-12-20T18:46:46-05:00): 2026-12-21-eham.json (05:53, no extras), 2026-12-21-qth.json (14:52, extras list), 2026-12-21-ebay.json (17:58, no over-cap extras listed). Previous extras drop's CARRIED OVER placed first: QTH 1787566, eBay 940183010782, eBay 940183055680. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm) treated as the ORIGINAL FT-991 per the prompt's ruling, filed under 'Yaesu FT-991' only, placed right after the carry-overs (its URL is already in dropped-urls from earlier sweeps, so it is not appended again). Queue (22): 3 carry-overs, 1783910, 18 QTH extras from the 12-21 qth drop in listed order (1787588, 1787572, 1787631, 1787623, 1787587, 1787620, 1787597, 1787589, 1787628, 1787626, 1787579, 1787571, 1787584, 1787616, 1787619, 1787600, 1787632, 1787590), 0 eHam extras, 0 eBay extras. Worked (triaged): 22. Live 19 (1787590 live but marked PENDING), gone 3 (QTH 1783910, 1787579, 1787571). eHam: not opened. Skipped for reason: none for missing price or seller rule (both eBay sellers 100% positive, 3462 ratings). Ledger hits, no search: 3 (Yaesu FT-991 median 776.66 count 5 2026-12-03 for 1783910, ad gone but ledger file written per the prompt; Kenwood MC-60 median 100.0 count 38 2026-12-06; Yaesu FTM-510DR median 512.0 count 8 2026-12-12). eBay sold searches used: 14 of 15 (M2 2MCP14 0 results; Realistic HTX-212 0 exact; Radio Shack HTX-212 7 kept [re-run under the Radio Shack name]; Tempo One power supply 0 kept; Elecraft K3/100 1 kept, thin; SteppIR Urban Beam 0; Swan 700CX 3 kept; Icom IC-91AD 5 kept; Diamond X700HNA 0; Astron RS-20M 14 kept, same page also served RS-20A 13 kept; QRP Labs QDX 1 kept, thin; KDK FM-2030 0; Cotre CO-04D 0; E-factor stacked loops 0). 17 comp-drop files written: 3 ledger, 7 eBay with kept comps, 7 eBay with 0 kept. Not comped: 1787620 (Hermes Lite kit, version not stated), 1787600 and 1787632 (multi-item bundles), 1787590 (PENDING; Flex 8400M 0 kept yesterday). Cross-posts: 1787626 / 1787579 / 1787571 were listed in the 12-21 qth drop as three postings of the same FTM-510DR (seller of the two gone ads not verified), possible cross-posts of each other and of earlier-dropped 1787506 (no serials shown, all kept as separate entries); 1787590 is a relist of dropped 1787428. Same-seller pairs, different items: none. Outliers (kept and flagged OUTLIER in their comp files): radio-shack-htx-212 167740374576 (89.00, high); icom-ic-91ad 147627895899 (299.99, high, new/open box); astron-rs-20m 128105335714 (26.00, low); astron-rs-20a 257880996794 (25.00, low). UNCERTAIN / caveats: 1787631 Swan ad title says 700CX, body says 700XX, and it reports an unexplained 40 m output problem (carried verbatim in work_flag); 1787588 K3/100 'needs some TLC' is cosmetic by the seller's words; K3/100 sale 327448594086 (dropped, best offer accepted) was by seller k6ro-amg, same callsign as ad 1787588's seller K6RO; astron-rs-20a comps 880175913615 and 840195426748 left out because their titles read 'MDX 5 AMP 115 VAC 60 HERTZ 500 WATTS'; swan comp 287712387974 titled 'SSB-16B Special'; 1787620 kit status; QTH 1787589 lists two units (RS-20M $119 and RS-20A $69). Transmit-modification wording in the ads: none seen. Price changes since the drops: none seen. Method: QTH ads opened one at a time in Leo's Chrome (own new tab), read via document text a few seconds apart; eBay item pages loaded one at a time and the sold searches at 15+ s spacing in Chrome signed in as 'Hi Leo', page 1 only, fewer-words section ignored, no challenge or CAPTCHA seen; no seller contacted. Comp-file searched_at is the file-build time (2026-12-21T19:00:34-05:00). found_at = date of the source drop that named the extra (2026-12-20 for carry-overs, 2026-12-14 for 1783910, 2026-12-21 for the rest). Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787566",
+      "site": "qth",
+      "title": "M2 2MCP14 circular polarized satellite beam (W5RL, Dallas TX)",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-20",
+      "condition_notes": "live. Seller's words: 'Very good condition'; '300 Cash Price you pick up'; 'Might ship for costs'; 'Come get it.' Comps: m2-2mcp14, 0 kept (0 results).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.ebay.com/itm/940183010782",
+      "site": "ebay",
+      "title": "Realistic HTX-212 2 meter radio",
+      "price": 100,
+      "shipping": 10.62,
+      "found_at": "2026-12-20",
+      "condition_notes": "live. Used; Buy It Now $100.00 + $10.62 UPS Ground; seller does not accept returns; Jonesborough TN; listed within last 3 days. Comps: radio-shack-htx-212, 7 kept, median 53.62 (1 OUTLIER).",
+      "work_flag": "",
+      "seller_feedback": "darrellsubaru 100% positive, 3462 ratings (passes seller rule)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/940183055680",
+      "site": "ebay",
+      "title": "tempo one power supply",
+      "price": 110,
+      "shipping": 23.01,
+      "found_at": "2026-12-20",
+      "condition_notes": "live. Used; Buy It Now $110.00 + $23.01 FedEx Ground; seller does not accept returns; Jonesborough TN. Comps: tempo-one, 0 kept (only sale found was a Tempo One transceiver bundle, best offer accepted).",
+      "work_flag": "",
+      "seller_feedback": "darrellsubaru 100% positive, 3462 ratings (passes seller rule)"
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (treated as original FT-991 per sweep ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live ('The ad number you specified, 1783910, is no longer in our system'). Last recorded ask $600 firm. Comps: ledger hit, yaesu-ft-991 (original FT-991 only) median 776.66, count 5, ledger date 2026-12-03 — ledger hit; individual sales not auditable from file.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787588",
+      "site": "qth",
+      "title": "Elecraft K3/100 Transceiver #679 (K6RO)",
+      "price": 935,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: '$935 delivered - check, Zelle, PP FF ok'; '100 Watts, 2.7 SSB filter, KIO3, KXV3A, K3S VFO Rubber Band'; 'This radio works fine,but needs some TLC to make it look better...'; 'Latest firmware installed. 5.67'; 'Works as it should.'; 'Good condition.'; 'Used it today on CW and SSB.'; 'TCXO $125 option !'; 'Local pickup is also fine.' Comps: elecraft-k3-100, 1 kept (thin), median 1650.00.",
+      "work_flag": "'needs some TLC to make it look better...' (cosmetic wording per seller; also 'Works as it should.')",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787572",
+      "site": "qth",
+      "title": "SteppIR Urban Beam with SDA-2000 controller and power supply (K0DBH)",
+      "price": 2700,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'used Urban beam ... that I will not be able to put in the air. It has all new boots, clamps, shrink tubes, etc'; 'comes with an SDA-2000 controller and power supply'; '$2700 Shipped to CONUS'; '25% off of new price'. Comps: steppir-urban-beam, 0 kept (0 results).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787631",
+      "site": "qth",
+      "title": "Swan 700CX -Mostly Restored- (N1MAA)",
+      "price": 450,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'restored by AD4DQ last year'; 'All tubes were checked and replaced accordingly, including one of the 8950 finals'; 'All electrolytic capacitors were replaced as well as numerous other capacitors and resistors'; 'Price is $450 picked up 02818'; 'I can ship with proper arrangements made ahead of time with Venmo or PayPal payment.' Title says 700CX, body says '700XX' (UNCERTAIN which). Comps: swan-700cx, 3 kept, median 510.00.",
+      "work_flag": "'-Mostly Restored-' (title); 'Output is 300 watts plus-easily pins my 300 watt meter and that's all I have to test it- EXCEPT on 40 meters and not sure why.' (UNCERTAIN: reads as a known unexplained 40 m fault)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787623",
+      "site": "qth",
+      "title": "Icom IC-91AD bundle (WB9ZPY)",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'Real nice Icom IC-91AD system'; 'acquired this bundle from a friend that passed'; 'Package includes radio, antenna, HM-131 spk/mike, software with cable, AA battery holder, A/C charger and 12 vdc car charger'; 'Radio connects to local repeaters great'; 'Would like to have 350 shipped'; 'I only answer emails through QTH'. Comps: icom-ic-91ad, 5 kept, median 149.99 (1 OUTLIER).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787587",
+      "site": "qth",
+      "title": "Diamond X700HNA dual-band base antenna (late KG9J station)",
+      "price": 275,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'Complete in Original Packaging'; '$275 (Cash, Local Pickup Only in Warsaw, IN)'; 'All 4 fiberglass sections are straight, bright white, and in great shape with no cracks or heavy weathering'; 'no shipping'. Comps: diamond-x700hna, 0 kept (0 results).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787620",
+      "site": "qth",
+      "title": "Hermes Lite radio kit, new in boxes (KB4HL)",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'new in the Boxes Hermes Lite kit which contains main board ,N2adr board , Case which I want $300 shipped.' Not comped: version (HL1 vs HL2) not stated and it is a kit, so sales of built Hermes Lite 2 units are not comparable (yesterday's HL2 search found 0 kept).",
+      "work_flag": "'Hermes lite Radio kit' (UNCERTAIN: kit; assembly state and version not stated)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787597",
+      "site": "qth",
+      "title": "Kenwood MC-60 desk microphone (W6TTM)",
+      "price": 110,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'in good condition asking $110 shipped conus no paypal postal m.o ok'. Comps: ledger hit, kenwood-mc-60 median 100.0, count 38, ledger date 2026-12-06 — ledger hit; individual sales not auditable from file.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787589",
+      "site": "qth",
+      "title": "Astron RS-20M ($119) and RS-20A ($69) power supplies (K6THQ)",
+      "price": 119,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'Astron RS20M - 20A at 13.8VDC, dual meters. $119.00 - new/original Box'; 'Astron RS-20A - 20A at 13.8 VDC. $69.00'; 'Plus shipping from West Covina, So. Calif. 91791'; 'Prefer local transaction.' Price field = the RS-20M; RS-20A ask is $69 (shipping amount not stated, 0 used). Comps: astron-rs-20m, 14 kept, median 94.98 (1 OUTLIER); astron-rs-20a, 13 kept, median 59.99 (1 OUTLIER).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787628",
+      "site": "qth",
+      "title": "QRP Labs QDX digital transceiver, 12 V version 3a (KE2AA)",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'This is a 12 volt version 3a radio with the PTT jack to key an external amplifier. It covers 80, 60, 40, 30, and 20 meter bands. $75 shipped.' Listing shows 'Last Edited on 12/21/26'. Comps: qrp-labs-qdx, 1 kept (thin), median 50.00.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787626",
+      "site": "qth",
+      "title": "Yaesu FTM-510DR dual-band mobile (KM5VK)",
+      "price": 475,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: '475.00 OBO'; '2 WEEK OLD LIKE NEW'; 'purchased 11/24/26 NEW, never mounted'; 'say its an open box'; 'no returns due to parts swappers'; 'plus shipping to lower 48 only' (amount not stated, 0 used); 'i except paypal u pay fees, ill take zelle'. Comps: ledger hit, yaesu-ftm-510dr median 512.0, count 8, ledger date 2026-12-12 — ledger hit. Possible cross-posts (no serials shown): 1787579, 1787571 (both gone), earlier-dropped 1787506.",
+      "work_flag": "'open box'; 'no returns due to parts swappers' (seller's words)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787579",
+      "site": "qth",
+      "title": "Yaesu FTM-510DR posting (listed in the 12-21 qth drop as a repost of the same radio)",
+      "price": 475,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "no longer live ('The ad number you specified, 1787579, is no longer in our system'). Ask $475 OBO as recorded in the 2026-12-21 qth drop. Possible cross-post of 1787626 (no serial shown). Not comped separately; see yaesu-ftm-510dr ledger drop.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787571",
+      "site": "qth",
+      "title": "Yaesu FTM-510DR posting (listed in the 12-21 qth drop as a repost of the same radio)",
+      "price": 475,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "no longer live ('The ad number you specified, 1787571, is no longer in our system'). Ask $475 OBO as recorded in the 2026-12-21 qth drop. Possible cross-post of 1787626 (no serial shown). Not comped separately; see yaesu-ftm-510dr ledger drop.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787584",
+      "site": "qth",
+      "title": "KDK FM-2030 2 m transceiver (K9MBQ)",
+      "price": 45,
+      "shipping": 20,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'From an SK estate, this is a 5 & 25W 2M vintage transceiver. Tested OK on transmit & Receive. Package includes MIC, DC Power Cord, Mobile Mount, and Original Manual. Price: $45 plus $20 shipping.' Comps: kdk-fm-2030, 0 kept (0 results).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787616",
+      "site": "qth",
+      "title": "Cotre CO-04D UHF DMR HT, new in box (WD8EEQ)",
+      "price": 38,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'NEW IN THE BOX New old stock'; 'I do NOT have the PGM Cable.'; '$38.00 Shipped OR MAKE OFFER!!!'. Comps: cotre-co-04d, 0 kept (0 results).",
+      "work_flag": "'I do NOT have the PGM Cable.' (seller's words; accessory missing)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787619",
+      "site": "qth",
+      "title": "E factor 2 m/70 cm stacked loops with phasing harness (KN4JND)",
+      "price": 270,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: '144/432 Mhz Dual-Band Stacked Set w/Phasing Harness'; '$270.00 shipped CONUS PayPal for payment'. Comps: e-factor-2m-70cm-stacked-loops, 0 kept (0 results).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787600",
+      "site": "qth",
+      "title": "FT-991A station bundle, pickup only Sunnyvale CA",
+      "price": 1500,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: '$1500 Or Best Offer'; package includes Yaesu FT-991A, power supply, NanoVNA, LiFePO4 batteries, antennas, mast, books; 'PICK UP ONLY IN SUNNYVALE, CALIFORNIA; NO SHIPPING. CASH.'; 'I want to sell everything as a package'; 'The equipment is not new, but shows almost no wear' (my read of the ad text was cut off after 'almost no wear at'). Not comped: multi-item package where the radio is one of ~25 items.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787632",
+      "site": "qth",
+      "title": "Elecraft KX3/PX3 with Neptune 100 W amp and accessories, sale or trade",
+      "price": 2300,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live. Seller's words: 'Elecraft KX3/PX3 combination with a Neptune 100w HF/6 amplifier with a cooling fan'; 'like-new 30 amp power supply'; '$2300.00'; 'Paypal/Venmo'; 'Will consider a trade for Icom 7610'; tuner installed in the KX3; many accessories listed (my read of the ad text was cut off partway through the accessory list). Not comped: bundle of radio, panadapter, amplifier, supply and accessories; no single-model comp applies.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787590",
+      "site": "qth",
+      "title": "MINT Flex 8400M, 5 months old (W8CRH), marked PENDING",
+      "price": 3350,
+      "shipping": 0,
+      "found_at": "2026-12-21",
+      "condition_notes": "live, but ad says '*** PENDING ***'. Seller's words: 'PRISTINE FLEX 8400M TRANSCEIVER (NO ATU) PLASTIC STILL ON THE SCREEN'; 'PURCHASED 7/24/2026 FOR $3912.63 FROM FLEX'; 'UPGRADED 9/30/26 WITH SDR+ SOFTWARE ($199 OPTION)'; 'ASKING $3350.00 OR B/O'; 'IT WILL COME SHIPPED AND INSURED' (shipping cost not stated, 0 used); 'PAYMENT BY ZELLE OR POSTAL MONEY ORDERS. NO RETURNS.' Per the 2026-12-21 qth drop this is a relist of previously dropped 1787428 (cross-post; no serial compared). Not comped: marked PENDING; yesterday's FlexRadio 8400M sold search returned 0 kept.",
+      "work_flag": "'*** PENDING ***'; 'NO RETURNS' (seller's words)",
+      "seller_feedback": ""
+    }
+  ]
+}
