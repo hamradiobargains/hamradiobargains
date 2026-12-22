@@ -1,0 +1,27 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-22T05:57:38-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'elecraft k3/100', page 1 (3 exact results). Kept 1. Dropped 1 best-offer-accepted ($1,199, 2026-11-16), dropped 1 parts-only ('has problems, sold for repair', $800). Thin — only 1 comp. Same model also triggered by eHam 630084 (K3/100 #2601 with tuner, $1409 delivered / $1109 without tuner); this one search covers both listings. Ledger had ELECRAFT K3/100 count 16 but latest date 2026-11-09 (older than 30 days) — ledger miss.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630092",
+    "site": "eham",
+    "ask": 935.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 1650.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "title: '# 3924 100 Watt - LOADED' (options installed, not itemized); or Best Offer listing, not marked accepted; shipping +$80.00",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
