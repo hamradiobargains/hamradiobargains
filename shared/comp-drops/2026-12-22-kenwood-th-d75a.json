@@ -1,0 +1,110 @@
+{
+  "model": "Kenwood TH-D75A",
+  "slug": "kenwood-th-d75a",
+  "searched_at": "2026-12-22T17:58:38-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood th-d75a', page 1 (20 results). 10 kept. Dropped 3 best-offer-accepted (1 TH-D75A 158338551673; 2 titled 'TH-D75' with no A/E suffix). Dropped 0 parts-only. Left out 2 more 'TH-D75' (no suffix) sales — A vs E variant not certain (237250130183 $480, 960274703046 $550) — and 4 accessories (batteries, mount, mini-manual, stand). Outlier: 840195043631 $250 auction, title says 'PLEASE READ DESCRIPTIONS'.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/880228854928",
+    "site": "ebay",
+    "ask": 649.95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 674.99,
+      "sold_date": "2026-12-07",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/128218359655",
+      "source": "ebay",
+      "notes": "fixed price (or Best Offer, not accepted); free shipping",
+      "flags": []
+    },
+    {
+      "price": 250.0,
+      "sold_date": "2026-12-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840195043631",
+      "source": "ebay",
+      "notes": "OUTLIER: $250.00 vs ~$595 median of the rest; auction final bid; title says '(PLEASE READ DESCRIPTIONS)'; +$20.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 599.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237199702230",
+      "source": "ebay",
+      "notes": "fixed price (or Best Offer, not accepted); title: 'Pristine Condition'; +$9.21 shipping",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-11-22",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/198813526572",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 625.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287719089413",
+      "source": "ebay",
+      "notes": "fixed price (or Best Offer, not accepted); title: 'w/ Battery Cables'; +$10.99 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 595.0,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407337406783",
+      "source": "ebay",
+      "notes": "Buy It Now; title: 'w/KSC-25LS Charger 2 Batteries'; +$21.70 shipping",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 460.99,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307242662921",
+      "source": "ebay",
+      "notes": "auction final bid; +$24.95 shipping",
+      "flags": []
+    },
+    {
+      "price": 560.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336851368425",
+      "source": "ebay",
+      "notes": "auction final bid; +$9.49 shipping",
+      "flags": []
+    },
+    {
+      "price": 575.0,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267801956483",
+      "source": "ebay",
+      "notes": "fixed price (or Best Offer, not accepted); +$8.72 shipping",
+      "flags": []
+    },
+    {
+      "price": 567.0,
+      "sold_date": "2026-10-02",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/198675903456",
+      "source": "ebay",
+      "notes": "auction final bid; free shipping",
+      "flags": []
+    }
+  ]
+}
