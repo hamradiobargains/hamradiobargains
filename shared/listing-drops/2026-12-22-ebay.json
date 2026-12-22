@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-22",
+  "ran_at": "2026-12-22T17:58:38-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, page 1 (60/page) only — page 1 already yielded more plausible candidates than the cap. Window: since previous ebay drop ran_at 2026-12-21T17:58:51-05:00. Signed in as Leo, no challenges. 8 candidates picked (cap reached), all passed the seller feedback rule, none in dropped-urls.json. Ledger: 2 hits (ICOM IC-7300 2026-12-13 count 66; XIEGU G90 2026-12-11 count 68). Misses -> 6 eBay sold searches: TH-D75A (ledger 2026-10-26, >30 days), ACOM 500S / TM-255A / FC-40 (not in ledger), TS-680S (count 1), IC-207 (count 1, 2026-03-18). Not picked (over cap or out of scope): Elecraft P3 panadapter, Kenwood SP-950 speaker, Yaesu FT-4XR (new, intl model), Wouxun KG-UV3D, Yaesu FT-818ND, Shure 450 mic; parts-only units (Alinco DX-70TH, Hy-Gain 488, Tokyo Hy-Power HL-200E, Kenwood TR-851, Heathkit HO-13, Kenwood R-1000); receivers/SDRs (Hallicrafters SX-100/SX-140, National HRO, Lafayette HA-600A, Icom IC-R15, Malahit, ATS200/ATS25X2); auction-format Collins 312A-1; AEA HamLink HL-60 (phone patch, not a TNC); 10m export radio (Ranger SS-676V2); knobs, panels, cables, transformers, kits, LNAs, hotspot kits.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/327521636032",
+      "site": "ebay",
+      "title": "Icom ic-7300 HF Transceiver 100W Touchscreen, Original BOX,manual, 2 power cords",
+      "price": 829.99,
+      "shipping": 31.2,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used. Includes original box, manual, 2 power cords (per title). Seller notes: 'Clean unit from a non smoking home! No Scratches dents or dings! Well maintained with low hours!' Seller does not accept returns. Ships from Kenosha, WI.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (842 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/880228854928",
+      "site": "ebay",
+      "title": "Kenwood TH-D75A Tri-Band Amateur HAM Radio HT Transceiver D-STAR | APRS | BT",
+      "price": 649.95,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used. Seller notes: 'This radio is lightly used, but looks and works like it's brand new.' Free shipping. Seller does not accept returns. Ships from Parkville, MD.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (712 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/336956017006",
+      "site": "ebay",
+      "title": "Acom 500S HF Amplifier",
+      "price": 2400.0,
+      "shipping": 108.0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used. Seller notes: 'Perfect condition, everything is working properly, it was used in 2 contests only.' or Best Offer. Seller does not accept returns. Ships from Sofia, Bulgaria (economy shipping).",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (21 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/198885941539",
+      "site": "ebay",
+      "title": "KENWOOD TS-680S All Mode Multi Band Transceiver 500KHz-54MHz 100W",
+      "price": 410.0,
+      "shipping": 52.33,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used. Seller notes: 'Good -Just fine'. or Best Offer. 60-day returns, seller pays return shipping. Ships from Hiroshima, Japan via eBay SpeedPAK Expedited.",
+      "work_flag": "",
+      "seller_feedback": "99.4% (8214 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/407450900808",
+      "site": "ebay",
+      "title": "NICE Kenwood TM-255A 2 Meter VHF All Mode FM SSB CW Transceiver. Japan Made.",
+      "price": 450.0,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used (no seller notes). Free shipping. Seller does not accept returns. Ships from Fountain City, IN.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (2993 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/198886130488",
+      "site": "ebay",
+      "title": "Xiegu G90 HF 20W 0.5-30MHz SDR Amateur Radio Transceiver",
+      "price": 360.0,
+      "shipping": 13.37,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used. Seller notes: 'very good condition'. Seller does not accept returns. Ships from Denver, CO.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (409 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/206785316971",
+      "site": "ebay",
+      "title": "ICOM IC-207 Dual Band Mobile Transceiver 144/440MHz 20W Amateur Ham Radio",
+      "price": 195.0,
+      "shipping": 24.89,
+      "found_at": "2026-12-22",
+      "condition_notes": "Used. Seller notes: 'Good -Just fine'. or Best Offer. 20W (per title) — IC-207 (Japan) model, not the US IC-207H. 60-day returns, seller pays return shipping. Ships from Hiroshima, Japan via eBay SpeedPAK Expedited.",
+      "work_flag": "",
+      "seller_feedback": "99.4% (8214 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/147740377473",
+      "site": "ebay",
+      "title": "Yaesu FC-40 Automatic Antenna Tuner, 1.6 to 54Mhz",
+      "price": 274.0,
+      "shipping": 18.04,
+      "found_at": "2026-12-22",
+      "condition_notes": "Open box. or Best Offer. Seller does not accept returns. Ships from Mount Shasta, CA.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (124 ratings)"
+    }
+  ]
+}
