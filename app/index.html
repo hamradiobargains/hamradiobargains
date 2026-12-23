@@ -217,7 +217,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 33 · Dec 21, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 34 · Dec 23, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -304,6 +304,21 @@ function fixBrandTok(t){
 }
 function fixBrandStr(s){
   return s.replace(/[A-Z]+/g, function(w){ return fixBrandTok(w); });
+}
+// Typed iterations of a model name that the token matcher cannot connect
+// to the real model (added 2026-12-23, Leo approved): "100pcr" is the
+// Icom IC-PCR1000 with the digits typed first and a zero dropped, and the
+// squashed token "100PCR" never appears inside "ICOMICPCR1000", so the
+// substring matcher missed it outright. A December 2026 missed search
+// for it was worked literally as the PCR100 and closed empty before the
+// iteration was recognized. Explicit map only, keyed on the squashed
+// query containing the iteration; extend it one entry at a time when a
+// missed search proves another.
+var ITERATION_ALIAS = { "100PCR": "ICOM IC-PCR1000" };
+function iterationAlias(q){
+  var sq = String(q || "").replace(/[^A-Z0-9]/g, "");
+  for (var bad in ITERATION_ALIAS) if (sq.indexOf(bad) >= 0) return ITERATION_ALIAS[bad];
+  return null;
 }
 // "Did you mean" suggestions (added 2026-12-04, Leo approved): only ever
 // shown when a search finds nothing at all, and only when a real model sits
@@ -402,6 +417,8 @@ function matchModels(q){
     var ca = (comps.history_models[a] || {}).count || 0, cb = (comps.history_models[b] || {}).count || 0;
     return cb - ca || a.localeCompare(b);
   });
+  var aliasKey = iterationAlias(q);
+  if (aliasKey && comps.models[aliasKey] && hits.indexOf(aliasKey) < 0 && histHits.indexOf(aliasKey) < 0) hits.push(aliasKey);
   return hits.concat(histHits).slice(0, 8);
 }
 function wireSearch(inputId, sugId, onPick){
