@@ -1,0 +1,34 @@
+{
+  "model": "Elecraft P3",
+  "slug": "elecraft-p3",
+  "searched_at": "2026-12-22T18:52:38-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Elecraft P3' (sold+completed, page 1): 2 kept, thin. Also serves QTH 1787656 (https://swap.qth.com/view_ad.php?counter=1787656, P3 #1038 no VGA, 478 delivered) and 1787655 (https://swap.qth.com/view_ad.php?counter=1787655, P3 #2624 no VGA, 479 delivered); trigger 1787694 is P3 #1368 LOADED with VGA/SVGA, transmit monitor and 2 kW coupler, $999 delivered, so it is a different configuration than the kept comps (neither kept title mentions the VGA option). Dropped: 2 best-offer-accepted P3 sales (206731137968 400.00 Nov 28; 327426574028 'VGA NICE' 879.00 Nov 6). Excluded as not the radio: W2 wattmeter/coupler kits, VGA option module, cables, KXV3A board, input board (parts-only 11.99), dust cover, and the K3 + P3 + SP3 bundle (900054140734, 1795.00). PX3 (KX3 panadapter, 940048412285 675.00, 880120813074 680.00) is a different product, excluded. Ledger ELECRAFT P3 (2026-11-15, count 11, median 549.99) was >30 days old so the search was run. Same-day note: an earlier comp file for this model exists from the 05:57 eHam run (shared/comp-drops/2026-12-22-elecraft-p3.json) with the same kept comps.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787694",
+    "site": "qth",
+    "ask": 999,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 525,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147680475802",
+      "notes": "Elecraft P3 Panadapter with manual and cables; Buy It Now; shipping +24.75 delivery; seller tubegurl",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 569,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327363664428",
+      "notes": "Elecraft P3 Panadapter #549 works great with cables, or Best Offer (not marked accepted); shipping +32.00 delivery; seller k6ro-amg",
+      "flags": [],
+      "source": "ebay"
+    }
+  ]
+}
