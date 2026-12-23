@@ -1,0 +1,106 @@
+{
+  "model": "Yaesu FTM-3200DR",
+  "slug": "yaesu-ftm-3200dr",
+  "searched_at": "2026-12-23T17:58:40-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only; 10 kept comps. dropped 2 best-offer-accepted; dropped 0 parts-only. OUTLIERS flagged: 138004239224 $77.00 (others' median $159.99); 227506246099 $249.95 (others' median $159.99); 307191671671 $77.00 (others' median $159.99). Kept-price median $159.99 (for reference only, no fee haircut, no shipping). best-offer-accepted dropped: 840162979079 ($225) and 920058448168 ($120, titled FTM-3200D).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/880231206982",
+    "site": "ebay",
+    "ask": 120.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 77.0,
+      "sold_date": "2026-12-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/138004239224",
+      "source": "ebay",
+      "notes": "OUTLIER: $77.00 vs median $159.99 for the rest. auction, 3 bids; shipping $31.00",
+      "flags": []
+    },
+    {
+      "price": 149.96,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336938628657",
+      "source": "ebay",
+      "notes": "Buy It Now; with microphone, mount and lighter power cable; shipping $8.53",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128220878573",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer; with mic and cable; shipping $15.08",
+      "flags": []
+    },
+    {
+      "price": 159.99,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227586073033",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer; free shipping",
+      "flags": []
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287707746745",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer; title says excellent; with mic and cable; free shipping",
+      "flags": []
+    },
+    {
+      "price": 249.95,
+      "sold_date": "2026-11-03",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/227506246099",
+      "source": "ebay",
+      "notes": "OUTLIER: $249.95 vs median $159.99 for the rest. Buy It Now; free shipping",
+      "flags": []
+    },
+    {
+      "price": 212.49,
+      "sold_date": "2026-10-09",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327004710813",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer (shown $212.49, was $249.99); estate find, title says looks mint, with box and mic; free shipping",
+      "flags": []
+    },
+    {
+      "price": 160.0,
+      "sold_date": "2026-09-29",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/189005908761",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer; titled FTM-3200DR/DE; with microphone; shipping $10.99",
+      "flags": []
+    },
+    {
+      "price": 77.0,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307191671671",
+      "source": "ebay",
+      "notes": "OUTLIER: $77.00 vs median $159.99 for the rest. auction, 21 bids; shipping $9.49",
+      "flags": []
+    },
+    {
+      "price": 159.99,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257764755930",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    }
+  ]
+}
