@@ -1,0 +1,61 @@
+{
+  "model": "Heil PR-781",
+  "slug": "heil-pr-781",
+  "searched_at": "2026-12-23T18:53:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'heil pr-781', page 1 (17 rows; brake-rotor and other off-topic rows ignored). Kept 5, median 169.99. OUTLIER: 185052559718 at 299.00 (Brand New, 1.93x others). Best-offer-accepted dropped: 3 (900172930929 179.95 PR 781 w/ extras; 147661147821 139.95 PR781; 168865067905 175.00 PR781G Gold). PR781G (gold-grill variant) sales 278255102750 180.00 and 407122890992 209.99 left out as possibly a different variant — kept separate, identity unsure. Trigger ad is the mic only (cable sold separately). 0 parts, 0 Read Description.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787093",
+    "site": "qth",
+    "ask": 195,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 169.99,
+      "sold_date": "2026-12-20",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/307319079737",
+      "source": "ebay",
+      "notes": "title: New in Box; fixed price; shipping shown +8.71",
+      "flags": []
+    },
+    {
+      "price": 184.4,
+      "sold_date": "2026-12-14",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/186906706388",
+      "source": "ebay",
+      "notes": "fixed price; free shipping shown",
+      "flags": []
+    },
+    {
+      "price": 119.95,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237087244646",
+      "source": "ebay",
+      "notes": "fixed price; shipping shown +15.85",
+      "flags": []
+    },
+    {
+      "price": 139.3,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327362511856",
+      "source": "ebay",
+      "notes": "fixed price; free shipping shown",
+      "flags": []
+    },
+    {
+      "price": 299,
+      "sold_date": "2026-10-03",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/185052559718",
+      "source": "ebay",
+      "notes": "OUTLIER: 299.00 is 1.93x the median of the other four kept comps (154.65); fixed price; title mentions extras (truncated on results page); free shipping shown",
+      "flags": []
+    }
+  ]
+}
