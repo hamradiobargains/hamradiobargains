@@ -507,6 +507,22 @@ return w;
 });
 }
 
+// Typed iterations of a model name that the matching cannot connect to
+// the real model (added 2026-12-23, Leo approved): "100pcr" is the Icom
+// IC-PCR1000 with the digits typed first and a zero dropped. A December
+// 2026 missed search for it was worked literally as the PCR100 and
+// closed empty before the iteration was recognized. Explicit map only,
+// keyed on the squashed query containing the iteration; extend it one
+// entry at a time when a missed search proves another. The tokenizer's
+// prefix matching happens to land this one today; the alias makes the
+// resolution deliberate rather than accidental.
+const ITERATION_ALIAS = { '100pcr': 'ICOM IC-PCR1000' };
+function iterationAlias(kw) {
+const sq = String(kw || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+for (const bad in ITERATION_ALIAS) if (sq.includes(bad)) return ITERATION_ALIAS[bad];
+return null;
+}
+
 // "Did you mean" suggestions (added 2026-12-04, Leo approved): only ever
 // shown on a COMPLETE miss, never alongside real results, and only when a
 // real model sits within a small edit distance of what was typed. A checker
@@ -968,6 +984,11 @@ window.goatcounter.count({ path: 'checker-search/' + kw.replace(/[^a-z0-9]+/g, '
 const kwF = fixBrandQuery(kw);
 const matches = allDeals.filter(d => matchesKeyword(d.item, kw) || matchesKeyword(d.item, kwF));
 const compMatches = (compModels || []).filter(m => matchesKeyword(m.key, kw) || matchesKeyword(m.key, kwF));
+const aliasKey = iterationAlias(kwF);
+if (aliasKey) {
+const aliasModel = (compModels || []).find(m => m.key === aliasKey);
+if (aliasModel && !compMatches.includes(aliasModel)) compMatches.push(aliasModel);
+}
 const kwToks = tok(kwF);
 
 // Current recorded sales lead \u2014 but only a comp entry built on 3+
