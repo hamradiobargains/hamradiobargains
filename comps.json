@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:53:37+00:00",
+ "updated": "2026-12-23T13:53:40+00:00",
  "source": "HamRadioBargains sold-comp ledger \u2014 genuine sold listings from eHam, QTH, eBay and site deals, plus the eHam comp archive. Prices are asking prices at sale; best offers may differ.",
  "models": {
   "4O3A ANTENNA GENIUS 8X2": {
@@ -1400,6 +1400,24 @@
     }
    ]
   },
+  "BAOFENG DM-1701": {
+   "latest": {
+    "date": "2026-12-16",
+    "median": 63.13,
+    "low": 35.0,
+    "high": 90.67,
+    "count": 11
+   },
+   "history": [
+    {
+     "date": "2026-12-16",
+     "median": 63.13,
+     "low": 35.0,
+     "high": 90.67,
+     "count": 11
+    }
+   ]
+  },
   "BAOFENG UV-5R": {
    "latest": {
     "date": "2026-12-04",
@@ -1801,11 +1819,11 @@
   },
   "COLLINS KWM-2A": {
    "latest": {
-    "date": "2026-12-04",
-    "median": 849.0,
+    "date": "2026-12-08",
+    "median": 849.5,
     "low": 480.0,
-    "high": 915.0,
-    "count": 5
+    "high": 999.99,
+    "count": 6
    },
    "history": [
     {
@@ -1821,6 +1839,13 @@
      "low": 480.0,
      "high": 915.0,
      "count": 5
+    },
+    {
+     "date": "2026-12-08",
+     "median": 849.5,
+     "low": 480.0,
+     "high": 999.99,
+     "count": 6
     }
    ]
   },
@@ -4908,6 +4933,24 @@
      "low": 40.0,
      "high": 134.87,
      "count": 7
+    }
+   ]
+  },
+  "ICOM IC-03AT": {
+   "latest": {
+    "date": "2026-10-27",
+    "median": 60.0,
+    "low": 60.0,
+    "high": 60.0,
+    "count": 1
+   },
+   "history": [
+    {
+     "date": "2026-10-27",
+     "median": 60.0,
+     "low": 60.0,
+     "high": 60.0,
+     "count": 1
     }
    ]
   },
@@ -8290,11 +8333,11 @@
   },
   "KENWOOD TH-D75A": {
    "latest": {
-    "date": "2026-10-26",
-    "median": 567.0,
+    "date": "2026-12-07",
+    "median": 580.0,
     "low": 399.99,
-    "high": 580.0,
-    "count": 7
+    "high": 674.99,
+    "count": 12
    },
    "history": [
     {
@@ -8310,6 +8353,13 @@
      "low": 399.99,
      "high": 580.0,
      "count": 7
+    },
+    {
+     "date": "2026-12-07",
+     "median": 580.0,
+     "low": 399.99,
+     "high": 674.99,
+     "count": 12
     }
    ]
   },
@@ -9538,11 +9588,11 @@
   },
   "KENWOOD TS-680S": {
    "latest": {
-    "date": "2026-10-16",
-    "median": 647.17,
-    "low": 647.17,
+    "date": "2026-12-12",
+    "median": 523.59,
+    "low": 400.0,
     "high": 647.17,
-    "count": 1
+    "count": 2
    },
    "history": [
     {
@@ -9551,6 +9601,13 @@
      "low": 647.17,
      "high": 647.17,
      "count": 1
+    },
+    {
+     "date": "2026-12-12",
+     "median": 523.59,
+     "low": 400.0,
+     "high": 647.17,
+     "count": 2
     }
    ]
   },
@@ -11409,6 +11466,24 @@
      "low": 131.23,
      "high": 275.0,
      "count": 10
+    }
+   ]
+  },
+  "MFJ-994BRT": {
+   "latest": {
+    "date": "2026-11-18",
+    "median": 361.98,
+    "low": 349.0,
+    "high": 374.96,
+    "count": 2
+   },
+   "history": [
+    {
+     "date": "2026-11-18",
+     "median": 361.98,
+     "low": 349.0,
+     "high": 374.96,
+     "count": 2
     }
    ]
   },
@@ -14467,6 +14542,24 @@
     }
    ]
   },
+  "YAESU FC-40": {
+   "latest": {
+    "date": "2026-11-12",
+    "median": 158.72,
+    "low": 157.5,
+    "high": 159.95,
+    "count": 2
+   },
+   "history": [
+    {
+     "date": "2026-11-12",
+     "median": 158.72,
+     "low": 157.5,
+     "high": 159.95,
+     "count": 2
+    }
+   ]
+  },
   "YAESU FC-50": {
    "latest": {
     "date": "2026-11-27",
@@ -14950,11 +15043,11 @@
   },
   "YAESU FT-2000": {
    "latest": {
-    "date": "2026-11-13",
-    "median": 899.0,
-    "low": 850.0,
+    "date": "2026-11-27",
+    "median": 874.5,
+    "low": 620.0,
     "high": 1100.0,
-    "count": 3
+    "count": 4
    },
    "history": [
     {
@@ -14970,6 +15063,13 @@
      "low": 850.0,
      "high": 1100.0,
      "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "median": 874.5,
+     "low": 620.0,
+     "high": 1100.0,
+     "count": 4
     }
    ]
   },
