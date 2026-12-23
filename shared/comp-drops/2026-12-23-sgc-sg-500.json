@@ -1,0 +1,25 @@
+{
+  "model": "SGC SG-500",
+  "slug": "sgc-sg-500",
+  "searched_at": "2026-12-23T18:53:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold searches (2 used): 'sgc sg-500 smartpowercube' returned 0; 'sgc sg-500' page 1 returned 4 rows. Kept 1 (thin): 206611277375 2000.00 2026-10-11. Dropped: 1 best-offer-accepted (257795642831, 2000.00, 2026-10-15, Very Nice SG-500 Linear Amplifier). 2 SGC PS-50 power supply sales (198409528502 rating row, no price shown; 206329807615 445.00 +95.00) are accessories and excluded. Trigger ad states the unit has the mod for 24-30 mhz range — comps not known to include that mod.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787722",
+    "site": "qth",
+    "ask": 1200,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 2000,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206611277375",
+      "source": "ebay",
+      "notes": "title: SGC SG-500 HF Mobile Radio Amplifier; seller larry9813 100% positive; fixed price; free shipping shown",
+      "flags": []
+    }
+  ]
+}
