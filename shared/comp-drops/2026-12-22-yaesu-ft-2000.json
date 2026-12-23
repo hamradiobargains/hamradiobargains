@@ -1,0 +1,43 @@
+{
+  "model": "Yaesu FT-2000",
+  "slug": "yaesu-ft-2000",
+  "searched_at": "2026-12-22T18:51:31-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu FT-2000' (sold+completed, page 1): 3 kept, median 850.00 (solid-ish, 3 comps). Ad: FT 2000 (100 W) WITHOUT the internal power supply installed, $800 shipped / $700 local pickup; model variant (FT-2000 vs FT-2000D) not stated beyond '100 W units', so FT-2000D (ledger 1619.15) kept separate and none of its sales used. Eligibility caveat: none of the kept titles say whether the internal power supply was installed. Parts/for-parts set (not comps): 820382689794 (620.00, 'w/Box & Manuals', condition Parts Only, 58 bids, Dec 1), 840084020159 (599.99, Parts Only, Nov 4). 0 best-offer-accepted radios dropped (840015042969 MH-31B8 mic was BOA, accessory). Accessories/parts excluded: DSP board, knobs, feet, LO unit boards, ribbon cables, mic. 840150528362 (620.00, 3 bids) kept; its title does not say tested/working.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787661",
+    "site": "qth",
+    "ask": 800,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 899,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940087429850",
+      "notes": "YAESU FT-2000 HAM BAND TRANSCEIVER TESTED & WORKING, Buy It Now; shipping +32.43 delivery; free returns",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 850,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840014646591",
+      "notes": "Yaesu FT-2000 Ham Radio Transceiver, or Best Offer (not marked accepted); shipping +13.74 delivery",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 620,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840150528362",
+      "notes": "Yaesu FT-2000 HF/50MHz Black w/ LCD Screen, auction, 3 bids, final bid; shipping +35.01 delivery; title does not state tested",
+      "flags": [],
+      "source": "ebay"
+    }
+  ]
+}
