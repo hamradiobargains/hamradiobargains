@@ -1,16 +1,16 @@
 {
  "alerts": [
   {
-   "ts": "2026-12-22T18:02:58-05:00",
-   "model_display": "Icom IC-7300",
-   "listing_url": "https://www.ebay.com/itm/327521636032",
    "ask": 829.99,
+   "body": "Icom IC-7300: listed at $829.99. Fair value $795. Our call: offer around $580\u2013$596.",
    "fv_median": 795.0,
-   "offer_low": 580.35,
-   "offer_high": 596.25,
-   "needs_work": true,
    "heading": "Icom IC-7300 just listed",
-   "body": "Icom IC-7300: listed at $829.99. Fair value $795. Our call: offer around $580\u2013$596. Listed as needs work."
+   "listing_url": "https://www.ebay.com/itm/327521636032",
+   "model_display": "Icom IC-7300",
+   "needs_work": false,
+   "offer_high": 596.25,
+   "offer_low": 580.35,
+   "ts": "2026-12-22T18:02:58-05:00"
   },
   {
    "ask": 750.0,
