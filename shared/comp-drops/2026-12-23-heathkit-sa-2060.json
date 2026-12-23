@@ -1,0 +1,52 @@
+{
+  "model": "Heathkit SA-2060",
+  "slug": "heathkit-sa-2060",
+  "searched_at": "2026-12-23T17:58:40-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only; 4 kept comps. dropped 1 best-offer-accepted; dropped 1 parts-only. Kept-price median $294.50 (for reference only, no fee haircut, no shipping). best-offer-accepted dropped: 278259874778 ($299, SA-2060). Parts-only dropped: 198721102433 ($190, Parts Only, frozen pot). Left out as a different model: 7 SA-2060A sales on page 1 (roughly $185-$285, one of them best-offer-accepted). Also left out: two SA-2060 manuals (820455888935, 206579832481).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/237270308249",
+    "site": "ebay",
+    "ask": 229.99,
+    "shipping": 26.65
+  },
+  "comps": [
+    {
+      "price": 299.0,
+      "sold_date": "2026-12-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/138006705081",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer; shipping $14.24",
+      "flags": []
+    },
+    {
+      "price": 245.0,
+      "sold_date": "2026-12-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327515516154",
+      "source": "ebay",
+      "notes": "Buy It Now; title says XLNT COND.; shipping $20.00",
+      "flags": []
+    },
+    {
+      "price": 299.99,
+      "sold_date": "2026-12-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407398649447",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping $34.19",
+      "flags": []
+    },
+    {
+      "price": 290.0,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880019635240",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping",
+      "flags": []
+    }
+  ]
+}
