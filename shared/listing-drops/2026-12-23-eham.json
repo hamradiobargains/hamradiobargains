@@ -1,0 +1,152 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-23",
+  "ran_at": "2026-12-23T05:56:30-05:00",
+  "ran_by": "claude",
+  "notes": "Window: since the 2026-12-22 eham run (ran_at 2026-12-22T05:57:38-05:00). Browsed signed OUT ('Welcome Guest'). 2 eHam page loads, paced: classifieds page 1 (630111-630120) and page 2 (630099-630110); no individual ads opened, no search form, no sold searches, no seller/callsign pages. Ads 630096-630098 (page 3) not reached; 630105 and 630109 did not appear on the public list pages and were not opened. Skipped as not candidates: 630120 KFL3A-type 250 Hz CW filter, 630119 K3 10W PA jumper block, 630118 PR6-10 preamp option (option boards/parts); 630114 wanted ad (Heathkit HX-20); 630108, 630100, 630099 Elecraft P3 panadapters (not a candidate category; 630100 has no eHam price). Comps: ledger hits for Yaesu FT-857D, Icom IC-706MKIIG, Mirage B108. eBay sold searches for Elecraft K3S (K3S/100), Yaesu FT-ONE, Collins KWM-2A (ledger skipped for identity doubt: field-converted KWM-2). K3S and FT-ONE searches found zero qualifying unit sales on page 1. No comp work (5-6 cap): 630117 Radio Shack HTA-20, 630116 Elecraft K4D (non-working; ledger K4D count 1, stale), 630113 IC-490A + RigBlaster bundle, 630111 Elecraft KAT3A, 630107 'FT-500D' (model identity uncertain), 630101/630102 Elecraft K3/100 (ledger latest 2026-11-09, stale; eBay K3/100 comps were dropped in the 2026-12-22 run). No blocks or challenges on eHam or eBay.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630117",
+      "site": "eham",
+      "title": "Radio Shack HTA-20 30W 2 Meter Amp $90 OTD",
+      "price": 75.0,
+      "shipping": 15.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "Radio Shack 19-1122A HTA-20 2m amp/preamp, ~30W FM out from 0.5-5W in. Bought new mid-1990s; 'It has not been used this century'. $75 plus ~$15 flat-rate USPS (seller's approximate figure); $90 out the door. Posted 2026-12-23.",
+      "work_flag": "It has not been used this century",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630116",
+      "site": "eham",
+      "title": "Elecraft K4D/100 factory built w/ tuner - rEAD",
+      "price": 3099.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "K4D #383 with internal tuner, $3099 delivered. NOT WORKING: prior owner reported lightning into USB/Ethernet ports; screen does not light, LEDs on, tries to boot; 'Elecraft says it has a bad SBC Single board computer' (~$1500 board per seller). Sold as repair project. Posted 2026-12-23.",
+      "work_flag": "Screen does not light up ... Elecraft says it has a bad SBC Single board computer (lightning flash into USB / Ethernet ports)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630115",
+      "site": "eham",
+      "title": "Mirage B108 VHF Amp",
+      "price": 80.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "2m amp + preamp, 'Eight watts out' per seller. One owner. $80; shipping CONUS 'about 15 to 20 dollars' (range, not a fixed figure, so recorded as 0). Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630113",
+      "site": "eham",
+      "title": "ICOM IC 490A with Rigblaster",
+      "price": 150.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "IC-490A (70cm all-mode) bundled with West Mountain RigBlaster, manuals and cables. 'In working condition. Not beat up never used as mobile.' $150; shipping CONUS 'about 20 to 25' (range, recorded as 0). Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630112",
+      "site": "eham",
+      "title": "FOR SALE: COLLINS KWM-2A STATION",
+      "price": 950.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "SK estate station: KWM-2A ('Field Conversion' version of KWM-2, Ser #47) + 516F2 power supply & speaker + original manual. 'Fully Operational', excellent cosmetics, 100W+ all bands. $950 OBO plus shipping (amount not stated). Posted 2026-12-22.",
+      "work_flag": "Only issue is a weak CW Sidetone comes on in CW",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630111",
+      "site": "eham",
+      "title": "Elecraft KAT3A ntenna Tuner K3 K3S - updated",
+      "price": 419.99,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "Elecraft KAT3A internal auto tuner for K3/K3S with manual, 'Pulled from a working K3S'. $419.99 delivered; $30 less if buyer sends a KANT3 board. Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630110",
+      "site": "eham",
+      "title": "YAESU FT 857-D LIKE NEW",
+      "price": 925.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "Lightly used FT-857D, not modified, cover only opened to install TCXO high-stability module; YSK-857 separation kit included. $925 shipped CONUS. No photo posted (seller offers by email). Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630107",
+      "site": "eham",
+      "title": "Yaesu FT-500D",
+      "price": 495.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "Listing text only 'Yaesu FT-500D / VGC - $495 +s/i'. Model name as written; likely the FTM-500D but not stated, so identity uncertain. Shipping/insurance extra (not stated). Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630106",
+      "site": "eham",
+      "title": "ICOM IC-706 mkllg",
+      "price": 650.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "IC-706MKIIG, very good condition, light usage, smoke-free; box, manual, hand mic & DC cable. $650 + s/i (not stated). Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630104",
+      "site": "eham",
+      "title": "Yaesu FT-ONE",
+      "price": 795.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "Vintage FT-ONE with YM-38 desk mic, operating + technical manuals, service extender kit, AC cord, 12V plug. 'Cosmetically amazing'. No optional FM board. $795 OBO, includes shipping CONUS. Posted 2026-12-22.",
+      "work_flag": "Did very limited testing - receives and transmits. Both meters appear to need new bulbs.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630103",
+      "site": "eham",
+      "title": "Elecraft K3S/100 TRANSCEIVER  # 11180 WOW !",
+      "price": 2699.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "K3S/100 #11180: KPA3A 100W, 2.8 SSB filter, 400 CW filter, TCXO, KSYN3A, KIO3B, KXV3B; power cord and manual. No ATU listed. $2699 delivered. Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630102",
+      "site": "eham",
+      "title": "Elecraft K3/100  TRANSCEIVER # 3092",
+      "price": 1395.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "K3/100 #3092 with tuner, 2.7 SSB filter, KIO3, KXV3, firmware 5.67, power cord. 'Works as it should', 'Good condition'. $1395 delivered ($300 less without tuner). Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630101",
+      "site": "eham",
+      "title": "Elecraft K3/100  TRANSCEIVER # 4708",
+      "price": 1399.0,
+      "shipping": 0.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "K3/100 #4708 with tuner, 2.7 SSB filter, KIO3, KXV3, TCXO, firmware 5.67, power cord. 'Works as it should', 'Good condition'. $1399 delivered ($300 less without tuner). Posted 2026-12-22.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
