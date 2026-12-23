@@ -1,0 +1,47 @@
+{
+  "model": "Collins KWM-2A",
+  "slug": "collins-kwm-2a",
+  "searched_at": "2026-12-23T05:55:40-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger had COLLINS KWM-2A (median 849.0, count 5, date 2026-12-04) but it was NOT used: trigger is a 'Field Conversion' KWM-2 (Ser #47) converted to KWM-2A, so model identity is not certain — eBay sold search run instead; these KWM-2A comps carry the same identity caveat. Trigger is also a station bundle (KWM-2A + 516F2 power supply + speaker + manual), $950 OBO plus unstated shipping. eBay page 1 (no 'fewer words' section): 3 kept, thin. dropped 1 best-offer-accepted (Oct 16 RE KWM-2A + 516F-2 + LC-1, shown $1,499.95). dropped 12 parts-only (eBay 'Parts Only' label and/or AS-IS / for parts or repair titles, $340-$500, incl. one 'Tested Working' unit labelled Parts Only at $499). Excluded accessories/manuals/crystals/PM-2 and MP-1 supplies. OUTLIER: $999.99 (Dec 8, with PM-2) vs ~$665 for the other two. Two of three kept comps include a power supply (extras_included).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630112",
+    "site": "eham",
+    "ask": 950.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 999.99,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880187704812",
+      "source": "ebay",
+      "notes": "OUTLIER: $999.99 vs ~$665 median of the other two kept comps (above 1.5x). Title: 'VTG from FCC Collins KWM-2A Winged Emblem HF Transceiver PM-2 SN 15683' — includes PM-2 power supply. Fixed price. Shipping +$68.54.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 480.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377700160174",
+      "source": "ebay",
+      "notes": "Title: 'Collins KWM-2A Amateur HF transceiver and power supply' — includes power supply. Fixed price. Shipping +$60.00.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 849.99,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840089349061",
+      "source": "ebay",
+      "notes": "Title: 'Vintage Collins KWM-2A HAM Radio Transceiver (Round Emblem)'. Fixed price. Shipping +$49.99.",
+      "flags": []
+    }
+  ]
+}
