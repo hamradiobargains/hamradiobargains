@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-23",
+  "ran_at": "2026-12-23T17:52:40-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, page 1 (60/page) only. Window: since previous ebay drop ran_at 2026-12-22T17:58:38-05:00. Signed in as Leo, no challenges. 8 candidates picked (cap reached), all passed the seller feedback rule, none in dropped-urls.json. Ledger: 2 hits (YAESU FT-857D 2026-11-25 count 24; ICOM IC-V3500 2026-12-01 count 3). Misses -> 6 eBay sold searches: FTM-3200DR (ledger 2026-11-19, >30 days), TS-711A (count 1), IC-2200H (not in ledger), IC-2730 (ledger only has IC-2730A — different model), KAM Plus (ledger 2026-11-13, >30 days), SA-2060 (ledger only has SA-2060A — different model). Not picked (over cap or out of scope): Heathkit HW-8, Atlas 210X w/ 220CS, Icom IC-2100, Yaesu FV-101Z VFO, Adonis AM-308 mic, Yaesu VX-150 pair, Daiichi CX-210 coax switch, Comet CAA-500 analyzer, Kenwood R-1000 and other receivers/SDRs; parts-only units (Kenwood TS-440S, Swan 260, Icom IC-700R, Collins R-390A PTO, Magnum 125); auction-format Icom IC-740 and Yaesu FT-101EX; CB/10m radios; filters, adapters, kits, boards, software.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/880231206982",
+      "site": "ebay",
+      "title": "Yaesu FTM-3200DR 65W 2M VHF C4FM Digital FM Mobile Ham Radio Transceiver Works",
+      "price": 120.0,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Used; seller note: pre-owned in good working condition, minor cosmetic wear, light scratches and scuffs. Returns accepted. Ships from Corona, CA.",
+      "work_flag": "",
+      "seller_feedback": "100% (3169 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840245279056",
+      "site": "ebay",
+      "title": "Kenwood TS-711a 2m VHF All Mode Transceiver Excellent Condition",
+      "price": 325.0,
+      "shipping": 23.34,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Used; title says excellent condition. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns (used radio)",
+      "seller_feedback": "100% (31 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840245203414",
+      "site": "ebay",
+      "title": "Icom IC-2200H 65W 2-Meter FM Mobile – Very Good Condition with HM-133V Mic",
+      "price": 175.0,
+      "shipping": 9.55,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Used; title says very good condition, includes HM-133V mic. Or Best Offer. Seller does not accept returns. Ships from Saint Charles, MO.",
+      "work_flag": "Seller does not accept returns (used radio)",
+      "seller_feedback": "100% (417 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366901303779",
+      "site": "ebay",
+      "title": "Yaesu FT-857D HF 430MHz 100W All Mode Transceiver Mobile Radio Amateur",
+      "price": 966.5,
+      "shipping": 110.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Used. Ships from Japan via SpeedPAK Expedited; listing says import fees included. Returns accepted.",
+      "work_flag": "",
+      "seller_feedback": "100% (259 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366901303241",
+      "site": "ebay",
+      "title": "ICOM IC-2730 20W Dual Band 144/430 MHz Mobile Transceiver Amateur Radio",
+      "price": 418.64,
+      "shipping": 85.0,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Used. Plain IC-2730 (20W, Japanese model per title), not the US IC-2730A. Ships from Japan via SpeedPAK Expedited; import fees included. Returns accepted.",
+      "work_flag": "",
+      "seller_feedback": "100% (259 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237270412473",
+      "site": "ebay",
+      "title": "Icom IC-V3500 144 MHz 65W 2m Amateur FM Mobile Transceiver",
+      "price": 283.99,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Open box; seller note: original packaging, all accessories, item has been tested. Free UPS Ground. 30-day returns, seller pays return shipping.",
+      "work_flag": "",
+      "seller_feedback": "99.9% (88430 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287813978735",
+      "site": "ebay",
+      "title": "Kantronics KAM Plus Terminal Node Controller for Ham Radio Transceiver Desktop",
+      "price": 49.0,
+      "shipping": 7.28,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Used; listing does not say tested. Or Best Offer. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (65 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237270308249",
+      "site": "ebay",
+      "title": "Vtg Heathkit SA-2060 Deluxe HF Antenna Tuner 2KW Roller Inductor Ham Radio",
+      "price": 229.99,
+      "shipping": 26.65,
+      "found_at": "2026-12-23",
+      "condition_notes": "eBay condition Used; seller note: taken from a working environment - limited testing done. Returns accepted. Ships from Guilford, CT.",
+      "work_flag": "limited testing done",
+      "seller_feedback": "99.9% (6914 ratings)"
+    }
+  ]
+}
