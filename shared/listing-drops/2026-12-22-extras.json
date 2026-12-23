@@ -1,0 +1,240 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-22",
+  "ran_at": "2026-12-22T18:46:28-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-22 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-21-extras.json, ran_at 2026-12-21T18:46:33-05:00): 2026-12-22-eham.json (05:57), 2026-12-22-qth.json (14:52, extras list), 2026-12-22-ebay.json (17:58, no extras list; its 'Not picked' list is not an extras list and was not worked). Previous extras drop reported no carry-over and no backlog carry. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm) treated as the ORIGINAL FT-991 per the prompt's ruling, filed under 'Yaesu FT-991' only, placed ahead of the fresh extras (its URL is already in dropped-urls from earlier sweeps, so it is not appended again). Queue (21): 1783910, then 20 QTH extras from the 12-22 qth drop in listed order (1787685, 1787647, 1787665, 1787660, 1787659, 1787692, 1787645, 1787661, 1787644, 1787670, 1787654, 1787693, 1787694, 1787656, 1787655, 1787680, 1787650, 1787639, 1787462, 1787653). eHam extras: none queued; the 12-22 eham drop names KDK FM-2030 (630090) and Leixen VV-898 (630093) as dropped without comp searches because of its cap, but both URLs are already in dropped-urls.json and the notes do not list them under 'Extra plausible candidates not comped', so they were skipped as dedupe (eHam not opened). eBay extras: none. Worked (triaged): 21. Live 20, gone 1 (QTH 1783910: 'no longer in our system'). eHam: not opened. Ledger hits (no search): 4 (Yaesu FT-991 median 776.66 count 5 2026-12-03 for 1783910, ad gone but ledger file written per the prompt; Icom IC-706MKIIG median 600.0 count 32 2026-12-07; Xiegu G90 median 375.0 count 68 2026-12-11; MFJ MFJ-949E median 120.0 count 47 2026-12-03). eBay sold searches used: 15 of 15 (Elecraft K3S 0 kept; Elecraft K3/100 1 kept thin; SteppIR BigIR 0; Yaesu FT-ONE 0; Yaesu FT-2000 3 kept; MFJ-994BRT 2 kept thin; Hallicrafters SR-2000 0; EF Johnson Valiant 0; Q5 Signal 144 transverter 0; Elecraft P3 2 kept thin; Yaesu SP-901 1 kept thin; TIC ring rotor 0 [2 searches: 'TIC ring rotor' and refined 'ring rotor 55G 45G tower']; Baofeng DM-1701 11 kept; Icom IC-03AT 1 kept thin). 18 comp-drop files written: 4 ledger, 7 eBay with kept comps (K3/100, FT-2000, MFJ-994BRT, P3, SP-901, DM-1701, IC-03AT) and 7 eBay with 0 kept (K3S/100, BigIR, FT-ONE, SR-2000, Valiant, Q5 transverter, TIC ring rotor). The FT-991 extra sold search the prompt allowed 'if the cap allows' was not run: the cap of 15 was already used. Skipped for reason: none for missing price or seller rule (all QTH). Cross-posts: none found; same-seller K6RO has six different items (K3S/100 #11180, K3/100 #3092 and #4708, P3 #1368, #1038, #2624, all different serials), seller notes 'I have a matching K3 in another listing'. Outliers: none flagged. Best-offer-accepted sales dropped: K3/100 1, P3 2, SP-901 1, DM-1701 1 plus 1 DM-1701A. Parts-only sets noted in comp files (K3 100W 198772848023 800.00, K3 336821623440 899.95, K3 920054896047 799.45; FT-2000 820382689794 620.00, 840084020159 599.99; Valiant 206559358592 200.00). UNCERTAIN / caveats: 1787685 IC-706MKIIG is a non-working unit (ledger median is for working radios); 1787661 FT-2000 variant and no-internal-PS wording; 1787644 MFJ-994BRT prior warranty repair (diodes replaced); 1787693 Q5 transverter 'Custom Configuration' wording and no part number; 1787694 P3 is a VGA unit but the kept comps do not say VGA; 1787462 bundle vs radio-only comps and 'white screen' wording; 1787680 only comp is a UK seller with +127.71 shipping; 1787639 TIC rotor 'both items' wording (second item not named). Transmit-modification wording in the ads: none seen (the DM-1701 comps with OpenGD77 firmware are flagged 'modified' in the comp file only). Price changes since the drops: none seen. Method: QTH ads opened one at a time in Leo's Chrome (own new tab), fetched/read as document text with about 4 s gaps; eBay sold searches loaded one at a time at 15+ s spacing in Chrome signed in as 'Hi Leo', page 1 only, fewer-words section ignored, no challenge or CAPTCHA seen; no seller contacted. Comp-file searched_at is the file-build time. found_at = 2026-12-22 (source drop date) except 1783910 = 2026-12-14. Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (treated as ORIGINAL Yaesu FT-991 per task ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (QTH: 'The ad number you specified, 1783910, is no longer in our system.'). Last recorded ask $600 firm (named extra from the task prompt; no ad text available this run). comps: ledger hit, slug yaesu-ft-991 (file 2026-12-22-yaesu-ft-991), Yaesu FT-991 median 776.66 count 5 ledger date 2026-12-03 (not FT-991A). The one extra FT-991 sold search was not run: cap of 15 already used.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787685",
+      "site": "qth",
+      "title": "Icom 706Mk2G Won't power up (IC-706MKIIG)",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'Cosmetically it looks almost new. Has the optional ssb and cw filters as well as the UT-102 and UT-106 options. I purchased this with several other pieces of ham equipment and was told it will not power up for some reason. I found it will need a small white ribbon cable that was deteriorated. There may be more, I don't know. 350.00 shipped. Check or money order only.' Seller W6VHK, submitted 12/22/26. comps: ledger hit, slug icom-ic-706mkiig (file 2026-12-22-1854-icom-ic-706mkiig), median 600.0 count 32 ledger date 2026-12-07.",
+      "work_flag": "Won't power up.... 'told it will not power up for some reason. I found it will need a small white ribbon cable that was deteriorated. There may be more, I don't know.'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787647",
+      "site": "qth",
+      "title": "Xiegu G90 w/extras (cooling stand, bhi dual inline DSP filter, CE-19 interface)",
+      "price": 470,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'Have a Xiegu G90 for sale with a cooling stand, a bhi dual inline DSP filter, and a CE-19 interface. $470 for everything, plus shipping' (shipping amount not stated, recorded 0). Seller K9SDO, submitted 12/21/26. comps: ledger hit, slug xiegu-g90 (file 2026-12-22-1854-xiegu-g90), median 375.0 count 68 ledger date 2026-12-11.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787665",
+      "site": "qth",
+      "title": "Elecraft K3S/100 Transceiver #11180 (KPA3A)",
+      "price": 2699,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. '$2699 delivered - check, Zelle, PP FF ok'; 2.8 Upgraded SSB filter, 400 CW filter, TCXO, KSYN3A SYN board, KIO3B USB/Soundcard, KXV3B Preamp I/O, 'Gold pins :) feels like a new radio !', comes with power cord and manual. Seller K6RO, submitted 12/21/26. No tuner listed. comps: slug elecraft-k3s-100 (file 2026-12-22-elecraft-k3s-100), 0 kept (no K3S/100 radio sold on page 1); ledger ELECRAFT K3S/100 count 1 (3595.0, 2026-08-14), thin.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787660",
+      "site": "qth",
+      "title": "Elecraft K3/100 Transceiver #3092 (KPA3, tuner)",
+      "price": 1399,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. '$1399 delivered - check, Zelle, PP FF ok. Serial # 3092. $300 less without the tuner..ask.' 100 W, TUNER, 2.7 SSB filter, KIO3, KXV3, latest firmware 5.67, 'Works as it should. Good condition.', power cord, 'Used it today on CW and SSB.' Local pickup fine. Seller K6RO, submitted 12/21/26. comps: slug elecraft-k3-100 (file 2026-12-22-1854-elecraft-k3-100), 1 kept, median 1650.00, thin (this ad also serves 1787659).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787659",
+      "site": "qth",
+      "title": "Elecraft K3/100 Transceiver #4708 (KPA3, tuner, TCXO)",
+      "price": 1399,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. '$1399 delivered - check, Zelle, PP FF ok. Serial # 4708. $300 less without the tuner..ask.' 100 W, TUNER, 2.7 SSB filter, KIO3, KXV3, TCXO, latest firmware 5.67, 'Works as it should. Good condition.', power cord, 'Used it today on CW and SSB.' Seller K6RO, submitted 12/21/26. Different serial than 1787660 (not a cross-post). comps: slug elecraft-k3-100 (file 2026-12-22-1854-elecraft-k3-100), shared with 1787660, 1 kept, median 1650.00, thin.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787692",
+      "site": "qth",
+      "title": "BigIR Mark IV Vertical Antenna, 40m-6m (with SDA100 controller)",
+      "price": 950,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. '$950 are best offer takes. Can meet for delivery central Florida, or shipping determined based on your location.' Antenna was installed once at remote property that has been sold; includes all items with the New Version SDA100 controller. Seller N4PAL, submitted 12/22/26. comps: slug steppir-bigir-mark-iv (file 2026-12-22-steppir-bigir-mark-iv), 0 kept; ledger STEPPIR SDA100 count 1 (300.0, 2026-09-12) for the controller only.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787645",
+      "site": "qth",
+      "title": "Yaesu FT-ONE",
+      "price": 795,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'Asking $795 - Make an Offer - Includes Shipping - CONUSA Only.' Includes YM-38 dual impedance desk mic, operating manual, technical manual, service extender kit, AC power cord, 12vdc Cinch-Jones power plug. 'Cosmetically amazing for a 40-year-old radio.' Local pickup Boynton Beach FL (discount for pickup); 'Will be professionally packed and shipped. Shipping will be expensive.' 'All Sales FINAL - no returns.' Seller Ken. comps: slug yaesu-ft-one (file 2026-12-22-yaesu-ft-one), 0 kept (only an FT-ONE extender kit accessory sold).",
+      "work_flag": "'Did very limited testing - receives and transmits. Both meters appear to need new bulbs. Does not appear to have the optional FM board.' 'All Sales FINAL - no returns.'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787661",
+      "site": "qth",
+      "title": "Yaesu FT 2000 (100 W, no internal power supply)",
+      "price": 800,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'Nice looking and working Radio. I'm selling it cheap because it does not have the power supply installed as most 100 W units do. It will require a 13.8 V external power supply just like most rigs do. Selling for 700 local Pick Up or 800 shipped. It's not light and will cost more than 100 to ship but I will eat the rest.' Seller KB9QQN, submitted 12/21/26. comps: slug yaesu-ft-2000 (file 2026-12-22-yaesu-ft-2000), 3 kept, median 850.00 (FT-2000D kept separate).",
+      "work_flag": "'does not have the power supply installed as most 100 W units do. It will require a 13.8 V external power supply' (UNCERTAIN whether this counts as needs-work)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787644",
+      "site": "qth",
+      "title": "MFJ-994BRT",
+      "price": 425,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'This tuner is literally new! I purchased it from MFJ in February of 2024. I used it for a month or so ... it struggled to tune properly so I sent it back to MFJ late December of 2024. They repaired it under warranty and shipped it back to me in March of 2025. ... As you can see from the Service form from MFJ they replaced a couple of diodes. I have not used it since it came back from MFJ. $425' Shipping not stated (recorded 0). Seller WA7JJD, submitted 12/21/26. comps: slug mfj-994brt (file 2026-12-22-mfj-994brt), 2 kept, median 361.98, thin.",
+      "work_flag": "'it struggled to tune properly so I sent it back to MFJ ... They repaired it under warranty ... they replaced a couple of diodes. I have not used it since it came back from MFJ.' (prior repair; UNCERTAIN whether needs-work)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787670",
+      "site": "qth",
+      "title": "Hallicrafters SR-2000 Hurricane (hallicrafters sr2000) with power supply",
+      "price": 2500,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'hallicrafters hurrican high power 800 watts mint condition with mint power supply no shipping must pickup on long island ny pictures can be text via cell phone please no tire kikers 2500 is price restored by the best hallicraters mistro'. Seller KB2SN. comps: slug hallicrafters-sr-2000 (file 2026-12-22-hallicrafters-sr-2000), 0 kept (none sold on page 1).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787654",
+      "site": "qth",
+      "title": "EF Johnson Valiant (Valiant I or II not stated)",
+      "price": 335,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'This is a super clean Valiant in excellent operational condition. Come on over, try it out and take it home. More photos provided as needed. Nothing to hide. $335' No shipping offered (recorded 0). Seller KG8LB, submitted 12/21/26. comps: slug ef-johnson-valiant (file 2026-12-22-ef-johnson-valiant), 0 kept (parts-only unit 200.00 and parts/accessories only).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787693",
+      "site": "qth",
+      "title": "Q5 Signal 144MHz 25W Transverter",
+      "price": 425,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'Asking 425 shipped, Zelle (preferred), Venmo, PayPal (you add 3% for the fee). Will only answer buyers replying through qth.com.' 28MHz IF, 25W output, 20dB receive conversion gain, 1.0dB NF typical, PLL synthesized LO, external 10MHz reference connection. Used with a K3S and K4D. Seller K5RHD, submitted 12/22/26. comps: slug q5-signal-144-25w-transverter (file 2026-12-22-q5-signal-144-25w-transverter), 0 kept (Q5 150 W and 23 cm units are different models).",
+      "work_flag": "'Custom Configuration: Split IF (TX/RX), RF out common, PTT-L (ground), Hi TXCO .28ppm, IF drive level -20dBm to 0dBM (can be changed if you are technical enough or send to Q5.' (custom configuration, UNCERTAIN whether needs-work)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787694",
+      "site": "qth",
+      "title": "Elecraft P3 Panadapter #1368 LOADED (VGA SVGA, transmit monitor, 2 kW coupler)",
+      "price": 999,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. '$999 delivered - check, Zelle, PP FF ok. Comes with manuals and cables for a k3. Comes with a 2kw coupler. This is a very nice P3.' Seller K6RO, submitted 12/22/26; 'I have a matching K3 in another listing.' comps: slug elecraft-p3 (file 2026-12-22-1854-elecraft-p3), 2 kept, median 547.00, thin (comps are not stated as VGA units).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787656",
+      "site": "qth",
+      "title": "Elecraft P3 Panadapter #1038",
+      "price": 478,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. '$478 delivered - check, Zelle, PP FF ok' 'Works great w/ cables for std k3'; no VGA (seller says the other P3 has VGA). Seller K6RO, submitted 12/22/26. comps: slug elecraft-p3 (file 2026-12-22-1854-elecraft-p3), shared, 2 kept, median 547.00, thin.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787655",
+      "site": "qth",
+      "title": "Elecraft P3 Panadapter #2624",
+      "price": 479,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. '$479 delivered - check, Zelle, PP FF ok' 'Works great w/ cables for std k3'; no VGA. Seller K6RO, submitted 12/22/26. Different serial than 1787656 (not a cross-post). comps: slug elecraft-p3 (file 2026-12-22-1854-elecraft-p3), shared, 2 kept, median 547.00, thin.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787680",
+      "site": "qth",
+      "title": "Yaesu SP-901 Speaker",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'Excellent condition and sounds like brand new. Includes cable. $75 shipped insured to you via UPS.' Seller K4PX, submitted 12/22/26. comps: slug yaesu-sp-901 (file 2026-12-22-yaesu-sp-901), 1 kept, median 191.57 (UK seller, +127.71 shipping), thin; SP-901P (phone patch) kept separate.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787650",
+      "site": "qth",
+      "title": "MFJ 949E Deluxe Versa Tuner II",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'Works fine. Has 12V prewired LED for meter backlight. 30-300 watt; Peak/Avg circuit. Does NOT include 12V adapter. ... works as it should.' $100 check (ships when check clears), cash if pickup, local pickup in Canton MI; shipping amount not stated (recorded 0). Seller N8TLO, submitted 12/21/26. comps: ledger hit, slug mfj-mfj-949e (file 2026-12-22-mfj-mfj-949e), median 120.0 count 47 ledger date 2026-12-03.",
+      "work_flag": "'Has some cosmetic issues around meter and front panel but works as it should.'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787639",
+      "site": "qth",
+      "title": "TIC Ring Rotor 45/55G (missing motor)",
+      "price": 160,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'I have TIC Ring rotor for sale that will work for 55/45 G tower, it is missing a motor but you should be able to get one easily, I am asking 160.00 for it, both items are pickup only at 47387 east central Indiana.' Seller NT9J. comps: slug tic-ring-rotor-45-55g (file 2026-12-22-tic-ring-rotor-45-55g), 0 kept (2 searches: no ring rotor sold).",
+      "work_flag": "'it is missing a motor but you should be able to get one easily'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787462",
+      "site": "qth",
+      "title": "Baofeng 1701 DMR and Pi Star (radio, battery eliminator, Raspberry Pi Pi-Star)",
+      "price": 90,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live (QTH shows 'Last Edited on 12/22/26', submitted 12/19/26). 'Here is a complete setup with a Baofeng 1701 DMR,144 and 435 MHZ radio with a battery Eliminator. It comes with all items from factory Plus a Raspberry PI-Star. It is only two months old like new 90.00 ship to you. The hold setup cost over 150.00. Sorry about the white screen on the radio it is actually blue with the DMR screen.' Seller N5TP. comps: slug baofeng-dm-1701 (file 2026-12-22-baofeng-dm-1701), 11 kept, median 63.13 (radio-only; ad is a bundle).",
+      "work_flag": "'Sorry about the white screen on the radio it is actually blue with the DMR screen.' (UNCERTAIN: display colour/screen wording)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787653",
+      "site": "qth",
+      "title": "ICOM IC-03AT 220MHZ HT",
+      "price": 35,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. 'FOR SALE: ICOM IC-03AT 220MHZ HT. Needs battery and antenna Comes with icom microphone and drop in charger. $35.00 plus shipping. Postal money order or ZELLE only.' Shipping amount not stated (recorded 0). Seller W3ID. comps: slug icom-ic-03at (file 2026-12-22-icom-ic-03at), 1 kept, median 60.00, thin.",
+      "work_flag": "'Needs battery and antenna'",
+      "seller_feedback": ""
+    }
+  ]
+}
