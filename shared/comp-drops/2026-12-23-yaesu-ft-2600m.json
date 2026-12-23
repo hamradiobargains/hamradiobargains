@@ -1,0 +1,34 @@
+{
+  "model": "Yaesu FT-2600M",
+  "slug": "yaesu-ft-2600m",
+  "searched_at": "2026-12-23T18:53:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ft-2600m', page 1 (21 rows, mostly microphones/cables/accessories, excluded). Kept 2 (thin), median 73.50. Best-offer-accepted dropped: 2 (both also parts-only: 267821711000 88.75 +14.99 'Untested As-Is' 2026-10-26; 800898239750 50.00 +9.49 'Untested With Mic As-Is' 2026-11-10). Parts-only: those same 2 item numbers/prices. 0 Read Description.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787751",
+    "site": "qth",
+    "ask": 195,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 99.99,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407322018137",
+      "source": "ebay",
+      "notes": "fixed price; seller ham_stuff; shipping shown +24.13",
+      "flags": []
+    },
+    {
+      "price": 47,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267789378573",
+      "source": "ebay",
+      "notes": "auction, 13 bids; Used; shipping shown +24.80",
+      "flags": []
+    }
+  ]
+}
