@@ -1,0 +1,27 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-22T18:50:44-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Elecraft K3/100' (sold+completed, page 1, 120/page): 1 kept, thin. Also serves QTH 1787659 (https://swap.qth.com/view_ad.php?counter=1787659, K3/100 #4708, $1399 delivered). Dropped: 1 best-offer-accepted K3/100 (327448594086, #7538, 1199.00, Nov 16). Parts/untested/for-repair set (not comps): 198772848023 (800.00, 'Elecraft K3 100W ... has problems, sold for repair', Nov 5), 336821623440 (899.95, K3 'Untested As Is', Sep 30), 920054896047 (799.45, K3 HF/50MHz 'Untested For Parts or Repair', Best offer accepted, Nov 9); 3 total, 1 of them also BOA. Excluded as not stated /100 (identity unclear, K3 could be /10 or /100) and several BOA: 206731146889 (K3, 1040.00, BOA), 137922613768 (K3 Loaded, 1775.00, BOA), 168829467500 (K3 w/ KFL3A-250, 1270.00 BIN), 900054140734 (K3 w/ P3 & SP3 bundle, 1795.00). K2/100 results ignored (different radio). Ledger ELECRAFT K3/100 (latest 2026-11-09, count 16, median 1199.49) was older than 30 days so this search was run; this single page-1 result is thin. Same-day note: an earlier comp file for this model exists from the 05:57 eHam run (shared/comp-drops/2026-12-22-elecraft-k3-100.json) with the same kept comps.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787660",
+    "site": "qth",
+    "ask": 1399,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1650,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "notes": "Elecraft K3/100 #3924 100 Watt LOADED, or Best Offer (not marked accepted); shipping +80.00 delivery; seller hc2sa",
+      "flags": [
+        "option_installed"
+      ],
+      "source": "ebay"
+    }
+  ]
+}
