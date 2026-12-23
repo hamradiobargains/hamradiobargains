@@ -1,0 +1,34 @@
+{
+  "model": "Icom IC-2200H",
+  "slug": "icom-ic-2200h",
+  "searched_at": "2026-12-23T17:58:40-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only; 2 kept comps — thin. dropped 5 best-offer-accepted; dropped 2 parts-only. OUTLIERS flagged: 820375505589 $180.00 (others' median $99.00). Kept-price median $139.50 (for reference only, no fee haircut, no shipping). best-offer-accepted dropped: 840214795237 and 860221626495 ($149.99 each, same title), 407264797517 ($150, bundled with Uniden UM380), 960077537238 ($79.99, also parts-only/untested as-is), 960038854667 ($39.99, also parts or repair) — the last two counted once, as best-offer-accepted. Parts-only dropped: 168759676696 ($39.99, Parts Only, untested) and 128103438416 ($125.99, title 'Untested SOLD AS' — truncated as-is wording, left out as in doubt). Left out: coil-bound manual 295587275849.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840245203414",
+    "site": "ebay",
+    "ask": 175.0,
+    "shipping": 9.55
+  },
+  "comps": [
+    {
+      "price": 180.0,
+      "sold_date": "2026-11-26",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/820375505589",
+      "source": "ebay",
+      "notes": "OUTLIER: $180.00 vs median $99.00 for the rest. Buy It Now; with HM-133V mic, title says opened box; shipping $8.30",
+      "flags": []
+    },
+    {
+      "price": 99.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307268833683",
+      "source": "ebay",
+      "notes": "Buy It Now; with HM-133V; shipping $8.95",
+      "flags": []
+    }
+  ]
+}
