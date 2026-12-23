@@ -1,0 +1,55 @@
+{
+  "model": "Kenwood TS-711A",
+  "slug": "kenwood-ts-711a",
+  "searched_at": "2026-12-23T17:58:40-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only; 4 kept comps. dropped 0 best-offer-accepted; dropped 1 parts-only. OUTLIERS flagged: 840132479618 $475.00 (others' median $274.42). Kept-price median $337.21 (for reference only, no fee haircut, no shipping). parts-only dropped: 128119443755 ($129.50, 8 bids). Left out: two memory-backup battery accessories (134345485476, 165952622249) and two sales titled TS-711 without the A (137922383393 $230, 128137873094 $266.15 Japan) — TS-711 is not TS-711A.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840245279056",
+    "site": "ebay",
+    "ask": 325.0,
+    "shipping": 23.34
+  },
+  "comps": [
+    {
+      "price": 250.0,
+      "sold_date": "2026-12-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407435622530",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer; shipping $48.69",
+      "flags": []
+    },
+    {
+      "price": 400.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287734363119",
+      "source": "ebay",
+      "notes": "Buy It Now; includes SP-430 speaker, MC-60 desk mic and tone board per title; shipping $44.99",
+      "flags": [
+        "extras_included",
+        "option_installed"
+      ]
+    },
+    {
+      "price": 475.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840132479618",
+      "source": "ebay",
+      "notes": "OUTLIER: $475.00 vs median $274.42 for the rest. fixed price or Best Offer; free shipping",
+      "flags": []
+    },
+    {
+      "price": 274.42,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/177835545221",
+      "source": "ebay",
+      "notes": "fixed price or Best Offer; title says tested working; shipping $58.74",
+      "flags": []
+    }
+  ]
+}
