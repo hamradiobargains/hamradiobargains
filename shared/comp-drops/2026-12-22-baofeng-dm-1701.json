@@ -1,0 +1,128 @@
+{
+  "model": "Baofeng DM-1701",
+  "slug": "baofeng-dm-1701",
+  "searched_at": "2026-12-22T18:53:54-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Baofeng DM-1701' (sold+completed, page 1): 11 kept, median 63.13 (solid, wide spread 35.00-90.67; many are new/import units, several include extras or custom firmware). Ad is a BUNDLE: Baofeng '1701' DMR 144/435 MHz HT (model suffix not stated; compared as DM-1701) with battery eliminator and a Raspberry Pi running Pi-Star hotspot, ~2 months old, $90 shipped ('whole setup cost over 150.00'), so the radio-only comps understate the bundle. Dropped: 1 best-offer-accepted DM-1701 (116122798519, 78.00, May 19) and 1 BOA DM-1701A (188935869270, 59.99, Oct 2). DM-1701A is kept as a separate model: 189034260158 (59.99 orBO, Oct 6, 'Tactical Kit New Sealed') not used. Where eBay showed two prices (current plus struck-through original) the first/current price is recorded and the other noted. 0 parts-only, 0 'Read Description' sales. Outliers: none.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787462",
+    "site": "qth",
+    "ask": 90,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 35,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237236645550",
+      "notes": "Baofeng DM-1701 w/ Radiofoundary firmware, or Best Offer (not marked accepted); shipping +7.28",
+      "flags": [
+        "modified"
+      ],
+      "source": "ebay"
+    },
+    {
+      "price": 74.99,
+      "sold_date": "2026-12-06",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/840191411997",
+      "notes": "DM-1701 DMR Dual Band 5W Tier II HT, or Best Offer (not marked accepted); shipping +6.85; free returns",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 87.99,
+      "sold_date": "2026-12-04",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/205639631052",
+      "notes": "NEW BaoFeng DM-1701 5W OpenGD77 DMR, or Best Offer (not marked accepted); free delivery, includes import fees, located in China",
+      "flags": [
+        "modified"
+      ],
+      "source": "ebay"
+    },
+    {
+      "price": 87.99,
+      "sold_date": "2026-12-03",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/406950293326",
+      "notes": "Baofeng DM-1701 DMR Tier II HT, Buy It Now; eBay also showed 137.69 (struck) and 79.19 with coupon; free delivery",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 44.99,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366716064001",
+      "notes": "Baofeng DMR DM-1701 with charger, 2 batteries, Diamond antenna; Buy It Now; shipping +4.99",
+      "flags": [
+        "extras_included"
+      ],
+      "source": "ebay"
+    },
+    {
+      "price": 39.99,
+      "sold_date": "2026-11-05",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/168816338533",
+      "notes": "Baofeng DM-1701 dual band digital mobile radio, 'Box Issues see Descript'; or Best Offer (not marked accepted); shipping +8.65",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 39.99,
+      "sold_date": "2026-10-25",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/168801520504",
+      "notes": "Baofeng DM-1701, 'Box Issues see Descript'; or Best Offer (not marked accepted); shipping +8.65",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 90.67,
+      "sold_date": "2026-10-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/397484370857",
+      "notes": "Baofeng DM-1701 5W DMR dual band, or Best Offer (not marked accepted); shipping +3.82; located in China",
+      "flags": [],
+      "source": "ebay"
+    },
+    {
+      "price": 63.13,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188968311649",
+      "notes": "Baofeng DM-1701 OpenGD77, or Best Offer (not marked accepted); shipping +85.60; located in Germany",
+      "flags": [
+        "modified"
+      ],
+      "source": "ebay"
+    },
+    {
+      "price": 59.27,
+      "sold_date": "2026-11-20",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/128192913429",
+      "notes": "DM-1701 DMR/Analog two way radios with earpiece (eBay also showed 65.86 struck); Buy It Now; shipping +7.99",
+      "flags": [
+        "extras_included"
+      ],
+      "source": "ebay"
+    },
+    {
+      "price": 89.27,
+      "sold_date": "2026-12-16",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/357132156379",
+      "notes": "DM-1701 DMR Open GD77 + programming cable (eBay also showed 93.97 struck); Buy It Now; shipping +15.00; includes import fees, located in China",
+      "flags": [
+        "modified",
+        "extras_included"
+      ],
+      "source": "ebay"
+    }
+  ]
+}
