@@ -1,0 +1,36 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-23T18:53:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Named extra QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991 per the task prompt's ruling; ad no longer in QTH system when opened. The prompt asks for one FT-991 sold search when the ad is gone and the cap allows, so it was run instead of using the ledger hit (ledger YAESU FT-991 was median 776.66, count 5, 2026-12-03, possibly mixed with A-suffix sales). Search 'yaesu ft-991 -ft-991a -991a', page 1 (72 rows, accessories excluded). Kept 2 (thin), median 883.33. Left out: 318849980696 'FT-991M' 900.00 +25.22 2026-11-20 (identity unclear, not FT-991A figures either way); 327517692396 FT-991 'LCD S...' 217.20 best offer accepted (dropped, not a full unit sale). No FT-991A figures used. Filed under Yaesu FT-991 only.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 990,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "title: YAESU FT-991 HF/50/144/430MHz All Mode, with manuals; fixed price; title shows no A suffix; shipping shown +39.99",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "auction, 25 bids; same title style as above, no A suffix; shipping shown +139.86",
+      "flags": []
+    }
+  ]
+}
