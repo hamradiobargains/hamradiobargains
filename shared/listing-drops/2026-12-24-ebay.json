@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-24",
+  "ran_at": "2026-12-24T17:57:14-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, pages 1-2 (60/page). Window: since previous ebay drop ran_at 2026-12-23T17:52:40-05:00. Signed in as Leo, no challenges. 8 candidates picked (cap reached), all passed the seller feedback rule, none in dropped-urls.json. Ledger: 4 hits (ICOM IC-7300 2026-12-13 count 66; ELECRAFT KPA500 2026-11-25 count 15; ICOM ID-5100A 2026-12-06 count 17; YAESU FT-900 2026-12-04 count 6). Misses -> 4 eBay sold searches: IC-275H (ledger count 1, 2026-08-22), MC-90 (ledger 2026-11-05, >30 days), FT-8900 (ledger only has FT-8900R — Japan-market FT-8900 treated as different model), IC-731 (not in ledger). Not picked (over cap or out of scope): Yaesu FT-857D ($930, ledger would hit), Yaesu FT-90, FT-70DR, FT-817ND bundle, Kenwood SP-950 speaker, Realistic HTX-404, TYT MD-9600/TH-9800, Heathkit HW-32A/HW-12A, W2IHY EQ, SharkRF openSPOT3, MFJ-259/259B analyzers, AOR AR8600 and other receivers; parts-only units (Elecraft KAT500, Icom IC-7300 #117580086575, Yaesu FT-1000MP, FT-4600, FRG-8800, Comet CAT-10, Daiwa switches); CB/10m radios and linears; commercial radios; accessories, covers, cables, kits.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/117580900998",
+      "site": "ebay",
+      "title": "Icom IC-7300 HF/50MHz All Mode Transceiver Excellent Working Condition",
+      "price": 650.0,
+      "shipping": 46.0,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used, or Best Offer. Estate unit; seller says tested by a local ham, everything works, full output, light marks on case. Comes with power cord; base microphone NOT included.",
+      "work_flag": "I don't have the base microphone (missing mic)",
+      "seller_feedback": "100% (1519 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/327524813012",
+      "site": "ebay",
+      "title": "Elecraft KPA500 500W HF/6M Linear Amplifier Ham Radio – # 5004 - Nice",
+      "price": 3199.0,
+      "shipping": 112.2,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used, or Best Offer. Seller: 'Very Nice', puts out over 500 W, set for 110 V with 110 V cord.",
+      "work_flag": "",
+      "seller_feedback": "100% (2163 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960347413074",
+      "site": "ebay",
+      "title": "ICOM ID-5100A 2m/70cm, 50 Watt Mobile Transceiver BIN $395 SHIPPED",
+      "price": 395.0,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used. Seller: very nice condition, everything works; includes mic, DC power cord, mobile mount. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (4982 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860262412630",
+      "site": "ebay",
+      "title": "Icom IC-275H 144MHz All-Mode VHF Ham Radio Transceiver w/ Icom Desk Mic",
+      "price": 599.0,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used, or Best Offer, free shipping. Bench-tested FM TX/RX by technician; all-mode receive checked. Very clean cosmetics, scuffs underneath, slightly rusted stand. Includes Icom desk mic.",
+      "work_flag": "SSB/CW transmit has not been separately bench-tested",
+      "seller_feedback": "100% (187 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/117580578692",
+      "site": "ebay",
+      "title": "Yaesu FT-900 HF Ham Radio Transceiver Built in Tuner + YSK-900 Separation Kit",
+      "price": 485.0,
+      "shipping": 20.57,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used. Seller: tested and working, VCO realignment done, new mic cable; includes original manuals, DC power cord, YSK-900 separation kit. Built-in tuner.",
+      "work_flag": "",
+      "seller_feedback": "100% (9331 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960347408752",
+      "site": "ebay",
+      "title": "Top of the line Kenwood MC-90 Desk Microphone BIN $225 SHIPPED",
+      "price": 225.0,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used. Seller: excellent used condition and fully functional in all respects. Free shipping.",
+      "work_flag": "",
+      "seller_feedback": "100% (4982 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/880233214693",
+      "site": "ebay",
+      "title": "STANDARD YAESU FT-8900 Quad Band FM Mobile Transceiver 29/50/144/430MHz Tested",
+      "price": 429.0,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used, or Best Offer, free shipping from Japan. Japan-market 'Standard' FT-8900 (not the US FT-8900R). Seller: tested, serviced, working on all four bands (29 MHz approx. 20W).",
+      "work_flag": "",
+      "seller_feedback": "99.6% (790 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/206788342567",
+      "site": "ebay",
+      "title": "ICOM IC-731 HF All Band Transceiver General Coverage Receiver 100W",
+      "price": 280.0,
+      "shipping": 35.73,
+      "found_at": "2026-12-24",
+      "condition_notes": "Used, or Best Offer, ships from Japan. Seller grade D 'Good - Just fine'; 100W version; display backlight upgraded to LED; signs of use; includes DC cord.",
+      "work_flag": "slight drop in power specifically in the 29MHz band",
+      "seller_feedback": "99.4% (8224 ratings)"
+    }
+  ]
+}
