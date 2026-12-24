@@ -1,23 +1,29 @@
 {
- "date": "2026-12-24",
- "entries": [
-  {
-   "likely_model": "Icom IC-475",
-   "note": "Filed by Archie at Leo's direction, Dec 24, 2026: queued at the FRONT of the price-check queue (missed searches go first). Visitor searched 'icom ic-475' this morning (Formspark, 6:54 AM) and got no result \u2014 the book has no IC-475 entry at all. Leo's decision Dec 24: queue both blanks (this one and the Alinco DX-SR9T) for first-sales hunts. The IC-475 is the late-1980s 430 MHz all-mode: IC-475A at 25W, IC-475H at 75W \u2014 hunt first recorded sales for either variant.",
-   "priority": "front_of_queue",
-   "searched_at": "2026-12-24T06:54:00-05:00",
-   "term": "icom ic-475"
-  },
-  {
-   "likely_model": "Alinco DX-SR9T",
-   "note": "RE-QUEUED at the FRONT of the price-check queue on Leo's explicit decision, Dec 24, 2026 \u2014 deliberate re-queue; the standing dedupe against the previous 6 days (this term sits in 2026-12-21-missed-search.json) is waived by Leo for this one. Leo identified 'sr9t' on Dec 23 as the Alinco DX-SR9T \u2014 work THAT radio. Zero book sales so far; hunt first recorded sales.",
-   "priority": "front_of_queue",
-   "result": "3 history sales deposited from Leo's own eHam/QRZ screenshot hunt (Dec 24, 2026): eHam $350 shipped (2019-05-17, KF3Z), eHam $425 shipped (2017-01-18, KF3Z), QRZ $450 shipped (2021-01-19, AA2RG, radio + auto tuner set, flagged outlier so it never feeds a figure). All pre-window, so no fair value yet; checker now answers with price history from the 2 kept sales ($350-$425).",
-   "searched_at": "2026-12-21T12:57:52-05:00",
-   "status": "worked",
-   "term": "sr9t",
-   "worked_at": "2026-12-24"
-  }
- ],
- "source": "missed_search"
+  "date": "2026-12-24",
+  "entries": [
+    {
+      "likely_model": "Icom IC-475",
+      "note": "Filed by Archie at Leo's direction, Dec 24, 2026: queued at the FRONT of the price-check queue (missed searches go first). Visitor searched 'icom ic-475' this morning (Formspark, 6:54 AM) and got no result \u2014 the book has no IC-475 entry at all. Leo's decision Dec 24: queue both blanks (this one and the Alinco DX-SR9T) for first-sales hunts. The IC-475 is the late-1980s 430 MHz all-mode: IC-475A at 25W, IC-475H at 75W \u2014 hunt first recorded sales for either variant.",
+      "priority": "front_of_queue",
+      "searched_at": "2026-12-24T06:54:00-05:00",
+      "term": "icom ic-475"
+    },
+    {
+      "likely_model": "Alinco DX-SR9T",
+      "note": "RE-QUEUED at the FRONT of the price-check queue on Leo's explicit decision, Dec 24, 2026 \u2014 deliberate re-queue; the standing dedupe against the previous 6 days (this term sits in 2026-12-21-missed-search.json) is waived by Leo for this one. Leo identified 'sr9t' on Dec 23 as the Alinco DX-SR9T \u2014 work THAT radio. Zero book sales so far; hunt first recorded sales.",
+      "priority": "front_of_queue",
+      "result": "3 history sales deposited from Leo's own eHam/QRZ screenshot hunt (Dec 24, 2026): eHam $350 shipped (2019-05-17, KF3Z), eHam $425 shipped (2017-01-18, KF3Z), QRZ $450 shipped (2021-01-19, AA2RG, radio + auto tuner set, flagged outlier so it never feeds a figure). All pre-window, so no fair value yet; checker now answers with price history from the 2 kept sales ($350-$425).",
+      "searched_at": "2026-12-21T12:57:52-05:00",
+      "status": "worked",
+      "term": "sr9t",
+      "worked_at": "2026-12-24"
+    },
+    {
+      "term": "heathkit im-4100",
+      "searched_at": "2026-12-24T15:53:01-05:00",
+      "priority": "front_of_queue",
+      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result."
+    }
+  ],
+  "source": "missed_search"
 }
