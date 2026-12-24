@@ -1,0 +1,20 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-24",
+  "ran_at": "2026-12-24T06:43:59-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-24 (morning), run by hand from the stored task prompt. Window: drops with ran_at after previous extras drop 2026-12-23-extras.json (2026-12-23T18:46:24-05:00): 2026-12-24-eham.json (05:53, stopped: Chrome showed signed in to eHam, no listings) and 2026-12-24-0640-eham.json (06:40, zero candidates, no extras list). Today's QTH (14:52) and eBay (17:52) deal runs have not run yet. Previous extras drop reported no carry-over and no backlog carry. Fresh extras queued: 0. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only. Its URL is already in dropped-urls (worked in the 2026-12-23 extras run), so it is not appended again. Queued 1, triaged 1. Ad is gone ('The ad number you specified, 1783910, is no longer in our system'); per the prompt one FT-991 sold search was run (cap allowed): yaesu-ft-991, 2 kept, median 883.33 (thin; same two sales as the 2026-12-23 file; 1 best-offer-accepted LCD-screen listing dropped, FT-991M left out). Ledger hits: 0. eBay sold searches used: 1 of 15. Gone: 1. Skipped: 0. Cross-posts: none. eHam: not opened. eBay signed in as Leo, no challenge or CAPTCHA seen; QTH ad opened once at human pace, no seller contacted. Outliers: none. Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\"",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (QTH: 'The ad number you specified, 1783910, is no longer in our system'). Last recorded wording: Yaesu \"991\", $600 firm; treated as ORIGINAL FT-991 per the task prompt's ruling. comps: yaesu-ft-991, 2 kept, median 883.33 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
