@@ -1,0 +1,81 @@
+{
+  "model": "Kenwood MC-90",
+  "slug": "kenwood-mc-90",
+  "searched_at": "2026-12-24T17:57:14-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "7 kept comps from page 1 of eBay sold search 'kenwood mc-90'. dropped 2 best-offer-accepted (Oct 30 $275.00, Oct 29 $225.00). dropped 0 parts-only. Excluded non-unit results: mic holders, 8-pin cables, a copied manual. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/960347408752",
+    "site": "ebay",
+    "ask": 225.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 227.13,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned; title says Working",
+      "url": "https://www.ebay.com/itm/397510404394",
+      "source": "ebay",
+      "notes": "Kenwood Trio MC-90, ships from Japan; listed at $339.00 or Best Offer (not marked best offer accepted); +$44.00 delivery incl. import fees",
+      "flags": []
+    },
+    {
+      "price": 170.0,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840176915867",
+      "source": "ebay",
+      "notes": "or Best Offer listing (not marked best offer accepted); +$10.63 shipping",
+      "flags": []
+    },
+    {
+      "price": 106.5,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned; title says Very Nice Condition",
+      "url": "https://www.ebay.com/itm/227620653345",
+      "source": "ebay",
+      "notes": "auction, 6 bids; +$10.42 shipping",
+      "flags": []
+    },
+    {
+      "price": 124.99,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned; w/ stand, spare windscreen",
+      "url": "https://www.ebay.com/itm/137939587213",
+      "source": "ebay",
+      "notes": "Buy It Now; +$18.00 shipping; spare windscreen included",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 174.99,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840032885555",
+      "source": "ebay",
+      "notes": "Buy It Now; +$17.87 shipping",
+      "flags": []
+    },
+    {
+      "price": 179.99,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned; title says Excellent Condition",
+      "url": "https://www.ebay.com/itm/158325201477",
+      "source": "ebay",
+      "notes": "or Best Offer listing (not marked best offer accepted); +$25.00 shipping",
+      "flags": []
+    },
+    {
+      "price": 250.0,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237080697429",
+      "source": "ebay",
+      "notes": "Buy It Now; +$25.00 shipping",
+      "flags": []
+    }
+  ]
+}
