@@ -217,7 +217,7 @@ nav.tabs .badge{position:absolute;top:0;right:calc(50% - 21px);background:var(--
 
   <div style="text-align:center;margin:20px 0 2px"><button class="btn ghost shareBtn" type="button" style="padding:10px 20px">Send this app to a ham</button></div>
   <p class="foot">Fair values from recorded sales, gathered and kept by HamRadioBargains.com.<br>Buy right. Sell straight.</p>
-  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 34 · Dec 23, 2026</p>
+  <p class="foot" style="margin-top:6px;font-size:12px;opacity:.75">App version 35 · Dec 24, 2026</p>
 </main>
 
 <nav class="tabs">
@@ -313,8 +313,11 @@ function fixBrandStr(s){
 // for it was worked literally as the PCR100 and closed empty before the
 // iteration was recognized. Explicit map only, keyed on the squashed
 // query containing the iteration; extend it one entry at a time when a
-// missed search proves another.
-var ITERATION_ALIAS = { "100PCR": "ICOM IC-PCR1000" };
+// missed search proves another. Second case (added 2026-12-24, Leo
+// approved): "706MK2G" is the Icom IC-706MKIIG with the Roman numeral
+// II typed as the digit 2; a visitor's missed search that day hit a
+// blank on a model with 32 recorded sales.
+var ITERATION_ALIAS = { "100PCR": "ICOM IC-PCR1000", "706MK2G": "ICOM IC-706MKIIG" };
 function iterationAlias(q){
   var sq = String(q || "").replace(/[^A-Z0-9]/g, "");
   for (var bad in ITERATION_ALIAS) if (sq.indexOf(bad) >= 0) return ITERATION_ALIAS[bad];

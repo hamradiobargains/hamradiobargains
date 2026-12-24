@@ -515,8 +515,11 @@ return w;
 // keyed on the squashed query containing the iteration; extend it one
 // entry at a time when a missed search proves another. The tokenizer's
 // prefix matching happens to land this one today; the alias makes the
-// resolution deliberate rather than accidental.
-const ITERATION_ALIAS = { '100pcr': 'ICOM IC-PCR1000' };
+// resolution deliberate rather than accidental. Second case (added
+// 2026-12-24, Leo approved): "706mk2g" is the Icom IC-706MKIIG with the
+// Roman numeral II typed as the digit 2; a visitor's missed search that
+// day hit a blank on a model with 32 recorded sales.
+const ITERATION_ALIAS = { '100pcr': 'ICOM IC-PCR1000', '706mk2g': 'ICOM IC-706MKIIG' };
 function iterationAlias(kw) {
 const sq = String(kw || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 for (const bad in ITERATION_ALIAS) if (sq.includes(bad)) return ITERATION_ALIAS[bad];
