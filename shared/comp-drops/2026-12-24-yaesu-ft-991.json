@@ -1,0 +1,38 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-24T06:43:59-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Named extra QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991 per the task prompt's ruling; ad no longer in QTH system when opened. Per the prompt, one FT-991 sold search was run because the ad is gone and the cap allows. Search 'yaesu ft-991 -ft-991a -991a', page 1 (about 72 rows, mostly accessories/cables excluded). Kept 2 (thin), median 883.33. Left out: 318849980696 'FT-991M Japan Model' 900.00 +25.22 2026-11-20 (identity unclear, different variant); 327517692396 'FT-991 ... LCD Screen Black' 217.20 +25.12 2026-12-20 (best offer accepted, and a screen part not a full unit; dropped, 1 best-offer-accepted). No FT-991A figures used. Filed under Yaesu FT-991 only. Same result as the 2026-12-23 yaesu-ft-991 comp drop; no new unit sales on page 1.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 990,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "title: YAESU FT-991 HF/50/144/430MHz All Mode Transceiver Whith Manuals; fixed price; title shows no A suffix; shipping shown +39.99",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "title: YAESU FT-991 HF/50/144/430MHz All Mode Transceiver Whith Manuals; auction, 25 bids, final bid; title shows no A suffix; shipping shown +139.86",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
