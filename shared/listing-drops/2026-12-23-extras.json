@@ -1,0 +1,185 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-23",
+  "ran_at": "2026-12-23T18:46:24-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-23 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-22-extras.json, ran_at 2026-12-22T18:46:28-05:00): 2026-12-23-eham.json (05:56), 2026-12-23-qth.json (14:52, extras list), 2026-12-23-ebay.json (17:52, no extras list; its 'Not picked' list is not an extras list and was not worked). Previous extras drop reported no carry-over and no backlog carry. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only; its URL is already in dropped-urls, so it is not appended again. Ad is gone ('no longer in our system'); per the prompt one FT-991 sold search was run (cap allowed) instead of using the ledger hit: yaesu-ft-991, 2 kept, median 883.33 (thin; 'yaesu ft-991 -ft-991a -991a'). Queue (18): 1783910, then 17 QTH extras from the 12-23 qth drop in listed order. Skipped as already in dropped-urls: 1787737 (second/third items FTM-500D / FTM-200D share the dropped 1787737 URL, not opened) and 1787501 (Icom PW-2, marked Pending, already dropped). Worked (triaged): 16 (1783910 plus 15). Live 15, gone 1 (1783910). eHam: not opened; the 12-23 eham drop has no 'Extra plausible candidates not comped' list (its 'No comp work' list names 630117, 630116, 630113, 630111, 630107, 630101/630102 without asks, so none were queued). Ledger hits (no search): 2 (MFJ MFJ-949E median 120.0 count 47 2026-12-03 for 1787748; Palstar AT4K median 629.99 count 3 2026-11-26 for 1787730). eBay sold searches used: 15 of 15 (FLEX-6700 0 kept; Elecraft K4D 0; Tarheel Little Pro-HP 1 kept thin; SGC SG-500 1 kept thin [2 searches: 'sgc sg-500 smartpowercube' returned 0, refined 'sgc sg-500']; Yaesu FT-2600M 2 kept thin; Yaesu VX-6R 17 kept; Heil PR-781 5 kept; Kantronics KT-110 0; OM Power OM4001A 0; Elecraft K3/0 Mini 0; Icom IC-PCR2500 0; WiNRADiO G33DDC 0; Kenwood TS-850S 4 kept; Yaesu FT-991 2 kept). 16 comp-drop files written: 2 ledger, 14 eBay (7 with kept comps, 7 with 0 kept). Skipped for reason: none for missing price (all QTH asks stated). Cross-posts: none confirmed; possible cross-post 1787726 FLEX-6700 vs already-dropped 1787657 and 1787730 AT4K vs already-dropped 1787457 (no serials shown, both kept); same-seller K6RO has 1787714 K4D and 1774144 K3/0 Mini (different items), AG4F has 1787739 and 1787738 (different items). Outliers: Heil PR-781 185052559718 at 299.00 (1.93x the other kept comps). Best-offer-accepted dropped: FLEX-6700 1, SG-500 1, FT-2600M 2 (also parts-only), VX-6R 4 plus 1 parts, Heil 3, TS-850S 1 radio plus 1 board, FT-991 1. Parts-only: FT-2600M 800898239750 50.00 and 267821711000 88.75; VX-6R 147725347515 250.00; TS-850S 336899082767 289.00 and TS 850 AT 237099201840 298.00. UNCERTAIN / caveats: 1787722 SG-500 'has the mod for 24-30 mhz range' (frequency modification wording, may affect transmit; Archie to judge); 1787714 K4D non-working (bad SBC, lightning damage); 1787710 TS-850S is a transverter bundle, plain TS-850S comps not like-for-like; 1787751 FT-2600M sold as-is, mic cable rotted; 1787713 VX-6R needs battery; 1787748 MFJ-949E meter backlight modified and repainted; VX-6R comps include one MARS-mod unit (307323257918, flagged modified) and many import listings; FT-991 comps identity relies on titles without an A suffix; 'FT-991M' sale left out. Transmit-modification wording in ads: only the SG-500 24-30 MHz mod noted above. Price changes since the drops: none seen. Method: QTH ads read one at a time in Leo's Chrome (own new tab) as page text, about 4 s gaps; eBay sold searches loaded one at a time at 15+ s spacing in Chrome signed in as 'Hi Leo', page 1 only, fewer-words section ignored, no challenge or CAPTCHA seen; no seller contacted. Comp-file searched_at is the file-build time. found_at = date of source drop except 1783910 = 2026-12-14. Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (treated as original FT-991 per task prompt ruling), $600 firm",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (QTH: \"The ad number you specified, 1783910, is no longer in our system\"); ask $600 firm from the task prompt, no ad text readable. Named extra added by the task prompt. comps: yaesu-ft-991, 2 kept, median 883.33 (eBay sold search run per prompt; FT-991 only, no FT-991A figures)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787726",
+      "site": "qth",
+      "title": "FlexRadio Flex 6700",
+      "price": 2200,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"I have a excellant Flex 6700 for sale. It has the latest software and also smart sdr Plus installed. it will ship for $2200. It will come with hand mic and flex shipping container.\" $2200 shipped and insured. Seller KB4HL. Possible cross-post of already-dropped 1787657 (no serials shown). comps: flexradio-flex-6700, 0 kept (only sale was best offer accepted)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787714",
+      "site": "qth",
+      "title": "Elecraft K4D Transceiver #383 w/ tuner",
+      "price": 3099,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. Title: \"Elecraft K4D Transceiver - # 383 - Read\". \"$3099 delivered - check, Zelle, PP FF ok. ... K4D Transceiver # 383 with an internal tuner. Previous owner said he had a lightning flash into the USB / Ethernet ports. Screen does not light up. LED's go on as in picture, and you can hear it try to boot up. Elecraft says it has a bad SBC Single board computer. Cost for a new board around $1500 Maybe just a bad chip I have no clue what is on that board. Maybe a radio tech out there can repair it ... If you can fix this, you win. ... Comes with power cord.\" Seller K6RO. comps: elecraft-k4d, 0 kept (only a dust cover)",
+      "work_flag": "Screen does not light up; seller says Elecraft says bad SBC (single board computer); previous owner said lightning flash into the USB / Ethernet ports; \"If you can fix this, you win.\" (non-working, verbatim)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787750",
+      "site": "qth",
+      "title": "Tarheel Little PRO-HP Portable Kit",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"basically new Tarheel Designs Ltiile Pro-Hp Portable Kit. I set it up once in my apartment and it was not a good fit. To much local interference. Will sell for $ 600 shipped to your conus address.\" Pic is factory stock photo. Seller W7USN. comps: tarheel-designs-little-pro-hp, 1 kept (thin), median 565.25",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787722",
+      "site": "qth",
+      "title": "SGC SG-500 SmartPowerCube",
+      "price": 1200,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"Immaculate condition and works great. This one is a late model with the SRF3749 finals and has the mod for 24-30 mhz range. Includes the optional fan kit. 1200.00 plus shipping, local pickup always welcome as well.\" Shipping cost not stated (recorded 0 = unknown). Seller W6VHK. comps: sgc-sg-500, 1 kept (thin), median 2000.00",
+      "work_flag": "\"has the mod for 24-30 mhz range\" (seller wording; frequency-range modification, UNCERTAIN whether transmit-affecting)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787751",
+      "site": "qth",
+      "title": "Yaesu FT-2600M 2-Meter Mobile, NOS open box",
+      "price": 195,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"New (NOS) open box Yaesu FT-2600m ... unused condition ... The hand microphone needs a new cable as the existing one has exposed wiring because of rubber rot and disintegration (a common and well known issue) and is NOT due to any use. ... Sold \"as-is\" and sale final. No warranty is either expressed or implied. No returns or refunds. Sells and ships to USA residents only. $195 + shipping. No offers please.\" Shipping cost not stated (0 = unknown). Seller N7RAK. comps: yaesu-ft-2600m, 2 kept (thin), median 73.50",
+      "work_flag": "Sold \"as-is\" and sale final, no returns or refunds; hand microphone needs a new cable (exposed wiring, rubber rot)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787713",
+      "site": "qth",
+      "title": "Yaesu FT-VX6R tri-band HT",
+      "price": 140,
+      "shipping": 0,
+      "found_at": "2026-12-22",
+      "condition_notes": "live. \"FOR SALE: YEASU FT-VX6R Tri band Submersible HT 2mtr's 440mhz 220mhz. Radio needs new battery, they are easy to find. The radio comes with an extended range antenna, drop in charger and speaker mic. Asking $140. You ship payment, through ZELLE\". Shipping cost not stated (0 = unknown). Seller W3IDX. comps: yaesu-vx-6r, 17 kept, median 225.00",
+      "work_flag": "Radio needs new battery (seller wording)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787748",
+      "site": "qth",
+      "title": "MFJ-949E antenna tuner",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"Selling MFJ antenna tuner. 30 - 300 watt range. Does NOT have 12V adapter. Tuner works fine (no returns). Replaced meter backlight with prewired 12V LED. Has been repainted except for original decals. (some black shade difference notable on front panel). $100. I will pay shipping\". Seller N8TLO. comps: mfj-mfj-949e, ledger hit (median 120.0, count 47, 2026-12-03)",
+      "work_flag": "No returns; replaced meter backlight with prewired 12V LED; repainted except for original decals; does NOT have 12V adapter",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787730",
+      "site": "qth",
+      "title": "Palstar AT4K tuner",
+      "price": 675,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"NO BOX $675 OBO + SHIPPING; DUE TO ITS SIZE, SHIPPING WILL BE PRICEY (seller: a 12LB item in a 20x20x12 box UPS Ground was $107) 20 lbs. PICK UP IN TAMPA, willing to meet 1/2 way up to 50 miles. AD WILL DELETE WHEN SOLD.\" Shipping not quoted (0 = unknown). Seller K4WSB. Possible repost of already-dropped 1787457 (no serials on either). comps: palstar-at4k, ledger hit (median 629.99, count 3, 2026-11-26)",
+      "work_flag": "No box",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787093",
+      "site": "qth",
+      "title": "Heil PR-781 microphone (mic only)",
+      "price": 195,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"bought this PR-781 and never used it ... EDIT: 12/22/2026 ... The HEIL cable was sold today, leaving only the microphone for purchase. ... PR-781 only ... I'm asking $195 (plus shipping). ... No warranties express or implied, and no returns.\" Originally submitted 12/13/26, edited 12/22/26. Shipping not stated (0 = unknown). Seller K3VFO. comps: heil-pr-781, 5 kept, median 169.99 (OUTLIER: 299.00)",
+      "work_flag": "No warranties express or implied, and no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1776453",
+      "site": "qth",
+      "title": "Kantronics KT-110 10 M transceiver",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"10 M SSB/CW transceiver with an RF output of 20 W. ... The radio is used, in good condition, and works but does have one LED burned out on the 2nd digit of the display. Includes mike and DC power cable. Asking $150.00 OBO shipped to USA.\" Submitted 08/14/26, edited 12/23/26. Seller N4ELM. comps: kantronics-kt-110, 0 kept (no results)",
+      "work_flag": "One LED burned out on the 2nd digit of the display (seller wording)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787710",
+      "site": "qth",
+      "title": "Kenwood TS-850S + DEMI transverter + Rigblaster Plus (bundle)",
+      "price": 425,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. Title \"Kenwood TS 850S DEMI xvr Rigblaster +\". \"The Kenwood TS 850S is an IF radio operating on 24 MHZ, on the 144-148 MHZ band. The Downeast Transverter is good up to 25 W out. The Rigblaster Plus with WXJT software will allow you to transmit all the digital modes. Cables and books included. $425, OBO, Buyer to pay shipping.\" Shipping not stated (0 = unknown). Seller K8TQK. comps: kenwood-ts-850s, 4 kept, median 752.50 (plain TS-850S sales, not like-for-like with this transverter bundle)",
+      "work_flag": "TS-850S used as 24 MHz IF rig for a DEMI 144 MHz transverter (seller wording), bundle with Rigblaster Plus",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787715",
+      "site": "qth",
+      "title": "OM Power OM4001A amplifier",
+      "price": 9600,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"Very nice perfect Om4001 A big amplifier with plenty of head room. New set of extra tubes amplifier is in fantastic condition works 100 percent. This is pick up only. southern Indiana ... package deal is a 13,600 package for my price of 9,600 firm price.\" Pickup only. comps: om-power-om4001a, 0 kept (no results)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1774144",
+      "site": "qth",
+      "title": "Elecraft K3/0 Mini Remote Head #8195",
+      "price": 849,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"Super nice - rare! $849 delivered - check, Zelle, PP FF ok. ... Discontinued, and hard to find. Looks Great and works like new. ... Local pickup is also fine.\" Submitted 07/21/26, edited 12/22/26. Seller K6RO. comps: elecraft-k3-0-mini, 0 kept (no results)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787739",
+      "site": "qth",
+      "title": "Icom IC-PCR2500 PC controlled receiver",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"Includes the radio, power supply, USB cable and original CD (CD not shown in pics). The case is beat up (scratched), but the radio works fine. Price does NOT include shipping. Will calculate shipping charge ...\" $400 + shipping (0 = unknown). Seller AG4F. comps: icom-ic-pcr2500, 0 kept (no results)",
+      "work_flag": "Case is beat up (scratched), works fine (seller wording)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787738",
+      "site": "qth",
+      "title": "WiNRADiO G33DDC Excalibur PRO receiver",
+      "price": 950,
+      "shipping": 0,
+      "found_at": "2026-12-23",
+      "condition_notes": "live. \"Works and looks like new. I do not have the original box. Sale includes the radio, power cord (no wall wart - I used my station PS), and the USB cable. Buyer pays shipping + insurance ... $950 + shipping.\" Shipping not quoted (0 = unknown). Seller AG4F. comps: winradio-g33ddc, 0 kept (no results)",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
