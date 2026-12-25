@@ -6,7 +6,10 @@
       "note": "Filed by Archie at Leo's direction, Dec 24, 2026: queued at the FRONT of the price-check queue (missed searches go first). Visitor searched 'icom ic-475' this morning (Formspark, 6:54 AM) and got no result \u2014 the book has no IC-475 entry at all. Leo's decision Dec 24: queue both blanks (this one and the Alinco DX-SR9T) for first-sales hunts. The IC-475 is the late-1980s 430 MHz all-mode: IC-475A at 25W, IC-475H at 75W \u2014 hunt first recorded sales for either variant.",
       "priority": "front_of_queue",
       "searched_at": "2026-12-24T06:54:00-05:00",
-      "term": "icom ic-475"
+      "term": "icom ic-475",
+      "status": "worked",
+      "worked_at": "2026-12-25",
+      "result": "2026-12-25-icom-ic-475a.json, 2 comps (both IC-475A; no IC-475H sales found)"
     },
     {
       "likely_model": "Alinco DX-SR9T",
@@ -22,7 +25,10 @@
       "term": "heathkit im-4100",
       "searched_at": "2026-12-24T15:53:01-05:00",
       "priority": "front_of_queue",
-      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result."
+      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result.",
+      "status": "worked",
+      "worked_at": "2026-12-25",
+      "result": "2026-12-25-heathkit-im-4100.json, 4 comps"
     }
   ],
   "source": "missed_search"
