@@ -1,0 +1,70 @@
+{
+  "model": "Drake L-4B",
+  "slug": "drake-l-4b",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Search 'drake l4b', page 1, eBay signed in as Leo. Kept 5, median 1399.95 (spread is wide). OUTLIERS flagged: 364902172756 3400.00 (> 1.5x median of others; page also shows 5,900.00 beside the price) and 960309202438 610.00 (< 0.5x median of others; 'Untested', 54-bid auction). 298743702259 and 900002249096 have identical titles/prices (1399.95) a few days apart: possible duplicate/relist. 407245658832 is an Italian-seller listing (shipping 468.68). Dropped: 2 best-offer-accepted: 407311109452 917.07 (2026-10-23, +468.68), 267778125288 950.00 (2026-10-01, +48.65); 2 parts-only: 147692188315 1599.87 (2026-11-23, 'L-4PS 2 Eimac 3-500Z tubes', +170.90), 227577533313 1595.00 (2026-10-27, +219.95). Accessories excluded: 158144206912 power-supply board 149.99, 227572157726 L-4PS supply 349.99, 267774769875 face plate 148.00. Read Description 0. Note: ad 1785537 is L4B with L4B-PS pair.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1785537",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 610.0,
+      "sold_date": "2026-12-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960309202438",
+      "source": "ebay",
+      "notes": "OUTLIER: below 0.5x median of the other kept comps; title 'Vintage 1967 R. L. Drake L-4B Linear Amplifier Untested', auction 54 bids; shipping shown: 30.65",
+      "flags": [
+        "as_is"
+      ]
+    },
+    {
+      "price": 3400.0,
+      "sold_date": "2026-12-07",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/364902172756",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x median of the other kept comps; title 'Drake L-4B Amplifier', Buy It Now, page also shows 5,900.00 next to the price; shipping shown: free",
+      "flags": []
+    },
+    {
+      "price": 917.07,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407245658832",
+      "source": "ebay",
+      "notes": "title 'Drake L-4B Amplificatore lineare HF 2000W SSB/CW con alimentatore L-4P..' (Italian listing); shipping shown: 468.68",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1399.95,
+      "sold_date": "2026-10-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900002249096",
+      "source": "ebay",
+      "notes": "title 'Drake L4B HF Amateur Radio Amplifier With L4PS Power Supply 80-10 Mete..'; shipping shown: 127.65",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1399.95,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298743702259",
+      "source": "ebay",
+      "notes": "same title and price as 900002249096; possible relist of the same unit; shipping shown: 127.65",
+      "flags": [
+        "extras_included",
+        "possible_duplicate"
+      ]
+    }
+  ]
+}
