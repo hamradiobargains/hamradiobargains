@@ -1,0 +1,25 @@
+{
+  "model": "Daiwa PS-304",
+  "slug": "daiwa-ps-304",
+  "searched_at": "2026-12-25T17:59:05-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 (1 result). Thin: 1 comp. 0 best-offer-accepted dropped, 0 parts-only dropped.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/128269344086",
+    "site": "ebay",
+    "ask": 235.99,
+    "shipping": 40.0
+  },
+  "comps": [
+    {
+      "price": 149.99,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237244600491",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best offer accepted. Title: 'Regulated DC Power Supply Daiwa PS-304'. Shipping +$12.68.",
+      "flags": []
+    }
+  ]
+}
