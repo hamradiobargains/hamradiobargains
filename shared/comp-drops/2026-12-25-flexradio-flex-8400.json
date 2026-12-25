@@ -1,0 +1,27 @@
+{
+  "model": "FlexRadio FLEX-8400",
+  "slug": "flexradio-flex-8400",
+  "searched_at": "2026-12-25T14:56:39-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo): 1 exact result. thin - 1 comp kept. Dropped 0 best-offer-accepted, 0 parts-only. Ignored the Results matching fewer words section (FLEX-6400, FLEX-6600). Kept comp is a Germany-located unit titled unlocked (flagged modified). Ledger FLEXRADIO FLEX-8400 has count 2, latest 2026-09-07, so ledger miss.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787865",
+    "site": "qth",
+    "ask": 2000.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 2622.24,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960182458434",
+      "source": "ebay",
+      "notes": "title: unlocked; located in Germany; \"or Best Offer\" listing, not marked accepted; +$33.70 delivery",
+      "flags": [
+        "modified"
+      ]
+    }
+  ]
+}
