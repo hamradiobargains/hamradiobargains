@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FTDX10",
+  "slug": "yaesu-ftdx10",
+  "searched_at": "2026-12-25T07:55:03-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 1017.5, count 20, ledger date 2026-11-30 — ledger hit — individual sales behind the median are not auditable from this file. Listing writes it 'FTdx-10'; matched to ledger 'YAESU FTDX10' (same radio, punctuation only).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630145",
+    "site": "eham",
+    "ask": 1095.0,
+    "shipping": 49.5
+  },
+  "comps": [],
+  "ledger": {
+    "median": 1017.5,
+    "low": 790.0,
+    "high": 1698.88,
+    "count": 20,
+    "date": "2026-11-30"
+  }
+}
