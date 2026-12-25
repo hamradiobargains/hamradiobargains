@@ -1,0 +1,291 @@
+{
+  "model": "Yaesu FT-991A",
+  "slug": "yaesu-ft-991a",
+  "searched_at": "2026-12-25T14:56:05-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo). 29 comps kept. Dropped 8 best-offer-accepted (one of them also parts-only), dropped 6 parts-only. Excluded as not the exact unit: FT-991 (non-A) sale, FT-4800, manuals, mics, accessory bundles, covers, stands, EQ, GPS, SCU-17, and item 366137556938 ($1118, Mar 28 2026, title reads as a DC power cable - unclear whether the radio, left out). OUTLIERS flagged: 397228101615 ($1579.95 brand new) and 137785883452 ($1700 open box with antenna/dipole) vs ~$960 median. Ledger entry YAESU FT-991A latest date 2026-11-24 is 31 days old, so ledger miss.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787859",
+    "site": "qth",
+    "ask": 950.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 960.0,
+      "sold_date": "2026-12-20",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/128244643560",
+      "source": "ebay",
+      "notes": "perfect condition, box, manual, mic per title; +$34.95 delivery",
+      "flags": []
+    },
+    {
+      "price": 1199.37,
+      "sold_date": "2026-12-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287791074225",
+      "source": "ebay",
+      "notes": "w/ box; free delivery",
+      "flags": []
+    },
+    {
+      "price": 809.0,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137990709835",
+      "source": "ebay",
+      "notes": "w/ mic & original box; +$65.76 delivery",
+      "flags": []
+    },
+    {
+      "price": 1099.99,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137994038920",
+      "source": "ebay",
+      "notes": "w/ mic & original box; +$22.02 delivery",
+      "flags": []
+    },
+    {
+      "price": 880.0,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960255038740",
+      "source": "ebay",
+      "notes": "box, manual, power cable per title; +$139.86 delivery",
+      "flags": []
+    },
+    {
+      "price": 1146.99,
+      "sold_date": "2026-12-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/205084941842",
+      "source": "ebay",
+      "notes": "+$243.34 delivery",
+      "flags": []
+    },
+    {
+      "price": 975.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407389012610",
+      "source": "ebay",
+      "notes": "+$53.48 delivery",
+      "flags": []
+    },
+    {
+      "price": 959.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940132450910",
+      "source": "ebay",
+      "notes": "title: tested & working; same title as item 940086900434 (Nov 17); +$22.73 delivery",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 890.0,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147695062041",
+      "source": "ebay",
+      "notes": "+$21.44 delivery",
+      "flags": []
+    },
+    {
+      "price": 1579.95,
+      "sold_date": "2026-11-27",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/397228101615",
+      "source": "ebay",
+      "notes": "OUTLIER: $1579.95 vs ~$959.5 median for the rest; free delivery",
+      "flags": []
+    },
+    {
+      "price": 900.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336914821873",
+      "source": "ebay",
+      "notes": "free delivery",
+      "flags": []
+    },
+    {
+      "price": 890.0,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267842084762",
+      "source": "ebay",
+      "notes": "+$20.91 delivery",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168865412123",
+      "source": "ebay",
+      "notes": "US version; +$12.21 delivery",
+      "flags": []
+    },
+    {
+      "price": 972.0,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227609829850",
+      "source": "ebay",
+      "notes": "title: minty, works great; +$12.73 delivery",
+      "flags": []
+    },
+    {
+      "price": 959.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940086900434",
+      "source": "ebay",
+      "notes": "title: tested & working; same title as item 940132450910 (Dec 1); +$22.73 delivery",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 900.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168831480962",
+      "source": "ebay",
+      "notes": "US version; +$21.73 delivery",
+      "flags": []
+    },
+    {
+      "price": 937.49,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206677869382",
+      "source": "ebay",
+      "notes": "title: with factory MARS/CAP mod; +$9.49 delivery",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 1200.0,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206622851059",
+      "source": "ebay",
+      "notes": "+ box, US version; +$60.26 delivery",
+      "flags": []
+    },
+    {
+      "price": 1100.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237134643061",
+      "source": "ebay",
+      "notes": "US version; +$29.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 849.99,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920051502284",
+      "source": "ebay",
+      "notes": "title: w/ accessories; free delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 999.0,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307003959176",
+      "source": "ebay",
+      "notes": "title: JP model, w/ mic, DC power cable; located in Japan; +$120.00 delivery incl. import fees",
+      "flags": []
+    },
+    {
+      "price": 1000.0,
+      "sold_date": "2026-10-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198697654057",
+      "source": "ebay",
+      "notes": "free delivery",
+      "flags": []
+    },
+    {
+      "price": 970.0,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189052877826",
+      "source": "ebay",
+      "notes": "title: +extras; +$30.00 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 999.99,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198624994097",
+      "source": "ebay",
+      "notes": "+$21.86 delivery",
+      "flags": []
+    },
+    {
+      "price": 765.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206581703508",
+      "source": "ebay",
+      "notes": "title: power supply, manual included; free delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 999.99,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298709297897",
+      "source": "ebay",
+      "notes": "cables, manual per title; +$25.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 950.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287611293575",
+      "source": "ebay",
+      "notes": "w/ mic & cable; +$51.49 delivery",
+      "flags": []
+    },
+    {
+      "price": 725.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287612772864",
+      "source": "ebay",
+      "notes": "title: tested - see description; or Best Offer listing, not marked accepted; +$48.00 delivery",
+      "flags": []
+    },
+    {
+      "price": 1700.0,
+      "sold_date": "2026-09-27",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/137785883452",
+      "source": "ebay",
+      "notes": "OUTLIER: $1700.00 vs ~$959.5 median for the rest; title: radio, antenna, dipole; +$116.56 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
