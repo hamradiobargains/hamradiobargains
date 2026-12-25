@@ -1,0 +1,8 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-25",
+  "ran_at": "2026-12-25T05:52:52-05:00",
+  "ran_by": "claude",
+  "notes": "eHam BLOCKED this run: the first page load (classifieds page 1) showed a Cloudflare 'Performing security verification' page with a 'Verify you are human' checkbox that did not clear after waiting. Per run rules the check was not touched and all eHam work stopped after 1 page load. Sign-in state could not be seen. No ads opened, no search form, no sold searches, no seller/callsign pages. Zero listings, no comp work. Window would have been since 2026-12-24T06:40:13-05:00 (prior eham run) - nothing in that window was scanned, so the next eham run should cover since 2026-12-24T06:40:13-05:00, not since this file's ran_at.",
+  "listings": []
+}
