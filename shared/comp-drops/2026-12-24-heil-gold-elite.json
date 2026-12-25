@@ -1,0 +1,25 @@
+{
+  "model": "Heil Gold Elite",
+  "slug": "heil-gold-elite",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Search 'heil gold elite', page 1, eBay signed in as Leo. eBay showed 2 exact results; kept 1 (thin). Excluded: 377729890481 'Lot of 3 Heil mics PR-10 Goldline & Gold Elite Microphones' 73.00 (2026-12-20, 13 bids, +20.00), a lot where the Gold Elite is a minor part. The trigger ad 1787504 bundles the mic with a boom, footswitch and cables ($225 plus shipping), so it is not like-for-like with a bare mic. Ledger HEIL GOLD ELITE (2026-11-21, count 1, 120.00) is the same single sale and is too thin to use as a hit. Dropped: 0 best-offer-accepted, 0 parts-only. Outliers none.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787504",
+    "site": "qth",
+    "ask": 225,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 120.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237100400223",
+      "source": "ebay",
+      "notes": "title 'HEIL GOLD ELITE STUDIO MIC DUAL ELEMENT'; Buy It Now; shipping shown: 15.00",
+      "flags": []
+    }
+  ]
+}
