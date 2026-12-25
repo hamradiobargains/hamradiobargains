@@ -1,0 +1,75 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-25",
+  "ran_at": "2026-12-25T07:52:36-05:00",
+  "ran_by": "claude",
+  "notes": "Second eham run today (manual re-run after the 05:52 run was blocked by Cloudflare); filename carries the time to avoid overwriting 2026-12-25-eham.json. Window covered: since 2026-12-24T06:40:13-05:00, per the 05:52 file. Cloudflare 'Just a moment' page appeared on the first load and cleared on its own without any interaction; 2 classifieds pages read signed out as Guest, no blocks. Individual ads not opened (all detail came from the listing pages). Skipped in window: 2 WANTED ads, 2 Elecraft cables, a multi-item K3/K3S price list (630150), and RemoteRig RRC-1274A dongle (630153, $99 delivered) as not clearly a ham data interface.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630149",
+      "site": "eham",
+      "title": "Elecraft K3/100 TRANSCEIVER # 8767",
+      "price": 1779.0,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Posted 2026-12-24. $1779 delivered. KAT3 tuner, KRX3 sub receiver, 2.8 SSB + 400 CW filters in main and sub, KIO3, KXV3, firmware 5.67. Seller: 'Works as it should. Great condition.' $300 less without the tuner.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630147",
+      "site": "eham",
+      "title": "ELECRAFT KPA500 Linear Amplifier - # 5004 = WOW",
+      "price": 2899.0,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Posted 2026-12-24. $2899 delivered. Serial #5004, set for 110v with 110v cord. Seller: 'Super nice amp', puts out over 500 W.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630146",
+      "site": "eham",
+      "title": "Elecraft KPA500 Linear Amplifier !! # 0108",
+      "price": 2289.0,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Posted 2026-12-24. $2289 delivered. Serial #0108, set for 220v; includes 110v and 220v cords, fuses, manual. Seller: 'Super nice amp'.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630145",
+      "site": "eham",
+      "title": "Yaesu FTdx-10 Transceiver",
+      "price": 1095.0,
+      "shipping": 49.5,
+      "found_at": "2026-12-25",
+      "condition_notes": "Posted 2026-12-24. Seller: 'extremely clean, no smoke, no scratches', looks and works great. Includes original box, mic, power cord, manual.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630144",
+      "site": "eham",
+      "title": "Elecraft K3/0 Mini Remote Head # 8195",
+      "price": 839.0,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Posted 2026-12-24. $839 delivered. Seller: 'Looks Great and works like new.' Discontinued remote control head.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630143",
+      "site": "eham",
+      "title": "FOR SALE: HI-Z 8 CIRCLE ARRAY SYSTEM",
+      "price": 2600.0,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Posted 2026-12-24. Hi-Z Antennas PRO V2 8-circle receiving array with SS2-Plus controller, 8 x 21 ft verticals with V2 preamps, all feedlines and phasing cables. Bought new, used 6 months; 'Excellent condition / Like new'. $2600 PLUS shipping (2 boxes, amount not stated, so shipping recorded as 0); alt $2100 shipped without the verticals.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
