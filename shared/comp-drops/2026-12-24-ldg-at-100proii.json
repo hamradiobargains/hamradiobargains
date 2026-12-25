@@ -1,0 +1,101 @@
+{
+  "model": "LDG AT-100ProII",
+  "slug": "ldg-at-100proii",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Search 'ldg at-100proii', page 1, eBay signed in as Leo. Kept 9, median 160.00. OUTLIERS flagged (both Brand New): 397375770144 314.95 and 314230951981 295.95. Dropped: 3 best-offer-accepted: 327517698353 100.00 (2026-12-20, +75.33, Brand New), 900083324671 192.00 (2026-11-29, +25.65), 267797658128 83.95 (2026-10-05, free). Parts-only 0, Read Description 0. Ledger had no AT-100ProII entry (only AT-1000PRO variants).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787801",
+    "site": "qth",
+    "ask": 175,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 165.0,
+      "sold_date": "2026-12-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117568133185",
+      "source": "ebay",
+      "notes": "title 'LDG AT-100ProII Automatic Memory Antenna Tuner HF 1.8-54 MHz 125W'; shipping shown: 14.00",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880129484688",
+      "source": "ebay",
+      "notes": "title 'LDG Electronics AT100PROII 125W AutoTuner'; shipping shown: free",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880017042688",
+      "source": "ebay",
+      "notes": "title 'LDG Electronics AT100PROII 125W AutoTuner Authorized USA LDG Dealer'; shipping shown: free",
+      "flags": []
+    },
+    {
+      "price": 125.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227579348230",
+      "source": "ebay",
+      "notes": "title 'LDG AT-100ProII Automatic HF Auto Tuner for Icom IC-7000 Transceiver'; 'or Best Offer' shown, not marked accepted; shipping shown: 7.28",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168797145237",
+      "source": "ebay",
+      "notes": "title 'LDG AT-100PROII Ham Radio Automatic Antenna Tuner +Cables (nice)'; shipping shown: 13.99",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 160.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147643612505",
+      "source": "ebay",
+      "notes": "title 'LDG AT-100PROII Ham Radio Automatic Antenna Memory Tuner + DC Cable (n..'; shipping shown: free",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 180.5,
+      "sold_date": "2026-10-10",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/198685492492",
+      "source": "ebay",
+      "notes": "title 'LDG Electronics AT-100ProII HF Automatic Antenna Tuner For Ham Radio', auction 31 bids; shipping shown: 18.29",
+      "flags": []
+    },
+    {
+      "price": 314.95,
+      "sold_date": "2026-10-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/397375770144",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x median of the other kept comps (Brand New); title 'LDG Electronics AT-100PROII 125W AutoTuner'; shipping shown: free",
+      "flags": []
+    },
+    {
+      "price": 295.95,
+      "sold_date": "2026-09-29",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/314230951981",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x median of the other kept comps (Brand New); title 'LDG AT-100ProII 100W Ham Radio CB HF Automatic Antenna Tuner'; shipping shown: free",
+      "flags": []
+    }
+  ]
+}
