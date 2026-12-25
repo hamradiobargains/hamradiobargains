@@ -1,0 +1,78 @@
+{
+  "model": "Yaesu FT-818ND",
+  "slug": "yaesu-ft-818nd",
+  "searched_at": "2026-12-25T14:57:57-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo), 28 results. 6 comps kept. Dropped 4 best-offer-accepted units (plus 1 best-offer-accepted accessory), 0 parts-only. Excluded: accessories (mic adapters, cables, stands, knobs, cases, battery kits) and item 336916618361 ($749.99 open box titled FT-818, not FT-818ND, so identity is uncertain). OUTLIER flagged: 820263277395 ($500 auction, 1 bid) vs ~$1,100 median for the rest. Ledger YAESU FT-818ND latest 2026-10-27 is stale, so ledger miss.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787822",
+    "site": "qth",
+    "ask": 500.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1100.0,
+      "sold_date": "2026-12-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128258602929",
+      "source": "ebay",
+      "notes": "title: MARS; +$17.84 delivery",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 950.0,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366877844581",
+      "source": "ebay",
+      "notes": "title: includes many accessories - tested; +$18.63 delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1306.6,
+      "sold_date": "2026-10-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/306866751508",
+      "source": "ebay",
+      "notes": "title: includes many accessories, from Japan; \"or Best Offer\" listing, not marked accepted; free delivery",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 500.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820263277395",
+      "source": "ebay",
+      "notes": "OUTLIER: $500.00 vs ~$1100.0 median for the rest; auction, 1 bid; title: QRP transceiver US version; +$19.48 delivery",
+      "flags": []
+    },
+    {
+      "price": 898.99,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/387459516383",
+      "source": "ebay",
+      "notes": "title: good condition, from Japan; \"or Best Offer\" listing, not marked accepted; +$499.99 delivery",
+      "flags": []
+    },
+    {
+      "price": 1399.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298707933423",
+      "source": "ebay",
+      "notes": "title: w/ Collins filter; +$60.00 delivery",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
