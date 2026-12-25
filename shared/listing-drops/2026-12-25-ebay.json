@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-25",
+  "ran_at": "2026-12-25T17:59:05-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, pages 1-2 (60/page). Window: since previous ebay drop ran_at 2026-12-24T17:57:14-05:00 (Christmas Day, light volume). Signed in as Leo, no challenges; one generic eBay 'Something went wrong' error page on the IC-735 sold search, cleared on a single reload. 8 candidates picked (cap reached), all passed the seller feedback rule, none in dropped-urls.json. Ledger: 2 hits (ICOM IC-751A 2026-12-04 count 3; YAESU FT-817 2026-12-11 count 14). Misses -> 6 eBay sold searches: Elecraft KX2 (ledger 2026-09-11, >30 days), IC-735 (ledger 2026-11-16, >30 days), TS-790S (ledger only has TS-790 / TS-790A), FT-8800R (ledger 2026-11-24, 31 days old), Daiwa PS-304 (not in ledger), FTM-3100 R/E (ledger FTM-3100R count 2). Not picked (over cap or out of scope): Icom IC-207D, Kenwood TM-521, Standard C510, Standard VX-8D, Yaesu FT-8800H, Kenwood TM-833V (modified), Tokyo Hy-Power HL-726D (untested), Yaesu FTM-3100 new-in-box #267882331316, Icom IC-FR4000 repeater, Yaesu G-1000DXA rotator controller, Katsumi EK-150 keyer, QRP Labs QMX+ (auction), receivers (Icom IC-R8500, Kenwood R-5000, Icom IC-R6, Hallicrafters S-20R); parts-only/as-is lots (Comet CAT-300, Yaesu FT-301S, YR-901, VFO-120, Diamond/Welz meters, Icom IC-PS15, IC-2720, Varmint linear, Collins 618T-3, JRC-425); 10m/CB radios, commercial radios, SDR gadgets, accessories, parts and kits.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/198891447645",
+      "site": "ebay",
+      "title": "Elecraft KX2 HF QRP – Excellent, All Options + KXUSBC2 USB-C Charger, DigiRig",
+      "price": 1750.0,
+      "shipping": 25.12,
+      "found_at": "2026-12-25",
+      "condition_notes": "Used. Seller notes: 'Excellent condition very lightly used as emergency backup radio'. All options plus KXUSBC2 USB-C charger and DigiRig included. Or Best Offer. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (203 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/880235434868",
+      "site": "ebay",
+      "title": "ICOM HF All Band Transceiver IC-735 (SSB CW AM FM) tested working as it should",
+      "price": 400.0,
+      "shipping": 25.12,
+      "found_at": "2026-12-25",
+      "condition_notes": "Used. Title says 'tested working as it should'. Or Best Offer. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (302 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128269400031",
+      "site": "ebay",
+      "title": "Kenwood TS-790S 144/430/1200MHz UT-10 Installed All Mode Ham Radio Working",
+      "price": 980.0,
+      "shipping": 125.0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Used. Seller notes: 'Used, in working condition. 1200 MHz unit (UT-10) installed. Scratches and dirt from use; some discoloration on the rear panel. Main unit only.' Ships from Japan. 60-day returns.",
+      "work_flag": "",
+      "seller_feedback": "97% (238 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840250077499",
+      "site": "ebay",
+      "title": "Icom IC-751A HF Ham Transceiver ( No Microphone )",
+      "price": 250.0,
+      "shipping": 39.97,
+      "found_at": "2026-12-25",
+      "condition_notes": "Used (eBay standard 'Used' condition text, no seller notes). No microphone. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.8% (5082 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257916627752",
+      "site": "ebay",
+      "title": "USED Yaesu FT-8800R Amateur Radio Transceiver Dual Band 2m/440 in Box WORKING",
+      "price": 275.0,
+      "shipping": 24.45,
+      "found_at": "2026-12-25",
+      "condition_notes": "Used. Seller notes: 'This is in used Working Condition in the original box. The guts that go inside the box is not included'. Or Best Offer. 30-day returns.",
+      "work_flag": "",
+      "seller_feedback": "100% (6696 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227677980399",
+      "site": "ebay",
+      "title": "Yaesu FT-817 HF VHF UHF All Mode Transceiver Ham Radio MH-31 Mic Case Japan Used",
+      "price": 837.3,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Used. Seller notes: 'Seller states operation checked; test details, including transmit, are not stated. Signs of use with paint chips and scratches on the case. Battery presence and condition not stated.' Includes MH-31 mic and case. Item specifics Model: FT-817. Free shipping from Japan. Or Best Offer. 60-day returns.",
+      "work_flag": "test details, including transmit, are not stated",
+      "seller_feedback": "99.8% (498 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128269344086",
+      "site": "ebay",
+      "title": "Daiwa PS-304 DC Regulated Power Supply Analog Meter Ham Radio Working",
+      "price": 235.99,
+      "shipping": 40.0,
+      "found_at": "2026-12-25",
+      "condition_notes": "Used. Seller notes: 'A simple operation test before listing found no problems. It was used for testing car accessories. Only the items shown in the photos are included.' Ships from Japan. Or Best Offer. 60-day returns.",
+      "work_flag": "",
+      "seller_feedback": "97% (238 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257916560626",
+      "site": "ebay",
+      "title": "Open Box Yaesu FTM-3100 R/E VHF FM Transceiver",
+      "price": 225.0,
+      "shipping": 18.45,
+      "found_at": "2026-12-25",
+      "condition_notes": "eBay condition: New; title says Open Box. Item specifics Model: FTM-3100. Or Best Offer. 30-day returns.",
+      "work_flag": "",
+      "seller_feedback": "100% (6696 ratings)"
+    }
+  ]
+}
