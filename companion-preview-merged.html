@@ -676,12 +676,26 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
          functional rules also stand down in compact view.
          FLOOR FIX (Leo's 140%-zoom photo, ~1370x650 CSS px): every
          flexible row carries a minmax() floor (122px on the map/rail
-         rows, 96px on the working rows), the wrap is min-height so
-         the page scrolls a little rather than crush cards when the
-         floors exceed the viewport, the map container holds a 300px
-         minimum, the header wraps instead of overflowing, and a
-         short-screen layer below 820px height slims the fixed rows.
-         At 1920x1080/100% it still fits exactly one screen. ===== */
+         rows, 96px on the working rows), the page scrolls a little
+         rather than crush cards when the floors exceed the viewport,
+         the map container holds a 300px minimum, the header wraps
+         instead of overflowing, and a short-screen layer below 820px
+         height slims the fixed rows. At 1920x1080/100% it still fits
+         exactly one screen.
+         ROUND 2 (Leo's video of the floor-fixed build): the floor
+         fix's min-height left the container's height INDEFINITE, and
+         with an indefinite height fr tracks resolve against items'
+         max-content — the clock wall (~2,700px), the 25-row POTA
+         list (~1,750px) and every other tall card inflated their
+         rows instead of scrolling inside them, the page grew to
+         ~6,300px of stretched-empty cards, and the map container
+         outgrew Leaflet's init box (dark empty map). The wrap now
+         has a DEFINITE height:100dvh: fr tracks resolve against the
+         viewport, floors bind and overflow the wrap's bottom edge
+         when space runs out (the page scrolls to them; no overflow
+         lock), and any card taller than its slot scrolls inside
+         itself, clock wall included. A small added script nudges
+         window resize events after load so Leaflet refits its box. ===== */
       /* The spots shell is invisible to layout outside the dashboard:
          its two cards lay out exactly as they do on the live page, and
          the tab bar never shows. */
@@ -689,7 +703,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .spots-tabs{ display:none; }
       @media (min-width:1024px){
         html:not(.map-view):not(.clock-view) body:not(.compact) .wrap{
-          max-width:none; margin:0; padding:8px; min-height:100dvh;
+          max-width:none; margin:0; padding:8px; height:100dvh;
           display:grid; gap:7px;
           grid-template-columns:clamp(252px,23vw,340px) minmax(0,1fr) minmax(0,1fr) clamp(252px,23vw,340px);
           grid-template-rows:auto auto auto auto repeat(4,minmax(122px,1.15fr)) minmax(96px,0.85fr) minmax(96px,0.9fr) auto auto;
@@ -5014,6 +5028,40 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         }
         tabPota.addEventListener('click', function () { select('pota'); });
         tabDx.addEventListener('click', function () { select('dx'); });
+      })();
+    </script>
+    <!-- ===== MERGED DASHBOARD PREVIEW: map refit nudge =====
+         The SECOND added script in this preview (the first is the
+         spots tab toggle above; no existing script is modified). Why
+         it exists: Leaflet sizes the map once, at init, and the
+         page's own invalidateSize-on-resize hook (fitMap) is only
+         wired in the map pop-out view. If anything settles after
+         init — fonts, async-fed lists — the dashboard's map box can
+         end up different from the box Leaflet measured, leaving the
+         map dark and empty even though its basemap is pale tiles.
+         This nudge only dispatches ordinary window resize events
+         shortly after load; Leaflet's built-in resize tracking
+         (trackResize, on by default and not disabled by the page)
+         answers them with invalidateSize, exactly as if the window
+         had really been resized. It fires only in the full dashboard
+         context: wide screen, not a pop-out view, and not compact
+         (the map card is display:none in compact, and a resize
+         there could size the hidden map to zero). -->
+    <script>
+      (function () {
+        function nudge() {
+          var de = document.documentElement;
+          if (de.classList.contains('map-view') || de.classList.contains('clock-view')) return;
+          if (document.body && document.body.classList.contains('compact')) return;
+          if (!window.matchMedia || !window.matchMedia('(min-width:1024px)').matches) return;
+          try { window.dispatchEvent(new Event('resize')); } catch (e) {}
+        }
+        window.addEventListener('load', function () {
+          nudge();
+          setTimeout(nudge, 250);
+          setTimeout(nudge, 1000);
+          setTimeout(nudge, 2500);
+        });
       })();
     </script>
   </body>
