@@ -1,0 +1,92 @@
+{
+  "model": "Yaesu FT-8800R",
+  "slug": "yaesu-ft-8800r",
+  "searched_at": "2026-12-25T17:59:05-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 (58 results, mostly accessories). 8 comps kept. Dropped 2 best-offer-accepted and 2 parts-only (both parts-only were also best-offer-accepted; counted once as parts-only). Left out: 3 sales titled only 'FT-8800' (no R; model uncertain, one was also best-offer-accepted), 1 'Brand New' NOS kit bundle with YSK-8900 at $1,600 (contents unclear), plus mics, cables, separation kits and rack panels. Two comps (307254268087 / 307254270566) have the same title and price and sold the same day: flagged possible_duplicate. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/257916627752",
+    "site": "ebay",
+    "ask": 275.0,
+    "shipping": 24.45
+  },
+  "comps": [
+    {
+      "price": 375.0,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287613294289",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best offer accepted. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227637214258",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'Excellent Condition, Complete'. Shipping +$18.04.",
+      "flags": []
+    },
+    {
+      "price": 250.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880066455656",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best offer accepted. Shipping +$11.18.",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960201876457",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'LOOKS ALMOST UNUSED ... MIC., DC CORD, BRACKET'. Shipping +$20.00.",
+      "flags": []
+    },
+    {
+      "price": 275.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900094397066",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$24.20.",
+      "flags": []
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307254268087",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best offer accepted. Title: 'with Microphone, Power Cable, Mounting Bracket'. Free shipping. Same title and price as ad 307254270566 sold the same day - possibly the same unit or a second identical unit.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307254270566",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best offer accepted. Title: 'with Microphone, Power Cable, Mounting Bracket'. Shipping +$19.54. Same title and price as ad 307254268087 sold the same day.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336846640163",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'with mic'. Free shipping.",
+      "flags": []
+    }
+  ]
+}
