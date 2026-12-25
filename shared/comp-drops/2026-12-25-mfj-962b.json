@@ -1,0 +1,34 @@
+{
+  "model": "MFJ-962B",
+  "slug": "mfj-962b",
+  "searched_at": "2026-12-25T18:52:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Trigger QTH 1787836 (MFJ-962B, 'Condition unknown', $100 plus shipping). Search 'MFJ-962B' sold/completed, page 1, eBay signed in as Leo. Kept 2 (thin), median 124.99. Ledger entry (2026-10-16, count 1) predates 30 days so a search was run; 336847600807 is the same sale as the ledger's. Left out: golf-club and Hot Wheels hits for '962B' (not radios); MFJ-962C/MFJ-993B/MFJ-259B are different models. Best-offer-accepted dropped 0, parts-only 0, Read Description 0, outliers none.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787836",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227580600739",
+      "source": "ebay",
+      "notes": "title 'MFJ Versa Tuner III 1.5KW MFJ-962B Ham Radio Antenna Tuner SWR Meter H...'; shipping shown: 29.99",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336847600807",
+      "source": "ebay",
+      "notes": "title 'MFJ 962B VERSA TUNER III MFJ VERSA Tuner iii Lot 7'; shipping shown: 14.70",
+      "flags": []
+    }
+  ]
+}
