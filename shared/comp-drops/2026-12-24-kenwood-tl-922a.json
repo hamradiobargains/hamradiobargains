@@ -1,0 +1,27 @@
+{
+  "model": "Kenwood TL-922A",
+  "slug": "kenwood-tl-922a",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Search 'kenwood tl-922a', page 1, eBay signed in as Leo. Kept 1 (thin). Dropped: 2 'READ DESCRIPTION' sales (117532186972 1195.00 on 2026-11-28 +125.00; 117517919774 1195.00 on 2026-11-19, which was also best-offer-accepted, +125.00); 1 additional best-offer-accepted: 366711025643 850.00 (2026-10-09, free); 4 parts-only (condition 'Parts Only', titles 'NO TUBES' on 3): 237173838620 600.00 (2026-11-09, +90.51), 237168379890 475.00 (2026-11-08, +90.51), 800871929220 600.00 (2026-11-03, +9.11), 237149768664 600.00 (2026-10-28, +90.51). Left out as a different/unclear model: 407236517789 'Kenwood TRIO TL-922 ... Used Japan' 1450.00 (2026-12-07, +380.00; no 'A' in title). Band-switch part 236799785634 excluded. Outliers none (single kept comp).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787785",
+    "site": "qth",
+    "ask": 1400,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1295.0,
+      "sold_date": "2026-09-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128092019971",
+      "source": "ebay",
+      "notes": "title 'Kenwood TL-922A HF Linear Amplifier 2x Taylor 3-500ZG Tubes Working Ma..'; shipping shown: 125.00",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
