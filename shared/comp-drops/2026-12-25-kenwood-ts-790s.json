@@ -1,0 +1,36 @@
+{
+  "model": "Kenwood TS-790S",
+  "slug": "kenwood-ts-790s",
+  "searched_at": "2026-12-25T17:59:05-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 (2 results). Thin: 2 comps. 0 best-offer-accepted dropped, 0 parts-only dropped. OUTLIER flagged: $670 vs $390 for the other comp (with only 2 comps, either could be the odd one). Neither comp title mentions the UT-10 1200MHz unit that the trigger listing has installed. The $390 comp says 'Unconfirmed Operation'.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/128269400031",
+    "site": "ebay",
+    "ask": 980.0,
+    "shipping": 125.0
+  },
+  "comps": [
+    {
+      "price": 670.0,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206750590041",
+      "source": "ebay",
+      "notes": "OUTLIER: $670 vs $390 for the only other comp. Sold as 'or Best Offer' listing (not marked best offer accepted). Title: 'Kenwood TS-790S 144/430MHz All-mode Transceiver' (no UT-10 1200MHz unit mentioned). Shipping +$85.51.",
+      "flags": []
+    },
+    {
+      "price": 390.0,
+      "sold_date": "2026-06-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/315938051201",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '50W 144/430MHz All Mode Transceiver Radio Unconfirmed Operation' (no UT-10 mentioned). Shipping +$80.00.",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
