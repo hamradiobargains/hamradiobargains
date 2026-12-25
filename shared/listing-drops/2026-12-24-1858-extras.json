@@ -1,0 +1,207 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-24",
+  "ran_at": "2026-12-24T18:58:13-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-24 (evening), run from the stored task prompt. Source drops covered (ran_at after previous extras drop 2026-12-24-extras.json, ran_at 2026-12-24T06:43:59-05:00): 2026-12-24-qth.json (14:52, extras list of 17) and 2026-12-24-ebay.json (17:57, no extras list; its 'Not picked' list is not an extras list and was not worked). 2026-12-24-eham.json and 2026-12-24-0640-eham.json ran before the previous extras drop and were already covered (no eHam candidates). Previous extras drop reported no carry-over and no backlog carry. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only (comp file 2026-12-24-1857-yaesu-ft-991.json; the morning file 2026-12-24-yaesu-ft-991.json already exists). Ad is gone ('no longer in our system'); one FT-991 sold search was run per the prompt although the ledger has a FT-991 entry (2026-12-03, count 5): 2 kept, median 883.33 (thin; same two sales as earlier files). Its URL is already in dropped-urls, so it is not appended again. Queue (18): 1783910, then the 17 QTH extras from the 12-24 qth drop in listed order. Worked/triaged: 18. Live 16, gone 2 (1783910, 1787805 Heil Pro 7). eHam: not opened (no eHam extras). Skipped (no price): 0. Ledger hits (no search): 2 (Icom IC-705 median 1000.0 count 26 2026-12-13 for 1787775; Kenwood TS-430S median 339.99 count 18 2026-12-02 for 1787761). eBay sold searches used: 15 of 15 (FT-991 2 kept; TL-922A 1 kept; FLEX-5000A 0 kept; FLEX-6400 2 kept; Drake L-4B 5 kept; LDG RT-100 0 kept; LDG AT-100ProII 9 kept; Yaesu FC-707 1 kept; Elecraft K3/0 Mini 0 results; TYT TH-9600 0 results; Hi-Z 8 Circle Array 0 results; AOR AR-DV1 3 kept; Yaesu MD-200 8 kept; LDG Z-100Plus 15 kept; Heil Gold Elite 1 kept). 17 comp-drop files written: 2 ledger, 15 eBay (10 with kept comps: FT-991, TL-922A, FLEX-6400, L-4B, AT-100ProII, FC-707, AR-DV1, MD-200, Z-100Plus, Heil Gold Elite; 5 with 0 kept: FLEX-5000A, RT-100, K3/0 Mini, TH-9600, Hi-Z). Cross-posts: none confirmed (no serials compared; 1787793 K6RO K3/0 Mini is the same seller as earlier K4D ad, a different item). Price changes since the drop: 1787775 IC-705 now $950 plus shipping (drop said $1100 shipped). Outliers: Drake L-4B 364902172756 3400.00 (high) and 960309202438 610.00 (low, Untested auction); LDG AT-100ProII 397375770144 314.95 and 314230951981 295.95 (Brand New, high); LDG Z-100Plus 237184490253 60.00 (low). Best-offer-accepted dropped: FT-991 1; TL-922A 3 (incl. 2 Read Description sales of which 1 was also best-offer-accepted); L-4B 2; AT-100ProII 3; FC-707 1; AR-DV1 1; Z-100Plus 5. Parts-only dropped: FLEX-5000A 327510987889 825.00; TL-922A 237173838620 600.00, 237168379890 475.00, 800871929220 600.00, 237149768664 600.00; L-4B 147692188315 1599.87, 227577533313 1595.00. Read Description dropped: TL-922A 117532186972 1195.00, 117517919774 1195.00. UNCERTAIN / caveats for Archie: 1787794 Flex 6400 'two HDMI ports, a windows !! pc built in' (unusual config, model identity); 1785537 Drake L4B untested wording 'I assume was backup linear and should work fine' (pickup only, no shipping); 1787798 TYT '9600' with 'Open GD77 CPS installed' (custom firmware wording) and unclear whether TH-9600 or MD-9600; 1787787 MD-200 variant not stated while comps are all MD-200A8X; 1787504 Heil Gold Elite is a bundle with boom/footswitch/cables and the ad mentions a trade option; 1787765 Hi-Z system has no clean single-unit comps. Transmit-modification wording in ads: none found except the Open GD77 CPS note above. Method: QTH ads read one at a time in Leo's Chrome (own new tab) as page text with 4.5 s gaps (two batches of the fetch loop overlapped briefly near the end); eBay sold searches loaded one at a time at 15+ s spacing in Chrome signed in as 'Hi Leo', page 1 only, fewer-words section ignored, no challenge or CAPTCHA seen; no seller contacted. found_at = date of source drop except 1783910 = 2026-12-14. File named 2026-12-24-1858-extras.json because the morning drop 2026-12-24-extras.json already exists (previous files are not edited); this file supersedes it as the most recent extras drop (ran_at 18:58). Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (named extra, treated as original FT-991)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live ('The ad number you specified, 1783910, is no longer in our system.'). Ask last recorded: $600 firm. Treated as ORIGINAL FT-991 per task prompt ruling. comps: 2026-12-24-1857-yaesu-ft-991, 2 kept (thin), median 883.33",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787775",
+      "site": "qth",
+      "title": "Icom IC-705 w/ Accessories",
+      "price": 950,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'Price Reduced!!!!! Now $950 plus Shipping' (drop recorded $1100 shipped; ad edited 12/24/26). 'Asking price is $950 plus shipping. Zelle or Venmo.' Shipping amount not stated. No condition wording beyond title. ledger hit (Icom IC-705 median 1000.0, count 26, 2026-12-13)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787761",
+      "site": "qth",
+      "title": "Kenwood TS-430S with FM module",
+      "price": 295,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'This is one of the better looking TS-430's. It works as designed, transmitting 100+ watts on all installed bands into a dummy load... I will ship it fully insured and well packed to any US state in the lower 48 for $295. It comes with a dc power cord. There are no optional filters or mic but is has the FM module installed. It also receives well.' PayPal (seller covers fee) or USPS money order. ledger hit (Kenwood TS-430S median 339.99, count 18, 2026-12-02)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787785",
+      "site": "qth",
+      "title": "Kenwood TL-922A linear amplifier",
+      "price": 1400,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'TL 922A mint condition $1,400, 3-500z tube, preferred pick up you'll pay for the shipping charge.' Shipping cost not stated (buyer pays; pickup preferred). comps: 2026-12-24-kenwood-tl-922a, 1 kept (thin), median 1295.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787796",
+      "site": "qth",
+      "title": "FlexRadio FLEX-5000A with Firewire card and cables",
+      "price": 750,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'I have an excellant condition Flex 5000 A will come with Firewire card , Cable Fire wire cable and power cable. I am asking $750 shipped I do have a PC that I will ship for $80.' comps: 2026-12-24-flexradio-flex-5000a, 0 kept (only eBay sale was Parts Only 825.00)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787794",
+      "site": "qth",
+      "title": "FlexRadio Flex 6400 'built in Windows PC'",
+      "price": 1050,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'I have a Flex 6400 that has two HDMI ports ,a windows !! pc built in Just a Fun little unit. I am asking $1050. Will come with Hand mic power cord. Runni ng the latest Smart sdr version 4.3.19. will. be shipped in a flex shipping container'. Shipping cost not stated. comps: 2026-12-24-flexradio-flex-6400, 2 kept (thin), median 1350.00; model identity UNCERTAIN (unusual configuration)",
+      "work_flag": "UNCERTAIN: unusual configuration per seller ('two HDMI ports, a windows !! pc built in') - may not be a standard FLEX-6400",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785537",
+      "site": "qth",
+      "title": "Drake L4B linear with L4B-PS power supply",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'I have for sale a very clean L4B and matching L4B-PS that I received from a SK and cannot use this myself. Currently wired for 120V. Both AMPEREX 3-500Z tubes look new, with no discoloration. I assume was backup linear and should work fine. Have to clear space, will take take first $600 cash FIRM no-haggle price. I will not ship but willing to drive a short distance to meet.' Pickup/meet only, no shipping. comps: 2026-12-24-drake-l-4b, 5 kept, median 1399.95 (2 outliers)",
+      "work_flag": "UNCERTAIN: seller has not stated it is tested - 'I assume was backup linear and should work fine'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787814",
+      "site": "qth",
+      "title": "LDG RT-100 Remote Mount Tuner with RC-100 control unit",
+      "price": 275,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'Purchased used for a project I never got around to. Appear that it has never been used or maybe just tested. Asking $275 shipped in the Continental USA. Payment accepted via Paypal (add 3%), Venmo, Zelle, cashapp, money order or personal check after it clears. Retails for $350.' comps: 2026-12-24-ldg-rt-100, not comped: eBay sold search returned no RT-100 sales (0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787801",
+      "site": "qth",
+      "title": "LDG AT-100ProII Autotuner",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'LDG AT-100 Pro2 Autotuner in great shape. Comes with a copy of the manual, the DC power cable with Anderson Power Pole connectors, and your choice of either the Yeasu or ICOM adapter cable. $175 shipped CONUS. Not interested in trades.' comps: 2026-12-24-ldg-at-100proii, 9 kept, median 160.00 (2 Brand New outliers)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787799",
+      "site": "qth",
+      "title": "Yaesu FC-707 manual antenna tuner",
+      "price": 110,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'Covers 80 thru 10 meters with a Thru position. Has 15w and 150w scales with a built in dummy load. In very good condition. Comes with a wall wart for meter illumination. $110 shipped CONUS. Not interested in trades.' comps: 2026-12-24-yaesu-fc-707, 1 kept (thin), median 175.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787793",
+      "site": "qth",
+      "title": "Elecraft K3/0 Mini Remote Head #8195",
+      "price": 839,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'Super nice - rare! $839 delivered - check, Zelle, PP FF ok... Discontinued, and hard to find. Looks Great and works like new.' comps: 2026-12-24-elecraft-k3-0-mini, not comped: eBay sold search showed 0 results (0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787798",
+      "site": "qth",
+      "title": "TYT-9600 Multi Mode Analog/Digital (DMR) Mobile (listed as TH-9600 in the drop)",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'TYT-9600 Multi Mode Analog/Digital (DMR) Mobile. Too many features to address here. Has the Open GD77 CPS installed. Comes with a copy of the manual, the programming cable, mobile mounting bracket, microphone, and power cord with Anderson Power Pole connectors. $150 shipped CONUS. Not interested in trades.' comps: 2026-12-24-tyt-th-9600, not comped: eBay sold search showed 0 results for 'tyt th-9600' (MD-9600 sales exist but model identity not certain; 0 kept)",
+      "work_flag": "UNCERTAIN: 'Has the Open GD77 CPS installed' - custom firmware/CPS wording, may be relevant to transmit-frequency modification; Archie to judge",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787765",
+      "site": "qth",
+      "title": "Hi-Z 8 Circle Array PRO V2 receive antenna system (SS2-Plus controller)",
+      "price": 2600,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'Bought brand new myself used last 6 months. HI-Z Antenna System PRO V2 8 CIRCLE ARRAY SYSTEM. Digital controller (goes in shack). This is model Hi-Z SS2-Plus (AWESOME). QTY 8: 21 foot verticals with V2 Preamps and weather protectors. ALL feedlines included between Verticals and controller. ALL phasing cables included... Price is $2600 plus shipping for everything (2 boxes - 1 for verticals and 1 for components/cables). ($2100 without verticals and includes shipping). Excellent conditio[n]...' Shipping for the $2600 package not quantified. comps: 2026-12-24-hi-z-8-circle-array, not comped: eBay sold search showed 0 results (0 kept)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787805",
+      "site": "qth",
+      "title": "Heil Pro 7 headset + extras",
+      "price": 300,
+      "shipping": 10,
+      "found_at": "2026-12-24",
+      "condition_notes": "no longer live ('The ad number you specified, 1787805, is no longer in our system.'). Ask last recorded in the 12-24 qth drop: $300 + $10 shipping. not comped: ad gone, no search run",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787810",
+      "site": "qth",
+      "title": "AOR AR-DV1 receiver",
+      "price": 1200,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'I have reduced the price for this fantastic receiver. I have a aor dv1 receiver that might have about 1 or 2 hours on it, just don't use it anymore. New Cost is: $2099.00... my used excellent conditon one... Sell for $1200.00 plus shipping to conus'. Shipping amount not stated. comps: 2026-12-24-aor-ar-dv1, 3 kept (thin), median 989.99",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787787",
+      "site": "qth",
+      "title": "Yaesu MD-200 dynamic microphone",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'I have for sale a Yeasu MD-200 michrophone, works as it should, surplus. Dont have box or manual, can be downloaded from internet. Asking $200 shipped. Vinmo or PayPal, postal mo.' Variant (MD-200A8X vs other) not stated. comps: 2026-12-24-yaesu-md-200, 8 kept, median 255.07 (all titled MD-200A8X)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1782023",
+      "site": "qth",
+      "title": "LDG Z-100 Plus autotuner",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'New, mint, used for testing the input of the linear amplifier, works perfect in every configuration including a 136 feet all bands 1.8-28 Mhz. It comes with the cable for Icom radios. Asking $100 plus shipping, Personal check, MO, or pick up in person.' Shipping amount not stated. comps: 2026-12-24-ldg-z-100plus, 15 kept, median 120.00 (1 outlier)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787504",
+      "site": "qth",
+      "title": "Heil Gold Elite microphone with accessories",
+      "price": 225,
+      "shipping": 0,
+      "found_at": "2026-12-24",
+      "condition_notes": "live. Ad: 'As new Heil Gold Elite dual element mic including box, manual, sticker, 2 wind screens and 2 mic clips. Heil CC-1-K Kenwood 8 pin XLR cable. Heil CC-1-XLR-KM kenwood modular to XLR cable. Heil FS-2 dual switch footswitch. Heil HB-1 boom with extra clamp. All for $225 plus actual packing/shipping costs or I will trade this plus cash fo[r]...' (trade wording continues past my read). Shipping amount not stated. comps: 2026-12-24-heil-gold-elite, 1 kept (thin), median 120.00 (bare mic; ad is a bundle)",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
