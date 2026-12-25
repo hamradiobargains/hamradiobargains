@@ -1,0 +1,34 @@
+{
+  "model": "FlexRadio FLEX-6400",
+  "slug": "flexradio-flex-6400",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Search 'flexradio flex-6400', page 1, eBay signed in as Leo. Kept 2 (thin), median 1350.00. Ledger FLEXRADIO FLEX-6400 (2026-12-11, count 3) was NOT used as a hit: the ad describes 'two HDMI ports, a windows !! pc built in' which is not a standard FLEX-6400, so model identity is UNCERTAIN (6400 vs 6400M-type config). Left out as a different model: 336908265436 'FlexRadio Systems FLEXRADIO-6400M SDR Transceiver' 2150.00 (2026-11-21, +122.00). Dropped: best-offer-accepted 0, parts-only 0, Read Description 0. Outliers none. Trigger shipping not stated in ad (listed 0).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787794",
+    "site": "qth",
+    "ask": 1050,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1500.0,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900129962489",
+      "source": "ebay",
+      "notes": "title 'FLEX Radio 6400'; shipping shown: free",
+      "flags": []
+    },
+    {
+      "price": 1200.0,
+      "sold_date": "2026-09-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/398334155262",
+      "source": "ebay",
+      "notes": "title 'FlexRadio 6400'; shipping shown: 32.95",
+      "flags": []
+    }
+  ]
+}
