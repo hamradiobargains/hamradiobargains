@@ -1,0 +1,103 @@
+{
+  "model": "Icom IC-735",
+  "slug": "icom-ic-735",
+  "searched_at": "2026-12-25T17:59:05-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 (33 results). 9 comps kept. Dropped 3 best-offer-accepted and 10 parts-only (4 of the parts-only were also best-offer-accepted; counted once as parts-only). Left out: 1 IC-735F (Australia, $248.87, 15 bids) as a possibly different variant, plus manuals, battery, front panels, boards, encoder and EQ accessories. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/880235434868",
+    "site": "ebay",
+    "ask": 400.0,
+    "shipping": 25.12
+  },
+  "comps": [
+    {
+      "price": 355.0,
+      "sold_date": "2026-12-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336953866985",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'Icom IC-735 HF Ham Radio Transceiver w/CW Filter'. Shipping +$25.03.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 370.0,
+      "sold_date": "2026-12-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198843731307",
+      "source": "ebay",
+      "notes": "Auction, 37 bids. Shipping +$19.90.",
+      "flags": []
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137630058837",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'with MC-50 Mic Working Condition'. Shipping +$41.90.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 290.0,
+      "sold_date": "2026-11-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168829454040",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'w/ Hand Mic'. Shipping +$31.20.",
+      "flags": []
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-10-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900011636601",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'With Icom HM-12 Mic No Power Cord Works'. Shipping +$27.99.",
+      "flags": []
+    },
+    {
+      "price": 285.0,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298732752423",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '( Tested Working!! )'. Shipping +$14.50.",
+      "flags": []
+    },
+    {
+      "price": 267.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336792240409",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'working, with Microphone and DC power cable'. Shipping +$95.50.",
+      "flags": []
+    },
+    {
+      "price": 360.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287605980349",
+      "source": "ebay",
+      "notes": "Buy It Now. Shipping +$25.12.",
+      "flags": []
+    },
+    {
+      "price": 301.0,
+      "sold_date": "2026-10-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257757701974",
+      "source": "ebay",
+      "notes": "Auction, 13 bids. Title: 'IC-735 HF Transceiver, IC55 Power Supply, SM8 Mic'. Shipping +$114.30.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
