@@ -1,0 +1,119 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-25",
+  "ran_at": "2026-12-25T18:46:25-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-25 (evening), run from the stored task prompt. Source drops covered (ran_at after the previous extras drop 2026-12-24-1858-extras.json, ran_at 2026-12-24T18:58:13-05:00): 2026-12-25-eham.json (05:52, Cloudflare-blocked run, no listings), 2026-12-25-0752-eham.json (07:52, no extras list), 2026-12-25-qth.json (14:52, extras list of 9), 2026-12-25-ebay.json (17:59, no extras list; its 'Not picked' list is not an extras list and was not worked). Previous extras drop reported no carry-over and no backlog carry. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only; ad is gone; one FT-991 sold search run per the prompt (3 kept, median 776.66, solid). Its URL is already in dropped-urls, so it is not appended again. Queue (10): 1783910, then 1787845, 1787818, 1787826, 1787836, 1787842, 1787846, 1787834, 1787856, 1787422 (QTH extras in listed order). Worked/triaged: 10. Live 8, gone 2 (1783910, 1787846). eHam: not opened (no eHam extras). Skipped (no single price): 1 (1787422 multi-item list, price 0). Ledger hits (no search): 1 (Yaesu VX-5R median 132.0 count 8 2026-12-07 for 1787845). Not comped, no search: 1787818 Ameritron 811 (variant AL-811 vs AL-811H not stated; ledger entries for both are over 30 days old). eBay sold searches used: 6 of 15 (Yaesu FT-991: 3 kept; MFJ-962B: 2 kept, thin; Henry 2K Ultra: 0 kept; Swan SW-240: 0 kept, 1 parts-only sale; RemoteRig RRC-1274A: 0 kept; Electro-Voice RE20: 27 kept). 7 comp-drop files written: 1 ledger, 6 eBay (3 with kept comps: FT-991, MFJ-962B, RE20; 3 with 0 kept: Henry 2K Ultra, Swan SW-240, RRC-1274A). Cross-posts: none seen (1787834 and 1787422 are the same seller, K6RO, different items). Outliers: none. Best-offer-accepted dropped: FT-991 1; RE20 10 (incl. 2 also parts-only and 3 RE20-BLACK); Henry 1 (manual). Parts-only dropped: Swan SW-240 880188025899 120.00; RE20 168914311819 255.00, 407356793397 90.00, 198767722371 49.99, 800929942706 158.50, 920166512059 149.99. Read Description dropped: 0. UNCERTAIN / caveats for Archie: 1787826 Henry 2K Ultra 'Sold as is ... not Plug and Play ... great project amplifier' (needs-work wording) and no unit comps; 1787836 MFJ-962B 'Condition unknown' and only 2 comps; 1787842 Swan has recapped PS and 'One dial lamp is out. No microphone.' with no usable comps; 1787818 variant unstated; 1787856 RE20 is a broadcast mic, a few RE20 comps mention case/stand adapter in titles (flagged extras_included). Transmit-modification wording in ads: none found. Method: QTH ads read one at a time in Leo's Chrome (own new tab) as page text at 4.5 s gaps; eBay sold searches loaded one at a time at 15+ s spacing in Chrome signed in as Leo, page 1 only, no challenge or CAPTCHA seen; no seller contacted. Price changes versus the drop: none seen. found_at = date of source drop except 1783910 = 2026-12-14. Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (treated as original FT-991 per task prompt) - $600 firm",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (QTH: 'The ad number you specified, 1783910, is no longer in our system'). Ad text not re-read; ask $600 firm is from the task prompt. comps: yaesu-ft-991, 3 kept, median 776.66 (judge against FT-991 comps only, never FT-991A).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787845",
+      "site": "qth",
+      "title": "Yaesu VX-5R",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Seller's words: 'I have for sale a Yeasu VX-5r In very good shape with accessories asking $175 and some help on shipping.' Shipping amount not stated (entered 0). ledger hit: Yaesu VX-5R ledger median 132.0, count 8, 2026-12-07 (comp file yaesu-vx-5r).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787818",
+      "site": "qth",
+      "title": "Ameritron 811 amplifier",
+      "price": 575,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Seller's words: 'Ameritron 811 for sale. new tubes, bleeder resistors, new caps. Will deliver with a 2 hour radius. Price: $575 plus shipping.' Shipping amount not stated (entered 0). not comped: variant not stated (AL-811 vs AL-811H are separate in ledger: AL-811 median 737.5 count 8 on 2026-10-27; AL-811H median 899.95 count 11 on 2026-11-22; both older than 30 days, identity not certain, no search run).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787826",
+      "site": "qth",
+      "title": "Henry 2K Ultra RF deck + power supply",
+      "price": 1500,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Seller's words include: 'RARE. Only 400 of these were produced in the early 1970s'; 'The RF deck is in very nice condition. The 8873 tubes have been tested for 61 output at Richardsons facility'; 'It is wired and tested on 115 VAC. I have had this amplifier running and it puts out about 500 watts. I would not consider this to be Plug and Play. It would be a great project amplifier. This will be expensive to ship. The RF deck is 20 pounds and the Power Supply is 65 pounds. Sold as is.' $1500 plus shipping (amount not stated, entered 0); can deliver within 100 miles of San Diego; includes original manual. comps: henry-2k-ultra, 0 kept (no unit sales found).",
+      "work_flag": "Sold as is. 'I would not consider this to be Plug and Play. It would be a great project amplifier.' UNCERTAIN whether this counts as needs-work.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787836",
+      "site": "qth",
+      "title": "MFJ-962B tuner",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Seller's words: 'MFJ tuner model MFJ-962B Will handle 1.5 kw pep rf output Condition unknown $100 plus shipping'. Shipping amount not stated (entered 0). comps: mfj-962b, 2 kept (thin), median 124.99.",
+      "work_flag": "Condition unknown. UNCERTAIN.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787842",
+      "site": "qth",
+      "title": "Swan SW-240 tri-band transceiver + SW-117AC power supply",
+      "price": 199.99,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Seller's words include: 'Vintage Swan-240 Tri-Band (80/40/20m) SSB/CW Transceiver with matching early SW-117AC PS. This Power Supply has been \"recapped\" using high quality capacitors and many of the original HV diodes have been upgraded from 1A to 3A for long life. ... works great on 80/40/20 meters ... Note: One dial lamp is out. No microphone. Ships safely in 2 separate boxes. $199.99 actual shipping (or local pickup in VA). PayPal Goods Services accepted.' Shipping at actual cost, amount not stated (entered 0). comps: swan-sw-240, 0 kept (only sale found was Parts Only).",
+      "work_flag": "One dial lamp is out. No microphone. Power supply recapped and HV diodes upgraded 1A to 3A (seller's wording).",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787846",
+      "site": "qth",
+      "title": "Elk log periodic dual-band antenna",
+      "price": 85,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "no longer live (QTH: 'The ad number you specified, 1787846, is no longer in our system'). Item and ask ($85 shipped) from the 2026-12-25 qth drop notes. not comped: ad gone.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787834",
+      "site": "qth",
+      "title": "RemoteRig RRC-1274A USB PTT/audio-card dongle (Microbit)",
+      "price": 99,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Seller's words: '$99 delivered - check, Zelle, PP FF ok. The RemoteRig RRC-1274A is a discontinued USB hardware dongle, audio card, and Push-To-Talk (PTT) interface built by Microbit ...' comps: remoterig-rrc-1274a, 0 kept (no sale of this model found; RRC-1258 MkII sales kept separate).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787856",
+      "site": "qth",
+      "title": "Electro-Voice RE20 microphone",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Seller's words: 'Electro-Voice RE20 mic as new in box. Made in Germany. Comes with spec sheet, padded case, pop sponge cover, and original box. $400 shipped conus'. Broadcast mic, not ham gear. comps: electro-voice-re20, 27 kept, median 313.61.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787422",
+      "site": "qth",
+      "title": "Elecraft multi-item list (K3 K3S K4 'Christmas day only')",
+      "price": 0,
+      "shipping": 0,
+      "found_at": "2026-12-25",
+      "condition_notes": "live. Multi-item parts/price list, not a single-unit ad (examples in seller's words: 'KPA500 $2695 - VERY New', 'K3S $3595 loaded', 'K3/0 Mini Remote $825', 'K3 - No tuner $895', 'K3 W/tuner $1329', 'Shipping included Pay by Check, Zelle, PP FF'). No single price - price entered 0. not comped: multi-item list, no single ask.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
