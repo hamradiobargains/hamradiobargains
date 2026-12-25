@@ -1,0 +1,34 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Named extra QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the task prompt's ruling (not FT-991A); filed under 'Yaesu FT-991' only. Ad no longer live when opened (QTH: 'The ad number you specified, 1783910, is no longer in our system'); per the prompt one FT-991 sold search was run (cap allowed) even though the ledger has YAESU FT-991 (2026-12-03, count 5). Search 'yaesu ft-991 -ft-991a -991a', page 1, eBay signed in as Leo. Kept 2 (thin), median 883.33 (same two sales as the 12-23 and morning 12-24 files). Dropped: 1 best-offer-accepted: 327517692396 'Yaesu FT-991 ... LCD Screen Blac..' 217.20 (2026-12-20, +25.12, Pre-Owned, damaged-screen listing). Left out as a different model: 318849980696 'Yaesu FT-991M ... Japan Model' 900.00 (2026-11-20, +25.22). Accessories/cables/keyboards excluded. Parts-only 0, Read Description 0, outliers none.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 990.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "title 'YAESU FT-991 HF/50/144/430MHz All Mode Transceiver Whith Manuals'; shipping shown: 39.99",
+      "flags": []
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "title 'YAESU FT-991 HF/50/144/430MHz All Mode Transceiver Whith Manuals'; shipping shown: 139.86",
+      "flags": []
+    }
+  ]
+}
