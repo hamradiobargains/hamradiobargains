@@ -1,0 +1,45 @@
+{
+  "model": "AOR AR-DV1",
+  "slug": "aor-ar-dv1",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Search 'aor ar-dv1', page 1, eBay signed in as Leo. Kept 3 (thin), median 989.99. Dropped: 1 best-offer-accepted: 287719853543 'AOR AR-DV1 Desktop Digital/Analog Voice Receiver (fully unlocked versi..' 1492.00 (2026-11-17, +16.46, Brand New). Left out: 960170555645 'AOR DV-1 Radio Receiver' 800.00 (2026-11-11, +50.00, Hungary; title is not AR-DV1), USB programming cable 116283314313, AR-DV10 items. Parts-only 0, Read Description 0, outliers none.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787810",
+    "site": "qth",
+    "ask": 1200,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 989.99,
+      "sold_date": "2026-12-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206489506156",
+      "source": "ebay",
+      "notes": "title 'AOR AR-DV1 Wideband Digital Receiver Firmware Ver.2412A Antenna SD Card Box'; page also shows 841.49 with coupon; shipping shown: 126.35",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 840.0,
+      "sold_date": "2026-11-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/198736671680",
+      "source": "ebay",
+      "notes": "title 'AOR AR-DV1 Digital Voice Communications Radio Receiver (new)'; page also shows 1,400.00; shipping shown: 39.89",
+      "flags": []
+    },
+    {
+      "price": 1230.0,
+      "sold_date": "2026-06-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147109937668",
+      "source": "ebay",
+      "notes": "title 'AOR AR-DV1 SDR Digital Voice Receiver Tested & Working Perfectly Used'; located in Japan, shipping includes import fees; shipping shown: 209.97",
+      "flags": []
+    }
+  ]
+}
