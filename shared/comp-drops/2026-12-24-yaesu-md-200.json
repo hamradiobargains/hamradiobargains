@@ -1,0 +1,92 @@
+{
+  "model": "Yaesu MD-200",
+  "slug": "yaesu-md-200",
+  "searched_at": "2026-12-24T18:57:29-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Search 'yaesu md-200', page 1, eBay signed in as Leo. Kept 8, median 255.07, all titled MD-200A8X (the ad says only 'MD 200'; variant not stated by the seller, so like-for-like is UNCERTAIN). 6 of the 8 sales are from Japan (3) or UK (3) sellers, 2 from US sellers. Dropped: 0 best-offer-accepted, 0 parts-only, 0 Read Description. Excluded: unrelated Apple iPhone 'MD200LL/A' 366758948115. Outliers none.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787787",
+    "site": "qth",
+    "ask": 200,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 268.07,
+      "sold_date": "2026-12-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128197741230",
+      "source": "ebay",
+      "notes": "title 'Yaesu MD-200A8X Dynamic Desktop Microphone 9I230187 Tested Working In..'; Japan; 'or Best Offer' shown, not marked accepted; shipping shown: 38.00",
+      "flags": []
+    },
+    {
+      "price": 278.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/306932282308",
+      "source": "ebay",
+      "notes": "title 'Yaesu MD-200A8X Dynamic Desktop Microphone W/ 8pin Cable Made IN Japan'; Japan; shipping shown: 49.00",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 310.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128145710661",
+      "source": "ebay",
+      "notes": "title 'YAESU MD-200A8X Ultra Fidelity Dynamic Desk Microphone Base Station Mi..'; Japan; 'or Best Offer' shown, not marked accepted; shipping shown: 50.00",
+      "flags": []
+    },
+    {
+      "price": 169.99,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128148542369",
+      "source": "ebay",
+      "notes": "title 'Yaesu Ultra High Fidelity Desk Microphone MD-200 A8X'; US; shipping shown: 17.80",
+      "flags": []
+    },
+    {
+      "price": 229.99,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307236418141",
+      "source": "ebay",
+      "notes": "title 'Yaesu MD-200 30Hz-1700HZ Broadcast Dynamic Microphone MD-200A8X'; US; shipping shown: free",
+      "flags": []
+    },
+    {
+      "price": 255.07,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227553679016",
+      "source": "ebay",
+      "notes": "title 'YAESU MD-200A8X DYNAMIC DESK MICROPHONE...RADIO_TRADER'; UK; same title and price as 227498248826; shipping shown: 51.00",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 229.57,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298711291131",
+      "source": "ebay",
+      "notes": "title 'Yaesu Ultra High Fidelity Desk Microphone MD-200 A8X'; UK; shipping not shown",
+      "flags": []
+    },
+    {
+      "price": 255.07,
+      "sold_date": "2026-09-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227498248826",
+      "source": "ebay",
+      "notes": "title 'YAESU MD-200A8X DYNAMIC DESK MICROPHONE...RADIO_TRADER'; UK; shipping shown: 51.00",
+      "flags": []
+    }
+  ]
+}
