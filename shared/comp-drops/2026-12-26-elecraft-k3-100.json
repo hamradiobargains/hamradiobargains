@@ -1,0 +1,38 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-26T15:01:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin - 2 kept comps. Ledger miss (ELECRAFT K3/100 latest 2026-11-09, older than 30 days). Search: Elecraft K3 100, page 1 only (7 results). dropped 2 best-offer-accepted K3/100 units (117581894745 $950 same serial as kept 117580966639; 327448594086 $1,199) plus 1 best-offer-accepted KPA3 amp module (accessory, excluded anyway). dropped 1 parts-only (198772848023 $800 'has problems, sold for repair') plus 1 parts-only KPA3 module (accessory). OUTLIER: 960050274640 $1,650 (LOADED) vs $950 for the other kept comp. Kept 117580966639 shares serial #01421 with a best-offer-accepted listing the same day - flagged possible_duplicate.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787923",
+    "site": "qth",
+    "ask": 1600.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 950.0,
+      "sold_date": "2026-12-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117580966639",
+      "source": "ebay",
+      "notes": "Title: Elecraft K3/100 High Perf 160-6m Transceiver # 01421 100 Watt. Fixed price (not best-offer-accepted). Shipping +$57.00. Same serial #01421 as item 117581894745 (sold same day, best offer accepted - dropped).",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1650.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,650 vs $950 for the other kept comp. Title: Elecraft K3/100 High Perf 160-6m Transceiver # 3924 100 Watt - LOADED. Shipping +$80.00.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
