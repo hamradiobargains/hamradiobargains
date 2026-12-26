@@ -1,0 +1,70 @@
+{
+  "model": "Icom IC-9700",
+  "slug": "icom-ic-9700",
+  "searched_at": "2026-12-26T15:01:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "6 kept comps. Ledger miss (ICOM IC-9700 latest 2026-11-21, older than 30 days). Search: Icom IC-9700, page 1 only (24 results, most accessories - excluded). dropped 4 best-offer-accepted (940149882659 $1,300; 820232946253 $2,100; 900060299682 $1,500; 820214499366 $1,400 Japan 50W model). dropped 0 parts-only. Left out 366140024878 ($1,366.80, 'ICOM 9700 ... 50W ... Japan' - Japanese 50W version, model identity in doubt). OUTLIER: 113727994032 $2,349.95 (brand new) vs ~$1,499 for the rest.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787904",
+    "site": "qth",
+    "ask": 1550.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1499.0,
+      "sold_date": "2026-12-17",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/206751212993",
+      "source": "ebay",
+      "notes": "Title: Icom IC-9700 Tri-Band VHF/UHF/1.2GHz D-STAR FM USB Ethernet LCD. Shipping +$10.87.",
+      "flags": []
+    },
+    {
+      "price": 1524.0,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128237493354",
+      "source": "ebay",
+      "notes": "Auction, 14 bids. Title: Icom IC-9700 VHF/UHF/1.2GHz D-STAR All Mode Ham Transceiver - Excellent Cond. Shipping +$29.81.",
+      "flags": []
+    },
+    {
+      "price": 1451.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287747864970",
+      "source": "ebay",
+      "notes": "Auction, 7 bids. Title: Icom IC-9700 VHF/UHF/1.2GHz D-STAR Base Station Transceiver. Shipping +$66.50.",
+      "flags": []
+    },
+    {
+      "price": 1200.0,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840171762581",
+      "source": "ebay",
+      "notes": "Title: Icom IC-9700 Tri Band VHF/UHF 144/430/1200MHz D-STAR w/ Mic Box Manual. Shipping +$9.49.",
+      "flags": []
+    },
+    {
+      "price": 2349.95,
+      "sold_date": "2026-11-21",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/113727994032",
+      "source": "ebay",
+      "notes": "OUTLIER: $2,349.95 vs ~$1,499 median for the rest (brand new unit). Title: Icom IC-9700 VHF/UHF/1.2GHz D-STAR Base Station Transceiver. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 1590.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940012266787",
+      "source": "ebay",
+      "notes": "Title: Icom IC 9700 Transceiver, 2m (100w)-70cm (75w) -23cm (10w) Bands. Shipping +$21.86.",
+      "flags": []
+    }
+  ]
+}
