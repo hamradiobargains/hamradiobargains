@@ -747,12 +747,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         html:not(.map-view):not(.clock-view) body:not(.compact) #satPassCard{ grid-area:sat; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard{ grid-area:map; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .bolt-card{ grid-area:bolt; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #digiCard{ grid-area:digi; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #digiCard{ grid-area:logf; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ grid-area:clock; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Listen to your own signal"]{ grid-area:websdr; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Callsign lookup"]{ grid-area:lookup; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .desk-card{ grid-area:desk; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"]{ grid-area:logf; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"]{ grid-area:digi; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .log-card{ grid-area:log; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion{ grid-area:tiles; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .wrap > footer{ grid-area:foot; }
@@ -916,6 +916,10 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
            orange border, orange heading --- */
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"]{ border:2px solid #ff8c3b; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"] h2{ color:#ff8c3b; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"]{ display:flex; flex-direction:column; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"] #logForm{ flex:1 1 auto; display:flex; flex-direction:column; justify-content:space-between; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"] .field input, section[aria-label="Quick log"] .field select{ min-height:54px; padding:14px 12px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"] .form-actions{ margin-top:12px; }
         /* --- tools tile strip along the bottom edge --- */
         html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion{ max-width:none; margin:0; flex-wrap:nowrap; gap:7px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion .tile{ flex:1 1 0; width:auto; height:108px; }
