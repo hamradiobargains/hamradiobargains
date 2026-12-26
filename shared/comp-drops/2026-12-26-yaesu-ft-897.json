@@ -1,0 +1,121 @@
+{
+  "model": "Yaesu FT-897",
+  "slug": "yaesu-ft-897",
+  "searched_at": "2026-12-26T17:58:39-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu FT-897', page 1 (65 results, no fewer-words section). 11 comps kept, plain FT-897 only - all FT-897D sales left out as a different model. dropped 3 best-offer-accepted (#920202173995 $820 bundle, #820253547070 $850, #189019508199 $625 w/ LDG), dropped 2 parts-only (#287795265416 $375 'UNTESTED for parts', #307250738218 $400 Parts Only). Also left out: box-only sale #198704115550, FP-30A/FP-30B power supplies, TCXO-9, PA parts. OUTLIERS: #366499517039 $894.33 and #366761164398 $889.13 (both >1.5x the ~$575 median of the rest).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/880237712526",
+    "site": "ebay",
+    "ask": 724.0,
+    "shipping": 125.0
+  },
+  "comps": [
+    {
+      "price": 799.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147673496972",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Tested. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 894.33,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366499517039",
+      "source": "ebay",
+      "notes": "OUTLIER: $894.33 vs ~$575 median for the rest. Buy It Now. +$110.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 889.13,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366761164398",
+      "source": "ebay",
+      "notes": "OUTLIER: $889.13 vs ~$575 median for the rest. Buy It Now. +$200.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 735.0,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227635862349",
+      "source": "ebay",
+      "notes": "Auction, 9 bids. Includes Digirig. Free shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 439.4,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198806385925",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not accepted). +$131.10 shipping.",
+      "flags": []
+    },
+    {
+      "price": 375.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168891293610",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not accepted). Title: Needs Display Repair. Free shipping.",
+      "flags": [
+        "faulty"
+      ]
+    },
+    {
+      "price": 489.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137941297908",
+      "source": "ebay",
+      "notes": "Buy It Now. +$82.50 shipping.",
+      "flags": []
+    },
+    {
+      "price": 600.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267845157526",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. +$18.50 shipping.",
+      "flags": []
+    },
+    {
+      "price": 550.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880045791812",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. +$15.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 530.0,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117436607226",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. +$50.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 650.0,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147605358639",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not accepted). Title: + extras! +$22.99 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
