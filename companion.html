@@ -662,6 +662,289 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .cmp-toggle .cb-box{ display:inline-block; width:11px; height:11px; border:1.5px solid currentColor; border-radius:3px; margin-right:7px; vertical-align:-1px; }
       .cmp-toggle.on .cb-box{ background:var(--accent); border-color:var(--accent); }
     </style>
+
+    <style id="dashboard-layout">
+      /* ===== DASHBOARD LAYOUT — MERGED PREVIEW for Leo.
+         v1's one-screen grid (map = hub, tools on the perimeter, edge to
+         edge, page never scrolls) merged with the moves from Leo's own
+         proposed layout (2026-12-24):
+           - band plan as a slim full-width strip across the top,
+           - POTA + DX combined into one tabbed "On the air now" card,
+           - the freed rail slot given to the world clock (double height),
+           - the log form treated as the action card (orange border).
+         Applies only at >=1024px wide, outside the pop-out views; the
+         functional rules also stand down in compact view.
+         FLOOR FIX (Leo's 140%-zoom photo, ~1370x650 CSS px): every
+         flexible row carries a minmax() floor, the page scrolls a little
+         rather than crush cards when the floors exceed the viewport,
+         the map container holds a 300px minimum, the header wraps
+         instead of overflowing, and a short-screen layer below 820px
+         height slims the fixed rows. At 1920x1080/100% it still fits
+         exactly one screen.
+         ROUND 2 (Leo's video of the floor-fixed build): the floor
+         fix's min-height left the container's height INDEFINITE, and
+         with an indefinite height fr tracks resolve against items'
+         max-content — the clock wall (~2,700px), the 25-row POTA
+         list (~1,750px) and every other tall card inflated their
+         rows instead of scrolling inside them, the page grew to
+         ~6,300px of stretched-empty cards, and the map container
+         outgrew Leaflet's init box (dark empty map). The wrap now
+         has a DEFINITE height:100dvh: fr tracks resolve against the
+         viewport, floors bind and overflow the wrap's bottom edge
+         when space runs out (the page scrolls to them; no overflow
+         lock), and any card taller than its slot scrolls inside
+         itself, clock wall included. A small added script nudges
+         window resize events after load so Leaflet refits its box.
+         ROUND 3 (Leo, 2026-12-25): the world clock moves OUT of the
+         right rail into a full-width clock strip across the bottom,
+         directly above the tools tiles (fixed 104px track, 42px
+         dials, one horizontal row of clocks, sideways scroll inside
+         the strip). Its two freed rail slots go to the Digital desk
+         (double height, right rail — live tiles were squeezed) and
+         WebSDR (double height, left rail — the longest lists on the
+         page); satellites take the right rail's bottom slot. Type
+         shrinks across the dashboard cards (headings 19->15.5px,
+         body 16->13px, stat numbers 30->20px) and the floors trim
+         with it (rails 122->112px, working rows 96->88px). The band
+         plan strip loses its 16.5dvh cap and sizes to its content:
+         heading + legend line, the full chips row, and ticked bands'
+         detail rows in a 120px inside-scrolling area. ===== */
+      /* The spots shell is invisible to layout outside the dashboard:
+         its two cards lay out exactly as they do on the live page, and
+         the tab bar never shows. */
+      .spots-shell{ display:contents; }
+      .spots-tabs{ display:none; }
+      @media (min-width:1024px){
+        html:not(.map-view):not(.clock-view) body:not(.compact) .wrap{
+          max-width:none; margin:0; padding:6px; height:calc(100dvh + 48px);
+          display:grid; gap:6px;
+          grid-template-columns:clamp(252px,23vw,340px) minmax(0,1fr) minmax(0,1fr) clamp(252px,23vw,340px);
+          grid-template-rows:auto auto auto minmax(68px,auto) repeat(4,minmax(112px,1.15fr)) minmax(88px,0.85fr) minmax(88px,0.9fr) 104px auto auto;
+          grid-template-areas:
+            "back head head head"
+            "alert alert alert alert"
+            "strip strip strip strip"
+            "plan plan plan plan"
+            "prop map map bolt"
+            "spots map map digi"
+            "websdr map map digi"
+            "websdr map map sat"
+            "lookup lookup desk desk"
+            "logf logf log log"
+            "clock clock clock clock"
+            "tiles tiles tiles tiles"
+            "foot foot foot foot";
+        }
+        /* --- perimeter slots --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .back-link{ grid-area:back; align-self:center; padding:0; min-height:0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header{ grid-area:head; min-width:0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #stationAlert{ grid-area:alert; margin:0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #compactBar{ grid-area:alert; margin:0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip{ grid-area:strip; margin-top:0; flex-wrap:nowrap; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card{ grid-area:plan; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-card{ grid-area:prop; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #spotsShell{ grid-area:spots; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #satPassCard{ grid-area:sat; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard{ grid-area:map; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .bolt-card{ grid-area:bolt; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #digiCard{ grid-area:digi; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ grid-area:clock; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Listen to your own signal"]{ grid-area:websdr; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Callsign lookup"]{ grid-area:lookup; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .desk-card{ grid-area:desk; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"]{ grid-area:logf; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .log-card{ grid-area:log; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion{ grid-area:tiles; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .wrap > footer{ grid-area:foot; }
+        /* --- every card becomes a fixed slot that scrolls inside;
+           round 3 also sets the dashboard's smaller base type on the
+           cards themselves (16px -> 13px inherited body text) --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .wrap > .card{
+          margin-top:0; min-width:0; min-height:0; padding:11px 13px;
+          overflow-y:auto; overflow-x:hidden; scrollbar-width:thin;
+          font-size:13px;
+        }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .wrap > .plan-card{ padding:8px 13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .card h2{ font-size:15.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .card .sub{ margin-bottom:8px; font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-foot{ font-size:11.5px; margin-top:10px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-updated{ font-size:11px; }
+        /* --- slim header strip: items may shrink and the strip may
+           wrap (teaser pill drops to a second line whole) rather than
+           overflow the right edge at ~1370px wide --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header{ display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; text-align:left; padding:0 2px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header > *{ min-width:0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header .logo{ font-size:17.5px; white-space:nowrap; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header h1{ font-size:18px; margin:0; white-space:nowrap; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header .intro, html:not(.map-view):not(.clock-view) body:not(.compact) .site-header .promise{ display:none; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header > p:not(.intro):not(.promise){ margin:0 !important; max-width:none !important; font-size:12px; flex:0 1 auto; min-width:0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header > div{ margin-top:0 !important; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header .btn-ghost{ min-height:32px; padding:5px 11px; font-size:12.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header .rig-teaser{ margin-top:0; font-size:11px; padding:5px 11px; letter-spacing:1px; white-space:nowrap; }
+        /* --- slim station strip --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip{ gap:10px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .clock-card{ padding:6px 15px; min-width:160px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .clock-card .k{ font-size:10.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .clock-card .v{ font-size:22px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .clock-card .d{ font-size:12px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .station-card{ padding:6px 13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .station-card label{ margin-bottom:3px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .station-row input{ min-height:36px; padding:5px 10px; font-size:14px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .station-row button{ min-height:36px; padding:5px 11px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .station-card .hint{ margin-top:3px; font-size:11px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .station-card .my-lic{ margin-top:2px; font-size:11px; }
+        /* --- the hub: map fills its slot and never drops below
+           300px, whatever the slot pressure; the card's other
+           children keep their natural height --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard{ display:flex; flex-direction:column; overflow:hidden; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard > :not(#hrbMap){ flex:0 0 auto; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard #hrbMap{ flex:1 1 auto; height:auto; min-height:300px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard .sub{ font-size:11.5px; margin-bottom:6px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .map-toggles{ gap:5px 14px; margin-bottom:7px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .map-toggles label{ font-size:12px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .map-popout-row{ margin-bottom:6px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard .btn-ghost{ min-height:30px; padding:4px 11px; font-size:12.5px; }
+        /* --- rail density: glanceable panels, smaller type --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-card .prop-tiles, html:not(.map-view):not(.clock-view) body:not(.compact) .bolt-card .prop-tiles{ grid-template-columns:repeat(2,1fr); gap:7px; margin-top:8px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-tile{ padding:7px 9px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-tile .k{ font-size:10.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-tile .v{ font-size:20px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-tile .t{ font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-statement{ font-size:13.5px; line-height:1.45; margin:5px 0 2px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .bolt-verdict{ font-size:14px; margin:8px 0 2px; padding:9px 12px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-bands{ font-size:12px; margin-top:8px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .prop-bands th, html:not(.map-view):not(.clock-view) body:not(.compact) .prop-bands td{ padding:4px 6px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .cond{ font-size:11px; padding:2px 8px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #digiCard .digi-tiles{ grid-template-columns:repeat(2,1fr); gap:7px; margin-top:8px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .digi-chip{ font-size:12.5px; padding:6px 12px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-row, html:not(.map-view):not(.clock-view) body:not(.compact) .satpass-row{ padding:6px 4px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-row .p-call{ font-size:14.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-row .p-park{ font-size:13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-row .p-park .p-ref{ font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-row .p-geo{ font-size:12px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-row .p-age{ font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-row .p-wb{ font-size:10.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-updated{ font-size:11px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .pota-quiet{ font-size:13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .websdr-groups{ grid-template-columns:minmax(0,1fr); }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .websdr-group h3{ font-size:11.5px; margin:10px 0 2px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .websdr-list li{ padding:5px 0; font-size:12.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .websdr-list span{ font-size:11.5px; }
+        /* --- band plan as a top strip (Leo's move), UNCAPPED in
+           round 3: the strip sizes to its content — the heading and
+           legend share one line, the full band chips row runs under
+           it, and ticked bands' detail rows live in a 120px area
+           that scrolls inside itself (last resort only; the chips
+           are never capped). The intro, the two notes and the foot
+           stay in the file and in the narrow/compact layouts; only
+           the dashboard strip hides them. --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card{ display:flex; flex-wrap:wrap; align-items:flex-start; align-content:flex-start; gap:2px 14px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card h2{ font-size:12.5px; font-weight:700; letter-spacing:1.6px; text-transform:uppercase; color:var(--muted); margin:3px 0 0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card .sub, html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card .plan-note, html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card .prop-foot{ display:none; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card .plan-legend{ flex:1 1 auto; margin:0; font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card .plan-picks{ flex:1 1 100%; margin:0; gap:4px 14px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-pick{ font-size:12.5px; gap:5px; padding:3px 2px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-pick input{ width:17px; height:17px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card #planRows{ flex:1 1 100%; min-width:0; max-height:120px; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-row{ padding:5px 0 4px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-name{ font-size:14px; min-width:46px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-range{ font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-bar{ height:18px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-scale{ height:26px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-lab{ font-size:10.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-detail{ font-size:12px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-allnone button{ font-size:12px; }
+        /* --- tabbed spots card (Leo's "On the air now"): one shell, two
+           lists, the tab picks which card shows. The page's own tick
+           logic still owns each card's inline display; the tab rule
+           below only ever hides the UNSELECTED card, and only in the
+           dashboard (compact keeps its own two pills, both lists may
+           show there). --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) #spotsShell{ display:flex; flex-direction:column; overflow:hidden; padding:0; font-size:13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .spots-tabs{ display:flex; flex:0 0 auto; align-items:center; flex-wrap:wrap; gap:2px 12px; padding:7px 12px 5px; border-bottom:1px solid var(--border); }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .spots-tab{ background:none; border:0; border-bottom:2px solid transparent; color:var(--muted); font:inherit; font-size:13px; font-weight:700; padding:4px 2px 5px; cursor:pointer; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .spots-tab.on{ color:var(--text); border-bottom-color:var(--accent); }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .spots-tabs-hint{ margin-left:auto; font-size:11px; color:var(--muted); }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #spotsShell > .card{ flex:1 1 auto; min-height:0; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; margin:0; border:0; border-radius:0; background:transparent; padding:10px 12px; font-size:13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #spotsShell[data-tab="pota"] #dxCard{ display:none !important; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #spotsShell[data-tab="dx"] #potaCard{ display:none !important; }
+        /* --- world clock STRIP (round 3): the card leaves the rail
+           and lies full-width across the bottom, directly above the
+           tools tiles, in a fixed 104px track. The heading becomes a
+           slim label at the strip's left end; the wooden crown and
+           base trim hide (they belong to the wall, not a strip); the
+           clocks run in ONE horizontal row inside the wall — dial,
+           city plate, digital readout stacked small — and the row
+           scrolls sideways inside the strip for the clocks that do
+           not fit. The strip's height comes from the grid track, not
+           from content, so it can never inflate the page. --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ display:flex; align-items:stretch; gap:12px; padding:6px 12px; overflow:hidden; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard h2{ flex:0 0 auto; align-self:center; max-width:72px; margin:0; font-size:13px; line-height:1.3; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .sub, html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row{ display:none; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-wall{ flex:1 1 auto; min-width:0; display:flex; margin-top:0; border-radius:10px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-crown, html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-base{ display:none; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wc-grid{ flex:1 1 auto; min-width:0; display:grid; grid-template-columns:repeat(auto-fill,84px); grid-auto-rows:88px; grid-auto-flow:row; align-items:start; align-content:start; gap:6px; padding:5px 8px; margin:0; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-panel{ padding:3px 2px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-bezel{ --wcw-d:42px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-plate{ margin-top:4px; font-size:10px; padding:0 4px; line-height:1.2; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-digital{ margin-top:2px; font-size:11px; }
+        /* --- working row density, smaller type --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .field{ margin-bottom:7px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .field input, html:not(.map-view):not(.clock-view) body:not(.compact) .field select{ min-height:36px; padding:6px 9px; font-size:14px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .field .callin{ font-size:15.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .search-row input{ font-size:15.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .search-row button, html:not(.map-view):not(.clock-view) body:not(.compact) .btn-main{ font-size:13.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .grid2, html:not(.map-view):not(.clock-view) body:not(.compact) .grid3{ gap:8px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .desk-row{ margin-top:8px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-wrap{ margin-bottom:8px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-call{ font-size:30px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-sign{ font-size:20px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-cell .v{ font-size:13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-name{ font-size:16px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-addr{ font-size:13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-dist{ font-size:12.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-prev{ font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .lic-banner{ font-size:12.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .log-card table{ font-size:12.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .log-note{ font-size:11.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .empty-log{ font-size:12.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .message{ font-size:13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .edit-note{ font-size:12px; }
+        /* --- the log form is the action card (Leo's treatment):
+           orange border, orange heading --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"]{ border:2px solid #ff8c3b; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Quick log"] h2{ color:#ff8c3b; }
+        /* --- tools tile strip along the bottom edge --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion{ max-width:none; margin:0; flex-wrap:nowrap; gap:7px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion .tile{ flex:1 1 0; width:auto; height:108px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact)         html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion .t-head{ padding-top:8px !important; font-size:13.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion .t-ico{ padding-top:5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion .t-ico svg{ width:17px; height:17px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion .t-brand{ padding:3px 3px; }
+        /* --- slim footer line --- */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .wrap > footer{ margin:0; padding:4px 6px 0; font-size:11px; line-height:1.4; }
+      }
+      /* ===== SHORT-SCREEN LAYER (e.g. Leo's monitor at 140% zoom,
+         ~650px CSS tall): slim the fixed rows further so the page
+         scroll the floors cause stays short and the map keeps its
+         size. Same guards; these rules win by coming later at equal
+         specificity. ===== */
+      @media (min-width:1024px) and (max-height:820px){
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header .logo{ font-size:16px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header h1{ font-size:16.5px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .site-header .btn-ghost{ min-height:30px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .clock-card{ padding:5px 15px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .clock-card .v{ font-size:20px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .strip .station-card{ padding:5px 13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .station-row input{ min-height:32px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .station-row button{ min-height:32px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .wrap > .plan-card{ padding:6px 13px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard .sub{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-bezel{ --wcw-d:38px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .tiles-companion .tile{ height:96px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .wrap > footer{ padding-top:3px; }
+      }
+    </style>
   </head>
   <body>
     <div class="wrap">
@@ -867,6 +1150,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <div class="satpass-list" id="satPassList"></div>
         <p class="prop-foot">Figured on this device from CelesTrak's amateur elements. A bird with no live elements never appears. Elevation is the highest the pass will climb. <a href="/companion-guide/#satellites">Next satellite passes &rarr;</a></p>
       </section>
+        <div class="card spots-shell" id="spotsShell" data-tab="pota">
+          <div class="spots-tabs" role="tablist" aria-label="On the air now">
+            <button type="button" class="spots-tab on" id="spotsTabPota" role="tab" aria-selected="true">Activators (POTA)</button>
+            <button type="button" class="spots-tab" id="spotsTabDx" role="tab" aria-selected="false">DX spots</button>
+            <span class="spots-tabs-hint">Tap a spot to fill the log</span>
+          </div>
         <section class="card pota-card" id="potaCard" aria-label="Parks on the Air activators on the air now">
         <div class="pota-head">
           <div>
@@ -889,6 +1178,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <div class="pota-list" id="dxList"><p class="pota-quiet">Loading DX spots&hellip;</p></div>
         <p class="hint">Tap a spot to look the station up and set up the log form. This list follows the map's DX spots tick, same as the activators above. <a href="/companion-guide/#dx-spots">DX spots and the ones you have worked &rarr;</a></p>
       </section>
+        </div>
         <section class="card" aria-label="Callsign lookup">
           <h2>Look up a station</h2>
           <p class="sub">US records from the FCC, full records for Canada, Australia, Germany and the Czech Republic, and country plus beam data for everywhere else.</p>
@@ -4780,6 +5070,71 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           navigator.serviceWorker.register('/companion-sw.js').catch(function () {});
         });
       }
+    </script>
+    <!-- ===== MERGED DASHBOARD PREVIEW: spots tab toggle =====
+         The ONLY new script in this preview (no existing script is
+         modified). It switches the tabbed "On the air now" shell
+         between the POTA activators card and the DX spots card. If the
+         chosen list's map tick box is off, it ticks the box and fires
+         the page's own change event, so the page's existing handlers
+         show the card and run its feed exactly as if the box had been
+         ticked by hand. It touches nothing else. -->
+    <script>
+      (function () {
+        var shell = document.getElementById('spotsShell');
+        var tabPota = document.getElementById('spotsTabPota');
+        var tabDx = document.getElementById('spotsTabDx');
+        if (!shell || !tabPota || !tabDx) return;
+        function select(name) {
+          var pota = name !== 'dx';
+          shell.setAttribute('data-tab', pota ? 'pota' : 'dx');
+          tabPota.classList.toggle('on', pota);
+          tabPota.setAttribute('aria-selected', pota ? 'true' : 'false');
+          tabDx.classList.toggle('on', !pota);
+          tabDx.setAttribute('aria-selected', !pota ? 'true' : 'false');
+          var tick = document.getElementById(pota ? 'mapPinsToggle' : 'mapDxToggle');
+          if (tick && !tick.checked) {
+            tick.checked = true;
+            tick.dispatchEvent(new Event('change', { bubbles: true }));
+          }
+        }
+        tabPota.addEventListener('click', function () { select('pota'); });
+        tabDx.addEventListener('click', function () { select('dx'); });
+      })();
+    </script>
+    <!-- ===== MERGED DASHBOARD PREVIEW: map refit nudge =====
+         The SECOND added script in this preview (the first is the
+         spots tab toggle above; no existing script is modified). Why
+         it exists: Leaflet sizes the map once, at init, and the
+         page's own invalidateSize-on-resize hook (fitMap) is only
+         wired in the map pop-out view. If anything settles after
+         init — fonts, async-fed lists — the dashboard's map box can
+         end up different from the box Leaflet measured, leaving the
+         map dark and empty even though its basemap is pale tiles.
+         This nudge only dispatches ordinary window resize events
+         shortly after load; Leaflet's built-in resize tracking
+         (trackResize, on by default and not disabled by the page)
+         answers them with invalidateSize, exactly as if the window
+         had really been resized. It fires only in the full dashboard
+         context: wide screen, not a pop-out view, and not compact
+         (the map card is display:none in compact, and a resize
+         there could size the hidden map to zero). -->
+    <script>
+      (function () {
+        function nudge() {
+          var de = document.documentElement;
+          if (de.classList.contains('map-view') || de.classList.contains('clock-view')) return;
+          if (document.body && document.body.classList.contains('compact')) return;
+          if (!window.matchMedia || !window.matchMedia('(min-width:1024px)').matches) return;
+          try { window.dispatchEvent(new Event('resize')); } catch (e) {}
+        }
+        window.addEventListener('load', function () {
+          nudge();
+          setTimeout(nudge, 250);
+          setTimeout(nudge, 1000);
+          setTimeout(nudge, 2500);
+        });
+      })();
     </script>
   </body>
 </html>
