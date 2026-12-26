@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-26",
+  "ran_at": "2026-12-26T17:58:39-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, pages 1-2 (60/page; the search URL redirects to the category browse page, filters and sort held). Window: since previous ebay drop ran_at 2026-12-25T17:59:05-05:00. Signed in as Leo, no challenges or errors. 8 candidates picked (cap reached); none in dropped-urls.json. Seller rule: Yaesu FTM-100DR #407458131407 ($235 shipped) skipped - seller has only 8 ratings (100%). Ledger: 3 hits (ICOM IC-706MKII 2026-12-10 count 15; ICOM ID-5100A 2026-12-06 count 17; LDG AT-100PROII 2026-12-14 count 9). Misses -> 5 eBay sold searches: Yaesu FTDX1200 (ledger YAESU FTDX-1200 dated 2026-11-22, >30 days), Elecraft K3S/100 (ledger count 1), Yaesu FT-897 (ledger dated 2026-10-26), Yaesu FTM-7250DR (ledger only has FTM-7250D), Yaesu FP-1030A (not in ledger). Not picked (over cap or out of scope): Icom IC-706MKII #407458474678 $645.99 and #206791972350 $550 (second/third copies of a picked model), Yaesu FT-891+LDG Z-100Plus bundle, Kenwood TS-130S, Kenpro KR-5400 rotator controller, Yaesu SCU-17, Yaesu FT-8100R, Yaesu FT-712L, Icom IC-451A, Icom ID-50, Yaesu VX-6, VX-8D, FT-65 x2, FT-60 (untested), FTM-10S, FTM-150ASP (new), FT-818ND, Yaesu FC-50 (new), Kenwood TM-331A, Alinco DJ-S12/DJ-S42/DJ-280, Icom IC-W2A, IC-V85, Heathkit HWA-5400-1, MFJ-941; as-is/parts (MFJ-949D, MFJ-949E, MFJ-751, Kenwood TM-721G, Icom IC-2730, Tokyo Hy-Power HL-62Vsx, Kenwood TH-78, Yaesu FRG-7000, Drake SW-4A); receivers, 10m/CB, commercial radios, SDRs, auctions that showed in the BIN view, knobs, parts, manuals, cables.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/840252498633",
+      "site": "ebay",
+      "title": "Yaesu FTDX1200 HF/50MHz Transceiver Loaded w/ FFT-1 & DVS-6 & FH-2 Keypad",
+      "price": 999.5,
+      "shipping": 80.1,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Used. Title lists FFT-1, DVS-6 and FH-2 options/keypad. Fixed price or Best Offer. 30-day returns, seller pays return shipping.",
+      "work_flag": "",
+      "seller_feedback": "99.9% (13393 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237277810189",
+      "site": "ebay",
+      "title": "ICOM IC 706MKII HF/ VHF TRANSCEIVER W/ DSP UT 106",
+      "price": 500.0,
+      "shipping": 25.0,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Used. Title says UT-106 DSP installed. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.3% (7215 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/327527796556",
+      "site": "ebay",
+      "title": "Elecraft K3S/100 High Perf 160-6m Transceiver # 11809 100 Watt",
+      "price": 2799.0,
+      "shipping": 62.65,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Used. Fixed price or Best Offer. Seller does not accept returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (2165 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/880237712526",
+      "site": "ebay",
+      "title": "YAESU FT-897 HF/VHF/UHF All Mode Amateur Ham Radio Transceiver Boxed MH-31 Japan",
+      "price": 724.0,
+      "shipping": 125.0,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Used. Boxed, with MH-31 mic. Ships from Osaka, Japan (SpeedPAK Expedited). Fixed price or Best Offer. 30-day returns.",
+      "work_flag": "",
+      "seller_feedback": "99.6% (793 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257918321903",
+      "site": "ebay",
+      "title": "Yaesu FTM-7250DR Dual Band VHF/UHF C4FM Ham Radio – Excellent w/ Original Box",
+      "price": 325.0,
+      "shipping": 17.9,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Used. Seller describes as Excellent, with original box. Fixed price or Best Offer. 30-day returns.",
+      "work_flag": "",
+      "seller_feedback": "100% (6697 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257918133707",
+      "site": "ebay",
+      "title": "OPEN BOX Icom ID-5100A Dual Band VHF/UHF Transceiver w/ Box & Basic Manual",
+      "price": 500.0,
+      "shipping": 19.1,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Open box. With box and basic manual. Fixed price or Best Offer. 30-day returns.",
+      "work_flag": "",
+      "seller_feedback": "100% (6697 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840252450609",
+      "site": "ebay",
+      "title": "LDG AT-100PROII Autotuner Ham Radio Automatic Antenna Tuner + Yaesu Cable",
+      "price": 199.5,
+      "shipping": 13.15,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Used. Includes Yaesu interface cable. Fixed price or Best Offer. 30-day returns.",
+      "work_flag": "",
+      "seller_feedback": "99.9% (13393 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/366906499641",
+      "site": "ebay",
+      "title": "Yaesu FP-1030A 13.8V DC 25A Power Supply w/ Analog Meter ~ Tested Working!",
+      "price": 189.5,
+      "shipping": 40.15,
+      "found_at": "2026-12-26",
+      "condition_notes": "eBay condition: Used. Title says tested working. Fixed price or Best Offer. 30-day returns.",
+      "work_flag": "",
+      "seller_feedback": "99.9% (13393 ratings)"
+    }
+  ]
+}
