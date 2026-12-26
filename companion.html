@@ -1566,7 +1566,9 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         })();
 
         /* ---------- After-the-QSO desk ---------- */
+        var deskCleared = false;
         function deskCallsign() {
+          if (deskCleared) return '';
           var c = '';
           var f = $('fCall'); if (f && f.value.trim()) c = f.value.trim();
           if (!c) { var li = $('callInput'); if (li && li.value.trim()) c = li.value.trim(); }
@@ -1599,8 +1601,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         try {
           renderDesk();
           setInterval(function () { if (!compactOn()) renderDesk(); }, 1500);
-          var deskCi = $('callInput'); if (deskCi) deskCi.addEventListener('input', renderDesk);
-          var deskCf = $('fCall'); if (deskCf) deskCf.addEventListener('input', renderDesk);
+          var deskCi = $('callInput'); if (deskCi) deskCi.addEventListener('input', function () { deskCleared = false; renderDesk(); });
+          var deskCf = $('fCall'); if (deskCf) deskCf.addEventListener('input', function () { deskCleared = false; renderDesk(); });
         } catch (e) {}
         function todayISO() { var d = new Date(); return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate()); }
         function nowTime() { var d = new Date(); return pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()); }
@@ -1940,6 +1942,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             return;
           }
           if (!lookupQuiet) gc('companion-lookup/' + call.toLowerCase());
+          deskCleared = false;
           btn.disabled = true;
           btn.textContent = 'Looking up…';
           wrap.classList.remove('show');
@@ -1971,6 +1974,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
            box and the Log-this button, and take the contact line off the
            map — the station session is over. */
         function clearLookup() {
+          deskCleared = true;
           input.value = '';
           LAST = null;
           MAP_SPOT = null;
