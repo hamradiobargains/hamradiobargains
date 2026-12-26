@@ -1,0 +1,20 @@
+{
+  "run": "eham",
+  "run_date": "2026-12-26",
+  "ran_at": "2026-12-26T05:52:26-05:00",
+  "ran_by": "claude",
+  "notes": "Covered since 2026-12-24T06:40:13-05:00 (prior full eham run) because the 2026-12-25 run was blocked by Cloudflare and scanned nothing. eHam page 1 loaded normally this run, browsing as Guest (signed out). Page 1 reached already-dropped ads (630144-630149), so no page 2. New ads in window: 630150-630154. Skipped: 630154 (WANTED ad, Kenwood SP-890S), 630152 and 630151 (Elecraft cables, accessories), 630150 (multi-item Elecraft price list, no single unit). 1 candidate. eBay sold search for RemoteRig RRC-1274 returned 0 exact sold results.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630153",
+      "site": "eham",
+      "title": "RemoteRig RRC-1274A USB PTT & Audio-Card Dongle",
+      "price": 99.0,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "Microbit RemoteRig RRC-1274A USB PTT/audio-card hardware dongle (discontinued). $99 delivered. No condition statement in ad beyond description.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
