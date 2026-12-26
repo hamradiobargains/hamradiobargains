@@ -1,0 +1,49 @@
+{
+  "model": "Icom IC-9100",
+  "slug": "icom-ic-9100",
+  "searched_at": "2026-12-26T15:01:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "3 kept comps. Ledger miss (ICOM IC-9100 latest 2026-11-14, older than 30 days). Search: Icom IC-9100, page 1 only (6 results). dropped 1 best-offer-accepted (1499.99, 2026-10-17). dropped 1 parts-only (237188901555 $444 'For Parts or Repair'). Excluded 1 accessory (FL-430/FL-431 filter). OUTLIER: 366624432622 $2,915.53 (TX modified, HF/430MHz listing, +$200 shipping) vs ~$1,574 for the rest.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787905",
+    "site": "qth",
+    "ask": 1200.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 2915.53,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366624432622",
+      "source": "ebay",
+      "notes": "OUTLIER: $2,915.53 vs ~$1,574 median for the rest. Title: ICOM IC-9100 HF 430MHz 100W EME D-STAR All Mode Transceiver TX Modified. Shipping +$200.00.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 1447.0,
+      "sold_date": "2026-11-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840129007161",
+      "source": "ebay",
+      "notes": "Title: ICOM IC-9100 HF-6 METER, 2 METER, 440MHZ ALL MODE+ D-STAR + FL-431 FILTER + BOX. Free delivery.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1700.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267803207692",
+      "source": "ebay",
+      "notes": "Title: ICOM IC-9100 100W HF/VHF/UHF ALL MODE W/ D-STAR MODULE Transceiver. Shipping +$110.00.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
