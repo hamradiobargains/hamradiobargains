@@ -1,0 +1,43 @@
+{
+  "model": "Yaesu FP-1030A",
+  "slug": "yaesu-fp-1030a",
+  "searched_at": "2026-12-26T17:58:39-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin - 3 comps. eBay sold search 'Yaesu FP-1030A', page 1 (12 results), fewer-words section ignored. dropped 6 best-offer-accepted (#336952765613, #168908171683 [also Parts Only], #137976485836, #327487602777, #168864950786 [also Parts Only], #377448657867), dropped 2 parts-only (#287768137347 $67.50, #366727296127 $75). Left out dust cover. OUTLIER: #800948715416 $99.99 (< half the ~$202 median of the other two).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/366906499641",
+    "site": "ebay",
+    "ask": 189.5,
+    "shipping": 40.15
+  },
+  "comps": [
+    {
+      "price": 175.0,
+      "sold_date": "2026-12-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840223990071",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. +$55.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 229.26,
+      "sold_date": "2026-12-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820449629045",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not accepted). Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800948715416",
+      "source": "ebay",
+      "notes": "OUTLIER: $99.99 vs ~$202 for the rest. Buy It Now. +$54.53 shipping.",
+      "flags": []
+    }
+  ]
+}
