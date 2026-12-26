@@ -880,8 +880,10 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
            from content, so it can never inflate the page. --- */
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ display:flex; align-items:stretch; gap:12px; padding:6px 12px; overflow:hidden; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard h2{ flex:0 0 auto; align-self:center; max-width:72px; margin:0; font-size:13px; line-height:1.3; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .sub, html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row{ display:none; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .sub{ display:none; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-wall{ flex:1 1 auto; min-width:0; display:flex; margin-top:0; border-radius:10px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row{ flex:0 0 auto; align-self:center; margin:0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row a.btn-ghost{ font-size:11.5px; padding:5px 9px; min-height:0; white-space:nowrap; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-crown, html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-base{ display:none; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wc-grid{ flex:1 1 auto; min-width:0; display:grid; grid-template-columns:repeat(auto-fill,84px); grid-auto-rows:88px; grid-auto-flow:row; align-items:start; align-content:start; gap:6px; padding:5px 8px; margin:0; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-panel{ padding:3px 2px; }
