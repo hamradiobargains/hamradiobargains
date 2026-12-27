@@ -1,0 +1,38 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-27T18:58:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Elecraft K3/100', page 1 only, signed in as Leo, no challenge. 2 kept - thin. Dropped: Best offer accepted 2 (117581894745 950.00 Dec 25, same unit # 01421 as the kept 117580966639; 327448594086 1199.00 Nov 16); parts-only 1 (198772848023 800.00, 'has problems, sold for repair'). Read Description 0. Outlier: 960050274640 (1650) flagged. Ledger entry for this model is dated 2026-11-09 (48 days old), so it was not used. Trigger ad QTH 1787947 (K6RO, #3194, $929 delivered).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787947",
+    "site": "qth",
+    "ask": 929,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 950,
+      "sold_date": "2026-12-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117580966639",
+      "source": "ebay",
+      "notes": "Elecraft K3/100 High Perf 160-6m Transceiver # 01421 100 Watt; fixed price '$950.00 or Best Offer' (not marked accepted); +$57.00 delivery. Same unit (# 01421) as 117581894745, which is marked Best offer accepted at $950.00 and was dropped - likely the same sale.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1650,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "OUTLIER: 1650 is more than 1.5x the other kept comp (950; only one other). Title: Elecraft K3/100 High Perf 160-6m Transceiver # 3924 100 Watt - LOADED; +$80.00 delivery.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
