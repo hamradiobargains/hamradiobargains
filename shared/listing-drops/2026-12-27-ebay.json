@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-27",
+  "ran_at": "2026-12-27T17:56:30-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, pages 1-2 (search URL redirected to the category browse page and dropped the filters; reloaded the browse page with LH_BIN=1&_sop=10, filters held). Window: since previous ebay drop ran_at 2026-12-26T17:58:39-05:00. Signed in as Leo, no challenges or errors. 8 candidates picked (cap reached); none in dropped-urls.json; all 8 sellers pass the feedback rule. Ledger: 5 hits (AMERITRON AL-80B 2026-12-10 count 8; ICOM IC-751A 2026-12-04 count 3; TIGERTRONICS SIGNALINK USB 2026-12-16 count 43, used for both SignaLink listings; XIEGU G90 2026-12-11 count 68; YAESU FT-847 2026-12-05 count 16). Misses -> 2 eBay sold searches: Icom IC-707 (ledger dated 2026-11-09, >30 days), Icom IC-255A (not in ledger). Not picked (over cap or out of scope): Kenwood TM-D700A #900202630437 (auction), Hallicrafters R-42 speaker, Kenwood R-5000 and other receivers, MFJ-868B wattmeter, MFJ-1700B antenna switch, MFJ-269 analyzer, Swan FM-2x, Alinco ALR22HT x2, BTECH UV-25X4, Icom IC-2AT, MFJ-496 keyboard, Morserino kit; parts/as-is (Icom IC-2350H, MFJ-900, Radioddity DB40-D/DB25-D, KLM PA-70B, AOR AR5000, Hammarlund HQ-120, Hallicrafters S-76); CB/10m amps, boards/modules, cables, knobs, manuals, SDR dongles.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/227680759359",
+      "site": "ebay",
+      "title": "Icom IC-751A HF Transceiver AM/FM/CW/SSB/RTTY + Icom PS-35 + Cover [MINT]",
+      "price": 785.0,
+      "shipping": 48.69,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: Used. Title says MINT; includes Icom PS-35 internal power supply and cover. Returns accepted. Ships from Arlington, MA.",
+      "work_flag": "",
+      "seller_feedback": "100% (287 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/168952308290",
+      "site": "ebay",
+      "title": "Tigertronics SignaLink USB Ham Radio Interface for Transceiver, USB Connectivity",
+      "price": 50.0,
+      "shipping": 7.28,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: Used. Or Best Offer. No returns. No condition description beyond the eBay label.",
+      "work_flag": "",
+      "seller_feedback": "100% (42 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/138034660661",
+      "site": "ebay",
+      "title": "Tigertronics SignaLink USB Digital Mode Interface - Unit Only - Untested**",
+      "price": 60.0,
+      "shipping": 7.0,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: Used. Unit only (no cables stated). Title says untested. No returns.",
+      "work_flag": "Untested",
+      "seller_feedback": "99.9% (970 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/168952235421",
+      "site": "ebay",
+      "title": "AMERITRON AL-80B - HIGH POWER LINEAR AMPLIFER- CLEAN LOAD TESTED VERY LITTLE USE",
+      "price": 1500.0,
+      "shipping": 34.62,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: Used. Title: clean, load tested, very little use. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.7% (2637 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/940198817978",
+      "site": "ebay",
+      "title": "Xiegu G90 HF SDR Ham Radio Transceiver G-CORE Black with Box Manual and Cables",
+      "price": 470.0,
+      "shipping": 9.49,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: New. With box, manual and cables. Or Best Offer. No returns.",
+      "work_flag": "",
+      "seller_feedback": "100% (384 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237279959918",
+      "site": "ebay",
+      "title": "YAESU FT 847 ALL MODE TRANSCEIVER",
+      "price": 700.0,
+      "shipping": 60.0,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: Used. Title gives no condition details. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.3% (7216 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237279949948",
+      "site": "ebay",
+      "title": "ICOM IC 707 HF TRANSCEIVER",
+      "price": 400.0,
+      "shipping": 45.0,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: Used. Title gives no condition details. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.3% (7216 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227680764774",
+      "site": "ebay",
+      "title": "ICOM IC-255A 2M Ham Radio Transceiver w/ Mic, bracket & OG Manual Powers On",
+      "price": 74.0,
+      "shipping": 60.16,
+      "found_at": "2026-12-27",
+      "condition_notes": "eBay condition: Used; seller condition note: \"Powers on, otherwise untested, As-Is\". With mic, bracket, original manual. Or Best Offer. No returns.",
+      "work_flag": "Powers on, otherwise untested, As-Is",
+      "seller_feedback": "99% (680 ratings)"
+    }
+  ]
+}
