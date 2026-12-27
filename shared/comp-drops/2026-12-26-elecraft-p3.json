@@ -1,0 +1,36 @@
+{
+  "model": "Elecraft P3",
+  "slug": "elecraft-p3",
+  "searched_at": "2026-12-26T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Elecraft P3', page 1 only, sorted by most recent, signed in as Leo, no challenges. 2 kept, median 547.00, low 525.00, high 569.00; thin. Best offer accepted dropped: 2 (206731137968 $400.00, 327426574028 $879.00). Parts-only dropped: 0. Read Description dropped: 0. Page 1 had 16 P3-titled sold results; excluded as non-comps: 327364278322 ($299, Nov 17, P3 VGA option module only), 900054140734 ($1795, Nov 19, K3 transceiver bundled with P3 and SP3) and about 10 cables/rails/manuals/small accessories. No December P3 sales on page 1. Thin. Ledger had ELECRAFT P3 count 11 dated 2026-11-15 (older than 30 days). Trigger listing: pickup or buyer ships, or reasonable offer. Sweep (extras) run. searched_at is the time this file was built; the searches ran in the minutes before it.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787910",
+    "site": "qth",
+    "ask": 775,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 525.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147680475802",
+      "source": "ebay",
+      "notes": "Fixed price; title 'With Manual and Cables'; shipping shown: $24.75",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 569.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327363664428",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not marked accepted); serial #549 per title; title says works great with cables; shipping shown: $32.00",
+      "flags": []
+    }
+  ]
+}
