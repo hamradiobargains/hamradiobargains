@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2026-12-26T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 776.66, count 5, ledger date 2026-12-03 — ledger hit — individual sales behind the median are not auditable from this file. Trigger listing: QTH 1783910, ad gone when worked; per the task prompt's ruling this is treated as the ORIGINAL Yaesu FT-991 (not the FT-991A), $600 firm; ledger entry used is the original FT-991 entry only. Sweep (extras) run.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 776.66,
+    "low": 586.0,
+    "high": 990.0,
+    "count": 5,
+    "date": "2026-12-03"
+  }
+}
