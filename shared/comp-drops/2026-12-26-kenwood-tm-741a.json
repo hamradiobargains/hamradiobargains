@@ -1,0 +1,25 @@
+{
+  "model": "Kenwood TM-741A",
+  "slug": "kenwood-tm-741a",
+  "searched_at": "2026-12-26T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Kenwood TM-741A', page 1 only, sorted by most recent, signed in as Leo, no challenges. 1 kept, median 285.00, low 285.00, high 285.00; thin. Best offer accepted dropped: 0. Parts-only dropped: 1 (840097227706 $175.00). Read Description dropped: 1 (840097227706 $175.00). Thin (1 kept). 840097227706 ($175, Nov 5) is parts-only and its title reads 'Needs Work. Read Description Below.' (counted in both the parts-only and Read Description lists). Excluded as non-comps: fan assembly, memory backup battery, UT-28S 28 MHz module, front-panel function boards, case covers, empty box (206616726767, Best offer accepted, $14.99). Trigger listing: pair TM-641A + TM-741A as-is with disclosed faults, $500 OBO; shipping available, amount not stated. Sweep (extras) run. searched_at is the time this file was built; the searches ran in the minutes before it.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787918",
+    "site": "qth",
+    "ask": 500,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 285.0,
+      "sold_date": "2026-10-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198737357698",
+      "source": "ebay",
+      "notes": "Title 'Tri-Band Mobile Radio, 10M/2M/440 MHz, With Mic, VIDEO'; shipping shown: $8.72",
+      "flags": []
+    }
+  ]
+}
