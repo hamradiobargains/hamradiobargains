@@ -1,0 +1,27 @@
+{
+  "model": "Kenwood TM-641A",
+  "slug": "kenwood-tm-641a",
+  "searched_at": "2026-12-26T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Kenwood TM-641A', page 1 only, sorted by most recent, signed in as Leo, no challenges. 1 kept, median 339.99, low 339.99, high 339.99; thin. Best offer accepted dropped: 0. Parts-only dropped: 1 (158367702769 $131.19). Read Description dropped: 0. Thin (1 kept, includes a CF-142 duplexer). 158367702769 ($131.19, Oct 11) is a TM-641A front panel only, untested, sold as-is, listed Parts Only (excluded). Also excluded: UT-28S module and VFO/MR function boards. Ad 1787918 is a pair (TM-641A + TM-741A) sold as-is with disclosed faults, so these are working-unit comps. Trigger listing: pair TM-641A + TM-741A as-is with disclosed faults, $500 OBO; shipping available, amount not stated. Sweep (extras) run. searched_at is the time this file was built; the searches ran in the minutes before it.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787918",
+    "site": "qth",
+    "ask": 500,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 339.99,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366664925210",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer'; title 'FM Multibander Mobile Ham Radio w/Mic & CF-142 Duplexer'; shipping shown: $14.99",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
