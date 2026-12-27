@@ -1,0 +1,36 @@
+{
+  "model": "Ameritron AL-1500",
+  "slug": "ameritron-al-1500",
+  "searched_at": "2026-12-26T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Ameritron AL-1500', page 1 only, sorted by most recent, signed in as Leo, no challenges. 2 kept, median 3749.97, low 3499.99, high 3999.95; thin. Best offer accepted dropped: 1 (198699312216 $2399.00). Parts-only dropped: 1 (940067854045 $850.00). Read Description dropped: 0. Page 1 had 9 exact-match sold results: 5 were accessories/parts for the amp (panel overlay, rectifier board, soft start, relay, contactor bundle) and excluded; 4 were whole units. Kept 2 (thin). Trigger listing: pickup only, $2000 firm, 'working as it should'. Sweep (extras) run. searched_at is the time this file was built; the searches ran in the minutes before it.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787915",
+    "site": "qth",
+    "ask": 2000,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 3999.95,
+      "sold_date": "2026-10-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227488769340",
+      "source": "ebay",
+      "notes": "Title: with CTR Engineering Upgrades; free delivery",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 3499.99,
+      "sold_date": "2026-09-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820116097872",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not marked accepted); free delivery; title 'Tested & Working'",
+      "flags": []
+    }
+  ]
+}
