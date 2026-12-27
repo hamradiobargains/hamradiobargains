@@ -469,6 +469,10 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .wb-row:last-child{ border-bottom:none; }
       .wb-when{ font-weight:600; white-space:nowrap; }
       .wb-note{ color:var(--muted); }
+      .was-note{ margin-top:12px; border:1px solid #2e7d46; background:rgba(46,125,70,.18); color:#7ee2a0; border-radius:10px; padding:8px 12px; font-size:14px; font-weight:600; }
+      .was-grid{ display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 10px; }
+      .was-chip{ font-size:12px; font-weight:700; letter-spacing:.6px; padding:3px 9px; border-radius:999px; border:1px solid var(--border); color:var(--muted); }
+      .was-chip.on{ color:#7ee2a0; border-color:#2e7d46; background:rgba(46,125,70,.18); }
 
       footer{ text-align:center; color:var(--muted); font-size:13.5px; margin-top:38px; padding-top:20px; border-top:1px solid var(--border); }
 
@@ -719,7 +723,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           max-width:none; margin:0; padding:6px; height:calc(100dvh + 48px);
           display:grid; gap:6px;
           grid-template-columns:clamp(252px,23vw,340px) minmax(0,1fr) minmax(0,1fr) clamp(252px,23vw,340px);
-          grid-template-rows:auto auto auto minmax(68px,auto) minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) 104px auto auto;
+          grid-template-rows:auto auto auto minmax(68px,auto) minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) minmax(205px,auto) 104px auto auto;
           grid-template-areas:
             "back head head head"
             "alert alert alert alert"
@@ -731,6 +735,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             "websdr map map sat"
             "lookup lookup desk desk"
             "logf logf log log"
+            "was was was was"
             "clock clock clock clock"
             "tiles tiles tiles tiles"
             "foot foot foot foot";
@@ -748,6 +753,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         html:not(.map-view):not(.clock-view) body:not(.compact) #mapCard{ grid-area:map; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .bolt-card{ grid-area:bolt; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #digiCard{ grid-area:logf; }
+      section[aria-label="Worked All States"]{ grid-area:was; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ grid-area:clock; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Listen to your own signal"]{ grid-area:websdr; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Callsign lookup"]{ grid-area:lookup; }
@@ -1235,6 +1241,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             <p class="wb-summary" id="wbSummary"></p>
             <div id="wbRows"></div>
           </div>
+          <div class="was-note" id="wasNote" style="display:none;"></div>
         </section>
         <section class="card desk-card" aria-label="After the QSO desk">
         <h2>&ldquo;Good on QRZ&rdquo;: after the QSO</h2>
@@ -1338,6 +1345,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               <label for="fNote">Note</label>
               <input id="fNote" type="text" autocomplete="off" maxlength="120" placeholder="Rig, antenna, weather, whatever you want to remember" />
             </div>
+            <input type="hidden" id="fState" />
             <div class="form-actions">
               <button type="submit" class="btn" id="logBtn">Log QSO</button>
               <button type="button" class="btn-ghost" id="nowBtn">Stamp now</button>
@@ -1346,6 +1354,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               <span class="edit-note" id="editNote">Editing a logged QSO</span>
             </div>
           </form>
+        </section>
+        <section class="card was-card" aria-label="Worked All States">
+          <h2>Worked All States</h2>
+          <p class="sub" style="margin:0;"><span id="wasSummary">0 of 50 states worked</span></p>
+          <div class="was-grid" id="wasGrid"></div>
+          <p class="hint" id="wasNeeded" style="margin:0;"></p>
         </section>
         <section class="card log-card" aria-label="Your log">
         <div class="log-head">
@@ -1754,6 +1768,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           hideMessage();
           wrap.classList.add('show');
           if (LAST) $('logThisBox').classList.add('show');
+          try { renderWasNote(); } catch (e) {}
         }
         function parseLicDate(s) {
           s = String(s || '').trim();
@@ -2044,7 +2059,8 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             grid: $('fGrid').value.trim().toUpperCase(),
             qth: $('fQth').value.trim(),
             country: $('fCountry').value.trim(),
-            note: $('fNote').value.trim()
+            note: $('fNote').value.trim(),
+            state: (function () { var v = ($('fState').value || '').trim().toUpperCase(); return US_STATE_CODES[v] ? v : stateFromQth($('fQth').value); })()
           };
         }
         function fillForm(en) {
@@ -2055,6 +2071,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           $('fTimeOff').value = en.timeOff || '';
           if (en.band) $('fBand').value = en.band;
           $('fFreq').value = en.freq || '';
+          $('fState').value = en.state || '';
           if (en.mode) $('fMode').value = en.mode;
           $('fRstS').value = en.rstS || '59';
           $('fRstR').value = en.rstR || '59';
@@ -2070,7 +2087,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           $('cancelEditBtn').style.display = 'none';
           $('fCall').value = ''; $('fName').value = ''; $('fQth').value = '';
           $('fCountry').value = ''; $('fGrid').value = ''; $('fNote').value = '';
-          $('fFreq').value = ''; $('fTimeOff').value = '';
+          $('fFreq').value = ''; $('fTimeOff').value = ''; $('fState').value = '';
           $('fRstS').value = '59'; $('fRstR').value = '59';
           stampNow();
         }
@@ -2130,6 +2147,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           body.innerHTML = rows;
           if (MAP) MAP.sessionChanged();
           try { refreshWorkedBefore(); } catch (e) {}
+          try { renderWas(); renderWasNote(); } catch (e) {}
         }
         function findEntry(id) {
           for (var i = 0; i < entries.length; i++) if (entries[i].id === id) return entries[i];
@@ -2202,7 +2220,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           $('fCall').value = LAST.call || '';
           try { renderWorkedBefore(LAST.call); } catch (e) {}
           if (LAST.name) $('fName').value = LAST.name;
-          if (LAST.qth) $('fQth').value = LAST.qth;
+          if (LAST.qth) { $('fQth').value = LAST.qth; try { $('fState').value = stateFromQth(LAST.qth); } catch (e) {} }
           if (LAST.country) $('fCountry').value = LAST.country;
           if (LAST.grid) $('fGrid').value = LAST.grid;
           stampNow();
@@ -2237,6 +2255,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               adifField('QSLSDATE', /^\d{4}-\d{2}-\d{2}$/.test(en.qslSent || '') ? toAdifDate(en.qslSent) : '') +
               adifField('NAME', en.name) +
               adifField('QTH', en.qth) +
+              adifField('STATE', entryState(en)) +
               adifField('COUNTRY', en.country) +
               adifField('GRIDSQUARE', en.grid) +
               adifField('COMMENT', en.note) +
@@ -2281,6 +2300,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               rstR: map.RST_RCVD || '59',
               grid: (map.GRIDSQUARE || '').toUpperCase(),
               qth: map.QTH || '',
+              state: String(map.STATE || '').trim().toUpperCase(),
               country: map.COUNTRY || '',
               note: map.COMMENT || map.NOTES || '',
               qslSent: String(map.QSL_SENT || '').toUpperCase() === 'Y' ? (fromAdifDate(map.QSLSDATE) || 'Y') : ''
@@ -2689,6 +2709,52 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           box.style.display = '';
         }
         function refreshWorkedBefore() { if (wbCall) renderWorkedBefore(wbCall); }
+
+        /* ---------- Worked All States: the log answers the award question ---------- */
+        var US_STATES = [['AL','Alabama'],['AK','Alaska'],['AZ','Arizona'],['AR','Arkansas'],['CA','California'],['CO','Colorado'],['CT','Connecticut'],['DE','Delaware'],['FL','Florida'],['GA','Georgia'],['HI','Hawaii'],['ID','Idaho'],['IL','Illinois'],['IN','Indiana'],['IA','Iowa'],['KS','Kansas'],['KY','Kentucky'],['LA','Louisiana'],['ME','Maine'],['MD','Maryland'],['MA','Massachusetts'],['MI','Michigan'],['MN','Minnesota'],['MS','Mississippi'],['MO','Missouri'],['MT','Montana'],['NE','Nebraska'],['NV','Nevada'],['NH','New Hampshire'],['NJ','New Jersey'],['NM','New Mexico'],['NY','New York'],['NC','North Carolina'],['ND','North Dakota'],['OH','Ohio'],['OK','Oklahoma'],['OR','Oregon'],['PA','Pennsylvania'],['RI','Rhode Island'],['SC','South Carolina'],['SD','South Dakota'],['TN','Tennessee'],['TX','Texas'],['UT','Utah'],['VT','Vermont'],['VA','Virginia'],['WA','Washington'],['WV','West Virginia'],['WI','Wisconsin'],['WY','Wyoming']];
+        var US_STATE_CODES = {};
+        US_STATES.forEach(function (st) { US_STATE_CODES[st[0]] = st[1]; });
+        function stateFromQth(qth) {
+          var t = String(qth || '').replace(/\s+\d{5}(-\d{4})?\s*$/, '').trim();
+          var m = /^([A-Za-z]{2})$/.exec(t) || /(?:,\s*|\s)([A-Za-z]{2})\s*$/.exec(t);
+          if (!m) return '';
+          var c = m[1].toUpperCase();
+          return US_STATE_CODES[c] ? c : '';
+        }
+        function entryState(en) {
+          if (!en) return '';
+          var c = String(en.state || '').trim().toUpperCase();
+          if (US_STATE_CODES[c]) return c;
+          return stateFromQth(en.qth);
+        }
+        function wasWorkedMap() {
+          var map = {};
+          entries.forEach(function (en) { var c = entryState(en); if (c) map[c] = (map[c] || 0) + 1; });
+          return map;
+        }
+        function renderWas() {
+          var grid = $('wasGrid');
+          if (!grid) return;
+          var map = wasWorkedMap(), worked = 0, needed = [], chips = '';
+          US_STATES.forEach(function (st) {
+            var on = !!map[st[0]];
+            if (on) worked++; else needed.push(st[1]);
+            chips += '<span class="was-chip' + (on ? ' on' : '') + '" title="' + st[1] + (on ? ' - ' + map[st[0]] + ' QSO' + (map[st[0]] === 1 ? '' : 's') + ' in your log' : ' - not worked yet') + '">' + st[0] + '</span>';
+          });
+          grid.innerHTML = chips;
+          $('wasSummary').textContent = worked + ' of 50 states worked';
+          $('wasNeeded').textContent = !worked ? 'No states in the log yet. Work one and it lights up here.' :
+            (needed.length ? 'Still needed: ' + needed.join(', ') + '.' : 'All 50 worked. That is WAS, complete.');
+        }
+        function renderWasNote() {
+          var box = $('wasNote');
+          if (!box) return;
+          var st = '';
+          if (LAST && LAST.call && wbCall && wbBase(LAST.call) === wbBase(wbCall)) st = stateFromQth(LAST.qth);
+          if (!st || wasWorkedMap()[st]) { box.style.display = 'none'; return; }
+          box.textContent = 'New state for WAS: ' + US_STATE_CODES[st] + ' (' + st + ') is not in your log yet. This one counts.';
+          box.style.display = '';
+        }
         try {
           $('callInput').addEventListener('input', function () { renderWorkedBefore($('callInput').value); });
           $('fCall').addEventListener('input', function () { renderWorkedBefore($('fCall').value); });
