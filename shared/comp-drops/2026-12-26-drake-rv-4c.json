@@ -1,0 +1,36 @@
+{
+  "model": "Drake RV-4C",
+  "slug": "drake-rv-4c",
+  "searched_at": "2026-12-26T18:58:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Drake RV-4C', page 1 only, sorted by most recent, signed in as Leo, no challenges. 2 kept, median 237.00, low 175.00, high 299.00; thin. Best offer accepted dropped: 0. Parts-only dropped: 0. Read Description dropped: 0. 2 exact sold results (thin). 287707494588 title mentions a speaker, so it may be a combined unit; flagged extras_included. Trigger listing: plus shipping, amount not stated. Sweep (extras) run. searched_at is the time this file was built; the searches ran in the minutes before it.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787921",
+    "site": "qth",
+    "ask": 200,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 299.0,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287707494588",
+      "source": "ebay",
+      "notes": "Title 'REMOTE VFO SPEAKER EX.COND. WORKS' (listing appears to include a speaker); shipping shown: $23.29",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-10-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/158216306760",
+      "source": "ebay",
+      "notes": "shipping shown: $65.60",
+      "flags": []
+    }
+  ]
+}
