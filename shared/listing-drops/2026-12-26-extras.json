@@ -1,0 +1,240 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-26",
+  "ran_at": "2026-12-26T18:46:40-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-26 (evening), run from the stored task prompt. Source drops covered (ran_at after the previous extras drop 2026-12-25-extras.json, ran_at 2026-12-25T18:46:25-05:00): 2026-12-26-eham.json (05:52, no extras list), 2026-12-26-qth.json (14:52, extras list of 20), 2026-12-26-ebay.json (17:58, no extras list; its 'Not picked' list has no IDs/URLs and is not an extras list, so it was not worked). Previous extras drop reported no carry-over and no backlog carry. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only; ad is gone (it was also gone on the 12-25 sweep). The prompt asked for one FT-991 sold search if the cap allows; the ledger had a qualifying original FT-991 entry (median 776.66, count 5, 2026-12-03, a separate entry from FT-991A), so the ledger was used under the ledger-first rule and no search was spent. Its URL is already in dropped-urls, so it is not appended again. Queue (21): 1783910, then QTH extras in listed order 1787902, 1787912, 1787898, 1787915, 1787888, 1787909, 1787910, 1787908, 1787906, 1787876, 1787913, 1787903, 1787889, 1787907, 1787921, 1787883, 1787918, 1785935, 1782611, 1787871. Worked/triaged: 21. Live 20, gone 1 (1783910). eHam: not opened (no eHam extras). Skipped: none. Ledger hits (no search): 10 (FT-991 for 1783910; FT-710 for 1787902; IC-756PRO II for 1787912; Palstar AT4K for 1787898; FT3DR for 1787908; Yaesu SP-5 for 1787913; Kenwood SP-31 for 1787903; Swan 700CX for 1787907; FTDX10 for 1785935; FT-991A for 1782611). eBay sold searches used: 12 of 15 (Ameritron AL-1500: 2 kept, thin; Icom IC-7000: 14 kept; Elecraft K3 100: 2 kept, thin; Elecraft P3: 2 kept, thin; RF Concepts 2-317: 0 results; Yaesu ATAS-120A: 16 kept; Alex Loop: 1 kept, thin; Drake RV-4C: 2 kept, thin; AmComm ClearSpeech DSSP: 0 results; Kenwood TM-741A: 1 kept, thin; Kenwood TM-641A: 1 kept, thin; Icom IC-821H: 0 kept, only a manual). 22 comp-drop files written: 10 ledger, 12 eBay. Two file names carry an HHMM prefix (1858) because a deal run already used the plain 2026-12-26 name today (elecraft-k3-100, yaesu-ft-991a). Cross-posts: none seen; same-seller different-item pairs: K2JSB (1787909, 1787910, 1787908), N3EJT (1787913, 1787903), N2EK (1787915, 1787907). Outliers: none flagged. Best-offer-accepted dropped: AL-1500 1; IC-7000 6; K3/100 2; P3 2; ATAS-120A 1 (same sale was also an ATBK-100 plus duplexer bundle); TM-741A 0; TM-641A 0. Parts-only dropped: AL-1500 940067854045 850.00; IC-7000 287761026076 499.00, 128209619385 598.00, 198763360905 675.00, 198730895987 779.00, 198701331080 555.55; K3/100 198772848023 800.00; TM-741A 840097227706 175.00; TM-641A 158367702769 131.19 (front panel only). Read Description dropped: 1 (TM-741A 840097227706, also parts-only). UNCERTAIN / caveats for Archie: 1782611 FT-991A ad says 'updated with the latest firmware, which includes the TX expansion modification' (transmit-modification wording, kept in work_flag verbatim); 1787918 pair is sold as-is with disclosed faults and the comps are working-unit sales; 1787871 is listed non-working and has no radio comps; 1787912 has 'Screen Mod completed' (non-transmit); 1787889 has a vernier dial added; 1787915 AL-1500 comps are thin (2) with $2000 ask far below both kept sales; 1787909/1787910 K3 and P3 comps are thin and the K3/100 comp set had a possible duplicate listing (same serial, one Best-offer-accepted dropped); 1787902 FT-710 ledger entry is exactly 30 days old and the ad text mentions M-100 and M-70 mics; 1787898 Palstar AT4K ledger entry is exactly 30 days old. Transmit-modification wording found in ads: 1782611 only. Method: QTH ads read one at a time in Leo's Chrome (own tab) as page text at about 5 s gaps; eBay sold searches loaded one at a time at 15+ s spacing in Chrome signed in as Leo, page 1 only, no challenge or CAPTCHA seen; no seller contacted. Price changes versus the drop: none seen. found_at = date of source drop except 1783910 = 2026-12-14 (as recorded by the prior sweep). Timestamps -05:00 (EST). CARRIED OVER: no carry-over. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "RADIOHF - Yaesu \"991\" (ad gone; title/price from the task prompt)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live ('The ad number you specified, 1783910, is no longer in our system.'). Ask $600 firm per the task prompt. Treated as the ORIGINAL Yaesu FT-991 per the task prompt's ruling. comps: ledger hit, file 2026-12-26-yaesu-ft-991 (ledger median 776.66, count 5, 2026-12-03, original FT-991 entry only)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787902",
+      "site": "qth",
+      "title": "RADIOHF - FS: Yaesu FT-710",
+      "price": 895,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'FT-710 with M-100 desk mic. The M-70 is best vs hand mic. Includes Amp keying cable. Looks new with original box. $895 with M-70 or $775 withy hand mic + shipping.' Shipping amount not stated. comps: ledger hit, file 2026-12-26-yaesu-ft-710 (ledger median 875.0, count 20, 2026-11-26)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787912",
+      "site": "qth",
+      "title": "RADIOHF - Icom IC-756 ProII w/ UT-102",
+      "price": 700,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'Icom IC-756 Pro II Transceiver in excellent condition. Screen Mod completed- screen nice & Bright. Has UT-102(Voice Frequency Announce option) installed., and has IF Output for Panadapter. Comes with Owner and Serive Manuals, HandnMicrophone, and Power Cable. Asking $700 pickup'. comps: ledger hit, file 2026-12-26-icom-ic-756pro-ii (ledger median 650.0, count 7, 2026-11-30)",
+      "work_flag": "Screen Mod completed- screen nice & Bright. (not transmit-related; ad also says IF Output for Panadapter and UT-102 installed)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787898",
+      "site": "qth",
+      "title": "ANTETUNE - PALSTAR AT4K TUNER",
+      "price": 675,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. '2500 Watts single tone continuous ... NO BOX. $675 OBO + SHIPPING; DUE TO ITS SIZE, SHIPPING WILL BE PRICEY' 20 lbs, pickup in Tampa, will meet halfway up to 50 miles. Shipping amount not stated. comps: ledger hit, file 2026-12-26-palstar-at4k (ledger median 629.99, count 3, 2026-11-26)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787915",
+      "site": "qth",
+      "title": "AMPHF - FOR SALE Ameritron AL-1500",
+      "price": 2000,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'Ameritron AL-1500, working as it should. pick up only, no shipping, dont ask. Cash or PP/Venmo +3%. $2000 FIRM'. comps: 2026-12-26-ameritron-al-1500, 2 kept, median 3749.97 (thin; one kept sale has CTR Engineering upgrades; 1 Best-offer-accepted and 1 parts-only dropped)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787888",
+      "site": "qth",
+      "title": "RADIOHF - Icom 7000 HF UHF VHF",
+      "price": 689,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. Original owner, non-smoker, 'I do not have the original Box and I don't accept returns but I do have the manual, power cord, mobile bracket and mike. $689.00 No Tax Plus Shipping'. Shipping amount not stated. comps: 2026-12-26-icom-ic-7000, 14 kept, median 745.0",
+      "work_flag": "No returns: 'I don't accept returns'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787909",
+      "site": "qth",
+      "title": "RADIOHF - Elecraft K3 Transceiver w/ options",
+      "price": 1550,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'K3/100F s/n 8180 ... in excellent condition. Has following installed: KAT3-F, KTCX03-1-F, KBPF3, KXV3A, K3SSKT-F, KDVR3, 400HZ, 1.8K, 2.8K, 6K, 13K filters, Protective Front/ side Rails ... Asking $1550 Pickup'. Same seller (K2JSB) also lists 1787910 and 1787908. comps: 2026-12-26-1858-elecraft-k3-100, 2 kept, median 1300.0 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787910",
+      "site": "qth",
+      "title": "MISC - Elecraft P3 Panadapter Loaded",
+      "price": 775,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'P3 s/n 1912 with Protective Front/ Side Rails installed in excellent condition with both options installed: P3SVGA & TXMON w/ 2KW TX Sensor ... Asking $775 / or you reasonable offer (pickup or you ship.)'. Shipping amount not stated. comps: 2026-12-26-elecraft-p3, 2 kept, median 547.0 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787908",
+      "site": "qth",
+      "title": "RADIOVHF - Yaesu FT3DR package",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'Yaesu FT3DR Dual Band HT. Comes with (4) Batteries, Desk Charger, Soft Case, Box, and Manual. Asking $300 pickup'. comps: ledger hit, file 2026-12-26-yaesu-ft3dr (ledger median 255.0, count 9, 2026-12-11)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787906",
+      "site": "qth",
+      "title": "AMPVHF - SELL: RF Concepts 2-317 144 MHZ AMP",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'RF Concepts 2-317 144 MHz Brick Amplifier - 30 watts input, 150 watts output. In very good condition. Preamp works properly. $300 including shipping. $275 pickup.' comps: 2026-12-26-rf-concepts-2-317, not comped: eBay sold search returned 0 results",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787876",
+      "site": "qth",
+      "title": "RADIOHF - ATAS120A with ATBK-100 radial kit",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live (ad shows 'Submitted on 12/25/26'). 'Like new ATAS120A with the optional ATBK-100 radial kit. Will ship for $400.' comps: 2026-12-26-yaesu-atas-120a, 16 kept, median 324.345 (the ATBK-100 kit sells separately for about $110-130)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787913",
+      "site": "qth",
+      "title": "MISC - Yaesu SP-5 Filtered Desk Speaker",
+      "price": 130,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'Excellent condition, no scratches ... $130 picked up or + shipping.' Shipping amount not stated. Same seller (N3EJT) as 1787903. comps: ledger hit, file 2026-12-26-yaesu-sp-5 (ledger median 87.47, count 8, 2026-12-03)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787903",
+      "site": "qth",
+      "title": "MISC - Kenwood SP-31 Filtered Desk Speaker",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'Nice condition ... A few very light scratches on top cover, hard to see. $120 shipped east of Mississippi.' comps: ledger hit, file 2026-12-26-kenwood-sp-31 (ledger median 100.49, count 6, 2026-12-02)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787889",
+      "site": "qth",
+      "title": "RADIOHF - Alex Loop",
+      "price": 225,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'Original Alex Loop with all original components in excellent condition. A 6:1 vernier dial has been added to make tuning easier. $225 and split shipping.' comps: 2026-12-26-alex-loop, 1 kept, median 449.0 (thin, single sale)",
+      "work_flag": "A 6:1 vernier dial has been added to make tuning easier. (not transmit-related)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787907",
+      "site": "qth",
+      "title": "RADIOHF - FOR SALE Swan 700cx w/p.s .& VFO,",
+      "price": 700,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'Swan 700CX, VFO, Power supply/Speaker & VX-2 break-in. No shipping, pick up only 12401. $700 obo'. Same seller (N2EK) as 1787915. comps: ledger hit, file 2026-12-26-swan-700cx (ledger median 510.0, count 3, 2026-12-05)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787921",
+      "site": "qth",
+      "title": "MISC - FOR SALE : Drake RV-4C Remote VFO",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. 'in excellent condition and currently in use with my TR-4CW. Includes connecting cable. Asking $200 plus shipping.' Shipping amount not stated. comps: 2026-12-26-drake-rv-4c, 2 kept, median 237.0 (thin)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787883",
+      "site": "qth",
+      "title": "MISC - AmComm ClearSpeech DSSP Speaker",
+      "price": 80,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live (ad shows 'Submitted on 12/25/26'). 'Looks and works great. 80.00 SHIPPED. Check or money order only.' comps: 2026-12-26-amcomm-clearspeech-dssp, not comped: eBay sold search returned 0 results",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787918",
+      "site": "qth",
+      "title": "RADIOVHF - Kenwood TM-641A & TM-741A both w/220",
+      "price": 500,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live. Pair, $500 OBO, shipping available (amount not stated); triplexer available for $50. TM-641A: 'buttons fall out, no audio from internal speaker, 144 - 1W out, 222 - 20W out, 432 - 20W out'. TM-741A: 'buttons fall out, display back lights out, tuning jumps around, noisy fan, 144 - 25W out, 222 - 20W out, 432 - 25W out'. comps: 2026-12-26-kenwood-tm-741a, 1 kept, median 285.0 (thin); 2026-12-26-kenwood-tm-641a, 1 kept, median 339.99 (thin). Comps are working-unit sales, not comparable to disclosed-fault units.",
+      "work_flag": "Sold as-is with problems. There are probably other problems I didn't discover. No refunds or returns. Units this old typically need to be recapped. (TM-641A: buttons fall out, no audio from internal speaker, 144 - 1W out; TM-741A: buttons fall out, display back lights out, tuning jumps around, noisy fan)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1785935",
+      "site": "qth",
+      "title": "RADIOHF - FTDX10 with SP-30, desk mic and hand mic",
+      "price": 1100,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live (renewed; 'Last Edited on 12/25/26', originally submitted 11/28/26). 'FTDX10, hand mic, and M-90D desktop mic. Could meet or ship. Zero issues ... Smoke free and pet free shack. $1100'. Shipping amount not stated. comps: ledger hit, file 2026-12-26-yaesu-ftdx10 (ledger median 1017.5, count 20, 2026-11-30)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1782611",
+      "site": "qth",
+      "title": "RADIOHF - FOR SALE FT-991A",
+      "price": 890,
+      "shipping": 0,
+      "found_at": "2026-12-26",
+      "condition_notes": "live (renewed; 'Last Edited on 12/26/26', originally submitted 10/18/26). 'Radio is in excellent condition; note that the original box is not included. It has been updated with the latest firmware, which includes the TX expansion modification. Asking $890.00, which includes free shipping. I am open to trades for an Icom IC-7300 or IC-703.' comps: ledger hit, file 2026-12-26-1858-yaesu-ft-991a (ledger median 972.0, count 57, 2026-12-20)",
+      "work_flag": "updated with the latest firmware, which includes the TX expansion modification (transmit-modification wording, verbatim)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787871",
+      "site": "qth",
+      "title": "RADIOVHF - FOR SALE: Icom IC-821H WITH MANUALS",
+      "price": 250,
+      "shipping": 65,
+      "found_at": "2026-12-26",
+      "condition_notes": "live (ad shows 'Submitted on 12/25/26'). 'Icom IC-821H for part or repair. As is not working for parts or repair. aking $250.00 pLUS $65.00sHIPPING'. comps: 2026-12-26-icom-ic-821h, not comped: eBay sold search found 0 radio sales (only an instruction manual, excluded); radio is listed non-working for parts/repair",
+      "work_flag": "Icom IC-821H for part or repair. As is not working for parts or repair",
+      "seller_feedback": ""
+    }
+  ]
+}
