@@ -1,0 +1,56 @@
+{
+  "model": "Icom IC-707",
+  "slug": "icom-ic-707",
+  "searched_at": "2026-12-27T17:55:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'icom ic-707', page 1, 11 results in main section. Kept 4. Dropped 3 parts-only (#267862713981 $162.60, #267853669539 $103.50, #267840972542 $187.50 - all 'for parts or repair' by same seller). Dropped 1 best-offer-accepted (#168788489401 $395, Oct 28 - same S# 001654 unit later sold Nov 9). Excluded 3 accessories (CR-338 crystals x2, LCD display). No outliers.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/237279949948",
+    "site": "ebay",
+    "ask": 400.0,
+    "shipping": 45.0
+  },
+  "comps": [
+    {
+      "price": 267.99,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287783873462",
+      "source": "ebay",
+      "notes": "Auction, 2 bids. Title: w/ HM-36 Mic & Power Cable, Repaired and Tested. +$14.95 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 395.0,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168850617821",
+      "source": "ebay",
+      "notes": "Fixed price or Best Offer (not best-offer-accepted). Title: Excellent Condition, S# 001654, MARS Mod. +$26.50 shipping.",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 379.95,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298739312209",
+      "source": "ebay",
+      "notes": "Fixed price or Best Offer (not best-offer-accepted). Title: Excellent Condition. +$25.38 shipping.",
+      "flags": []
+    },
+    {
+      "price": 222.5,
+      "sold_date": "2026-10-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298715312022",
+      "source": "ebay",
+      "notes": "Auction, 8 bids. +$23.34 shipping.",
+      "flags": []
+    }
+  ]
+}
