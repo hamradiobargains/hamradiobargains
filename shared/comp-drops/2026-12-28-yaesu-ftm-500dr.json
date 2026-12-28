@@ -1,0 +1,85 @@
+{
+  "model": "Yaesu FTM-500DR",
+  "slug": "yaesu-ftm-500dr",
+  "searched_at": "2026-12-28T05:59:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "dropped 1 best-offer-accepted (168904809468); dropped 0 parts-only. Excluded 2 FTM-500D sales (different model; one was best-offer-accepted) and 1 FTM-300DR.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630185",
+    "site": "eham",
+    "ask": 400.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 365.0,
+      "sold_date": "2026-12-14",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336936111966",
+      "source": "ebay",
+      "notes": "+$22.57 shipping; auction 20 bids; title: (10/10 In Box)",
+      "flags": []
+    },
+    {
+      "price": 405.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940069272652",
+      "source": "ebay",
+      "notes": "+$8.60 shipping; auction 24 bids; title: C4FM & Accesories",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 455.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820321776078",
+      "source": "ebay",
+      "notes": "+$12.66 shipping; auction 13 bids; title: C4FM & Accesories",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 395.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147671260848",
+      "source": "ebay",
+      "notes": "+$19.54 shipping; OBO",
+      "flags": []
+    },
+    {
+      "price": 431.0,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820276872675",
+      "source": "ebay",
+      "notes": "+$9.49 shipping; auction 9 bids; title: C4FM & Accesories",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267825327871",
+      "source": "ebay",
+      "notes": "free shipping; BIN",
+      "flags": []
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960090194174",
+      "source": "ebay",
+      "notes": "free shipping; auction 13 bids; title: with original box",
+      "flags": []
+    }
+  ]
+}
