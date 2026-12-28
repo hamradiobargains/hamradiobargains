@@ -1,0 +1,27 @@
+{
+  "model": "QRP Labs QDX",
+  "slug": "qrp-labs-qdx",
+  "searched_at": "2026-12-27T18:58:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'QRP Labs QDX', page 1 only, signed in as Leo, no challenge. 1 kept - thin. Dropped: parts-only 1 (257902287905 125.00 Dec 18, '20M + Docs + Dummy Load Kit', condition Parts Only, +$6.90). Excluded: 178146393257 (12.50 PTT cable). Best offer accepted 0. Read Description 0. Ledger entry (2026-10-08, count 1, 50) is the same sale and older than 30 days. Trigger ad QTH 1787975 (KE2AA, QDX rev 3a, $70 shipped).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787975",
+    "site": "qth",
+    "ask": 70,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 50,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168700789718",
+      "source": "ebay",
+      "notes": "QDX with enclosure by QRP Labs; '$50.00 or Best Offer' (not marked accepted); +$7.60 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
