@@ -1,0 +1,79 @@
+{
+  "model": "Yaesu G-1000DXA",
+  "slug": "yaesu-g-1000dxa",
+  "searched_at": "2026-12-27T18:58:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu G-1000DXA', page 1 only, signed in as Leo, no challenge. 22 results; 7 kept, all Brand New (median 545.00; 275.00 is just above the 0.5x line of the other six so it is not flagged). The ad is a USED CONTROLLER ONLY ($175 plus shipping); the only used controller sale on page 1 was 147662107485 (Dec 10, 119.95 or Best Offer, +$24.95, 'Untested As Is') which was dropped as as-is (1). Whether the new listings are controller-only or full rotor systems is not clear from the titles (prices of 476-579 suggest full systems). Dropped: Best offer accepted 2 (860234395471 125.00 Dec 17; 206605198764 199.00 Oct 22 'just controller without rotor'); parts-only 2 (298732697985 95.00 Oct 5; 336821623448 149.95 Oct 3); as-is 1 (147662107485 119.95). Excluded: G-450ADC units (267099372217, 407229269714 - different model), mast clamps, control cables, GA-3000 absorber joint. Read Description 0. Trigger ad QTH 1787952 (KT4KI, controller only, $175 plus shipping).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787952",
+    "site": "qth",
+    "ask": 175,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 545,
+      "sold_date": "2026-12-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/138030131078",
+      "source": "ebay",
+      "notes": "Yaesu G-1000DXA Antenna Rotator Controller Ham Radio HF V/UHF AC100V Japan Model; free delivery; includes import fees.",
+      "flags": []
+    },
+    {
+      "price": 495,
+      "sold_date": "2026-12-20",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/820119602292",
+      "source": "ebay",
+      "notes": "YAESU G-1000DXA Antenna Rotator Controller Heavy Duty Ham Radio Equipment JP100V; +$50.00 delivery; includes import fees.",
+      "flags": []
+    },
+    {
+      "price": 568.73,
+      "sold_date": "2026-11-28",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/158287150728",
+      "source": "ebay",
+      "notes": "Yaesu G-1000DXA Heavy Duty Antenna Rotator Controller Ham Radio (title cut off); +$120.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 275,
+      "sold_date": "2026-11-17",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/168832201022",
+      "source": "ebay",
+      "notes": "Yaesu G-1000DXA Antenna Rotator Controller Unit AC 117V Ham Radio Desk Console; +$10.42 delivery; located in United States.",
+      "flags": []
+    },
+    {
+      "price": 579,
+      "sold_date": "2026-10-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/317522560677",
+      "source": "ebay",
+      "notes": "Yaesu radio G-1000DXA (G1000DXA) Medium-Sized HF/V, UHF Basi... (title cut off); +$120.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 476.1,
+      "sold_date": "2026-10-18",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/168421342938",
+      "source": "ebay",
+      "notes": "Yaesu G-1000DXA Heavy Duty Antenna Rotator HF VHF UHF Deluxe (title cut off); +$150.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 548,
+      "sold_date": "2026-10-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/366482690663",
+      "source": "ebay",
+      "notes": "YAESU G-1000DXA Antenna Rotator Controller Heavy Duty Ham Radio (title cut off); +$110.00 delivery.",
+      "flags": []
+    }
+  ]
+}
