@@ -1,0 +1,54 @@
+{
+  "model": "Heathkit VF-1",
+  "slug": "heathkit-vf-1",
+  "searched_at": "2026-12-27T18:58:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Heathkit VF-1', page 1 only, signed in as Leo, no challenge. 20 results; 4 kept (median 73.45), solid. Outlier: 128114945223 (99.00) flagged. Its 'solid state with internal power supply' title may be a modified unit (flagged modified from title wording only). Dropped: Best offer accepted 5 (407130625479 74.99; 840198203558 45.00; 267808215724 54.00; 920018143524 44.95; 227551953235 27.00); parts-only 5 (237198975379 30.00; 377552541717 33.71; 920018146399 33.71; 327201279542 29.00; 318933950196 35.00); as-is/untested 3 (287633470072 21.00; 287628794137 27.00; 287622523708 27.00); Read Description 0. Excluded: manuals (166976849977, 327347512636) and a Heathkit DX-60 + VF-1 bundle (206634226060, 165.00). The ad title was read as 'Heathkit VF-VFO'; the 12-27 QTH drop named it VF-1, and VF-1 was searched. Trigger ad QTH 1787930 (K1OIK, $65 plus shipping, sold as-is no returns).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787930",
+    "site": "qth",
+    "ask": 65,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 99,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128114945223",
+      "source": "ebay",
+      "notes": "RARE Heathkit VF-1 VFO Completely Solid State with internal power supply; +$39.00 delivery. OUTLIER: 99.00 is more than 1.5x the median of the other kept comps (64.90).",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 82,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267835963730",
+      "source": "ebay",
+      "notes": "Heathkit VF-1 VFO Fully Tested Works Great 30 Day (title cut off); +$41.90 delivery.",
+      "flags": []
+    },
+    {
+      "price": 64.9,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366728276404",
+      "source": "ebay",
+      "notes": "Heathkit VF-1 Variable Frequency Oscillator (VFO) 1950s; '$64.90 or Best Offer' (not marked accepted); +$15.99 delivery.",
+      "flags": []
+    },
+    {
+      "price": 54,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267780406227",
+      "source": "ebay",
+      "notes": "HEATHKIT MODEL VF-1 VFO see it working; +$21.00 delivery.",
+      "flags": []
+    }
+  ]
+}
