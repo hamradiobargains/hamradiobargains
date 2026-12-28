@@ -1,0 +1,34 @@
+{
+  "model": "Yaesu FC-757AT",
+  "slug": "yaesu-fc-757at",
+  "searched_at": "2026-12-28T17:58:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu FC-757AT', page 1 only. Kept 2. Dropped 1 best-offer-accepted (377634649636, which was also labeled Parts Only / untested for parts or repair). Excluded 6 accessories (cables, DC plugs). thin. With only 2 comps each fails the half/1.5x test against the other, so both are marked OUTLIER. OUTLIER flagged: $299.99, $127.96.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/840257607924",
+    "site": "ebay",
+    "ask": 225.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 299.99,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840028973767",
+      "source": "ebay",
+      "notes": "OUTLIER: $299.99 vs median $127.96 for the rest. Title: \"Yaesu FC-757AT Automatic Antenna Tuner Tested w/ Cable\". Buy It Now. Shipping +$60.00. Located in Japan.",
+      "flags": []
+    },
+    {
+      "price": 127.96,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307216047934",
+      "source": "ebay",
+      "notes": "OUTLIER: $127.96 vs median $299.99 for the rest. Title: \"... Tested and Working. S6\". Buy It Now; shown $127.96 (struck-through $159.95). Free delivery.",
+      "flags": []
+    }
+  ]
+}
