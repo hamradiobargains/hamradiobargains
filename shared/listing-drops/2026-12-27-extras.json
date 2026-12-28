@@ -1,0 +1,229 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-27",
+  "ran_at": "2026-12-27T18:46:36-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-27 (evening), run from the stored task prompt. Source drops covered (ran_at after the previous extras drop 2026-12-26-extras.json, ran_at 2026-12-26T18:46:40-05:00): 2026-12-27-eham.json (05:53, no extras list), 2026-12-27-qth.json (14:52, extras list of 22 IDs), 2026-12-27-ebay.json (17:56, no extras list - its 'Not picked' list has no IDs/URLs, so nothing was worked from it). Previous extras drop reported no carry-over and no backlog carry. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only; ad is gone again; the ledger had a qualifying original FT-991 entry (median 776.66, count 5, 2026-12-03, separate from FT-991A), so the ledger was used under the ledger-first rule and no search was spent. Its URL is already in dropped-urls, so it is not appended again. 1786838 (SGC SG-500 amp, in the QTH extras list) was skipped because its URL is already in dropped-urls.json. Queue (23): 1783910, then the QTH extras in listed order 1787947, 1787926, 1787976, 1787951, 1787954, 1787981, 1787990, 1787977, 1787928, 1787985, 1787984, 1787986, 1787952, 1787962, 1787386, 1787930, 1787975, 1787127, 1787983, 1787964, 1786838 (skipped, already dropped), 1787971. Worked/triaged: 20 (liveness checked for 22 incl. 1787964 and 1787971, which were read but carried over for lack of search budget). Live 16, gone 4 (1783910, 1787954, 1787984, 1787986). eHam: not opened (no eHam extras). Skipped: 1786838 (already in dropped-urls). Ledger hits (no search): 2 (Elecraft KX3 for 1787976 - bundle caveat; Yaesu FT-991 for 1783910). eBay sold searches used: 15 of 15 (Elecraft K3/100: 2 kept, thin; FlexRadio Flex-5000A: 0 kept; Yaesu G-2800DXA: 5 kept, all new rotor systems; Palstar AT1500DT: 0 results; SteppIR SDA100: 0 results; Hy-Gain Ham III: 0 kept; Kenwood TS-130S: 2 kept, thin; CDE AR-33: 0 kept; Yaesu G-1000DXA: 7 kept, all new; SSB Electronic SP-200: 0 results; RFspace SDR-14: 0 kept; Heathkit VF-1: 4 kept; QRP Labs QDX: 1 kept, thin; Drake RCS-4: 0 results; Hy-Gain 14AVQ: 0 results). 17 comp-drop files: 2 ledger, 15 eBay. Cross-posts: none seen; same-seller pairs: N3EJT (1787977, 1787985), KT4KI (1787951, 1787952). Outliers: 960050274640 (K3/100, 1650 vs other kept 950); 128114945223 (VF-1, 99.00 vs others median 64.90). Best-offer-accepted dropped: K3/100 2; TS-130S 2 (one is a TS-130SE); G-1000DXA 2; VF-1 5; SDR-14 1; AR-33 1 (control box). Parts-only dropped: K3/100 198772848023 800.00; Flex-5000A 327510987889 825.00; TS-130S 327510546000 120.00, 128227808782 320.00 (UNCERTAIN: title reads NICE), 960163957527 175.00; G-1000DXA 298732697985 95.00, 336821623448 149.95; VF-1 237198975379 30.00, 377552541717 33.71, 920018146399 33.71, 327201279542 29.00, 318933950196 35.00; QDX 257902287905 125.00. As-is dropped: G-1000DXA 147662107485 119.95; VF-1 287633470072 21.00, 287628794137 27.00, 287622523708 27.00. Read Description dropped: 0. UNCERTAIN / caveats for Archie: 1787951 ad says 'G-2800' rotor only; comps are the G-2800DXA, all new, no used rotor-only sales; 1787952 G-1000DXA comps are all new (titles do not say whether controller-only or full systems), the only used controller sale was as-is; 1787976 is a bundle and the KX3 ledger median covers the KX3 alone; 1787928 radio is 'fires up but as-is' with other items priced separately; 1787930 is sold as-is with no returns and the ad title reads VF-VFO (VF-1 was searched); 1787962 sold 'as is'. Transmit-modification wording found in ads: none. Method: QTH ads read one at a time in Leo's Chrome (own tab) at about 5 s gaps; eBay sold searches loaded one at a time at 15+ s spacing in Chrome signed in as Leo, page 1 only, no challenge or CAPTCHA seen; no seller contacted. Price changes versus the drop: none seen (1787386 and 1787127 show last-edited 12/26). found_at = date of source drop except 1783910 = 2026-12-14 (as recorded by the prior sweep). Timestamps -05:00 (EST). CARRIED OVER: 1787964 (Hustler Super 5-BTV, read live today at $250 local pickup only), 1787971 (VE2DX IBD2 band decoder, read live today at $100 shipped) - both liveness-read only, not comped; the 15-search cap was reached. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu '991' (treated as original Yaesu FT-991 per task ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system). Last known: $600 firm. comps: yaesu-ft-991 ledger hit (median 776.66, count 5, 2026-12-03); no sold search spent - ledger-first rule.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787947",
+      "site": "qth",
+      "title": "Elecraft K3/100 Transceiver # 3194 (KPA3, 2.7 filter, KIO3, KXV3)",
+      "price": 929,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. $929 delivered - check, Zelle, PP FF ok. SER # 3194, 100 Watts, 2.7 SSB filter, KIO3, KXV3. 'Just a bit of surface rust in a few places. Radio works great. Latest firmware installed. 5.67 Works as it should. Good condition.' Power cord. 'Used it today on CW and SSB.' Local pickup also fine. Seller K6RO. comps: elecraft-k3-100, 2 kept, median 1300.00 (thin; 1650 flagged OUTLIER).",
+      "work_flag": "Just a bit of surface rust in a few places.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787926",
+      "site": "qth",
+      "title": "Flex 5000A with 2nd receiver and ATU",
+      "price": 700,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'I have a very nice Flex 5000 that comes with the 2nd receiver and the ATU. It will come with firewire card and firewire cable. I will ship and Insure for $700.' Seller KB4HL. comps: flexradio-flex-5000a, 0 kept (only sale was parts-only, 825.00).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787976",
+      "site": "qth",
+      "title": "Elecraft KX3/PX3 with Neptune 100w HF/6 amp and 30A power supply (bundle)",
+      "price": 2300,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'For sale/trade ... KX3/PX3 combination with a Neptune 100w HF/6 amplifier with a cooling fan. The amplifier also comes with a like-new 30 amp power supply. Paypal/Venmo. $2300.00. Will consider a trade for Icom 7610.' Long accessory list (cases, MH3 mic, tuner installed in the KX3, AX1 antenna, KXPD2 paddle, manual and others). Seller KQ4ADJ. comps: ledger hit, Elecraft KX3 median 1459.88, count 10, ledger date 2026-11-27 - KX3 only, the bundle also has PX3, amplifier and power supply.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787951",
+      "site": "qth",
+      "title": "Yaesu G-2800 rotor only (no controller)",
+      "price": 650,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'Yaesu G-2800 Rotor, rotary tested clean Works. Tracks with your Working controller. The sale here for the rotor only no control is included comes with the upper mounting bracket mast bracket and the hardware.' $650.00 plus ship or best offer; shipping amount not stated. Seller KT4KI, Birmingham AL. comps: yaesu-g-2800dxa, 5 kept, median 975.00 - all Brand New rotor systems, no used rotor-only sales.",
+      "work_flag": "rotor only, no control included",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787954",
+      "site": "qth",
+      "title": "Beko HPP-114 Ultra 2m amp, used",
+      "price": 525,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system). Last known per 12-27 QTH drop: $525 shipped. comps: not comped: ad gone.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787981",
+      "site": "qth",
+      "title": "Palstar AT1500DT antenna tuner",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. Ad is mostly a spec list for the AT1500DT ('manual 1.8-30 MHz HF differential antenna tuner rated for 1500 W PEP SSB'). 'THIS WAS MY PERSONAL TUNER TILL I UP GRADED TO 5K TUNER. 400 SHIPPED OBO USA ZELLE OR VENMO'. Seller N5DRW. comps: palstar-at1500dt, 0 comps (no exact-model sold results).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787990",
+      "site": "qth",
+      "title": "SteppIR SDA100 Antenna Controller",
+      "price": 449,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'Fully tested and works as it should. Just $449 shipped CONUS. Good on QRZ.' Seller K1FIE. comps: steppir-sda100, 0 comps (eBay: no exact matches).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787977",
+      "site": "qth",
+      "title": "Hy-Gain/CDE Ham III rebuilt rotor",
+      "price": 325,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'just rebuilt. New bearing installed. Excellent condition inside and out. New stainless steel nuts, bolts, washers hardware. New mast mount plate & SS u-bolts ... Rotor operates very smooth, bright meter light.' $325 + shipping (amount not stated). Seller N3EJT (also 1787985). comps: hy-gain-ham-iii, 0 kept (only an accessory).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787928",
+      "site": "qth",
+      "title": "Kenwood TS-130S w/accessories (radio $210 as-is)",
+      "price": 210,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'Older HF station pieces: Kenwood TS-130S fires up but as-is w/KW hand mic $210; Kenwood AT-120 w/orig manual $90; Radio Shack 12V 25 amp pwr supply good $40; MFJ-941 Versa Tuner II nice $50; 3-antenna switch, antenna hardware, 30' rg8U $30. Make offer for all or part.' Seller KD0TQZ. comps: kenwood-ts-130s, 2 kept, median 274.975 (thin).",
+      "work_flag": "Kenwood TS-130S fires up but as-is",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787985",
+      "site": "qth",
+      "title": "CDE AR-33 rotor only, NEW (no control box)",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'New CDE New AR-33 Rotor, no control box. This is new five wire rotor, I just dont have the control box ... What you see shipped to lower 48 for $125.' Seller N3EJT. comps: cde-ar-33, 0 kept (only result was a control box, best offer accepted).",
+      "work_flag": "no control box",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787984",
+      "site": "qth",
+      "title": "Buddy Stick Pro",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system). Last known per 12-27 QTH drop: $175 shipped. comps: not comped: ad gone.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787986",
+      "site": "qth",
+      "title": "Heil iCM mic + trigger",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system). Last known per 12-27 QTH drop: $100 shipped. comps: not comped: ad gone (ledger has Heil iCM, 2026-12-07, count 8, median 91.97, but the ad is gone and the exact items were not verified).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787952",
+      "site": "qth",
+      "title": "Yaesu G-1000DXA rotor controller only",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'Yaesu g1000dxa rotior controller, color tested all lights switches work they should ... newer style plastic six and mold deck cable connection on the back with the data plug ... price is 175.00 plus shipping ... ready for immediate shipment.' Seller KT4KI. Shipping amount not stated. comps: yaesu-g-1000dxa, 7 kept, median 545.00, all Brand New; only used controller sale was as-is and dropped.",
+      "work_flag": "controller only; ad wording 'color tested all lights switches work they should'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787962",
+      "site": "qth",
+      "title": "SSB-Electronic 1032-NF 2 Meter LNA (SP 200) preamp",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'For Sale 2 Meter LNA SP 200 Preamp. Fully working. Is being sold \"as is\" $300 Plus shipping.' Seller KC2HFQ. Shipping amount not stated. comps: ssb-electronic-sp-200, 0 comps (no exact-model sold results).",
+      "work_flag": "Is being sold \"as is\"",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787386",
+      "site": "qth",
+      "title": "RFspace SDR-14 14-bit HF SDR receiver (like new, boxed)",
+      "price": 399,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live (submitted 12/18, last edited 12/26). 'like-new condition, only taken out of the box for the photo. Complete with original box, manual, AC power supply, USB cable, software CD, all accessories ... $399 shipped in the lower 48.' Seller W1MBB. comps: rfspace-sdr-14, 0 kept (only sale was best offer accepted).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787930",
+      "site": "qth",
+      "title": "Heathkit VF-VFO (VF-1 searched) - see it work",
+      "price": 65,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. Seller's boilerplate: 'I am forced to offer all of the electronic items *as is* without any refunds or returns - All sales are final.' Video demo link in ad. 'It worked last time I used it. $65 plus shipping.' Seller K1OIK. Shipping amount not stated. comps: heathkit-vf-1, 4 kept, median 73.45 (99.00 flagged OUTLIER).",
+      "work_flag": "as is, without any refunds or returns - All sales are final; 'It worked last time I used it'",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787975",
+      "site": "qth",
+      "title": "QRP Labs QDX Digital Transceiver rev 3a",
+      "price": 70,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'revision 3a (has PTT jack to key external amplifier) low-bands 12 volt radio with FDT86256 MOSFET PA transistors. Works as it should. Great little radio. $70 shipped.' Seller KE2AA. comps: qrp-labs-qdx, 1 kept at 50.00 (thin).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787127",
+      "site": "qth",
+      "title": "Drake RCS-4 Remote Coax Switch",
+      "price": 135,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live (submitted 12/14, last edited 12/26). 'very good condition. The indoor unit is like new and the outdoor unit shows some signs of weathering. It has been tested before posting this ad so I'm sure it works as it should. Included ... original manual ... schematic. Asking $135 plus shipping from 19035.' Seller WB2IMH. Shipping amount not stated. comps: drake-rcs-4, 0 comps (no exact-model sold results).",
+      "work_flag": "outdoor unit shows some signs of weathering",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787983",
+      "site": "qth",
+      "title": "HyGain 14AVQ HF Vertical (PHX AZ ONLY)",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. 'Good condition HyGain 14AVQ HF trap vertical antenna. 10/15/20/40m. Comes with manual. $125 local PHX AZ metro pickup only.' Seller WB7X. comps: hy-gain-14avq, 0 comps (no exact-model sold results).",
+      "work_flag": "local pickup only",
+      "seller_feedback": ""
+    }
+  ]
+}
