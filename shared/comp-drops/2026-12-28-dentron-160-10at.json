@@ -1,0 +1,73 @@
+{
+  "model": "Dentron 160-10AT",
+  "slug": "dentron-160-10at",
+  "searched_at": "2026-12-28T10:44:32-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue, shared/listing-drops/2026-12-25-missed-search.json: visitor typed 'dentron 160-10l' (18:13:14) then 'dentron 160-10' (18:13:36). VARIANT RULE: eBay sold+completed (signed in as Leo) returned 0 results for 'dentron 160-10l', 'dentron 160 10L' and 'dentron 160-10L amplifier' - no Dentron 160-10L sale exists. The only Dentron model numbered '160-10' is the 160-10AT Super Tuner (plain 'Super Tuner' = 160-10AT), so these comps are deposited under Dentron 160-10AT, NOT under '160-10L'. Alternative read considered and not deposited: the 'L' may point at the Dentron Clipperton L amplifier (sold-only: 327471162490 $399.99 Nov 29; others parts-only or best-offer-accepted). Searches: 'dentron 160-10l', 'dentron 160-10AT' (9 results). Kept separate as a different model: Super Tuner Plus (860194694170, 298718437542, 860143348295). Excluded: best offer accepted 128266784897 ($95, Dec 24); parts-only/untested 198868616997 ($69.99, Dec 20), 407402687905 ($70.88, Dec 6); manual-only 117397568880 ($5); other models MLA-2500B, MFJ-16010. Window: what eBay shows, Oct-Dec 2026. Hammer prices, shipping excluded.",
+  "comps": [
+    {
+      "price": 125,
+      "sold_date": "2026-12-25",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/168883245132",
+      "source": "ebay",
+      "notes": "Fixed price (listed or best offer, sold at list); $79.16 shipping",
+      "flags": []
+    },
+    {
+      "price": 65,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-owned, tested and working",
+      "url": "https://www.ebay.com/itm/900166673017",
+      "source": "ebay",
+      "notes": "Fixed price (listed or best offer, sold at list); $29.15 shipping",
+      "flags": []
+    },
+    {
+      "price": 134.99,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/257659211030",
+      "source": "ebay",
+      "notes": "Fixed price (listed or best offer, sold at list); $7.28 shipping; title misspells 'Denton'",
+      "flags": []
+    },
+    {
+      "price": 104.99,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-owned, tested and works",
+      "url": "https://www.ebay.com/itm/336896199747",
+      "source": "ebay",
+      "notes": "Buy It Now; $18.49 shipping",
+      "flags": []
+    },
+    {
+      "price": 99,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/267835860084",
+      "source": "ebay",
+      "notes": "Buy It Now; titled 'Super Tuner 160-10 1KW' (plain Super Tuner = 160-10AT); $65.60 shipping",
+      "flags": []
+    },
+    {
+      "price": 150,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-owned",
+      "url": "https://www.ebay.com/itm/168790191919",
+      "source": "ebay",
+      "notes": "Fixed price (listed or best offer, sold at list); titled 'Super Tuner 160-10M 1KW'; $25.12 shipping",
+      "flags": []
+    },
+    {
+      "price": 120,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-owned, tested",
+      "url": "https://www.ebay.com/itm/257709369947",
+      "source": "ebay",
+      "notes": "Buy It Now; estate find; $34.95 shipping",
+      "flags": []
+    }
+  ]
+}
