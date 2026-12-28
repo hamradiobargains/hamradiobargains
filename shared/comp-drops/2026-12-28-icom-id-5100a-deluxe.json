@@ -1,0 +1,34 @@
+{
+  "model": "Icom ID-5100A Deluxe",
+  "slug": "icom-id-5100a-deluxe",
+  "searched_at": "2026-12-28T17:58:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Icom ID-5100A Deluxe', page 1 only. Kept 2 (only titles that say Deluxe). Dropped 2 best-offer-accepted (257842508241, 267816387450). Dropped 0 parts-only. Excluded 1 'screen only' control head (227618711728) and 6 sales whose titles say ID-5100A without Deluxe (identity uncertain). thin. OUTLIER flagged: $629.95.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/168954077550",
+    "site": "ebay",
+    "ask": 399.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 629.95,
+      "sold_date": "2026-11-21",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/111792631305",
+      "source": "ebay",
+      "notes": "OUTLIER: $629.95 vs median $325 for the rest. Title: \"ICOM ID-5100A Deluxe Touchscreen 2m/70cm, 50W Mobile w/D-STAR/GPS -Icom Dealer-\". Buy It Now; shown $629.95 (struck-through $650.00). Free delivery. New from dealer, not used.",
+      "flags": []
+    },
+    {
+      "price": 325.0,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168853029245",
+      "source": "ebay",
+      "notes": "Title: \"Icom ID-5100A DELUXE 50 W Dual Band Ham Radio Transceiver\". Auction, 17 bids. Shipping +$21.65.",
+      "flags": []
+    }
+  ]
+}
