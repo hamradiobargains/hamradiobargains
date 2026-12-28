@@ -1,0 +1,52 @@
+{
+  "model": "Yaesu FTDX5000MP",
+  "slug": "yaesu-ftdx5000mp",
+  "searched_at": "2026-12-28T05:59:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "dropped 1 parts-only (336828041694, labeled Parts Only, also shown as best-offer-accepted); dropped 0 other best-offer-accepted. Excluded 2 FTDX5000MP Limited sales (different model) and 3 accessories (BPF board, DVS-6 unit, dust cover). Trigger ask is $2000 plus half shipping (amount not stated), so shipping recorded as 0.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630173",
+    "site": "eham",
+    "ask": 2000.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 2185.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267832766736",
+      "source": "ebay",
+      "notes": "+$128.00 shipping; or Best Offer (not accepted-offer); title: Works All Bands Full Output",
+      "flags": []
+    },
+    {
+      "price": 2000.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800886414087",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); title: w/ SM-5000 Station Monitor",
+      "flags": []
+    },
+    {
+      "price": 2000.0,
+      "sold_date": "2026-11-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800802882002",
+      "source": "ebay",
+      "notes": "or Best Offer (not accepted-offer); title: ftdx5000mp sm5000",
+      "flags": []
+    },
+    {
+      "price": 1935.0,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960075702840",
+      "source": "ebay",
+      "notes": "auction, 3 bids; title: OUTSTANDING CONDITION",
+      "flags": []
+    }
+  ]
+}
