@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-28",
+  "ran_at": "2026-12-28T17:58:03-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670), Buy It Now filter, sorted newly listed, pages 1-2 (search URL redirected to the category browse page and dropped the filters; reloaded the browse page bn_1648387 with LH_BIN=1&_sop=10, filters held; an earlier browse URL bn_1865406 landed on an unrelated ATN rifle-scope category and was not used). Window: since previous ebay drop ran_at 2026-12-27T17:56:30-05:00. Signed in as Leo, no challenges or errors. 8 candidates picked (cap reached); none in dropped-urls.json; all 8 sellers pass the feedback rule. Ledger: 2 hits (ICOM IC-7300 2026-12-13 count 66; KENWOOD TS-940S 2026-12-13 count 7). Misses -> 5 eBay sold searches: Kenwood TS-440SAT (ledger 2026-11-04, >30 days), Yaesu FT-757GXII (ledger 2026-10-28; one search covers both FT-757GXII listings), Yaesu FC-757AT (ledger 2026-10-08), Yaesu FT-2500M (ledger 2026-11-08), Icom ID-5100A Deluxe (no exact Deluxe entry; ledger ICOM ID-5100A not used because identity of Deluxe vs plain package is uncertain). Not picked (over cap or out of scope): Yaesu FT-60 #147747685415, Azden AZ-61 #257922048857, Kenwood TR-7800 untested #138037223483, Kenwood TH-25AT #147747724001, Yaesu FP-707 speaker/PS #327531110574, Yaesu SP-8 w/ LL-7, Yaesu MH-18 mic, RIGblaster M8 #940200835843, Daiwa DC-7011 rotator controller (modified), Mirage B-34, Diamond MX-72D duplexer, B&W CS-6G switch, Hammarlund speaker (no model), Motorola MTR3000 repeater (commercial); parts/as-is (Silver Eagle 200, Heathkit SB-200, Icom IC-718 no receive, Yaesu FT-5100, MFJ-1274 TNC, Drake TR-6, Heathkit HW101, Yaesu FT-ONE, Yaesu FP-757HD, Hallicrafters S-40B/SR-150/SX-24, R-392, Gonset); CB/10m radios and amps, boards/modules, cables, crystals/filters, manuals, receivers/SDR dongles.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/168954235756",
+      "site": "ebay",
+      "title": "IC-7300 HF/50MHz All Mode Transceiver 100W SDR Amateur Radio",
+      "price": 900.0,
+      "shipping": 47.15,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Item specifics: Brand Icom, Model Icom IC-7300, MPN IC-7300. Seller notes: \"Transceiver is used and in full working condition, the battery for the clock will need replaced.\" Or Best Offer. No returns.",
+      "work_flag": "the battery for the clock will need replaced",
+      "seller_feedback": "100% (813 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840257558568",
+      "site": "ebay",
+      "title": "Kenwood TS- 940S Amateur Radio Transceiver",
+      "price": 399.99,
+      "shipping": 68.42,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Title gives no condition details; no seller notes shown. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (995 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287821682127",
+      "site": "ebay",
+      "title": "KENWOOD TS-440SAT HF Transceiver with Antenna Tuner, Mic, & Power Cable. Tested",
+      "price": 500.0,
+      "shipping": 17.45,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Title: tested; includes antenna tuner, mic and power cable. Item specifics Model field says KENWOOD TS-440S. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (382 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840257624415",
+      "site": "ebay",
+      "title": "Yaesu FT-757GXII HF All Band Ham Radio Transceiver AM/FM CAT System Gray",
+      "price": 500.0,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Title gives no condition details; no seller notes shown. Free shipping. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.9% (13213 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840257518387",
+      "site": "ebay",
+      "title": "Yaesu FT-757GXII HF All Band Ham Radio Transceiver AM/FM CAT System Gray",
+      "price": 400.0,
+      "shipping": 14.98,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Title gives no condition details; no seller notes shown. Or Best Offer. No returns. Same title as listing 840257624415 but a different seller.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (13 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/168954077550",
+      "site": "ebay",
+      "title": "Icom ID-5100A DELUXE 50 W Dual Band Ham Radio Transceiver",
+      "price": 399.0,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Title gives no condition details; no seller notes shown. Free shipping. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (98 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840257607924",
+      "site": "ebay",
+      "title": "Yaesu FC-757AT Full Automatic Antenna Tuner",
+      "price": 225.0,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Title gives no condition details; no seller notes shown. Free shipping. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.9% (13213 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840257615480",
+      "site": "ebay",
+      "title": "Yaesu FT-2500M FM Transceiver 2M Mobile Radio",
+      "price": 150.0,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "eBay condition: Used. Title gives no condition details; no seller notes shown. Free shipping. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.9% (13213 ratings)"
+    }
+  ]
+}
