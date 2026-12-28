@@ -1,0 +1,70 @@
+{
+  "model": "Yaesu FTDX3000",
+  "slug": "yaesu-ftdx3000",
+  "searched_at": "2026-12-28T14:56:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo), 'Results matching fewer words' ignored. 6 kept. Dropped 3 best-offer-accepted (one of them, 117398360071, was also labeled Parts Only - counted here, not again under parts-only); dropped 0 other parts-only. Left out 5 FTDX3000D sales (880210944043, 198787382671, 257841056392, 366713629409, 880058506831) - FTDX3000D is a different model name from the listing's FTDX3000, so excluded under the strict identity rule. Accessories (mics, cables, EQs, encoder, dust cover) excluded. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788052",
+    "site": "qth",
+    "ask": 725.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 875.0,
+      "sold_date": "2026-12-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940096872145",
+      "source": "ebay",
+      "notes": "shipping +$77.50",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-12-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840161961969",
+      "source": "ebay",
+      "notes": "shipping +$50.00",
+      "flags": []
+    },
+    {
+      "price": 795.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327472358691",
+      "source": "ebay",
+      "notes": "free shipping",
+      "flags": []
+    },
+    {
+      "price": 849.95,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900060442137",
+      "source": "ebay",
+      "notes": "includes manual, mic and power cord; shipping +$67.80",
+      "flags": []
+    },
+    {
+      "price": 790.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257812837183",
+      "source": "ebay",
+      "notes": "auction, 13 bids; shipping +$26.55",
+      "flags": []
+    },
+    {
+      "price": 900.0,
+      "sold_date": "2026-09-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/189019590288",
+      "source": "ebay",
+      "notes": "title: tested working w/ mic; shipping +$32.67",
+      "flags": []
+    }
+  ]
+}
