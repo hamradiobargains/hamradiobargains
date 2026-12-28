@@ -1,0 +1,63 @@
+{
+  "model": "Yaesu G-2800DXA",
+  "slug": "yaesu-g-2800dxa",
+  "searched_at": "2026-12-27T18:58:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'Yaesu G-2800DXA', page 1 only, signed in as Leo, no challenge. 13 results; 5 kept, all Brand New complete rotor listings (median 975.00) - NO used rotor-only sales on page 1, so these do not match the ad's configuration (used rotor only, no controller). Excluded as not the unit: 860234394498 (Dec 27, 150.00, Pre-Owned, +$25.12 - controller only, Yaesu G-2800DXA Antenna Rotator Controller), 298717013089 (Sep 30, 95.00, Parts Only controller), and 5 six-pin connector/plug listings (2.70-5.98). Best offer accepted 0; parts-only 0 among rotors; Read Description 0. Ad says 'G-2800' rotor only, sold with upper mounting bracket, mast bracket and hardware - the G-2800DXA identity is inferred from the ad's 'Yaesu G-2800 Rotor' wording (UNCERTAIN). Trigger ad QTH 1787951 (KT4KI, $650 plus shipping or best offer).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787951",
+    "site": "qth",
+    "ask": 650,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1093.69,
+      "sold_date": "2026-12-18",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/126042374949",
+      "source": "ebay",
+      "notes": "YAESU G-2800DXA Heavy-Duty Antenna Rotator w/ 40m Control Cable New; +$160.30 delivery. New rotor system, not a used rotor-only unit.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 975,
+      "sold_date": "2026-12-12",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/316135829320",
+      "source": "ebay",
+      "notes": "YAESU Standard G-2800DXA Heavy Duty Type Large HF Antennas Rotator HF/VHF/UHF; +$200.00 delivery. New rotor system.",
+      "flags": []
+    },
+    {
+      "price": 965.98,
+      "sold_date": "2026-12-12",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/377139477879",
+      "source": "ebay",
+      "notes": "YAESU G-2800DXA Heavy Duty Type Large HF Antennas Rotator HF VHF UHF Flagship; +$175.00 delivery. New rotor system.",
+      "flags": []
+    },
+    {
+      "price": 1140,
+      "sold_date": "2026-12-06",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/196997225697",
+      "source": "ebay",
+      "notes": "Yaesu G-2800DXA Heavy duty type for large HF antennas FedEx/DHL; free delivery. New rotor system.",
+      "flags": []
+    },
+    {
+      "price": 928,
+      "sold_date": "2026-11-09",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/365961686587",
+      "source": "ebay",
+      "notes": "YAESU G-2800DXA Heavy Duty Type Large HF Antennas Rotator HF; +$200.00 delivery. New rotor system.",
+      "flags": []
+    }
+  ]
+}
