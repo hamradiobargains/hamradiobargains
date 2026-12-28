@@ -1,0 +1,21 @@
+{
+  "model": "SCS PTC-IIe",
+  "slug": "scs-ptc-iie",
+  "searched_at": "2026-12-28T10:44:32-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue, shared/listing-drops/2026-12-25-missed-search.json: visitor typed 'pactor 2e' (= SCS PTC-IIe, PACTOR-II controller). eBay sold+completed (signed in as Leo): 'scs ptc-iie', 'ptc-iie pactor', 'ptc iie', 'pactor 2e', 'scs pactor', 'pactor modem'. THIN - 1 genuine sale. Excluded: 255629450569 ($899.95 'new', Nov 22) - item page says the seller ended it because the item was no longer available, so it was not a sale; its title also borrows PTC-IIex wording (VHF 12V 3W). Accessory-only 162922214099 (USB cable, $54.95). Kept separate as other models (not merged): PTC-IIex, PTC-IIusb, PTC-II, PTC-IIpro, P4dragon DR-7400/DR-7800, HAL DXP-38. Caveat on the kept comp: the same item ID shows a live listing again at $399.99, so this sale may have been returned and relisted.",
+  "comps": [
+    {
+      "price": 399.99,
+      "sold_date": "2026-11-23",
+      "condition": "Used, fair; appears to work but not fully tested; no cables",
+      "url": "https://www.ebay.com/itm/940053134331",
+      "source": "ebay",
+      "notes": "Fixed price (listed or best offer, sold at list); $21.55 shipping; sold as pictured by a consignment shop; listing is live again under the same ID, so the sale may have been returned",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
