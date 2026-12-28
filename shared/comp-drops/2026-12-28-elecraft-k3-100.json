@@ -1,0 +1,38 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-28T05:59:15-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin (2 kept). dropped 2 best-offer-accepted (117581894745, 327448594086); dropped 1 parts-only (198772848023, 'has problems, sold for repair'). Second trigger listing also on eHam this run: https://www.eham.net/classifieds/630171 ask 929 delivered (K3/100 #679, 2.7 filter, KIO3, KXV3A, TCXO). Trigger 630181 ($1409 delivered) includes tuner (listing says '100 W TUNER'), 2.8 filter, 500 cw filter, KIO3, KXV3, TCXO; seller says $300 less without the tuner. OUTLIERS flagged: $1650 (960050274640).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630181",
+    "site": "eham",
+    "ask": 1409.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 950.0,
+      "sold_date": "2026-12-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117580966639",
+      "source": "ebay",
+      "notes": "+$57.00 shipping; or Best Offer (not accepted-offer); title: # 01421 100 Watt; same serial in title as best-offer-accepted sale 117581894745 the same day",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1650.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "OUTLIER: $1650 vs ~$950 median of the rest; +$80.00 shipping; or Best Offer (not accepted-offer); title: # 3924 100 Watt - LOADED",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
