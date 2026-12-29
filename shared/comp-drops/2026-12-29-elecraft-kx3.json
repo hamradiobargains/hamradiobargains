@@ -1,0 +1,121 @@
+{
+  "model": "Elecraft KX3",
+  "slug": "elecraft-kx3",
+  "searched_at": "2026-12-29T14:57:48-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search, page 1 only (45 results, 'fewer words' section ignored), signed in as Leo. 10 kept. Dropped 0 best-offer-accepted, 0 parts-only. Left out on identity: accessories, cables, mics, brackets, bags, amplifiers, manuals, and Elecraft PX3 panadapters (one PX3 sale was best-offer-accepted; not counted since it is not the model). No outliers (all within 0.5x-1.5x of the median of the others). Several comps include factory options (KXAT3/KXFL3) or extras - see flags.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788124",
+    "site": "qth",
+    "ask": 1450.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 1200.0,
+      "sold_date": "2026-12-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940176725601",
+      "source": "ebay",
+      "notes": "Fixed price (Buy It Now). Title: great condition, SN 12292. +$10.87 delivery shown.",
+      "flags": []
+    },
+    {
+      "price": 1469.75,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237211927669",
+      "source": "ebay",
+      "notes": "Fixed price (Buy It Now). Title: in go box, nice extras. +$37.59 delivery shown.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1450.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820273291779",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best-offer-accepted. Title: KXAT3 auto tuner, KXFL3 roofing filter, power supply. +$10.71 delivery shown.",
+      "flags": [
+        "option_installed",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1780.0,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198798082076",
+      "source": "ebay",
+      "notes": "Fixed price (Buy It Now). Title: KXAT3, KXFL3, KX3-2M, KXBC3 (loaded, excellent). +$22.86 delivery shown.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1899.99,
+      "sold_date": "2026-11-19",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/820232741874",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best-offer-accepted. Title includes MH3 mic and KXUSB cable. +$14.58 delivery shown. Similar title/price to 117320128894 (Oct 10) - not confirmed same unit.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1200.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940048406453",
+      "source": "ebay",
+      "notes": "Fixed price (Buy It Now). Title: perfect condition. +$12.64 delivery shown.",
+      "flags": []
+    },
+    {
+      "price": 1130.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377575186393",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best-offer-accepted. Title: w/ stand. +$11.98 delivery shown.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1325.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147618771684",
+      "source": "ebay",
+      "notes": "Auction, 8 bids, final bid. Title: excellent. +$33.95 delivery shown.",
+      "flags": []
+    },
+    {
+      "price": 1845.0,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206513482928",
+      "source": "ebay",
+      "notes": "Fixed price (Buy It Now). Title: + KXAT3 + KXFL3 + KXBC3 + manuals. +$32.50 delivery shown.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1899.99,
+      "sold_date": "2026-10-10",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/117320128894",
+      "source": "ebay",
+      "notes": "'or Best Offer' listing, not marked best-offer-accepted. Title includes MH3 mic, KXPD3 keyer paddle, KXUSB cable. +$17.15 delivery shown. Similar title/price to 820232741874 (Nov 19) - not confirmed same unit.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
