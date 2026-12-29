@@ -523,8 +523,12 @@ return w;
 // controller; the typed term and the model name share nothing the
 // tokenizer can connect, and the alias-mismatch check flagged it after
 // a price-check run resolved the queue term to this model. Targets the
-// IIe only, never the separate PTC-IIEX.
-const ITERATION_ALIAS = { '100pcr': 'ICOM IC-PCR1000', '706mk2g': 'ICOM IC-706MKIIG', 'pactor2e': 'SCS PTC-IIE' };
+// IIe only, never the separate PTC-IIEX. Fourth case (added 2026-12-29,
+// Leo approved): "mercury3s" and "mercury111s" are the KM3KM Mercury
+// IIIS with the Roman numeral III typed as the digit 3 and as 111; one
+// visitor typed both in under a minute and missed a model with 1
+// recorded sale.
+const ITERATION_ALIAS = { '100pcr': 'ICOM IC-PCR1000', '706mk2g': 'ICOM IC-706MKIIG', 'pactor2e': 'SCS PTC-IIE', 'mercury3s': 'KM3KM MERCURY IIIS', 'mercury111s': 'KM3KM MERCURY IIIS' };
 function iterationAlias(kw) {
 const sq = String(kw || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 for (const bad in ITERATION_ALIAS) if (sq.includes(bad)) return ITERATION_ALIAS[bad];
