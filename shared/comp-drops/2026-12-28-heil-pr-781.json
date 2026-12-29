@@ -1,0 +1,22 @@
+{
+  "model": "Heil PR-781",
+  "slug": "heil-pr-781",
+  "searched_at": "2026-12-28T18:58:26-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 161.85, count 4, ledger date 2026-12-14 — ledger hit — individual sales behind the median are not auditable from this file.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788040",
+    "site": "qth",
+    "ask": 198,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 161.85,
+    "low": 119.95,
+    "high": 299,
+    "count": 4,
+    "date": "2026-12-14"
+  }
+}
