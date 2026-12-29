@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-29",
+  "ran_at": "2026-12-29T17:58:56-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page bn_1648387 with LH_BIN=1&_sop=10 (Buy It Now, newly listed), pages 1-2. Window: since previous ebay drop ran_at 2026-12-28T17:58:03-05:00. Signed in as Leo, no challenges or errors. 8 candidates picked (cap reached); none in dropped-urls.json; all 8 pass the seller feedback rule. Skipped on seller rule: Kenwood TS-570D #138038695422 (seller shows 34 ratings but no positive-feedback percentage, could not verify). Ledger: 2 hits (KENWOOD TS-590SG 2026-12-12 count 10; ICOM IC-7000 2026-12-26 count 26). Misses -> 6 eBay sold searches: FlexRadio FLEX-8400 (ledger 2026-11-24, >30 days), Elecraft KX3 (ledger 2026-11-27, >30 days), Kenwood TS-850SAT (no exact SAT entry; ledger has TS-850, TS-850S and 'TS-850 (S / SAT)' - identity not certain), Alpha PA-76A (no entry), Kenwood TM-742A (count 1), Alinco DR-735T (count 2, 2026-10-02). Not picked (over cap or out of scope): Xiegu XPA125B open box #801096327673, Mobilinkd TNC4 #267885553059, Yaesu FC-700 tuner #267885673436, Mirage D1010 #366911355198, Icom IC-2000, Icom IC-W32A, Icom IC-U86, Anytone AT-5888UV, Galaxy 80 preamp, LDG DTS-6/DTS-6R, (tr)uSDX (unbranded kit), Flex FHM-3 mic, Ten-Tec Orion II speaker (third-party); parts-only/as-is (Alinco DX-70TH, Ten-Tec Delta 580, Heathkit HA-14/HW-32/HW-22/HW-12/SB-201, MFJ-618, Yaesu FT-230R, Yaesu FTC-1123); test equipment/wattmeters/analyzers, receivers/SDR dongles, CB/10m radios, commercial/repeater gear (Motorola MTR3000, Vertex VXR-7000U, Harris), boards/parts/tubes/knobs, cables, auction-format items.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/128276327869",
+      "site": "ebay",
+      "title": "KENWOOD TS-590SG TRANSCEIVER *** EXCELLENT!",
+      "price": 1275.0,
+      "shipping": 18.16,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Used. Seller notes: \"As described\". Item specifics Model: KENWOOD TS-590SG. Fixed price, no Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (976 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/840260321283",
+      "site": "ebay",
+      "title": "FLEX-8400 SDR Transceiver with ATU",
+      "price": 2450.0,
+      "shipping": 49.95,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Used. Seller notes: \"In pristine condition, operationally and cosmetically; like new , little usage\". Title: with ATU. Fixed price, no Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (1456 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/327532649311",
+      "site": "ebay",
+      "title": "OPEN BOX - Elecraft KX3 HF 160-6M QRP Transceiver MH3 KXUSB w/ KXPD3 PADDLES",
+      "price": 1695.0,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Open box. Seller notes: \"open box unit\". Includes MH3 mic, KXUSB cable, KXPD3 paddles per title. Free shipping. Fixed price. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.6% (6031 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/900207869095",
+      "site": "ebay",
+      "title": "ICOM IC-7000 100W HF/50/144/430MHz All Mode Ham Radio Transceiver Used",
+      "price": 765.78,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Used. Seller notes: transmit and receive confirmed working; MENU button no longer presses down and is taped in place, so menu operation is not possible; includes main unit and hand mic. Ships from Tokyo, Japan, free SpeedPAK. Or Best Offer. 30-day returns, seller pays.",
+      "work_flag": "The MENU button no longer presses down and is fixed in place with tape. Because of this, menu operation is not possible",
+      "seller_feedback": "100% (807 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287823535300",
+      "site": "ebay",
+      "title": "Kenwood TS-850SAT HF Transceiver /w Auto Tuner, Mic & Power Cable. Tested",
+      "price": 700.0,
+      "shipping": 32.11,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Used. Title: tested; includes auto tuner, mic and power cable. Item specifics MPN TS-850SAT. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (382 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/267885492876",
+      "site": "ebay",
+      "title": "Alpha PA-76A Ham Radio Amplifier Tested 1000 Watts See Photos with Watt Meter",
+      "price": 1180.0,
+      "shipping": 185.0,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Used. Title: tested, 1000 watts, with watt meter. Item specifics MPN 76A, 160 through 15 meters. Or Best Offer. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "100% (6917 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227683794378",
+      "site": "ebay",
+      "title": "Kenwood TM-742A Tri-Band VHF/UHF Transceiver",
+      "price": 499.95,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Used. Seller notes: \"Works great\". Item specifics Model Kenwood TM-742A. Free shipping. Fixed price. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.6% (6031 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/227683832969",
+      "site": "ebay",
+      "title": "OPEN BOX - Alinco DR-735T Dual Band VHF/UHF 50W Mobile Transceiver",
+      "price": 299.95,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "eBay condition: Open box. Seller notes: \"OPEN BOX UNIT\". Free shipping. Fixed price. No returns.",
+      "work_flag": "Seller does not accept returns",
+      "seller_feedback": "99.6% (6031 ratings)"
+    }
+  ]
+}
