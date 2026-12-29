@@ -1,0 +1,21 @@
+{
+  "model": "SCS PTC-IIe",
+  "slug": "scs-ptc-iie",
+  "searched_at": "2026-12-29T10:12:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed-search queue, shared/listing-drops/2026-12-25-missed-search.json: visitor typed 'scs pactor 2e' and, 23 seconds later, 'scs pactor' (same visitor broadening the same search; 'scs pactor' names no single model, so it is priced as the PTC-IIe the first term names). eBay sold+completed (signed in as Leo): 'scs pactor', 'ptc-iie'. THIN - 1 genuine sale, the same one deposited 2026-12-28 in 2026-12-28-scs-ptc-iie.json (re-confirmed today; the item page now shows out of stock). No new PTC-IIe sales since. Excluded: 255629450569 ($899.95 'new', Nov 22) - ended by seller as no longer available per the 12-28 check, not a sale, and its title borrows PTC-IIex wording; 162922214099 accessory-only USB cable ($54.95); 'Kenwood TS-440S + SEA tuner + SCS PACTOR modem' bundle ($800, best offer accepted, modem a minor part of bundle). Kept separate as other models (not merged): PTC-IIex, PTC-IIusb, PTC-II, PTC-IIpro, P4dragon DR-7400/DR-7800, HAL DXP-38.",
+  "comps": [
+    {
+      "price": 399.99,
+      "sold_date": "2026-11-23",
+      "condition": "Used, fair; appears to work but not fully tested; no cables",
+      "url": "https://www.ebay.com/itm/940053134331",
+      "source": "ebay",
+      "notes": "Fixed price with best-offer option, sold at list; $21.55 shipping; sold as pictured by a consignment shop; earlier seen relisted under same ID, now shows out of stock",
+      "flags": [
+        "as_is"
+      ]
+    }
+  ]
+}
