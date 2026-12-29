@@ -1,0 +1,34 @@
+{
+  "model": "Hustler 5-BTV",
+  "slug": "hustler-5-btv",
+  "searched_at": "2026-12-28T18:58:26-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "THIN (2 kept). Exact model Hustler 5-BTV (ad title: Super 5-BTV, listed as brand new, local pickup only). Sold search page 1, 120 per page. Best offer accepted dropped: 0. Parts/for repair dropped: 0. Read Description: 0. Excluded: 6-BTV/5-BTV/4-BTV tilt mount 206466149855 (156.00), spider-assembly replacement parts 267794853028 (25.00), unrelated heating-cable listings; Hustler 6-BTV (497.99) and 4BTV are different models and were not used. The two kept comps differ widely (158.50 pre-owned auction vs 389.99 brand new) so each is flagged as an outlier of the other. OUTLIERS flagged (kept, see comp notes): 117521398546, 152681664348.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787964",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 158.5,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117521398546",
+      "source": "ebay",
+      "notes": "OUTLIER: 158.50 vs median 389.99 of the other kept comps (<0.5x or >1.5x). Hustler 5BTV 5-Band HF Vertical Antenna; auction. shipping shown +50.00",
+      "flags": []
+    },
+    {
+      "price": 389.99,
+      "sold_date": "2026-10-26",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/152681664348",
+      "source": "ebay",
+      "notes": "OUTLIER: 389.99 vs median 158.50 of the other kept comps (<0.5x or >1.5x). 5BTV Hustler 5-Band Vertical HF Antenna; fixed price; brand new. shipping shown +50.15",
+      "flags": []
+    }
+  ]
+}
