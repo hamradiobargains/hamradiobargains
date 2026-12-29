@@ -1,0 +1,90 @@
+{
+  "model": "Drake AC-4",
+  "slug": "drake-ac-4",
+  "searched_at": "2026-12-28T18:58:26-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "SOLID (8 kept). Seller's ad is an 'upgraded' AC-4. Page-1 title filter excluded rebuild/restoration kits and bundles, so a few legitimate listings with extra words in the title may have been left out (UNCERTAIN completeness). Best offer accepted dropped 7: 227662090984 (225.00, Dec 19), 880140794642 (190.00, Dec 12), 880163041387 (229.99, Dec 4), 227623308904 (200.00, Nov 21), 377646913572 (175.00, Nov 15), 257795927364 (250.00, Oct 29), 900130618831 (189.95, Nov 29). Parts dropped 3: 880133226061 (102.50, Nov 26), 327194480655 (174.09, Oct 10), 227577526085 (179.95, Oct 27). Read Description: 0. Excluded: rebuild kits, AC-4 + MS-4 speaker combos (407415413775 177.82), radios. OUTLIERS flagged (kept, see comp notes): 198766814477.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1787995",
+    "site": "qth",
+    "ask": 95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 150,
+      "sold_date": "2026-12-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267874829121",
+      "source": "ebay",
+      "notes": "Vintage Drake AC-4 Power Supply - Tested; auction. shipping shown +21.36",
+      "flags": []
+    },
+    {
+      "price": 209.99,
+      "sold_date": "2026-12-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128240744117",
+      "source": "ebay",
+      "notes": "DRAKE AC-4 POWER SUPPLY LATE MODEL; fixed price. shipping shown +27.29",
+      "flags": []
+    },
+    {
+      "price": 300,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198766814477",
+      "source": "ebay",
+      "notes": "OUTLIER: 300.00 vs median 199.00 of the other kept comps (<0.5x or >1.5x). Drake AC-4 Power Supply (rebuilt in 2020...); fixed price. shipping shown +47.32",
+      "flags": []
+    },
+    {
+      "price": 160,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800944581094",
+      "source": "ebay",
+      "notes": "Vintage RL Drake AC-4 Power Supply S/N shown. shipping shown +31.20",
+      "flags": []
+    },
+    {
+      "price": 219.99,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128158007541",
+      "source": "ebay",
+      "notes": "DRAKE AC-4 POWER SUPPLY - REBUILT; fixed price. shipping shown +27.29",
+      "flags": []
+    },
+    {
+      "price": 145,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366755736473",
+      "source": "ebay",
+      "notes": "R.L. DRAKE AC-4 POWER SUPPLY. shipping shown +24.34",
+      "flags": []
+    },
+    {
+      "price": 249.95,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327299802330",
+      "source": "ebay",
+      "notes": "Drake AC-4 power supply, with AC-4R upgrade kit installed; fixed price. shipping shown +24.00",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 199,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327485166218",
+      "source": "ebay",
+      "notes": "DRAKE AC-4 POWER SUPPLY REBUILT FOR T-4XC TR-4CW TR-4C TR-4 T-4XB; fixed price. shipping shown +39.00",
+      "flags": []
+    }
+  ]
+}
