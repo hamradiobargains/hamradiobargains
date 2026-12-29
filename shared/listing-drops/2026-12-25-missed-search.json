@@ -60,13 +60,19 @@
       "term": "scs pactor 2e",
       "searched_at": "2026-12-25T20:48:50-05:00",
       "priority": "front_of_queue",
-      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result."
+      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result.",
+      "status": "worked",
+      "worked_at": "2026-12-29",
+      "result": "2026-12-29-scs-ptc-iie.json, 1 comp (thin; same sale as 2026-12-28-scs-ptc-iie.json, re-confirmed)"
     },
     {
       "term": "scs pactor",
       "searched_at": "2026-12-25T20:49:13-05:00",
       "priority": "front_of_queue",
-      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result."
+      "note": "Filed automatically by the missed-search collector from the Formspree alert. No likely-model inference made \u2014 the price-check run determines the model. Visitor typed exactly this term and got no result.",
+      "status": "worked",
+      "worked_at": "2026-12-29",
+      "result": "2026-12-29-scs-ptc-iie.json, 1 comp (same visitor and model as 'scs pactor 2e'; term names no single model)"
     },
     {
       "term": "military field phone",
