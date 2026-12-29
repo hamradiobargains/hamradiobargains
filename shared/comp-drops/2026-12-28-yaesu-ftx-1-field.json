@@ -1,0 +1,34 @@
+{
+  "model": "Yaesu FTX-1 Field",
+  "slug": "yaesu-ftx-1-field",
+  "searched_at": "2026-12-28T18:58:26-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "THIN (2 kept). FTX-1 Field only; FTX-1 Optima sales (1395-1699.88) are a different model and were not used; accessories (mAT-1F tuner, cage, cables, mic clip, stabilizer kits) excluded. Best offer accepted dropped: 0. Parts: 0. Read Description: 0. Ledger had only 1 prior comp, so a search was run. Ad 1788032 may be the same unit as 1787925 (already dropped, $800 + shipping); no serials shown.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788032",
+    "site": "qth",
+    "ask": 800,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 800,
+      "sold_date": "2026-12-03",
+      "condition": "Brand New (as listed)",
+      "url": "https://www.ebay.com/itm/407408832254",
+      "source": "ebay",
+      "notes": "Yaesu FTX-1 Field HF/VHF/UHF Tri-Band All-Mode 100W C4FM; fixed price (no best-offer-accepted label). shipping shown +9.21",
+      "flags": []
+    },
+    {
+      "price": 1200,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336909188897",
+      "source": "ebay",
+      "notes": "Used Yaesu FTX-1 Field; auction. shipping shown +6.59",
+      "flags": []
+    }
+  ]
+}
