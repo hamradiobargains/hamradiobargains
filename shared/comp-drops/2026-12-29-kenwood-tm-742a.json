@@ -1,0 +1,27 @@
+{
+  "model": "Kenwood TM-742A",
+  "slug": "kenwood-tm-742a",
+  "searched_at": "2026-12-29T17:58:56-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Thin: 1 comp. eBay sold search 'kenwood tm-742a', 6 exact results. Dropped 2 parts-only (#198879540847 'As-Is ... For parts or Repair'; #168747375864 Parts Only $299). 3 left out as parts/accessories (backup battery, fan assembly, front panel). Dropped 0 best-offer-accepted.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/227683794378",
+    "site": "ebay",
+    "ask": 499.95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 485.0,
+      "sold_date": "2026-11-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147673813615",
+      "source": "ebay",
+      "notes": "Auction, 3 bids. Title: w/ Triplexer, Nice! +$39.99 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
