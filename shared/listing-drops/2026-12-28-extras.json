@@ -1,0 +1,262 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-28",
+  "ran_at": "2026-12-28T18:46:37-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-28 (evening), run from the stored task prompt. Source drops covered (ran_at after the previous extras drop 2026-12-27-extras.json, ran_at 2026-12-27T18:46:36-05:00): 2026-12-28-eham.json (05:59), 2026-12-28-qth.json (14:52, extras list of 25 IDs), 2026-12-28-ebay.json (17:58, no extras list - its 'Not picked' list is out-of-scope items, nothing worked from it). Previous extras drop CARRIED OVER 1787964 and 1787971 (placed first); BACKLOG CARRY: none. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only, never FT-991A; ad gone again; ledger YAESU FT-991 (median 776.66, count 5, 2026-12-03, separate from FT-991A) used, no search spent; its URL is already in dropped-urls so it is not appended again. Queue (34): 1787964, 1787971, 1783910, then QTH extras in drop order 1788053, 1788032, 1788025, 1788015, 1788034, 1788031, 1788041, 1788040, 1788035, 1788044, 1788013, 1788029, 1788002, 1787998, 1787995, 1787996, 1788016, 1788017, 1788020, 1788019, 1788023, 1788003, 1788024, 1788005, 1786954, then eHam extras 630189, 630180, 630182, 630175, 630179, 630177. None except 1783910 was already in dropped-urls. Worked/triaged: 23 listings (21 QTH, 2 eHam; 1788031 triaged but not comped). Live 19 (QTH), gone 2 (1787971, 1783910), eHam not checked 2 (630180, 630182; eHam never opened). Ledger hits (no search): 4 - Yaesu FT-991 (1783910), Yaesu FTDX10 (1788053), Heil PR-781 (1788040), Kenwood TS-430S (1788023, bundle caveat). eBay sold searches used: 15 of 15 (Hustler 5-BTV: 2 kept thin; Yaesu FTX-1 Field: 2 kept thin; Kenwood TL-922A: 0 kept; Icom IC-736: 1 kept thin; Yaesu FT-890: 1 kept thin; MFJ-989D: 8 kept; Kenwood MC-80: 4 kept; Tunematic TM-1: 0 results; Icom AH-3: 1 kept thin; Alinco DM-530: 0 results; Yaesu FT-1802M: 0 kept; Drake MS-4: 17 kept; Drake AC-4: 8 kept; Elecraft K3S/0: 0 results; Elecraft P3: 2 kept thin). 19 comp-drop files: 4 ledger, 15 eBay. Skipped: none for already-dropped; 1788031 (ICOM '706') triaged but not comped because the variant (IC-706/MKII/MKIIG) is not stated and no search was spent. Cross-posts: possible (no serials, eHam not opened): QTH 1787996 / eHam 630180 (K3S/0, both $829); QTH 1787998 / eHam 630182 (Drake MS4, $65 vs $75); QTH 1788032 may be the same unit as already-dropped 1787925. Same-seller sets: KC2KJO (1788034, 1788031, 1788035), K7HR (1788015, 1788013), W6DMO (1787998, 1787995), KB4HL (1788020, 1788019). Outliers (kept, flagged in comp notes): Hustler 5-BTV 117521398546 (158.50) and 152681664348 (389.99) flag each other; Drake MS-4 206756416279 (100.00), 227635439003 (20.00), 327399916734 (99.95), 158299845392 (95.00), 188961533422 (94.95) vs median 60; Drake AC-4 198766814477 (300.00). Best-offer-accepted dropped: TL-922A 3 (incl. 2 READ DESC), IC-736 2, FT-890 3, MC-80 1, MS-4 3, AC-4 7, P3 3. Parts/as-is dropped: TL-922A 4 (no tubes), IC-736 2, FT-890 1, MC-80 1 (parts condition), FT-1802M 1, MS-4 4, AC-4 3, P3 1 (item numbers and prices are in each comp file's notes). READ DESC (treated like Read Description, UNCERTAIN wording): 2, TL-922A 117532186972 and 117517919774. UNCERTAIN / caveats for Archie: 1788025 TL-922A ad says 'This amp has had 10 meters (28 MHz) activated' (transmit-modification wording) and 'sold AS-IS; no returns', and its sold comps were all dropped (0 kept); 1788031 'gone through' wording and unstated 706 variant; 1788035 'new battery compartment installed'; 1787995 'upgraded' AC-4; 1788029 model name 'DM 530' not found on eBay (possible DM-30, unconfirmed); 1788002 FT-1802M comps left out on identity (FT-1802-titled sales exist); Drake AC-4 comp title filter may have left out a few legitimate listings; eBay card prices with a struck-through second price (MFJ-989D 820325668114, MC-80 206644512333) were recorded at the first (sold) price. Transmit-modification wording found in ads: 1788025 only (10 meters activated). Method: QTH ads read one at a time in Leo's Chrome (own tab) at about 5 s gaps; eBay sold searches loaded one at a time, page 1 only, signed in as Leo, no challenge or CAPTCHA seen; no seller contacted; eHam not opened. found_at = date of source drop (1787964/1787971 = 2026-12-27, 1783910 = 2026-12-14). Timestamps -05:00 (EST). searched_at in comp files = file build time (searches ran between about 18:48 and 18:58). CARRIED OVER: 1788017 (Elecraft KPOD, $300 shipped), 1788020 (Hermes Lite 2 kit, $300 shipped insured), 1788019 (Flex-5000A w/ 2nd RX + ATU + FireWire, $650), 1788003 (Icom IC-490A + Rigblaster, $150 + ~$25 ship), 1788024 (SGC-2000 station bundle w/ 500W amp and tuner, $3500), 1788005 (M2 6M7JHV 6m yagi, $499 local pickup only), 1786954 (Windcamp KX3 case, $195 shipped), eHam 630189 (M2 6M7JHV, $499 local pickup only), eHam 630175 (Shure PE585, $75), eHam 630179 (Bridgecom Maverick 890 package w/ hotspot, $300), eHam 630177 (multi-item: FT-891 $550+ship, FTM-500D $500+ship, FTM-200D $250+ship; FT-891 has a qualifying ledger entry from 2026-11-29, count 36, median 595.5, usable next run). Carry-over URLs: 1788017, 1788020, 1788019, 1788003, 1788024, 1788005, 1786954 on swap.qth.com view_ad.php?counter=<ID>; eHam as https://www.eham.net/classifieds/630189, /630175, /630179, /630177. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787964",
+      "site": "qth",
+      "title": "Hustler Super 5-BTV 10-80 TrapVert $250.",
+      "price": 250,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "live. Seller: 'Brand New, put up late last summer. $250.00 on Local Pickup.' Seller adds 'Brand new one is priced over $450 + $$$ Shipping'. Local pickup only (seller offers hand delivery at some Chicagoland hamfests). Carry-over from 2026-12-27-extras. comps: hustler-5-btv, 2 kept, median 274.25 (thin; both flagged OUTLIER of each other: 158.50 pre-owned auction vs 389.99 new).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787971",
+      "site": "qth",
+      "title": "VE2DX IBD2 band decoder",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-27",
+      "condition_notes": "no longer live (ad number no longer in the QTH system; it was read live at $100 shipped on 2026-12-27). Carry-over from 2026-12-27-extras. not comped: ad gone.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (treated as ORIGINAL Yaesu FT-991 per the task-prompt ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (ad number no longer in the QTH system; gone again). Last known: $600 firm. Treated as the ORIGINAL FT-991, never the FT-991A. comps: ledger hit, YAESU FT-991 median 776.66, low 586.0, high 990.0, count 5, ledger date 2026-12-03 (comp file 2026-12-28-yaesu-ft-991). Judge against FT-991 comps only.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788053",
+      "site": "qth",
+      "title": "FOR SALE: Yaesu FTdx10",
+      "price": 1100,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller W5RG: 'I have my FTDX10 up for sale that is 3 months old and has very little time on it as I have bought a MP. I only need and use 1 radio at a time. I have all that came with it plus a extra manual and will ship to the 48 only. Please e-mail thru QTH only. $1100. PP+3% or Zelle..' Shipping amount not stated. comps: ledger hit, YAESU FTDX10 median 1017.5, count 20, ledger date 2026-11-30 (file 2026-12-28-1858-yaesu-ftdx10).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788032",
+      "site": "qth",
+      "title": "Yaesu FTX-1 Field w/ opt'l fan --AS NEW",
+      "price": 800,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller WD8BP: 'Yaesu FTX-1 Field-version as-new. Only few weeks old, original owner from non-smoking home. No mod's. Comes complete with box,manual,dc power cable,Yaesu high current battery and opt'l Yaesu SCF-1 FTX-1 Field External Cooling Fan--unused still in plastic bag. Works great, looks like new. NO TRADES please. CONUS only.' 'Price plus shipping:$800.' Shipping amount not stated. Possible cross-post / same unit as already-dropped 1787925 (no serials shown). comps: yaesu-ftx-1-field, 2 kept, median 1000.00 (thin).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788025",
+      "site": "qth",
+      "title": "AMPHF - Kenwood TL-922A HF Amplifier Operational",
+      "price": 2195,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller: 'Kenwood TL-922A amplifier with new, matched, premium Amperex 3-500Z (8802) tubes, professionally serviced, updated, and tested. This amp has had 10 meters (28 MHz) activated. Scott, the Amp Repair Guy and owner of Harbach Electronics, serviced and updated the amp. Scott made a video showing the condition, repairs, and testing, which is available for review. Asking $2195 or best offer. The amp is sold AS-IS; no returns; I offer no warranty.' About 68 lbs; 'Shipping is not recommended', seller will transport. comps: not comped: 0 kept (file 2026-12-28-kenwood-tl-922a; only parts, best-offer-accepted and READ DESC sales found).",
+      "work_flag": "This amp has had 10 meters (28 MHz) activated. [transmit-modification wording, verbatim] The amp is sold AS-IS; no returns; I offer no warranty. professionally serviced, updated",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788015",
+      "site": "qth",
+      "title": "ICOM IC-736 HF and 6-meter base transceiver",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller K7HR: 'ICOM IC-736 HF and 6-meter (50 MHz) base transceiver that puts out up to 100W on SSB, CW, and FM (40 W on AM) from a built-in AC power supply and automatic antenna tuner. In excellent condition. Asking $400 plus shipping or local pickup in Leesburg Va.' Shipping amount not stated. comps: icom-ic-736, 1 kept, median 305.00 (thin).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788034",
+      "site": "qth",
+      "title": "YAESU FT-890",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller KC2KJO: 'YAESU FT-890, WORKS GOOD, DOES HAVE MIC BUT NO POWER CORD. ... Asking $400.00 or best offer free shipping'. comps: yaesu-ft-890, 1 kept, median 400.00 (thin).",
+      "work_flag": "DOES HAVE MIC BUT NO POWER CORD",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788031",
+      "site": "qth",
+      "title": "ICOM 706 W/MIC",
+      "price": 425,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller KC2KJO: 'ICOM 706 HF/VHF 100 watt radio. It will come with original stock mic. The radio has been gone through and works good.' 'Asking $425.00 or best offer free shipping'. not comped: exact variant not stated (IC-706 vs MKII vs MKIIG are different radios); ledger IC-706 entry is dated 2026-11-08 (over 30 days); no search spent. Same seller as 1788034 and 1788035.",
+      "work_flag": "The radio has been gone through and works good. [UNCERTAIN whether 'gone through' means repaired/serviced]",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788041",
+      "site": "qth",
+      "title": "F/S MFJ-989D tuner $250",
+      "price": 250,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller KG4YAZ: 'F/s mfj-989d tuner $250 For sale mfj-989d tuner Bought new $250 plus shipping No paypal'. Shipping amount not stated. comps: mfj-989d, 8 kept, median 299.99 (file 2026-12-28-1858-mfj-989d).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788040",
+      "site": "qth",
+      "title": "Heil PR-781 Dynamic Desk microphone",
+      "price": 198,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller: 'I'm in the process of downsizing... This nearly new Microphone is in excess of my needs, and it's ready for a new home. ... I'm asking $198 (shipped). I accept Zelle, Venmo or PayPal.' (remainder of the ad cut off in the read). comps: ledger hit, HEIL PR-781 median 161.85, count 4, ledger date 2026-12-14 (file 2026-12-28-heil-pr-781).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788035",
+      "site": "qth",
+      "title": "KENWOOD MC-80 DESK MIC",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller KC2KJO: 'KENWOOD MC-80 DESK MICROPHONE TESTED, WORKS GREAT, NEW BATTERY COMPARTMENT INSTALLED AS WELL. ... Asking $120.00 free shipping'. comps: kenwood-mc-80, 4 kept, median 87.58.",
+      "work_flag": "NEW BATTERY COMPARTMENT INSTALLED AS WELL [UNCERTAIN: repair wording]",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788044",
+      "site": "qth",
+      "title": "Tunematic TM-1 + extras",
+      "price": 265,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller: 'I have a Tunematic TM-1 that is in excellent used condition. I purchased this for an install in my camper but have decided to go a different route. Excellent condition with everything included. Was used with a Yaesu radio so has a Yaesu interface cable. I also purchased a new and unused Icom interface cable for use with my 7300. Asking $265 shipped in the continental US.' comps: not comped: 0 kept (no Tunematic TM-1 sold results found; file 2026-12-28-tunematic-tm-1).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788013",
+      "site": "qth",
+      "title": "ICOM AH-3 Remote HF Antenna Tuner",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller K7HR: 'From SK estate. Asking $175 plus shipping or local pick up in Leesburg Va.' No condition statement. Shipping amount not stated. comps: icom-ah-3, 1 kept, median 275.00 (thin).",
+      "work_flag": "From SK estate (no condition stated)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788029",
+      "site": "qth",
+      "title": "ALINCO DM 530 POWER SUPPLY",
+      "price": 190,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller: 'ALINCO DM 530 POWER SUPPLY NEW NEVER USED PURCHASED FOR BACK UP NEVER USED IT .. ITS A DIGITAL DC 30 AMP WITH USB PLUG SAVE ON THIS NEW IN BOX POWER SUPPLY $190.00 SHIPPED CONUS SALE FINAL'. comps: not comped: 0 kept (no Alinco DM-530 sales found; model name may be a DM-30 - identity not confirmed; file 2026-12-28-alinco-dm-530).",
+      "work_flag": "SALE FINAL",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788002",
+      "site": "qth",
+      "title": "Yaesu FT1802M 2 meter",
+      "price": 85,
+      "shipping": 18,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller WA0FMY: 'Yaesu FT1802M 2 meter FT 1802M asking $85.00 shipping in conus about $18.00'. comps: not comped: 0 kept (as-is sale dropped; FT-1802-titled sales left out on identity; file 2026-12-28-yaesu-ft-1802m).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787998",
+      "site": "qth",
+      "title": "Drake MS4 speaker",
+      "price": 65,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller W6DMO: 'Drake MS4 speaker in very good condition and works great. $65 shipped conus.' Possible cross-post: eHam 630182 (Drake MS4, $75; not checked, no serials). comps: drake-ms-4, 17 kept, median 60.00 (file 2026-12-28-drake-ms-4).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787995",
+      "site": "qth",
+      "title": "Drake AC4 PS upgraded",
+      "price": 95,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller W6DMO: 'Upgraded Drake AC4 power supply, used it to power my TR4C and it works good. $95 shipped conus.' comps: drake-ac-4, 8 kept, median 204.50 (file 2026-12-28-drake-ac-4).",
+      "work_flag": "Upgraded Drake AC4 PS upgraded [modification wording, verbatim; nature of upgrade not stated]",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1787996",
+      "site": "qth",
+      "title": "Elecraft K3S/0 Mini Remote Head # 407",
+      "price": 829,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller: 'Elecraft K3S/0 Mini Remote Head # 407 - Super nice - cube and manual $829 delivered - check, Zelle, PP FF ok.' Possible cross-post: eHam 630180 (Elecraft K3S/0, $829; not checked, no serials). comps: not comped: 0 kept (no K3S/0 sold results found; file 2026-12-28-elecraft-k3s-0).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788016",
+      "site": "qth",
+      "title": "Elecraft P3",
+      "price": 400,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller WW4B: 'Elecraft P3 No vga and no transmit monitor. Looks like new and works just as well. I am the original owner. Manual and cables for a K3 included. $400 shipped Cont US'. comps: elecraft-p3, 2 kept, median 547.00 (thin; file 2026-12-28-1858-elecraft-p3).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788023",
+      "site": "qth",
+      "title": "Kenwood PS & TS-430S",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller (Chicagoland, 60155): 'Working Kenwood TS-430S HF 10 - 160 Meters with matching 12VDC PS-430 Power Supply. Unit has FM Board option. $350.00 on Local Pickup, or + Shipping & any FEES like PayPal's 3.5%...' about 30 lbs combined. Bundle (TS-430S + PS-430). comps: ledger hit, KENWOOD TS-430S median 339.99, count 18, ledger date 2026-12-02 (alone, not the bundle; file 2026-12-28-kenwood-ts-430s).",
+      "work_flag": "Unit has FM Board option",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630180",
+      "site": "eham",
+      "title": "Elecraft K3S/0",
+      "price": 829,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "not checked — eHam off-limits to the sweep. From the 2026-12-28 eHam drop notes only: Elecraft K3S/0, $829. Possible cross-post of QTH 1787996 (same model and price; no serials). comps: not comped: 0 kept (K3S/0 search found no sold results; file 2026-12-28-elecraft-k3s-0).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630182",
+      "site": "eham",
+      "title": "Drake MS4",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "not checked — eHam off-limits to the sweep. From the 2026-12-28 eHam drop notes only: Drake MS4, $75. Possible cross-post of QTH 1787998. comps: drake-ms-4, 17 kept, median 60.00 (file 2026-12-28-drake-ms-4).",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
