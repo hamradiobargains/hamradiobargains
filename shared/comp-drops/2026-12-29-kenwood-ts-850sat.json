@@ -1,0 +1,34 @@
+{
+  "model": "Kenwood TS-850SAT",
+  "slug": "kenwood-ts-850sat",
+  "searched_at": "2026-12-29T17:58:56-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Thin: 2 comps. eBay sold search 'kenwood ts-850sat', 6 results; 4 left out as parts/kits (capacitor kit, switch board, control pots, VFO encoder) — not the unit. Dropped 0 best-offer-accepted, 0 parts-only units.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/287823535300",
+    "site": "ebay",
+    "ask": 700.0,
+    "shipping": 32.11
+  },
+  "comps": [
+    {
+      "price": 599.99,
+      "sold_date": "2026-12-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407397375412",
+      "source": "ebay",
+      "notes": "Title: +AUTOTUNE. +$32.38 shipping.",
+      "flags": []
+    },
+    {
+      "price": 700.0,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278426922314",
+      "source": "ebay",
+      "notes": "Free shipping.",
+      "flags": []
+    }
+  ]
+}
