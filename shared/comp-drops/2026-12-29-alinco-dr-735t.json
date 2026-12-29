@@ -1,0 +1,43 @@
+{
+  "model": "Alinco DR-735T",
+  "slug": "alinco-dr-735t",
+  "searched_at": "2026-12-29T17:58:56-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Thin: 3 comps. eBay sold search 'alinco dr-735t', 4 exact results; EJ-47U digital module left out (accessory). Dropped 0 best-offer-accepted, 0 parts-only. OUTLIER: $45 auction (#198671905256) vs ~$249 for the other two — kept and flagged.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/227683832969",
+    "site": "ebay",
+    "ask": 299.95,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 275.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267816434365",
+      "source": "ebay",
+      "notes": "+$15.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 223.5,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287759015201",
+      "source": "ebay",
+      "notes": "Auction, 16 bids. Title: w/ Dual Receive. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 45.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198671905256",
+      "source": "ebay",
+      "notes": "OUTLIER: $45 vs ~$249 for the rest. Auction, 3 bids; title gives no condition details. +$10.20 shipping.",
+      "flags": []
+    }
+  ]
+}
