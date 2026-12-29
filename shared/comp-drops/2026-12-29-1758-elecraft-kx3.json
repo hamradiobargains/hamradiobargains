@@ -1,0 +1,128 @@
+{
+  "model": "Elecraft KX3",
+  "slug": "elecraft-kx3",
+  "searched_at": "2026-12-29T17:58:56-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'elecraft kx3', page 1 (45 results, no fewer-words section). 10 KX3 transceiver sales kept; accessories, manuals, PX3 panadapters, amps and cables left out (not the unit). Dropped 0 best-offer-accepted and 0 parts-only among unit sales. No outliers. Two comps share serial SN 12292 (possible_duplicate). Many comps include KXAT3/KXFL3 options or extras — trigger listing is open box with MH3, KXUSB and KXPD3.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/327532649311",
+    "site": "ebay",
+    "ask": 1695.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1200.0,
+      "sold_date": "2026-12-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940176725601",
+      "source": "ebay",
+      "notes": "Title: great condition, SN 12292. Same serial as 940048406453 (sold 2026-11-05). +$10.87 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1469.75,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237211927669",
+      "source": "ebay",
+      "notes": "Title: in Go Box, nice extras. +$37.59 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1450.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820273291779",
+      "source": "ebay",
+      "notes": "Title: KXAT3 AutoTuner, KX3 FL3 roofing filter, power supply. Or Best Offer (not accepted). +$10.71 shipping.",
+      "flags": [
+        "option_installed",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1780.0,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198798082076",
+      "source": "ebay",
+      "notes": "Title: KXAT3 KXFL3 KX3-2M KXBC3 (loaded, excellent). +$22.86 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1899.99,
+      "sold_date": "2026-11-19",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/820232741874",
+      "source": "ebay",
+      "notes": "Title: MH3 KXUSB. Or Best Offer (not accepted). +$14.58 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1200.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940048406453",
+      "source": "ebay",
+      "notes": "Title: perfect condition, SN 12292. Same serial as 940176725601 (sold 2026-12-19). +$12.64 shipping.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1130.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377575186393",
+      "source": "ebay",
+      "notes": "Title: w/ Stand. Or Best Offer (not accepted). +$11.98 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1325.0,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147618771684",
+      "source": "ebay",
+      "notes": "Auction, 8 bids. Title: with ATU, roofing filter, charger, 2M transverter. +$33.95 shipping.",
+      "flags": [
+        "option_installed",
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1845.0,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206513482928",
+      "source": "ebay",
+      "notes": "Title: + KXAT3 + KXFL3 + KXBC3 + manuals (excellent). +$32.50 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    },
+    {
+      "price": 1899.99,
+      "sold_date": "2026-10-10",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/117320128894",
+      "source": "ebay",
+      "notes": "Title: MH3 KXPD3 keyer KXUSB. Or Best Offer (not accepted). +$17.15 shipping.",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
