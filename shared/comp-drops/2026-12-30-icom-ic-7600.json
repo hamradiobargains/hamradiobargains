@@ -1,0 +1,72 @@
+{
+  "model": "Icom IC-7600",
+  "slug": "icom-ic-7600",
+  "searched_at": "2026-12-30T14:56:56-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo), no 'fewer words' section. 6 kept. Dropped 2 best-offer-accepted (267843724652 $890 'lower power out'; 397625033167 $1488 '+ Extras'). Dropped 1 parts-only (117585740440 $449 'will not turn on', also best-offer-accepted). Accessories, cables, speakers, meters, brochures, guides excluded. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788212",
+    "site": "qth",
+    "ask": 875.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1075.0,
+      "sold_date": "2026-12-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940186340364",
+      "source": "ebay",
+      "notes": "Auction, 35 bids. Title: 'Clean Tested Working Excellent!'. +$30.64 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1130.0,
+      "sold_date": "2026-12-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206764930152",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). Title: '100W Tested'. +$144.22 delivery incl. import fees.",
+      "flags": []
+    },
+    {
+      "price": 1300.0,
+      "sold_date": "2026-12-08",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/168822640230",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). Title: 'in original box with all documents'. +$85.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1250.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198710510150",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: '+ Dust Cover (excellent)'. +$82.99 delivery.",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1255.5,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960093280131",
+      "source": "ebay",
+      "notes": "Buy It Now, shown sold at $1,255.50 (original $1,395.00 struck). Title: '+ Original Box and Papers MINT!'. +$36.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1195.0,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227605046309",
+      "source": "ebay",
+      "notes": "Buy It Now. +$69.00 delivery.",
+      "flags": []
+    }
+  ]
+}
