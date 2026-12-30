@@ -1,0 +1,196 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-29",
+  "ran_at": "2026-12-29T18:46:39-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-29 (evening), run from the stored task prompt. Source drops covered (ran_at after the previous extras drop 2026-12-28-extras.json, ran_at 2026-12-28T18:46:37-05:00): 2026-12-29-eham.json (05:53, zero candidates, no extras list), 2026-12-29-qth.json (14:52, extras list of 30 IDs), 2026-12-29-ebay.json (17:58, no extras list; its 'Not picked' list is out-of-scope items, nothing worked from it). 2026-12-29-missed-search.json is not an eham/qth/ebay deal drop and was not covered. Previous extras drop CARRIED OVER (7 QTH + 4 eHam) placed first; BACKLOG CARRY: none. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL Yaesu FT-991 per the prompt's ruling and filed under 'Yaesu FT-991' only, never FT-991A; ad gone again; ledger YAESU FT-991 (median 776.66, count 5, 2026-12-03) used, no search spent; its URL is already in dropped-urls so it is not appended again. Queue (37): carry-overs 1788017, 1788020, 1788019, 1788003, 1788024, 1788005, 1786954, eHam 630189, 630175, 630179, 630177; named 1783910; then QTH extras in drop order 1788095, 1788092, 1788096, 1788146, 1788127, then the 20 listed under CARRIED OVER. Skipped as already in dropped-urls (renewed ads): 1787888, 1787692, 1787876, 1784673, 1784515. Worked/triaged: 17 listings (13 QTH incl. 1783910, 4 eHam). Live 11 (all QTH), gone 2 (1788017, 1783910), eHam not checked 4 (630189, 630175, 630179, 630177; eHam never opened). Ledger hits (no search): 2 - Yaesu FT-891 (630177, ledger 2026-11-29, exactly 30 days old), Yaesu FT-991 (1783910). eBay sold searches used: 15 of 15 (Hermes Lite 2: 0 kept; FLEX-5000A: 0 kept, 1 parts-only; IC-490A: 0 results; SGC-2000: 0 kept; M2 6M7JHV: 0 results; Windcamp KX3 Safety Box: 0 results; Shure PE585: 7 kept; Bridgecom Maverick 890: 0 results; Yaesu FTM-500D: 2 kept thin; Yaesu FTM-200D: 0 kept; FLEX-6500: 1 kept thin; Elecraft K3/100: 2 kept thin; Elecraft P3: 2 kept thin; FlexRadio Maestro B: 1 kept thin; Yaesu FT-2000D: 0 kept). 17 comp-drop files: 2 ledger, 15 eBay. Skipped: none for reasons other than the cap. Cross-posts: possible (no serials, eHam not opened): QTH 1788005 / eHam 630189 (M2 6M7JHV, same $499, both kept); QTH 1788084 / 1788086 identical FT-510DR ads (both carried over). Same-seller sets: KB4HL (1788020, 1788019), K6RO (1788092, 1788005; 1788096 mentions a matching K3 in another listing). Outliers (kept, flagged in comp notes): Shure PE585: 7.50 (900184540682), 99.99 (237136019269), 39.99 (206577204950) vs the others' median; Elecraft K3/100 960050274640 ($1,650, LOADED) vs 117580966639 ($950). Best-offer-accepted dropped: PE585 2, FTM-500D 1, K3/100 2 (plus 1 KPA3 option), P3 2 radios (227577165056, 327426574028) + 1 accessory (327335241268). Parts/as-is dropped: FLEX-5000A 1, PE585 2, K3/100 1. UNCERTAIN / caveats for Archie: 1788146 Maestro B 'Sold as is', 'NO BATTERY'; K3/100 comp 117580966639 is possibly the same unit as best-offer-accepted 117581894745 (same serial #01421); FTM-500DR sales (6) were kept out of the FTM-500D comps on the identity rule; PE585V sales (3) kept out of PE585 comps; FLEX-6500 single comp is a UK-located auction; 1788127 FT-2000D has no radio comps (accessories only). Transmit-modification wording found in ads: none. Method: QTH ads read one at a time in Leo's Chrome (own tab) at about 5 s gaps; eBay sold searches loaded one at a time, page 1 only, signed in as Leo, no challenge or CAPTCHA seen; no seller contacted; eHam not opened. found_at = date of the source drop (1783910 = 2026-12-14). Timestamps -05:00 (EST). searched_at in comp files = file build time (searches ran between about 18:50 and 18:56). CARRIED OVER: 1788152 (Yaesu FTX-1 Field w/ optional fan, as new, $800 + shipping; possible same unit as already-dropped 1787925), 1788071 (Yaesu FTX-1F, $799 shipped), 1788132 (Palstar AT4K no box, $675 OBO + shipping), 1788147 (SteppIR SDA2000 Optimizer, new, $850 shipped), 1788148 (Turbo Tuner 2 for Icom, NIB, $230 shipped), 1788155 (Icom ID-52 Plus w/ VS-3, like new, $695 shipped), 1788094 (Trio/Kenwood TS-520 + accessories, $425 shipped CONUS), 1788090 (AEA PK-232MBX, $99 shipped CONUS), 1788089 (RF Concepts RFC 4-310 70cm amp, $369 + $20 shipping), 1788099 (Cushcraft A50-5S 6m antenna, $250), 1788084 and 1788086 (Yaesu FT-510DR, $499 shipped CONUS, two identical ads, possible cross-post), 1788066 (Icom IC-V3500 NIB, $150 shipped), 1788138 (Heil PR-781G + accessories, $250 shipped), 1788137 (M2 70cm antenna, $150 shipped), 1788080 (Heil BM-17 for Icom, $149 shipped), 1788101 (Yaesu MD-100 mic, $99 shipped), 1788123 (Chameleon F-Loop Plus 2.0, $400 cash only), 1788061 (UR6QW 8-band mic EQ, $195 shipped), 1788069 (Comet CF-4160 duplexer, new, $45 free shipping). Carry-over URLs: swap.qth.com view_ad.php?counter=<ID>. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788017",
+      "site": "qth",
+      "title": "Elecraft KPOD",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system). Ask recorded from the 2026-12-28 extras drop: $300 shipped. comps: not comped: ad gone, no other live ad needed this model",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788020",
+      "site": "qth",
+      "title": "HF - Hermes lite kit (Hermes Lite 2 kit)",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller wording: \"I have a new in the box Hermes lite 2 kit. It will come with the main board, N2adr filter board and the Hermes lite case. I am asking $300 shipped and Insured\". not comped: 0 sales of the unit on page 1, only books and an accessory cable (file hermes-lite-2)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788019",
+      "site": "qth",
+      "title": "HF - Flex 5000A",
+      "price": 650,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller wording: \"I have a very nice flex 5000 radio for sale. It will come with a flex FireWire adapter and with 2nd receiver ATU and FireWire cable. I will ship in a flex box come with a FireWire card. I am asking $650\". Shipping not stated (listed as 0). not comped: its only sale on page 1 was parts-only (file flexradio-flex-5000a)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788003",
+      "site": "qth",
+      "title": "VHF - IC 490A all mode 430 MHz with Rigblaster",
+      "price": 150,
+      "shipping": 25,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller wording: \"IC 490A 430 MHZ all mode withWest Mountie Radio Rigbalster $150 asking conus shipping about $25.oo\". not comped: 0 sold results (file icom-ic-490a)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788024",
+      "site": "qth",
+      "title": "HF - SGC 2000 Station (SGC-2000, PowerTalk, PowerClear, 500W amp w/remote, speaker, SGC-230 tuner, whip)",
+      "price": 3500,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller wording: \"Never mobile, marine or otherwise\" and \"Very nice condition with no known issues.\" Power cables, microphone and original manuals included. Shipping not stated (listed as 0). Bundle. not comped: 0 sales of an SGC-2000 radio on page 1 (file sgc-sgc-2000)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788005",
+      "site": "qth",
+      "title": "ANT - M2 6 Meter 7 element antenna 6M7JHV (31 ft boom)",
+      "price": 499,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller wording: \"Never installed on tower.\" and \"Local pickup only.\" ($499 check, Zelle, PP FF ok). Possible cross-post of eHam 630189 (same item and ask, no serials, eHam not opened). not comped: 0 sold results (file m2-6m7jhv)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1786954",
+      "site": "qth",
+      "title": "MISC - Windcamp Elecraft KX3 Safety Box",
+      "price": 195,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "live. Seller wording: \"I received this as part of an Electraft KX3 package but never used it.\" and \"My KX3 has the optional heatsink which unfortunately isn't compatible with this case.\" Asking $195 shipped (Edited 12/27, first submitted 12/11). not comped: 0 sold results (file windcamp-kx3-safety-box)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630189",
+      "site": "eham",
+      "title": "M2 6M7JHV 6m yagi",
+      "price": 499,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "not checked — eHam off-limits to the sweep. Ask from the drop record: $499, local pickup only. Possible cross-post of QTH 1788005 (no serials, same ask). comps: m2-6m7jhv, 0 results (shared search with 1788005)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630175",
+      "site": "eham",
+      "title": "Shure PE585",
+      "price": 75,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "not checked — eHam off-limits to the sweep. Ask from the drop record: $75. comps: shure-pe585, 7 kept, median 26.87",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630179",
+      "site": "eham",
+      "title": "Bridgecom Maverick 890 package with hotspot",
+      "price": 300,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "not checked — eHam off-limits to the sweep. Ask from the drop record: $300. not comped: 0 sold results (file bridgecom-maverick-890)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630177",
+      "site": "eham",
+      "title": "Multi-item: Yaesu FT-891 $550+ship, FTM-500D $500+ship, FTM-200D $250+ship",
+      "price": 550,
+      "shipping": 0,
+      "found_at": "2026-12-28",
+      "condition_notes": "not checked — eHam off-limits to the sweep. Prices from the drop record (price field = FT-891, shipping not stated). FT-891: ledger hit (yaesu-ft-891, median 595.5, count 36, ledger date 2026-11-29 — ledger hit). FTM-500D: comps: yaesu-ftm-500d, 2 kept, median 459.50, thin. FTM-200D: not comped: accessories only on page 1 (file yaesu-ftm-200d)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (treated as the original FT-991 per the task ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (QTH: ad number no longer in our system). Ask $600 firm from the earlier record. ledger hit (yaesu-ft-991, FT-991 only, median 776.66, count 5, ledger date 2026-12-03; FT-991A figures not used). Already in dropped-urls.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788095",
+      "site": "qth",
+      "title": "HF - FS: Flex 6500 HF xcvr",
+      "price": 1700,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "live. Seller wording: \"Excellent condition Flex 6500 currently using 4.3.19 on a daily basis. $1700 shipped East cost additional shipping to West coast.\" comps: flexradio-flex-6500, 1 kept, median 2120.61, thin",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788092",
+      "site": "qth",
+      "title": "HF - Elecraft K3/100 Transceiver #1451",
+      "price": 949,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "live. Seller wording: \"Elecraft K3/100 High Perf 160-6m Transceiver KPA3 2.7 # 1451 100 Watts $949 delivered\" ... \"Serial # 1451 KIO3 KXV3 2.7 SSB Filter TCXO ! Power cord Manual Very nice radio !\". comps: elecraft-k3-100, 2 kept, median 1300.00, thin",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788096",
+      "site": "qth",
+      "title": "HF - Elecraft P3 Panadapter #1253 loaded (VGA/SVGA, transmit monitor, 2kW coupler)",
+      "price": 999,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "live. Seller wording: \"Comes with manuals and cables for a k3. Comes with a 2kw coupler. This is a very nice P3.\" $999 delivered. comps: elecraft-p3, 2 kept, median 547.00, thin",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788146",
+      "site": "qth",
+      "title": "HF - FlexRadio Maestro B w/accessories",
+      "price": 725,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "live. Seller wording: \"Excellent used condition\" ... \">NO BATTERY<\" ... \"Sold \\\"as is\\\" because I have no idea how you treat equipment.\" $725 shipped in the 48 States; includes hard molded plastic front cover, FHM-3 hand mic, short ethernet cable. comps: flexradio-maestro-b, 1 kept, median 775.00, thin",
+      "work_flag": "\"NO BATTERY\"; \"Sold \\\"as is\\\" because I have no idea how you treat equipment.\"",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788127",
+      "site": "qth",
+      "title": "HF - Yaesu FT-2000D 200 watts",
+      "price": 1100,
+      "shipping": 0,
+      "found_at": "2026-12-29",
+      "condition_notes": "live. Seller wording: \"it works flawlessly on all bands\"; comes with stock mic, power cord and power supply, \"no original box\"; \"It's heavy so price will reflect the help needed for shipping\"; open to a partial trade for an 88 weighted keyboard. Shipping not stated (listed as 0). not comped: accessories only on page 1 (file yaesu-ft-2000d)",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
