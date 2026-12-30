@@ -1,0 +1,34 @@
+{
+  "model": "Yaesu FTM-500D",
+  "slug": "yaesu-ftm-500d",
+  "searched_at": "2026-12-29T18:57:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eHam multi-item ad 630177 (FT-891 $550+ship, FTM-500D $500+ship, FTM-200D $250+ship); eHam not opened, from the drop record only. Kept 2, median 459.50. Best-offer-accepted 1: 960191106389 ($375.00, +11.57 ship). Left out as not the unit: 397393421370 ($240) and 257679618896 ($240) FTM500D/FTM510D waterproof radio boxes; 204599456239 ($32.99) FTM-500DR separation kit; 267799835703 ($447.09, FTM500 DE, UK-located, +140.44 shipping estimate). Titled FTM-500DR, not counted as FTM-500D because the identity rule keeps D and DR separate when unsure (6 sales on page 1): 336936111966 ($365.00, 20 bids, Dec 14), 940069272652 ($405.00, 24 bids, Nov 12), 820321776078 ($455.00, 13 bids, Nov 12), 820276872675 ($431.00, 9 bids, Nov 1), 267825327871 ($450.00 BIN, Oct 30), 960090194174 ($350.00, 13 bids, Oct 24). The existing ledger entry YAESU FTM-500DR (2026-12-14, median 450, count 25) is a separate entry.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630177",
+    "site": "eham",
+    "ask": 500,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 529,
+      "sold_date": "2026-12-21",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/206701699548",
+      "source": "ebay",
+      "notes": "+$10.24 shipping; Buy It Now; FTM-500D C4FM/FM, listed LNIB",
+      "flags": []
+    },
+    {
+      "price": 390,
+      "sold_date": "2026-11-17",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307279905675",
+      "source": "ebay",
+      "notes": "+$10.00 shipping; auction, 11 bids; FTM-500D dual band C4FM",
+      "flags": []
+    }
+  ]
+}
