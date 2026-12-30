@@ -1,0 +1,38 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2026-12-30T05:56:23-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'elecraft k3/100', page 1 above 'Results matching fewer words' (5 results). Kept 2 — thin. Dropped 2 best-offer-accepted, 1 parts-only. OUTLIER: $1,650 (960050274640, LOADED) vs $950 for the other kept comp. possible_duplicate: 117580966639 and dropped 117581894745 are the same serial #01421.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630198",
+    "site": "eham",
+    "ask": 949.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 950.0,
+      "sold_date": "2026-12-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117580966639",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not accepted). Title: Elecraft K3/100 High Perf 160-6m Transceiver # 01421 100 Watt. Shipping +$57.00. Same serial #01421 also appears as a best-offer-accepted sale (117581894745, dropped) on the same date.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1650.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,650 vs $950 for the only other kept comp. Fixed price (or Best Offer, not accepted). Title says LOADED (# 3924). Shipping +$80.00.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
