@@ -5215,5 +5215,36 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         });
       })();
     </script>
+    <!-- ===== MERGED DASHBOARD: world clock wheel scroll =====
+         The THIRD added script (after the spots tab toggle and the
+         map refit nudge; no existing script is modified). Why it
+         exists: the dashboard's world clock strip is a single row
+         that scrolls sideways, and dragging its scrollbar with the
+         mouse is awkward (Leo, 2026-12-30). This turns an ordinary
+         mouse-wheel turn over the clock wall into sideways scrolling
+         of the clock row. It steps aside in the clock pop-out view
+         (that grid scrolls vertically), when the row already fits,
+         and at either end of the row, where the wheel goes back to
+         scrolling the page as usual. -->
+    <script>
+      (function () {
+        var grid = document.getElementById('wcGrid');
+        if (!grid || !grid.addEventListener) return;
+        grid.addEventListener('wheel', function (e) {
+          if (document.documentElement.classList.contains('clock-view')) return;
+          if (grid.scrollWidth <= grid.clientWidth) return;
+          var d = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+          if (e.deltaMode === 1) d *= 16;
+          if (!d) return;
+          var max = grid.scrollWidth - grid.clientWidth;
+          var next = grid.scrollLeft + d;
+          if (next < 0) next = 0;
+          if (next > max) next = max;
+          if (next === grid.scrollLeft) return;
+          e.preventDefault();
+          grid.scrollLeft = next;
+        }, { passive: false });
+      })();
+    </script>
   </body>
 </html>
