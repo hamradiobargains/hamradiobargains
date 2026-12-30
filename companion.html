@@ -723,7 +723,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           max-width:none; margin:0; padding:6px; height:calc(100dvh + 48px);
           display:grid; gap:6px;
           grid-template-columns:clamp(252px,23vw,340px) minmax(0,1fr) minmax(0,1fr) clamp(252px,23vw,340px);
-          grid-template-rows:auto auto auto minmax(68px,auto) minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) minmax(205px,auto) 104px auto auto;
+          grid-template-rows:auto auto auto minmax(68px,auto) minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) minmax(205px,auto) 116px auto auto;
           grid-template-areas:
             "back head head head"
             "alert alert alert alert"
@@ -884,18 +884,18 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
            scrolls sideways inside the strip for the clocks that do
            not fit. The strip's height comes from the grid track, not
            from content, so it can never inflate the page. --- */
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ display:flex; align-items:stretch; gap:12px; padding:6px 12px; overflow:hidden; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard h2{ flex:0 0 auto; align-self:center; max-width:72px; margin:0; font-size:13px; line-height:1.3; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ display:grid; grid-template-columns:118px minmax(0,1fr); grid-template-rows:auto 1fr; grid-template-areas:"wc-head wc-wall" "wc-btn wc-wall"; column-gap:12px; padding:6px 12px; overflow:hidden; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard h2{ grid-area:wc-head; align-self:start; max-width:none; margin:0; font-size:13px; line-height:1.3; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .sub{ display:none; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-wall{ flex:1 1 auto; min-width:0; display:flex; margin-top:0; border-radius:10px; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row{ flex:0 0 auto; align-self:center; margin:0; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row a.btn-ghost{ font-size:11.5px; padding:5px 9px; min-height:0; white-space:nowrap; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-wall{ grid-area:wc-wall; min-width:0; display:flex; margin-top:0; border-radius:10px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row{ grid-area:wc-btn; align-self:start; margin:6px 0 0; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .clock-popout-row a.btn-ghost{ display:block; font-size:11.5px; line-height:1.35; padding:5px 7px; min-height:0; white-space:normal; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-crown, html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-base{ display:none; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wc-grid{ flex:1 1 auto; min-width:0; display:grid; grid-template-columns:repeat(auto-fill,84px); grid-auto-rows:88px; grid-auto-flow:row; align-items:start; align-content:start; gap:6px; padding:5px 8px; margin:0; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-panel{ padding:3px 2px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wc-grid{ flex:1 1 auto; min-width:0; display:flex; flex-direction:row; flex-wrap:nowrap; align-items:flex-start; gap:6px; padding:4px 8px; margin:0; overflow-x:auto; overflow-y:hidden; scrollbar-width:thin; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-panel{ flex:0 0 84px; padding:3px 2px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-bezel{ --wcw-d:42px; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-plate{ margin-top:4px; font-size:10px; padding:0 4px; line-height:1.2; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-digital{ margin-top:2px; font-size:11px; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-plate{ margin-top:3px; font-size:10px; padding:0 4px; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard .wcw-digital{ margin-top:1px; font-size:11px; }
         /* --- working row density, smaller type --- */
         html:not(.map-view):not(.clock-view) body:not(.compact) .field{ margin-bottom:7px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .field input, html:not(.map-view):not(.clock-view) body:not(.compact) .field select{ min-height:36px; padding:6px 9px; font-size:14px; }
@@ -5213,6 +5213,37 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           setTimeout(nudge, 1000);
           setTimeout(nudge, 2500);
         });
+      })();
+    </script>
+    <!-- ===== MERGED DASHBOARD: world clock wheel scroll =====
+         The THIRD added script (after the spots tab toggle and the
+         map refit nudge; no existing script is modified). Why it
+         exists: the dashboard's world clock strip is a single row
+         that scrolls sideways, and dragging its scrollbar with the
+         mouse is awkward (Leo, 2026-12-30). This turns an ordinary
+         mouse-wheel turn over the clock wall into sideways scrolling
+         of the clock row. It steps aside in the clock pop-out view
+         (that grid scrolls vertically), when the row already fits,
+         and at either end of the row, where the wheel goes back to
+         scrolling the page as usual. -->
+    <script>
+      (function () {
+        var grid = document.getElementById('wcGrid');
+        if (!grid || !grid.addEventListener) return;
+        grid.addEventListener('wheel', function (e) {
+          if (document.documentElement.classList.contains('clock-view')) return;
+          if (grid.scrollWidth <= grid.clientWidth) return;
+          var d = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+          if (e.deltaMode === 1) d *= 16;
+          if (!d) return;
+          var max = grid.scrollWidth - grid.clientWidth;
+          var next = grid.scrollLeft + d;
+          if (next < 0) next = 0;
+          if (next > max) next = max;
+          if (next === grid.scrollLeft) return;
+          e.preventDefault();
+          grid.scrollLeft = next;
+        }, { passive: false });
       })();
     </script>
   </body>
