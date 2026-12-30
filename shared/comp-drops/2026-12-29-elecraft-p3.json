@@ -1,0 +1,34 @@
+{
+  "model": "Elecraft P3",
+  "slug": "elecraft-p3",
+  "searched_at": "2026-12-29T18:57:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin (2 kept); same two sales as the 2026-12-28 Elecraft P3 comp file (eBay search repeated because the ledger entry, 2026-11-15, is over 30 days old). Kept 2, median 547.00. Best-offer-accepted 2 radios: 227577165056 ($425.25, +15.65), 327426574028 ($879.00, #5097 VGA, +32.00), plus accessory 327335241268 ($180.49, KXV3A I/O, BOA). Left out as accessories/boards not the unit: 327412871518, 327364281358, 327258103509, 327372604989 (W2 wattmeter/transmit monitor modules, $156.64-$161.49), 327364278322 (VGA option module, $299.00), 327386886604 (input board as-is, Parts Only, $11.99), 327395293370 (transmit monitor, 'READ', Parts Only, $99.00). Search-card prices with a struck-through second price were recorded at the first (sold) price.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788096",
+    "site": "qth",
+    "ask": 999,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 525,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147680475802",
+      "source": "ebay",
+      "notes": "+$24.75 shipping; Buy It Now; P3 panadapter with manual and cables",
+      "flags": []
+    },
+    {
+      "price": 569,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327363664428",
+      "source": "ebay",
+      "notes": "+$32.00 shipping; or Best Offer, not marked accepted; P3 #549 works great with cables",
+      "flags": []
+    }
+  ]
+}
