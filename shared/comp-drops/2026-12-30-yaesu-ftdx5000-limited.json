@@ -1,0 +1,15 @@
+{
+  "model": "Yaesu FTDX5000 Limited",
+  "slug": "yaesu-ftdx5000-limited",
+  "searched_at": "2026-12-30T05:56:23-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ftdx5000 limited', page 1 above 'Results matching fewer words' (4 results). Kept 0 — thin/no usable comps, model identity in doubt. The listing says 'FTDX5000 Limited' (no 'MP'); every eBay sale is titled FTDX5000MP, and the ledger keeps YAESU FTDX5000MP and YAESU FTDX5000MP LIMITED as separate models, so per the strict-identity rule nothing was kept. Left out for identity: 2 sales titled 'Yaesu FTDX5000MP Limited 200 Watt Amateur Transceiver PRISTINE' at $2,499.99 Buy It Now (880170952051 sold 2026-12-02, 840175173226 sold 2026-11-30; same seller, identical title, possibly the same unit relisted), and 2 non-Limited FTDX5000MP sales (800802882002 $2,000 or Best Offer 2026-11-12, 960075702840 $1,935 3-bid auction 2026-10-23). Dropped 0 best-offer-accepted, 0 parts-only. Leo/Archie to confirm whether the listed unit is the FTDX5000MP Limited.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630213",
+    "site": "eham",
+    "ask": 2250.0,
+    "shipping": 87.0
+  },
+  "comps": []
+}
