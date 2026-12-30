@@ -1,0 +1,61 @@
+{
+  "model": "Kenwood TS-2000",
+  "slug": "kenwood-ts-2000",
+  "searched_at": "2026-12-30T14:59:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (signed in as Leo). 5 kept. Dropped 5 best-offer-accepted (Dec 6 $875, Nov 26 $775, Nov 11 $775, Oct 6 $1,099.95 w/ PS-43, Oct 5 $950). Dropped 2 parts-only (Nov 8 $699.99 also best-offer-accepted; Oct 11 $299.99). Excluded TS-2000X units (different model: $1,200, $1,800, $699.95, $730, $999), a bundle with Icom IC-7000 + LDG KT-100 ($1,200, Dec 2), UT-20 modules, boards, knobs, manuals, brochures. No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788197",
+    "site": "qth",
+    "ask": 925.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 999.95,
+      "sold_date": "2026-12-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227546021393",
+      "source": "ebay",
+      "notes": "Buy It Now. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-12-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237220742728",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: 'Gray'. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 869.99,
+      "sold_date": "2026-11-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198643757314",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). Title: 'w Mic and Power Cord'. +$49.57 delivery.",
+      "flags": []
+    },
+    {
+      "price": 1050.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137858229918",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not best-offer-accepted). +$50.00 delivery.",
+      "flags": []
+    },
+    {
+      "price": 510.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800823131142",
+      "source": "ebay",
+      "notes": "Auction, 15 bids. Title says 'See Notes Please' (listing notes not read). +$60.00 delivery.",
+      "flags": []
+    }
+  ]
+}
