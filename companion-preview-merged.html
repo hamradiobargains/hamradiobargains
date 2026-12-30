@@ -712,7 +712,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
          with it (rails 122->112px, working rows 96->88px). The band
          plan strip loses its 16.5dvh cap and sizes to its content:
          heading + legend line, the full chips row, and ticked bands'
-         detail rows in a 120px inside-scrolling area. ===== */
+         detail rows in a 120px inside-scrolling area. (2026-12-30:
+         Leo found a ticked band's bar and frequency scale could not
+         be placed whole inside that 120px inside-scrolling area, so
+         the cap and the inner scroll are gone: the strip's grid row
+         is plain auto and #planRows renders at full height, and the
+         page wheel positions the strip like any other card.) ===== */
       /* The spots shell is invisible to layout outside the dashboard:
          its two cards lay out exactly as they do on the live page, and
          the tab bar never shows. */
@@ -723,7 +728,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           max-width:none; margin:0; padding:6px; height:calc(100dvh + 48px);
           display:grid; gap:6px;
           grid-template-columns:clamp(252px,23vw,340px) minmax(0,1fr) minmax(0,1fr) clamp(252px,23vw,340px);
-          grid-template-rows:auto auto auto minmax(68px,auto) minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) minmax(205px,auto) 116px auto auto;
+          grid-template-rows:auto auto auto auto minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) minmax(205px,auto) 116px auto auto;
           grid-template-areas:
             "back head head head"
             "alert alert alert alert"
@@ -851,7 +856,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card .plan-picks{ flex:1 1 100%; margin:0; gap:4px 14px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .plan-pick{ font-size:12.5px; gap:5px; padding:3px 2px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .plan-pick input{ width:17px; height:17px; }
-        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card #planRows{ flex:1 1 100%; min-width:0; max-height:120px; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .plan-card #planRows{ flex:1 1 100%; min-width:0; max-height:none; overflow:visible; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .plan-row{ padding:5px 0 4px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .plan-name{ font-size:14px; min-width:46px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .plan-range{ font-size:11.5px; }
