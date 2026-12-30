@@ -1,0 +1,85 @@
+{
+  "model": "Shure PE585",
+  "slug": "shure-pe585",
+  "searched_at": "2026-12-29T18:57:30-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eHam ad not opened; ask and item from the drop record only. Kept 7, median 26.87. Best-offer-accepted 2: 257726305710 ($25.00, +18.09 ship), 287429421433 ($60.00, listed as '2 Shure' mics w/ case, +7.28 ship). Parts-only/for-repair 2: 318840023528 ($39.99, Parts Only, not tested, free ship), 287672351879 ($24.99, for parts or repair, untested, 1 bid, free ship). Different model PE585V (volume control variant) left out as not certain same hardware, 3: 407338200046 ($16.00, 10 bids, PE585V + accessories), 257718071730 ($53.00 or Best Offer), 198648815625 ($90.00 or Best Offer, harmonica). OUTLIER(S) flagged in comp notes.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630175",
+    "site": "eham",
+    "ask": 75,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 26.87,
+      "sold_date": "2026-12-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880026389988",
+      "source": "ebay",
+      "notes": "+$9.95 shipping; or Best Offer, not marked accepted; Vintage Shure PE585 Unisphere A high impedance",
+      "flags": []
+    },
+    {
+      "price": 26,
+      "sold_date": "2026-12-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960321264097",
+      "source": "ebay",
+      "notes": "+$10.00 shipping; or Best Offer, not marked accepted; PE 585 dynamic handheld mic",
+      "flags": []
+    },
+    {
+      "price": 7.5,
+      "sold_date": "2026-12-27",
+      "condition": "",
+      "url": "https://www.ebay.com/itm/900184540682",
+      "source": "ebay",
+      "notes": "OUTLIER: price 7.50 vs median 30.94 of the other kept comps; +$11.50 shipping; auction, 1 bid; Shure Brothers Model PE 585 Unisphere A",
+      "flags": []
+    },
+    {
+      "price": 25,
+      "sold_date": "2026-11-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128209016971",
+      "source": "ebay",
+      "notes": "+$15.20 shipping; Buy It Now; Unisphere A, Switchcraft cable, tested & working",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 99.99,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/237136019269",
+      "source": "ebay",
+      "notes": "OUTLIER: price 99.99 vs median 26.44 of the other kept comps; shipping not shown or free; Buy It Now; Unisphere A PE585 w/ case, 'Rare'",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 39.99,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206577204950",
+      "source": "ebay",
+      "notes": "OUTLIER: price 39.99 vs median 26.44 of the other kept comps; +$10.42 shipping; or Best Offer, not marked accepted; PE 585 Unisphere A w/ cable, tested & working",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 35,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/188808151841",
+      "source": "ebay",
+      "notes": "+$7.93 shipping; Buy It Now; PE 585 Unisphere A high impedance",
+      "flags": []
+    }
+  ]
+}
