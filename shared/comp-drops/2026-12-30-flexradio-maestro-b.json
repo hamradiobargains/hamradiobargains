@@ -1,0 +1,25 @@
+{
+  "model": "FlexRadio Maestro B",
+  "slug": "flexradio-maestro-b",
+  "searched_at": "2026-12-30T05:56:23-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'flexradio maestro', page 1 above 'Results matching fewer words' (3 results). Kept 1 — thin. Dropped 0 best-offer-accepted, 0 parts-only. Excluded 2 unrelated car-stereo 'iDatalink Maestro' dash kits. No outliers (single comp).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630211",
+    "site": "eham",
+    "ask": 725.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 775.0,
+      "sold_date": "2026-11-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336914375842",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: FlexRadio Maestro B Ham Radio Controller w/ Adapter, Battery & Guide. Shipping +$40.95. Note: this sale included a battery; the eHam listing says NO BATTERY.",
+      "flags": []
+    }
+  ]
+}
