@@ -1,0 +1,61 @@
+{
+  "model": "Yaesu FTDX3000",
+  "slug": "yaesu-ftdx3000",
+  "searched_at": "2026-12-30T05:56:23-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'yaesu ftdx3000', page 1 above 'Results matching fewer words' (22 results, many accessories). Kept 5. Dropped 2 best-offer-accepted (840217944560 $900, 358594958341 $999) and 1 parts-only (117398360071, eBay-labeled Parts Only and also best-offer-accepted). Left out 5 sales titled FTDX3000D (880210944043, 198787382671, 257841056392, 366713629409, 880058506831) because the ledger and the strict-identity rule treat FTDX3000D as a separate model from the FTDX3000 named in the listing. Accessories (mics, cables, encoder, EQ, dust cover) excluded. No outliers.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630202",
+    "site": "eham",
+    "ask": 700.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 875.0,
+      "sold_date": "2026-12-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940096872145",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: yaesu ftdx 3000 transceiver ham radio. Shipping +$77.50.",
+      "flags": []
+    },
+    {
+      "price": 850.0,
+      "sold_date": "2026-12-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840161961969",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not accepted). Title: Yaesu FT-DX3000. Shipping +$50.00.",
+      "flags": []
+    },
+    {
+      "price": 795.0,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327472358691",
+      "source": "ebay",
+      "notes": "Buy It Now. Title: Yaesu FT-DX3000. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 849.95,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900060442137",
+      "source": "ebay",
+      "notes": "Fixed price (or Best Offer, not accepted). Title: Yaesu FTdx-3000 HF/50 MHz Transceiver w Manual, Mic, and Power Cord. Shipping +$67.80.",
+      "flags": []
+    },
+    {
+      "price": 790.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257812837183",
+      "source": "ebay",
+      "notes": "Auction, 13 bids. Title: YAESU FTDX3000 HF/6 ALL MODE TRANSCEIVER 100W MAGNIFICENT!. Shipping +$26.55.",
+      "flags": []
+    }
+  ]
+}
