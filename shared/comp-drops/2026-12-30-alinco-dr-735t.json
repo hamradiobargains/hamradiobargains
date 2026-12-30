@@ -1,0 +1,43 @@
+{
+  "model": "Alinco DR-735T",
+  "slug": "alinco-dr-735t",
+  "searched_at": "2026-12-30T05:56:23-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'alinco dr-735t', page 1 above 'Results matching fewer words' (4 results). Kept 3. Dropped 0 best-offer-accepted, 0 parts-only. Excluded 1 accessory (EJ-47U digital module). OUTLIERS: $45 (198671905256) vs ~$249 for the rest; by the literal rule $275 (267816434365) also trips vs $134.25 because the $45 sale drags the other-comps median down. The eHam listing is new in factory box; all kept comps are Pre-Owned.",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630205",
+    "site": "eham",
+    "ask": 280.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 275.0,
+      "sold_date": "2026-12-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267816434365",
+      "source": "ebay",
+      "notes": "OUTLIER: $275 vs $134.25 median of the other two kept comps ($223.50 and $45); it trips the 1.5x test only because the $45 sale pulls that median down — it is within range of the $223.50 sale. Buy It Now. Title: Alinco DR-735T Dual Band Radio Transceiver 144 444 HAM. Shipping +$15.00.",
+      "flags": []
+    },
+    {
+      "price": 223.5,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287759015201",
+      "source": "ebay",
+      "notes": "Auction, 16 bids. Title: Alinco DR-735T Dual Band VHF/UHF 50W Mobile Transceiver w/ Dual Receive. Free delivery.",
+      "flags": []
+    },
+    {
+      "price": 45.0,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198671905256",
+      "source": "ebay",
+      "notes": "OUTLIER: $45 vs ~$249 median of the other two kept comps ($275, $223.50). Auction, 3 bids. Title: Alinco DR-735T Radio Transceiver (nothing in title/condition about faults; not labeled parts-only). Shipping +$10.20.",
+      "flags": []
+    }
+  ]
+}
