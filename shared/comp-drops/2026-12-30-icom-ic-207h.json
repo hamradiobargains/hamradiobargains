@@ -1,0 +1,37 @@
+{
+  "model": "Icom IC-207H",
+  "slug": "icom-ic-207h",
+  "searched_at": "2026-12-30T10:50:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "From missed search shared/listing-drops/2026-12-29-missed-search.json - visitor typed 'ic-207h'. eBay sold+completed search 'icom ic-207h', page 1 (signed in as Leo). 3 comps kept - low confidence (minimum count). IC-207H (US 50W) kept separate from the 20W IC-207 (2026-12-22-icom-ic-207.json, 0 comps). Excluded: best-offer-accepted 237183685062 ($199.95 shown), 227579209316 ($200 shown; also a bundle with SignaLink USB and TNC-X) and 307204353744 (titled 'IC-207', $135 shown); parts-only 840122052487 ($54, 22 bids) and 840125100853 ($49.99, BOA, parts/untested); accessories (OPC-478 cable, HM-152/HM-133 mics, mic/DC cables, RMK-3 separation kits, side rails); other Icom models (IC-208H, IC-2100H, IC-2200H, IC-229H, IC-T7H etc.).",
+  "comps": [
+    {
+      "price": 139.99,
+      "sold_date": "2026-12-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128249401392",
+      "source": "ebay",
+      "notes": "Listed 'or Best Offer', sold at list price (not best-offer-accepted); +$11.92 shipping",
+      "flags": []
+    },
+    {
+      "price": 99.0,
+      "sold_date": "2026-10-29",
+      "condition": "Pre-Owned, tested for power, no mic",
+      "url": "https://www.ebay.com/itm/237150196796",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping; no microphone included",
+      "flags": []
+    },
+    {
+      "price": 181.53,
+      "sold_date": "2026-10-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168768094021",
+      "source": "ebay",
+      "notes": "Buy It Now; seller in United Kingdom, +$57.40 shipping estimate",
+      "flags": []
+    }
+  ]
+}
