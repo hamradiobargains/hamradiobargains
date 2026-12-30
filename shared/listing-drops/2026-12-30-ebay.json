@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-30",
+  "ran_at": "2026-12-30T17:57:27-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page bn_1648387 with LH_BIN=1&_sop=10 (Buy It Now, newly listed), page 1. Window: since previous ebay drop ran_at 2026-12-29T17:58:56-05:00. Signed in as Leo, no challenges or errors. 8 candidates picked (cap reached); none in dropped-urls.json; all 8 pass the seller feedback rule. Skipped on seller rule: Xiegu G7250 #227685431392 (seller 6 ratings), Yaesu FTM-3100R open box #407466724377 (seller 0 ratings). Ledger: 4 hits (KENWOOD TS-480HX 2026-11-30 count 8 - exactly 30 days old, treated as within window; ICOM IC-706MKIIG 2026-12-07 count 32; KENWOOD TS-590S 2026-12-08 count 10; YAESU FT-2980 2026-12-20 count 7). Misses -> 4 eBay sold searches: Kenwood TS-2000 (ledger 2026-11-27, >30 days), Kenwood TS-570S (ledger 2026-11-16, >30 days), Icom IC-208H (ledger 2026-10-27), Icom IC-2200H (count 2). Not picked (parts-only/as-is, out of scope or low value): Yaesu FT-450D Parts Only #940206197058, AEA PK-232 Parts Only/untested, Heathkit SB-220 Parts Only, Kenwood TS-530S parts only, Tempo One untested no power cord, Siltronix 1011D, Palomar Skipper 300 (CB amp), SBE SB2-LA, Uniden 10m radio, MFJ-912 balun, AEA IsoLoop controller, Yaesu FIF-232C, vintage receivers, test equipment, SDR dongles, cables/mics/parts/crystals, auction-format items.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/237287601186",
+      "site": "ebay",
+      "title": "Kenwood TS-2000 HF/VHF/UHF All Mode Transceiver",
+      "price": 1500.0,
+      "shipping": 3.85,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; seller notes: \"VERY GOOD COSMETIC CONDITION !! TESTED-100% WORKING CONDITION !!\"; or Best Offer; located Skokie, IL",
+      "work_flag": "",
+      "seller_feedback": "100% (10159 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/257925327054",
+      "site": "ebay",
+      "title": "Kenwood TS-480HX HF/50MHz All Mode Ham Radio Transceiver with DSP and LCD Screen",
+      "price": 950.0,
+      "shipping": 18.13,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; or Best Offer; located West Columbia, SC",
+      "work_flag": "",
+      "seller_feedback": "100% (147 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/128278009205",
+      "site": "ebay",
+      "title": "Icom IC-706MKIIG HF VHF UHF Transceiver UT-106 DSP FL-223 FL-101 PS-125 Z-100",
+      "price": 935.0,
+      "shipping": 48.69,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; or Best Offer; title lists UT-106 DSP, FL-223 and FL-101 filters, PS-125 power supply and Z-100 tuner included; located Lincoln, NE",
+      "work_flag": "",
+      "seller_feedback": "100% (96 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237287574971",
+      "site": "ebay",
+      "title": "Kenwood TS-590S HF/50MHz All Mode Transceiver",
+      "price": 850.0,
+      "shipping": 3.85,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; seller notes: \"VERY GOOD COSMETIC CONDITION !! TESTED-100% WORKING CONDITION !!\"; located Skokie, IL",
+      "work_flag": "",
+      "seller_feedback": "100% (10159 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/860278595948",
+      "site": "ebay",
+      "title": "Kenwood TS-570S HF/50MHz All Mode Transceiver",
+      "price": 550.0,
+      "shipping": 3.85,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; seller notes: \"VERY GOOD COSMETIC CONDITION !! TESTED-100% WORKING CONDITION !!\"; located Skokie, IL",
+      "work_flag": "",
+      "seller_feedback": "100% (10159 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/138041461167",
+      "site": "ebay",
+      "title": "Icom IC-208H VHF/UHF Mobile Ham Radio",
+      "price": 185.0,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; or Best Offer; free shipping; located Aragon, GA",
+      "work_flag": "",
+      "seller_feedback": "100% (266 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/336970627323",
+      "site": "ebay",
+      "title": "Yaesu FT-2980 VHF FM Transceiver 2 Meters Mobile Radio LCD Mic Manual Box Black",
+      "price": 150.0,
+      "shipping": 10.03,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; or Best Offer; title: with mic, manual, box; located Murrieta, CA",
+      "work_flag": "",
+      "seller_feedback": "100% (152 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/327534174728",
+      "site": "ebay",
+      "title": "Icom IC-2200H 65W 2-Meter FM Mobile – Very Good Condition with HM-133V Mic",
+      "price": 99.99,
+      "shipping": 7.95,
+      "found_at": "2026-12-30",
+      "condition_notes": "Used; or Best Offer; title: Very Good Condition, with HM-133V mic; located Tavares, FL",
+      "work_flag": "",
+      "seller_feedback": "99.8% (20818 ratings)"
+    }
+  ]
+}
