@@ -1,0 +1,97 @@
+{
+  "run": "ebay",
+  "run_date": "2026-12-31",
+  "ran_at": "2026-12-31T17:56:47-05:00",
+  "ran_by": "claude",
+  "notes": "eBay Ham & Amateur Radio Electronics (cat 4670) browse page bn_1648387 with LH_BIN=1&_sop=10 (Buy It Now, newly listed), page 1. Window: since previous ebay drop ran_at 2026-12-30T17:57:27-05:00. Signed in as Leo, no challenges or errors. 8 candidates picked (cap reached); none in dropped-urls.json; all 8 pass the seller feedback rule. Ledger: 3 hits (ICOM IC-2730A 2026-12-10 count 8; KENWOOD TS-140S 2026-12-04 count 4; TYT TH-9800 2026-12-16 count 14). Misses -> 5 eBay sold searches: Kenwood TS-870 (listing model TS-870; ledger only has TS-870S, identity not certain), Yaesu FT-707 (ledger 2026-09-06, count 2), Kenwood TS-120S (ledger 2026-10-02), Yaesu FT-8900R (ledger 2026-11-24, >30 days), AnyTone AT-5100 (no ledger entry). Not picked (cap reached, parts/as-is, out of scope or lower value): Kenwood R-2000 receiver $395, Hammarlund HQ-100A $435, Kenwood TM-261A $75, Yaesu FT-2500M $120, MFJ TNC-X $79.99, RIGblaster Pro $42.35, RIGblaster Nomic, SignaLink cable/module, Yaesu FT-1500M parts/repair, Heathkit HD-10 untested parts, Lafayette KT-320 untested, RIGrunner 4012, LDG balun, mAT-1500Proll tuner (open box), Galaxy/Anytone Smart 10m radios, Super Star 250 CB amp, Kenwood TR-7400A parts only, Icom IC-700T parts only, Yaesu VX-170, vintage receivers/transmitters, Heathkit HW-16/HW-29A/DX-40, components, cables, auction-format items.",
+  "listings": [
+    {
+      "url": "https://www.ebay.com/itm/377781647740",
+      "site": "ebay",
+      "title": "Kenwood TS-870 HF Ham Radio Transceiver CW/FM/AM LCD Screen Auto-Scan",
+      "price": 500.0,
+      "shipping": 96.39,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay). Subtitle: 'work 100%'. Or Best Offer. eBay catalog model listed as TS-870 (not TS-870S).",
+      "work_flag": "",
+      "seller_feedback": "100% (17 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237289861345",
+      "site": "ebay",
+      "title": "YAESU FT 707 HF SSB TRANSCEIVER",
+      "price": 350.0,
+      "shipping": 50.0,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay). No further condition detail on listing page.",
+      "work_flag": "",
+      "seller_feedback": "99.3% (7225 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237289844961",
+      "site": "ebay",
+      "title": "KENWOOD TS 140S HF TRANSCEIVER W/ INTERFACE BOARD",
+      "price": 500.0,
+      "shipping": 65.0,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay). Includes interface board per title.",
+      "work_flag": "",
+      "seller_feedback": "99.3% (7225 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/287827393221",
+      "site": "ebay",
+      "title": "KENWOOD TS-120S HF Transceiver MC-35S Mic, and Power Cable",
+      "price": 325.0,
+      "shipping": 15.08,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay). Includes MC-35S mic and power cable. Or Best Offer. Same seller sold a TS-120S with near-identical title on eBay Dec 14, 2026 (item 287786178260) - may be the same unit relisted.",
+      "work_flag": "",
+      "seller_feedback": "100% (382 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960372389768",
+      "site": "ebay",
+      "title": "Icom IC-2730A Dual Band VHF/UHF 50W Mobile Radio Transceiver MARS Mod GMRS HAM",
+      "price": 300.0,
+      "shipping": 21.13,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay). Title says MARS mod.",
+      "work_flag": "",
+      "seller_feedback": "100% (1662 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/237289536904",
+      "site": "ebay",
+      "title": "Yaesu FT-8900R Quad Band FM Mobile Ham Radio w/ MH-48 Mic – Loose Faceplate",
+      "price": 290.0,
+      "shipping": 15.43,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay). Includes MH-48 mic. Title notes loose faceplate. Or Best Offer.",
+      "work_flag": "loose faceplate",
+      "seller_feedback": "100% (618 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/960372592908",
+      "site": "ebay",
+      "title": "TYT TH-9800 Quad Band 50W FM Mobile Ham Radio Transceiver with Mic Tested",
+      "price": 175.0,
+      "shipping": 10.49,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay). Title says tested; includes mic.",
+      "work_flag": "",
+      "seller_feedback": "100% (643 ratings)"
+    },
+    {
+      "url": "https://www.ebay.com/itm/407468819504",
+      "site": "ebay",
+      "title": "AnyTone AT-5100 10M Mono Band Ham Transceiver AM/FM/SSB/CW Dual Watch",
+      "price": 175.0,
+      "shipping": 9.49,
+      "found_at": "2026-12-31",
+      "condition_notes": "Used (eBay).",
+      "work_flag": "",
+      "seller_feedback": "100% (52 ratings)"
+    }
+  ]
+}
