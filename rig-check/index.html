@@ -845,7 +845,7 @@ function renderForm() {
   });
   formBox.innerHTML = h;
 }
-sel.addEventListener('change', renderForm);
+sel.addEventListener('change', () => { renderForm(); history.replaceState(null, '', '#' + BANKS[+sel.value].slug); });
 function pickFromHash() {
   const slug = location.hash.replace('#', '').replace('check-', '');
   const idx = BANKS.findIndex(b => b.slug === slug);
