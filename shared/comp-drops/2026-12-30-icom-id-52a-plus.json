@@ -1,0 +1,45 @@
+{
+  "model": "Icom ID-52A PLUS",
+  "slug": "icom-id-52a-plus",
+  "searched_at": "2026-12-30T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, newest-sold order, 120/page), page 1 only, signed in as Leo, no challenge. Query \"Icom ID-52 Plus\". Sweep extra QTH 1788155 (like-new ID-52 Plus with VS-3 Bluetooth set, software, dual-bay charger, case, 3 batteries; $695 shipped). Treated \"ID-52 Plus\" as the ID-52A PLUS - UNCERTAIN. Plain ID-52 / ID-52A sales (about 15, $280-$525) kept out on the identity rule. Best-offer-accepted dropped: 168954012073 ($699, Dec 28, free shipping) and 960011030233 ($799, Oct 5, +$21.91, with extras). Also left out: 286247011122 case-only $79.99. Parts-only: 0. RESULT: 3 kept, median 570.00, solid (3 kept).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788155",
+    "site": "qth",
+    "ask": 695,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 559,
+      "sold_date": "2026-12-01",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/117540986226",
+      "source": "ebay",
+      "notes": "auction; shipping +$6.41 shown; 2 bids",
+      "flags": []
+    },
+    {
+      "price": 570,
+      "sold_date": "2026-10-04",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/800724301629",
+      "source": "ebay",
+      "notes": "auction; shipping +$9.49 shown; 10 bids; title mentions chargers \"BC2021P3L/BC-123SA\"",
+      "flags": []
+    },
+    {
+      "price": 699,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206628466715",
+      "source": "ebay",
+      "notes": "shipping +$13.00 shown; 60th Anniversary Limited Edition, listed $699 or Best Offer, NOT marked accepted; \"MINT w/Box & Case\"",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
