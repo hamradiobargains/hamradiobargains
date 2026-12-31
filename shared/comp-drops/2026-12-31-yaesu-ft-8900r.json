@@ -1,0 +1,186 @@
+{
+  "model": "Yaesu FT-8900R",
+  "slug": "yaesu-ft-8900r",
+  "searched_at": "2026-12-31T17:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "18 kept comps. dropped 2 best-offer-accepted (920080827448 $350; 287644503241 $175). dropped 2 parts-only (227590561797 $125; 960012919057 $177.50). Left out 336926660502 ($243, 'Minus Control Head' - incomplete unit) and 377447261458 ($399.99, titled 'FT-8900' without R - identity not certain). Mics, cables, separation kits, manuals excluded. OUTLIERS flagged in comp notes: $1,250.00 vs ~$350.00; $60.00 vs ~$365.49.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/237289536904",
+    "site": "ebay",
+    "ask": 290.0,
+    "shipping": 15.43
+  },
+  "comps": [
+    {
+      "price": 465.0,
+      "sold_date": "2026-12-24",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/880212678050",
+      "source": "ebay",
+      "notes": "Buy It Now listing (or Best Offer, not accepted); +$60.10 shipping; with box, manuals, card",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 1250.0,
+      "sold_date": "2026-12-05",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/236467332401",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,250.00 vs ~$350.00 median of the rest; or Best Offer listing (not accepted); free shipping; title 'LAST ONE!!!'",
+      "flags": []
+    },
+    {
+      "price": 349.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840157029700",
+      "source": "ebay",
+      "notes": "+$20.00 shipping; title 'LOOKS ALMOST UNUSED', with mic, DC cord, bracket",
+      "flags": []
+    },
+    {
+      "price": 295.0,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137944736796",
+      "source": "ebay",
+      "notes": "+$11.64 shipping",
+      "flags": []
+    },
+    {
+      "price": 279.99,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168871141027",
+      "source": "ebay",
+      "notes": "+$19.99 shipping",
+      "flags": []
+    },
+    {
+      "price": 429.95,
+      "sold_date": "2026-11-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257839224652",
+      "source": "ebay",
+      "notes": "free shipping; with MH-48 mic, power cable, manual",
+      "flags": []
+    },
+    {
+      "price": 276.0,
+      "sold_date": "2026-11-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117511573941",
+      "source": "ebay",
+      "notes": "Auction, 16 bids; +$33.66 shipping",
+      "flags": []
+    },
+    {
+      "price": 374.99,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880088363417",
+      "source": "ebay",
+      "notes": "+$19.97 shipping",
+      "flags": []
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840090260345",
+      "source": "ebay",
+      "notes": "Auction, 12 bids; +$16.99 shipping; with separation kit, programming software & cable",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 365.49,
+      "sold_date": "2026-11-01",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227567634881",
+      "source": "ebay",
+      "notes": "or Best Offer listing (not accepted), shown $365.49 (was $429.99); free shipping",
+      "flags": []
+    },
+    {
+      "price": 295.0,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307250780851",
+      "source": "ebay",
+      "notes": "Auction, 1 bid; free shipping",
+      "flags": []
+    },
+    {
+      "price": 60.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940040988660",
+      "source": "ebay",
+      "notes": "OUTLIER: $60.00 vs ~$365.49 median of the rest; Buy It Now; +$10.99 shipping; title says 'Untested'",
+      "flags": [
+        "as_is"
+      ]
+    },
+    {
+      "price": 445.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940023788305",
+      "source": "ebay",
+      "notes": "Buy It Now; +$27.05 shipping; with MH-48 mic, bracket, boxed",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 419.99,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278384123173",
+      "source": "ebay",
+      "notes": "+$10.99 shipping; USA version, with MH-48 mic",
+      "flags": []
+    },
+    {
+      "price": 450.0,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178404727151",
+      "source": "ebay",
+      "notes": "+$19.50 shipping; with box, title says excellent",
+      "flags": []
+    },
+    {
+      "price": 395.0,
+      "sold_date": "2026-10-18",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/298741108799",
+      "source": "ebay",
+      "notes": "+$15.00 shipping; title 'FT-8900 R ... NIB'",
+      "flags": []
+    },
+    {
+      "price": 350.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800773728282",
+      "source": "ebay",
+      "notes": "or Best Offer listing (not accepted); +$10.87 shipping",
+      "flags": []
+    },
+    {
+      "price": 319.0,
+      "sold_date": "2026-10-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327389222804",
+      "source": "ebay",
+      "notes": "+$17.15 shipping; title says 'No Mic'",
+      "flags": []
+    }
+  ]
+}
