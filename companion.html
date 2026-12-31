@@ -748,6 +748,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             "lookup lookup desk desk"
             "logf logf log log"
             "was was was was"
+            "wac wac wac wac"
             "clock clock clock clock"
             "tiles tiles tiles tiles"
             "foot foot foot foot";
@@ -766,6 +767,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         html:not(.map-view):not(.clock-view) body:not(.compact) .bolt-card{ grid-area:bolt; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #digiCard{ grid-area:logf; }
       section[aria-label="Worked All States"]{ grid-area:was; }
+        section[aria-label="Worked All Continents"]{ grid-area:wac; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ grid-area:clock; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Listen to your own signal"]{ grid-area:websdr; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Callsign lookup"]{ grid-area:lookup; }
@@ -1259,6 +1261,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             <div id="wbRows"></div>
           </div>
           <div class="was-note" id="wasNote" style="display:none;"></div>
+          <div class="was-note" id="wacNote" style="display:none;"></div>
         </section>
         <section class="card desk-card" aria-label="After the QSO desk">
         <h2>&ldquo;Good on QRZ&rdquo;: after the QSO</h2>
@@ -1377,6 +1380,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <p class="sub" style="margin:0;"><span id="wasSummary">0 of 50 states worked</span></p>
           <div class="was-grid" id="wasGrid"></div>
           <p class="hint" id="wasNeeded" style="margin:0;"></p>
+        </section>
+        <section class="card wac-card" aria-label="Worked All Continents">
+          <h2>Worked All Continents</h2>
+          <p class="sub" style="margin:0;"><span id="wacSummary">0 of 6 continents worked</span></p>
+          <div class="was-grid" id="wacGrid"></div>
+          <p class="hint" id="wacNeeded" style="margin:0;"></p>
         </section>
         <section class="card log-card" aria-label="Your log">
         <div class="log-head">
@@ -1796,7 +1805,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           hideMessage();
           wrap.classList.add('show');
           if (LAST) $('logThisBox').classList.add('show');
-          try { renderWasNote(); } catch (e) {}
+          try { renderWasNote(); renderWacNote(); } catch (e) {}
         }
         function parseLicDate(s) {
           s = String(s || '').trim();
@@ -2175,7 +2184,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           body.innerHTML = rows;
           if (MAP) MAP.sessionChanged();
           try { refreshWorkedBefore(); } catch (e) {}
-          try { renderWas(); renderWasNote(); } catch (e) {}
+          try { renderWas(); renderWasNote(); renderWac(); renderWacNote(); } catch (e) {}
         }
         function findEntry(id) {
           for (var i = 0; i < entries.length; i++) if (entries[i].id === id) return entries[i];
@@ -2284,6 +2293,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               adifField('NAME', en.name) +
               adifField('QTH', en.qth) +
               adifField('STATE', entryState(en)) +
+              adifField('CONT', entryContinent(en)) +
               adifField('COUNTRY', en.country) +
               adifField('GRIDSQUARE', en.grid) +
               adifField('COMMENT', en.note) +
@@ -2329,6 +2339,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               grid: (map.GRIDSQUARE || '').toUpperCase(),
               qth: map.QTH || '',
               state: String(map.STATE || '').trim().toUpperCase(),
+              cont: String(map.CONT || '').trim().toUpperCase(),
               country: map.COUNTRY || '',
               note: map.COMMENT || map.NOTES || '',
               qslSent: String(map.QSL_SENT || '').toUpperCase() === 'Y' ? (fromAdifDate(map.QSLSDATE) || 'Y') : ''
@@ -2437,7 +2448,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             name: s(en.name), date: s(en.date), timeOn: s(en.timeOn), timeOff: s(en.timeOff),
             band: s(en.band), freq: s(en.freq), mode: s(en.mode),
             rstS: s(en.rstS), rstR: s(en.rstR), grid: s(en.grid).trim().toUpperCase(),
-            qth: s(en.qth), country: s(en.country), note: s(en.note), qslSent: s(en.qslSent)
+            qth: s(en.qth), country: s(en.country), cont: s(en.cont), note: s(en.note), qslSent: s(en.qslSent)
           };
           if (en.id) out.id = s(en.id);
           if (isFinite(en.m)) out.m = +en.m;
@@ -2781,6 +2792,71 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           if (LAST && LAST.call && wbCall && wbBase(LAST.call) === wbBase(wbCall)) st = stateFromQth(LAST.qth);
           if (!st || wasWorkedMap()[st]) { box.style.display = 'none'; return; }
           box.textContent = 'New state for WAS: ' + US_STATE_CODES[st] + ' (' + st + ') is not in your log yet. This one counts.';
+          box.style.display = '';
+        }
+
+        /* ---------- Worked All Continents: the log answers the award question ---------- */
+        var CONTINENTS = [['NA','North America'],['SA','South America'],['EU','Europe'],['AF','Africa'],['AS','Asia'],['OC','Oceania']];
+        var CONT_NAMES = {};
+        CONTINENTS.forEach(function (c) { CONT_NAMES[c[0]] = c[1]; });
+        /* Callsign prefix -> continent, longest match wins. Built from the
+           AD1C country file (cty.dat), the same reference logging programs
+           use. Antarctica is AN and lights no chip: WAC counts six
+           continents and it is not one of them. Hawaii is OC, as the
+           award counts it. */
+        var CONT_PREFIX = {};
+        ('1A:EU,1S:AS,2:EU,3A:EU,3B:AF,3C:AF,3D2:OC,3DA:AF,3E:NA,3F:NA,3G:SA,3H:AS,3I:AS,3J:AS,3K:AS,3L:AS,3M:AS,3N:AS,3O:AS,3P:AS,3Q:AS,3R:AS,3S:AS,3T:AS,3U:AS,3V:AF,3W:AS,3X:AF,3Y:AN,3Z:EU,4A:NA,4B:NA,4C:NA,4D:OC,4E:OC,4F:OC,4G:OC,4H:OC,4I:OC,4J:AS,4K:AS,4L:AS,4M:SA,4M0:NA,4O:EU,4P:AS,4Q:AS,4R:AS,4S:AS,4T:SA,4U1I:EU,4U1U:NA,4U1V:EU,4V:NA,4W:OC,4X:AS,4Z:AS,5A:AF,5B:AS,5C:AF,5D:AF,5E:AF,5F:AF,5G:AF,5H:AF,5I:AF,5J:SA,5J0:NA,5K:SA,5K0:NA,5L:AF,5M:AF,5N:AF,5O:AF,5P:EU,5Q:EU,5R:AF,5S:AF,5T:AF,5U:AF,5V:AF,5W:OC,5X:AF,5Y:AF,5Z:AF,6A:AF,6B:AF,6C:AS,6D:NA,6E:NA,6F:NA,6G:NA,6H:NA,6I:NA,6J:NA,6K:AS,6L:AS,6M:AS,6N:AS,6O:AF,6P:AS,6Q:AS,6R:AS,6S:AS,6T:AF,6U:AF,6V:AF,6W:AF,6X:AF,6Y:NA,6Z:AF,7A:OC,7B:OC,7C:OC,7D:OC,7E:OC,7F:OC,7G:OC,7H:OC,7I:OC,7J:AS,7K:AS,7L:AS,7M:AS,7N:AS,7O:AS,7P:AF,7Q:AF,7R:AF,7S:EU,7T:AF,7U:AF,7V:AF,7W:AF,7X:AF,7Y:AF,7Z:AS,8A:OC,8B:OC,8C:OC,8D:OC,8E:OC,8F:OC,8G:OC,8H:OC,8I:OC,8J:AS,8J1:AN,8K:AS,8L:AS,8M:AS,8N:AS,8O:AF,8P:NA,8Q:AS,8R:SA,8S:EU,8T:AS,8U:AS,8V:AS,8W:AS,8X:AS,8Y:AS,8Z:AS,9A:EU,9B:AS,9C:AS,9D:AS,9E:AF,9F:AF,9G:AF,9H:EU,9I:AF,9J:AF,9K:AS,9L:AF,9M:AS,9M6:OC,9M8:OC,9N:AS,9O:AF,9P:AF,9Q:AF,9R:AF,9S:AF,9T:AF,9U:AF,9V:AS,9W:AS,9W6:OC,9W8:OC,9X:AF,9Y:SA,9Z:SA,A2:AF,A3:OC,A4:AS,A5:AS,A6:AS,A7:AS,A8:AF,A9:AS,AA:NA,AB:NA,AC:NA,AD:NA,AE:NA,AF:NA,AG:NA,AH:OC,AI:NA,AJ:NA,AK:NA,AL:NA,AM:EU,AM8:AF,AM9:AF,AN:EU,AN8:AF,AN9:AF,AO:EU,AO8:AF,AO9:AF,AP:AS,AQ:AS,AR:AS,AS:AS,AT:AS,AU:AS,AV:AS,AW:AS,AX:OC,AX0:AN,AY:SA,AY1Z:AN,AY2Z:AN,AY3Z:AN,AY4Z:AN,AY5Z:AN,AY6Z:AN,AY7Z:AN,AY8Z:AN,AY9Z:AN,AZ:SA,B:AS,C2:OC,C3:EU,C4:AS,C5:AF,C6:NA,C8:AF,C9:AF,CA:SA,CB:SA,CC:SA,CD:SA,CE:SA,CE9:AN,CF:NA,CG:NA,CH:NA,CI:NA,CJ:NA,CK:NA,CL:NA,CM:NA,CN:AF,CO:NA,CP:SA,CQ:EU,CQ2:AF,CQ3:AF,CQ9:AF,CR:EU,CR3:AF,CR9:AF,CS:EU,CS3:AF,CS9:AF,CT:EU,CT3:AF,CT9:AF,CU:EU,CV:SA,CW:SA,CX:SA,CY:NA,CZ:NA,D2:AF,D3:AF,D4:AF,D5:AF,D6:AF,D7:AS,D8:AS,D9:AS,DA:EU,DB:EU,DC:EU,DD:EU,DE:EU,DF:EU,DG:EU,DH:EU,DI:EU,DJ:EU,DK:EU,DL:EU,DM:EU,DN:EU,DO:EU,DP:EU,DP0:AN,DQ:EU,DR:EU,DS:AS,DT:AS,DU:OC,DV:OC,DW:OC,DX:OC,DY:OC,DZ:OC,E2:AS,E3:AF,E4:AS,E5:OC,E6:OC,E7:EU,EA:EU,EA8:AF,EA9:AF,EB:EU,EB8:AF,EB9:AF,EC:EU,EC8:AF,EC9:AF,ED:EU,ED8:AF,ED9:AF,EE:EU,EE8:AF,EE9:AF,EF:EU,EF8:AF,EF9:AF,EG:EU,EG8:AF,EG9:AF,EH:EU,EH8:AF,EH9:AF,EI:EU,EJ:EU,EK:AS,EL:AF,EM:EU,EN:EU,EO:EU,EP:AS,EQ:AS,ER:EU,ES:EU,ET:AF,EU:EU,EV:EU,EW:EU,EX:AS,EY:AS,EZ:AS,F:EU,FG:NA,FH:AF,FJ:NA,FK:OC,FM:NA,FO:OC,FP:NA,FR:AF,FS:NA,FT0E:AF,FT0G:AF,FT0J:AF,FT0T:AF,FT0W:AF,FT0X:AF,FT0Y:AN,FT0Z:AF,FT1E:AF,FT1G:AF,FT1J:AF,FT1T:AF,FT1Y:AN,FT1Z:AF,FT2E:AF,FT2G:AF,FT2J:AF,FT2T:AF,FT2X:AF,FT2Y:AN,FT2Z:AF,FT3E:AF,FT3G:AF,FT3J:AF,FT3T:AF,FT3Y:AN,FT3Z:AF,FT4E:AF,FT4G:AF,FT4J:AF,FT4T:AF,FT4W:AF,FT4X:AF,FT4Y:AN,FT4Z:AF,FT5G:AF,FT5T:AF,FT5W:AF,FT5X:AF,FT5Y:AN,FT5Z:AF,FT6E:AF,FT6G:AF,FT6J:AF,FT6T:AF,FT6Y:AN,FT6Z:AF,FT7E:AF,FT7G:AF,FT7J:AF,FT7T:AF,FT7Y:AN,FT7Z:AF,FT8E:AF,FT8G:AF,FT8J:AF,FT8T:AF,FT8W:AF,FT8X:AF,FT8Y:AN,FT8Z:AF,FT9:AF,FW:OC,FY:SA,G:EU,H2:AS,H3:NA,H4:OC,H5:AF,H6:NA,H7:NA,H8:NA,H9:NA,HA:EU,HB:EU,HC:SA,HD:SA,HE:EU,HF:EU,HG:EU,HH:NA,HI:NA,HJ:SA,HJ0:NA,HJ0M:SA,HK:SA,HK0:NA,HK0M:SA,HL:AS,HN:AS,HO:NA,HP:NA,HQ:NA,HR:NA,HS:AS,HT:NA,HU:NA,HV:EU,HW:EU,HX:EU,HY:EU,HZ:AS,I:EU,IG:AF,IH:AF,J2:AF,J3:NA,J4:EU,J5:AF,J6:NA,J7:NA,J8:NA,JA:AS,JD:AS,JE:AS,JF:AS,JG:AS,JH:AS,JI:AS,JJ:AS,JK:AS,JL:AS,JM:AS,JN:AS,JO:AS,JP:AS,JQ:AS,JR:AS,JS:AS,JT:AS,JU:AS,JV:AS,JW:EU,JX:EU,JY:AS,K:NA,KC4:AN,KH:OC,KL9:AS,L1:SA,L2:SA,L3:SA,L4:SA,L5:SA,L6:SA,L7:SA,L8:SA,L9:SA,LA:EU,LB:EU,LC:EU,LD:EU,LE:EU,LF:EU,LG:EU,LH:EU,LI:EU,LJ:EU,LK:EU,LL:EU,LM:EU,LN:EU,LO:SA,LP:SA,LQ:SA,LR:SA,LS:SA,LT:SA,LU:SA,LU1Z:AN,LU2Z:AN,LU3Z:AN,LU4Z:AN,LU5Z:AN,LU6Z:AN,LU7Z:AN,LU8Z:AN,LU9Z:AN,LV:SA,LW:SA,LX:EU,LY:EU,LZ:EU,M:EU,N:NA,NH:OC,NLD:AS,OA:SA,OB:SA,OC:SA,OD:AS,OE:EU,OF:EU,OG:EU,OH:EU,OI:EU,OJ:EU,OK:EU,OL:EU,OM:EU,ON:EU,OO:EU,OP:EU,OQ:EU,OR:EU,OS:EU,OT:EU,OU:EU,OV:EU,OW:EU,OX:NA,OY:EU,OZ:EU,P2:OC,P3:AS,P4:SA,P5:AS,P6:AS,P7:AS,P8:AS,P9:AS,PA:EU,PB:EU,PC:EU,PD:EU,PE:EU,PF:EU,PG:EU,PH:EU,PI:EU,PJ0:NA,PJ2:SA,PJ4:SA,PJ5:NA,PJ6:NA,PJ7:NA,PJ8:NA,PK:OC,PL:OC,PM:OC,PN:OC,PO:OC,PP:SA,PQ:SA,PR:SA,PS:SA,PT:SA,PU:SA,PV:SA,PW:SA,PX:SA,PY:SA,PZ:SA,R:EU,R0:AS,R8:AS,R8F:EU,R8G:EU,R8X:EU,R9:AS,R9F:EU,R9G:EU,R9X:EU,RA0:AS,RA8:AS,RA8F:EU,RA8G:EU,RA8X:EU,RA9:AS,RA9F:EU,RA9G:EU,RA9X:EU,RC0:AS,RC8:AS,RC8F:EU,RC8G:EU,RC8X:EU,RC9:AS,RC9F:EU,RC9G:EU,RC9X:EU,RD0:AS,RD8:AS,RD8F:EU,RD8G:EU,RD8X:EU,RD9:AS,RD9F:EU,RD9G:EU,RD9X:EU,RE0:AS,RE8:AS,RE8F:EU,RE8G:EU,RE8X:EU,RE9:AS,RE9F:EU,RE9G:EU,RE9X:EU,RF0:AS,RF8:AS,RF8F:EU,RF8G:EU,RF8X:EU,RF9:AS,RF9F:EU,RF9G:EU,RF9X:EU,RG0:AS,RG8:AS,RG8F:EU,RG8G:EU,RG8X:EU,RG9:AS,RG9F:EU,RG9G:EU,RG9X:EU,RI0:AS,RI1:AN,RI1F:EU,RI8:AS,RI8X:EU,RI9:AS,RI9X:EU,RJ0:AS,RJ8:AS,RJ8F:EU,RJ8G:EU,RJ8X:EU,RJ9:AS,RJ9F:EU,RJ9G:EU,RJ9X:EU,RK0:AS,RK8:AS,RK8F:EU,RK8G:EU,RK8X:EU,RK9:AS,RK9F:EU,RK9G:EU,RK9X:EU,RL0:AS,RL8:AS,RL8F:EU,RL8G:EU,RL8X:EU,RL9:AS,RL9F:EU,RL9G:EU,RL9X:EU,RM0:AS,RM8:AS,RM8F:EU,RM8G:EU,RM8X:EU,RM9:AS,RM9F:EU,RM9G:EU,RM9X:EU,RN0:AS,RN8:AS,RN8F:EU,RN8G:EU,RN8X:EU,RN9:AS,RN9F:EU,RN9G:EU,RN9X:EU,RO0:AS,RO8:AS,RO8F:EU,RO8G:EU,RO8X:EU,RO9:AS,RO9F:EU,RO9G:EU,RO9X:EU,RQ0:AS,RQ8:AS,RQ8F:EU,RQ8G:EU,RQ8X:EU,RQ9:AS,RQ9F:EU,RQ9G:EU,RQ9X:EU,RT0:AS,RT8:AS,RT8F:EU,RT8G:EU,RT8X:EU,RT9:AS,RT9F:EU,RT9G:EU,RT9X:EU,RU0:AS,RU8:AS,RU8F:EU,RU8G:EU,RU8X:EU,RU9:AS,RU9F:EU,RU9G:EU,RU9X:EU,RV0:AS,RV8:AS,RV8F:EU,RV8G:EU,RV8X:EU,RV9:AS,RV9F:EU,RV9G:EU,RV9X:EU,RW0:AS,RW8:AS,RW8F:EU,RW8G:EU,RW8X:EU,RW9:AS,RW9F:EU,RW9G:EU,RW9X:EU,RX0:AS,RX8:AS,RX8F:EU,RX8G:EU,RX8X:EU,RX9:AS,RX9F:EU,RX9G:EU,RX9X:EU,RY0:AS,RY8:AS,RY8F:EU,RY8G:EU,RY8X:EU,RY9:AS,RY9F:EU,RY9G:EU,RY9X:EU,RZ0:AS,RZ8:AS,RZ8F:EU,RZ8G:EU,RZ8X:EU,RZ9:AS,RZ9F:EU,RZ9G:EU,RZ9X:EU,S0:AF,S2:AS,S3:AS,S4:AF,S5:EU,S6:AS,S7:AF,S8:AF,S9:AF,SA:EU,SB:EU,SC:EU,SD:EU,SE:EU,SF:EU,SG:EU,SH:EU,SI:EU,SJ:EU,SK:EU,SL:EU,SM:EU,SN:EU,SO:EU,SP:EU,SQ:EU,SR:EU,SS:AF,ST:AF,SU:AF,SV:EU,SW:EU,SX:EU,SY:EU,SZ:EU,T2:OC,T3:OC,T4:NA,T5:AF,T6:AS,T7:EU,T8:OC,TA:AS,TA1:EU,TB:AS,TB1:EU,TC:AS,TC1:EU,TD:NA,TE:NA,TF:EU,TG:NA,TH:EU,TI:NA,TJ:AF,TK:EU,TL:AF,TM:EU,TN:AF,TP:EU,TQ:EU,TR:AF,TS:AF,TT:AF,TU:AF,TV:EU,TW:OC,TY:AF,TZ:AF,U:EU,U0:AS,U8:AS,U8F:EU,U8G:EU,U8X:EU,U9:AS,U9F:EU,U9G:EU,U9X:EU,UA0:AS,UA8:AS,UA8F:EU,UA8G:EU,UA8X:EU,UA9:AS,UA9F:EU,UA9G:EU,UA9X:EU,UB0:AS,UB8:AS,UB8F:EU,UB8G:EU,UB8X:EU,UB9:AS,UB9F:EU,UB9G:EU,UB9X:EU,UC0:AS,UC8:AS,UC8F:EU,UC8G:EU,UC8X:EU,UC9:AS,UC9F:EU,UC9G:EU,UC9X:EU,UD0:AS,UD8:AS,UD8F:EU,UD8G:EU,UD8X:EU,UD9:AS,UD9F:EU,UD9G:EU,UD9X:EU,UE0:AS,UE8:AS,UE8F:EU,UE8G:EU,UE8X:EU,UE9:AS,UE9F:EU,UE9G:EU,UE9X:EU,UF0:AS,UF8:AS,UF8F:EU,UF8G:EU,UF8X:EU,UF9:AS,UF9F:EU,UF9G:EU,UF9X:EU,UG0:AS,UG8:AS,UG8F:EU,UG8G:EU,UG8X:EU,UG9:AS,UG9F:EU,UG9G:EU,UG9X:EU,UH0:AS,UH8:AS,UH8F:EU,UH8G:EU,UH8X:EU,UH9:AS,UH9F:EU,UH9G:EU,UH9X:EU,UI0:AS,UI8:AS,UI8F:EU,UI8G:EU,UI8X:EU,UI9:AS,UI9F:EU,UI9G:EU,UI9X:EU,UJ:AS,UK:AS,UL:AS,UM:AS,UN:AS,UO:AS,UP:AS,UQ:AS,V2:NA,V3:NA,V4:NA,V5:AF,V6:OC,V7:OC,V8:OC,V9:AF,VA:NA,VB:NA,VC:NA,VD:NA,VE:NA,VF:NA,VG:NA,VI:OC,VI0:AN,VJ:OC,VK:OC,VK0:AN,VK0H:AF,VK0M:OC,VL:OC,VO:NA,VP2:NA,VP5:NA,VP6:OC,VP8:SA,VP9:NA,VQ5:NA,VQ9:AF,VR:AS,VT:AS,VU:AS,VV:AS,VW:AS,VX:NA,VY:NA,VZ:OC,W:NA,WH:OC,XA:NA,XB:NA,XC:NA,XD:NA,XE:NA,XF:NA,XG:NA,XH:NA,XI:NA,XJ:NA,XK:NA,XL:NA,XM:NA,XN:NA,XO:NA,XP:NA,XQ:SA,XR:SA,XS:AS,XT:AF,XU:AS,XV:AS,XW:AS,XX:AS,XY:AS,XZ:AS,Y2:EU,Y3:EU,Y4:EU,Y5:EU,Y6:EU,Y7:EU,Y8:EU,Y9:EU,YA:AS,YB:OC,YC:OC,YD:OC,YE:OC,YF:OC,YG:OC,YH:OC,YI:AS,YJ:OC,YK:AS,YL:EU,YM:AS,YM1:EU,YN:NA,YO:EU,YP:EU,YQ:EU,YR:EU,YS:NA,YT:EU,YU:EU,YV:SA,YV0:NA,YW:SA,YW0:NA,YX:SA,YX0:NA,YY:SA,YY0:NA,Z2:AF,Z3:EU,Z6:EU,Z8:AF,ZA:EU,ZB:EU,ZC:AS,ZD:AF,ZF:NA,ZG:EU,ZK:OC,ZL:OC,ZL5:AN,ZL50:OC,ZM:OC,ZM5:AN,ZP:SA,ZQ:EU,ZR:AF,ZS:AF,ZS7:AN,ZT:AF,ZU:AF,ZV:SA,ZW:SA,ZX:SA,ZY:SA,ZZ:SA').split(',').forEach(function (kv) { var i = kv.indexOf(':'); CONT_PREFIX[kv.slice(0, i)] = kv.slice(i + 1); });
+        function continentOfPrefix(p) {
+          for (var i = Math.min(6, p.length); i > 0; i--) {
+            var c = CONT_PREFIX[p.slice(0, i)];
+            if (c) return c;
+          }
+          return '';
+        }
+        function continentOfCall(call) {
+          var drop = { P:1, M:1, MM:1, AM:1, QRP:1, LH:1, A:1, B:1, J:1, R:1 };
+          var parts = String(call || '').toUpperCase().replace(/\s+/g, '').split('/').filter(function (p) {
+            return p && !drop[p] && !/^\d$/.test(p);
+          });
+          if (!parts.length) return '';
+          if (parts.length === 1) return continentOfPrefix(parts[0]);
+          /* Portable form: the shorter side is the prefix of where the
+             station actually is (DL/K4LFC, K4LFC/DL, KH6/W6IWI). */
+          parts.sort(function (a, b) { return a.length - b.length; });
+          return continentOfPrefix(parts[0]);
+        }
+        function entryContinent(en) {
+          if (!en) return '';
+          var c = String(en.cont || '').trim().toUpperCase();
+          if (CONT_NAMES[c] || c === 'AN') return c;
+          return continentOfCall(en.call);
+        }
+        function wacWorkedMap() {
+          var map = {};
+          entries.forEach(function (en) { var c = entryContinent(en); if (CONT_NAMES[c]) map[c] = (map[c] || 0) + 1; });
+          return map;
+        }
+        function renderWac() {
+          var grid = $('wacGrid');
+          if (!grid) return;
+          var map = wacWorkedMap(), worked = 0, needed = [], chips = '';
+          CONTINENTS.forEach(function (c) {
+            var on = !!map[c[0]];
+            if (on) worked++; else needed.push(c[1]);
+            chips += '<span class="was-chip' + (on ? ' on' : '') + '" title="' + c[1] + (on ? ' - ' + map[c[0]] + ' QSO' + (map[c[0]] === 1 ? '' : 's') + ' in your log' : ' - not worked yet') + '">' + c[1] + '</span>';
+          });
+          grid.innerHTML = chips;
+          $('wacSummary').textContent = worked + ' of 6 continents worked';
+          $('wacNeeded').textContent = !worked ? 'No continents in the log yet. Work one and it lights up here.' :
+            (needed.length ? 'Still needed: ' + needed.join(', ') + '.' : 'All six worked. That is WAC, complete.');
+        }
+        function renderWacNote() {
+          var box = $('wacNote');
+          if (!box) return;
+          var c = '';
+          if (LAST && LAST.call && wbCall && wbBase(LAST.call) === wbBase(wbCall)) c = continentOfCall(LAST.call);
+          if (!CONT_NAMES[c] || wacWorkedMap()[c]) { box.style.display = 'none'; return; }
+          box.textContent = 'New continent for WAC: ' + CONT_NAMES[c] + ' is not in your log yet. This one counts.';
           box.style.display = '';
         }
         try {
