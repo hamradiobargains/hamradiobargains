@@ -1,0 +1,36 @@
+{
+  "model": "Kenwood TS-130S",
+  "slug": "kenwood-ts-130s",
+  "searched_at": "2026-12-31T15:01:20-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search 'kenwood ts-130s', page 1, signed in as Leo; 16 exact results, mostly accessories/manuals/filters (left out) and 2 TS-130SE units (different model, left out). 2 kept - thin. Dropped 1 best-offer-accepted (960353895953 $250 Dec 29) and 4 parts-only (327510546000 untested/Parts Only $120; 840205992351 'Parts or Repair' title, also best-offer-accepted $189.99; 128227808782 Parts Only $320; 960163957527 'As Is'/Parts Only $175). No outliers.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788268",
+    "site": "qth",
+    "ask": 300.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 250.0,
+      "sold_date": "2026-12-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117555429505",
+      "source": "ebay",
+      "notes": "Title: 'Kenwood TS-130S Vintage Ham Radio HF SSB Transceiver'. Buy It Now. +$20.00 shipping.",
+      "flags": []
+    },
+    {
+      "price": 299.95,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137844042047",
+      "source": "ebay",
+      "notes": "Title: 'Kenwood TS-130S Amateur Transceiver Radio CW SSB REV With YK-88SN SSB Filter'. Fixed price 'or Best Offer'. +$39.88 shipping.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
