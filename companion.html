@@ -4182,7 +4182,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
               // fat until the next zoom (Leo's screenshot, 2026-11-30). With
               // animation off, every zoom re-projects instantly and there is
               // no stretched state to get stuck in.
-              var map = L.map('hrbMap', { scrollWheelZoom: false, zoomAnimation: false, markerZoomAnimation: false });
+              var map = L.map('hrbMap', { scrollWheelZoom: false, zoomAnimation: false, markerZoomAnimation: false, zoomDelta: 0.5, zoomSnap: 0.5 });
             L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
               attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012',
               maxZoom: 18
