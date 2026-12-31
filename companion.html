@@ -450,6 +450,13 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       td.call{ font-weight:800; letter-spacing:1px; white-space:nowrap; }
       td .sub2{ display:block; color:var(--muted); font-size:12.5px; }
       .row-actions{ white-space:normal; min-width:150px; }
+      /* The button column stays pinned to the card's right edge
+         (Leo, 2026-12-30: his log table ended at Name/QTH and the
+         Delete / QSL buttons sat off-screen to the right). */
+      .log-card th:last-child, .log-card td.row-actions{
+        position:sticky; right:0; background:var(--card-bg);
+        box-shadow:-10px 0 10px -10px rgba(0,0,0,.6);
+      }
       .row-actions button{ margin-bottom:4px; }
       .row-actions button, .row-actions a{
         background:none; border:1px solid var(--border); color:var(--text);
@@ -919,6 +926,11 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         html:not(.map-view):not(.clock-view) body:not(.compact) .qsl-prev{ font-size:11.5px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .lic-banner{ font-size:12.5px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .log-card table{ font-size:12.5px; }
+        /* Log rows land clean when scrolling inside the card
+           (Leo, 2026-12-30: scrolling entry to entry landed
+           awkwardly). Gentle snap, rows align to the card top. */
+        html:not(.map-view):not(.clock-view) body:not(.compact) .log-card{ scroll-snap-type:y mandatory; }
+        html:not(.map-view):not(.clock-view) body:not(.compact) .log-card tbody tr{ scroll-snap-align:start; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .log-note{ font-size:11.5px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .empty-log{ font-size:12.5px; }
         html:not(.map-view):not(.clock-view) body:not(.compact) .message{ font-size:13px; }
