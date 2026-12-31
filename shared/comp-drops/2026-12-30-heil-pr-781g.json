@@ -1,0 +1,34 @@
+{
+  "model": "Heil PR-781G",
+  "slug": "heil-pr-781g",
+  "searched_at": "2026-12-30T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, newest-sold order, 120/page), page 1 only, signed in as Leo, no challenge. Sweep extra QTH 1788138 (PR-781G + Heil stand + mic cable, hardly used, $250 shipped with insurance). Best-offer-accepted dropped (1): 168865067905 PR781G Gold \"with Holder And Stand\" $175 (Nov 22, +$8.72). 8 plain \"PR781\" (no G) sales ($119.95-$299, 3 of them BOA) kept out on the identity rule (ledger has PR-781 separately, count 4, 2026-12-14). Parts-only: 0. RESULT: 2 kept, median 195.00, thin (2 kept).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788138",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 180,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/278255102750",
+      "source": "ebay",
+      "notes": "shipping +$10.42 shown; title \"Dynamic Cardioid Studio Microphone, Black Body, Gold\"",
+      "flags": []
+    },
+    {
+      "price": 209.99,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407122890992",
+      "source": "ebay",
+      "notes": "free shipping shown; title \"Black Body, Gold\"; or Best Offer, NOT marked accepted",
+      "flags": []
+    }
+  ]
+}
