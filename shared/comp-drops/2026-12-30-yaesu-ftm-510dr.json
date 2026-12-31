@@ -1,0 +1,22 @@
+{
+  "model": "Yaesu FTM-510DR",
+  "slug": "yaesu-ftm-510dr",
+  "searched_at": "2026-12-30T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 512.0, count 8, ledger date 2026-12-12 — ledger hit — individual sales behind the median are not auditable from this file. Sweep extra QTH 1788084 (ad title \"Yaesu FT-510DR ASP VHF/UHF Transceiver\", excellent, box and accessories, $499 shipped CONUS). Treated as the Yaesu FTM-510DR - UNCERTAIN (ad says FT-510DR). Cross-post: QTH 1788086 is an identical ad by the same seller, same $499 (https://swap.qth.com/view_ad.php?counter=1788086); no serials shown, possible cross-post.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788084",
+    "site": "qth",
+    "ask": 499,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 512,
+    "low": 410,
+    "high": 600,
+    "count": 8,
+    "date": "2026-12-12"
+  }
+}
