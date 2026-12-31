@@ -1,0 +1,36 @@
+{
+  "model": "Yaesu FT-707",
+  "slug": "yaesu-ft-707",
+  "searched_at": "2026-12-31T17:56:47-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "thin - 2 kept comps. dropped 1 parts-only (item 287811040069, $7.77 auction, eBay 'Parts Only'). dropped 0 best-offer-accepted. Left out item 128165189412 ($217.50, 13 bids) - title only says 'radio information', model not confirmable. Rest of page 1 was boards/kits/cables. OUTLIER: $300 is more than 1.5x the other kept comp ($195) under the outlier rule - with only 2 comps the rule is not very meaningful.",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/237289861345",
+    "site": "ebay",
+    "ask": 350.0,
+    "shipping": 50.0
+  },
+  "comps": [
+    {
+      "price": 300.0,
+      "sold_date": "2026-12-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880210205947",
+      "source": "ebay",
+      "notes": "OUTLIER: $300.00 vs ~$195.00 median of the rest; Buy It Now; +$7.28 shipping",
+      "flags": []
+    },
+    {
+      "price": 195.0,
+      "sold_date": "2026-11-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206660341643",
+      "source": "ebay",
+      "notes": "Buy It Now; free shipping; includes FV-707MD VFO; title says '(Powers up / Read)'",
+      "flags": [
+        "extras_included"
+      ]
+    }
+  ]
+}
