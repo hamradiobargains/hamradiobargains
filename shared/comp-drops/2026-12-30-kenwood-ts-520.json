@@ -1,0 +1,63 @@
+{
+  "model": "Kenwood TS-520",
+  "slug": "kenwood-ts-520",
+  "searched_at": "2026-12-30T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, newest-sold order, 120/page), page 1 only, signed in as Leo, no challenge. Query \"Kenwood TS-520D\". Sweep extra QTH 1788094 (Trio/Kenwood TS-520D + SP-520 + CW filter + DD-1K display, $425 shipped CONUS). IDENTITY UNCERTAIN: no page-1 title says \"TS-520D\"; kept plain \"TS-520\" radio sales only; TS-520S / TS-520SE / TS-520SF sales (about 19) kept out as separate models (ledger has TS-520S separately). Best-offer-accepted dropped (2, both also condition Parts): 128139528249 $189.99, 128252985992 $129.00. Parts-only/condition Parts dropped (10): 257905909466 $275.00, 206285760089 $140.00, 117528820077 $40.00, 358497897576 $275.00, 336926392656 $45.44, 277932506900 $19.00, 198760250490 $112.50, 407444212386 $63.77, 287811023924 $47.00, 178506175238 $135.00. Left out: 117063451754 $249 (Collins/Kenwood bundle with DFD display, radio a minor part) and TS-520 drive-gear/parts items $20-$25. RESULT: 5 kept, median 245.00, solid (5 kept). OUTLIERS flagged (kept): 227594639924.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788094",
+    "site": "qth",
+    "ask": 425,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 349.99,
+      "sold_date": "2026-12-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840201827876",
+      "source": "ebay",
+      "notes": "shipping +$49.99 shown; title \"(Tested)\"; listed or Best Offer, NOT marked accepted",
+      "flags": []
+    },
+    {
+      "price": 350,
+      "sold_date": "2026-12-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267839275222",
+      "source": "ebay",
+      "notes": "shipping +$42.65 shown; title \"Tested Works Full Output\"; listed or Best Offer, NOT marked accepted",
+      "flags": []
+    },
+    {
+      "price": 245,
+      "sold_date": "2026-12-27",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820514336726",
+      "source": "ebay",
+      "notes": "shipping +$70.00 shown; title \"w/ Modified Cobra Mic\"; listed or Best Offer, NOT marked accepted",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 229.99,
+      "sold_date": "2026-10-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307194591928",
+      "source": "ebay",
+      "notes": "shipping +$34.99 shown; listed or Best Offer, NOT marked accepted",
+      "flags": []
+    },
+    {
+      "price": 139,
+      "sold_date": "2026-11-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227594639924",
+      "source": "ebay",
+      "notes": "OUTLIER: price 139.00 vs median of the other kept comps 297.50; auction; shipping +$48.58 shown; final bid",
+      "flags": []
+    }
+  ]
+}
