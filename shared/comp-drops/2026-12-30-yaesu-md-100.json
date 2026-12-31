@@ -1,0 +1,52 @@
+{
+  "model": "Yaesu MD-100",
+  "slug": "yaesu-md-100",
+  "searched_at": "2026-12-30T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, newest-sold order, 120/page), page 1 only, signed in as Leo, no challenge. Sweep extra QTH 1788101 (very good MD-100, $99 free shipping to lower 48). Kept sales titled \"MD-100\" without the A8X suffix; MD-100A8X sales (about 34 in ledger, median 127.50) kept out on the identity rule. Best-offer-accepted dropped (5): 900092357526 $109.95, 840139915467 $90.00, 880062498926 $124.00, 336859148068 $105.00, 198739436863 $45.00 (auction). Also left out: cables, windsocks, holders and an FT-1000MP bundle (900132572397 $1,599.95). Parts-only: 0. RESULT: 4 kept, median 90.47, solid (4 kept).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788101",
+    "site": "qth",
+    "ask": 99,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 85,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327485336081",
+      "source": "ebay",
+      "notes": "shipping +$6.77 shown; title \"Dynamic Microphone w/ PTT, Stand Mount, 8-Pin\"; or Best Offer, NOT marked accepted",
+      "flags": []
+    },
+    {
+      "price": 95.95,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840150714652",
+      "source": "ebay",
+      "notes": "shipping +$8.22 shown; title \"Desktop Stand Microphone with PTT, 8-Pin\"",
+      "flags": []
+    },
+    {
+      "price": 85,
+      "sold_date": "2026-11-09",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/128185333887",
+      "source": "ebay",
+      "notes": "shipping +$7.90 shown; title \"MINT CONDITION\"",
+      "flags": []
+    },
+    {
+      "price": 96,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800822224728",
+      "source": "ebay",
+      "notes": "auction; shipping +$22.00 shown; final bid",
+      "flags": []
+    }
+  ]
+}
