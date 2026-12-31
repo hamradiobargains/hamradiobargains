@@ -1,0 +1,34 @@
+{
+  "model": "Heil BM-17",
+  "slug": "heil-bm-17",
+  "searched_at": "2026-12-30T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, newest-sold order, 120/page), page 1 only, signed in as Leo, no challenge. Sweep extra QTH 1788080 (rare yellow single-ear BM-17 with electret mic for Icom, excellent, $149 shipped CONUS). Kept the 2 Heil BM-17 headset sales (one dual-sided/iC element - variant difference vs the ad). Best-offer-accepted: 0 BM-17 headsets. Left out: sports-card and Behringer \"BM-17\" hits, Heil BM-5iC/BM-10 headsets (different models). RESULT: 2 kept, median 118.75, thin (2 kept).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788080",
+    "site": "qth",
+    "ask": 149,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 127.5,
+      "sold_date": "2026-10-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/840053618654",
+      "source": "ebay",
+      "notes": "auction; free shipping shown; title \"Dual Sided Headset with iC Element\"; final bid",
+      "flags": []
+    },
+    {
+      "price": 110,
+      "sold_date": "2026-10-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168801648509",
+      "source": "ebay",
+      "notes": "shipping +$13.65 shown; title \"Lightweight Microphone Headset Single Sided\"",
+      "flags": []
+    }
+  ]
+}
