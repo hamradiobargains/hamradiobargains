@@ -478,6 +478,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       .wb-note{ color:var(--muted); }
       .was-note{ margin-top:12px; border:1px solid #2e7d46; background:rgba(46,125,70,.18); color:#7ee2a0; border-radius:10px; padding:8px 12px; font-size:14px; font-weight:600; }
       .was-grid{ display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 10px; }
+      .wac-sub{ margin-top:18px; padding-top:16px; border-top:1px solid var(--border); }
       .was-chip{ font-size:12px; font-weight:700; letter-spacing:.6px; padding:3px 9px; border-radius:999px; border:1px solid var(--border); color:var(--muted); }
       .was-chip.on{ color:#7ee2a0; border-color:#2e7d46; background:rgba(46,125,70,.18); }
 
@@ -735,7 +736,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           max-width:none; margin:0; padding:6px; height:calc(100dvh + 48px);
           display:grid; gap:6px;
           grid-template-columns:clamp(252px,23vw,340px) minmax(0,1fr) minmax(0,1fr) clamp(252px,23vw,340px);
-          grid-template-rows:auto auto auto max-content minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) minmax(205px,auto) auto 116px auto auto;
+          grid-template-rows:auto auto auto max-content minmax(112px,1fr) minmax(175px,1.7fr) minmax(175px,1.7fr) minmax(112px,1fr) minmax(88px,0.85fr) minmax(88px,0.9fr) max-content 116px auto auto;
           grid-template-areas:
             "back head head head"
             "alert alert alert alert"
@@ -748,7 +749,6 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             "lookup lookup desk desk"
             "logf logf log log"
             "was was was was"
-            "wac wac wac wac"
             "clock clock clock clock"
             "tiles tiles tiles tiles"
             "foot foot foot foot";
@@ -767,7 +767,6 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         html:not(.map-view):not(.clock-view) body:not(.compact) .bolt-card{ grid-area:bolt; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #digiCard{ grid-area:logf; }
       section[aria-label="Worked All States"]{ grid-area:was; }
-        section[aria-label="Worked All Continents"]{ grid-area:wac; }
         html:not(.map-view):not(.clock-view) body:not(.compact) #wcCard{ grid-area:clock; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Listen to your own signal"]{ grid-area:websdr; }
         html:not(.map-view):not(.clock-view) body:not(.compact) section[aria-label="Callsign lookup"]{ grid-area:lookup; }
@@ -1380,12 +1379,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
           <p class="sub" style="margin:0;"><span id="wasSummary">0 of 50 states worked</span></p>
           <div class="was-grid" id="wasGrid"></div>
           <p class="hint" id="wasNeeded" style="margin:0;"></p>
-        </section>
-        <section class="card wac-card" aria-label="Worked All Continents">
-          <h2>Worked All Continents</h2>
-          <p class="sub" style="margin:0;"><span id="wacSummary">0 of 6 continents worked</span></p>
-          <div class="was-grid" id="wacGrid"></div>
-          <p class="hint" id="wacNeeded" style="margin:0;"></p>
+          <div class="wac-sub" aria-label="Worked All Continents">
+            <h2>Worked All Continents</h2>
+            <p class="sub" style="margin:0;"><span id="wacSummary">0 of 6 continents worked</span></p>
+            <div class="was-grid" id="wacGrid"></div>
+            <p class="hint" id="wacNeeded" style="margin:0;"></p>
+          </div>
         </section>
         <section class="card log-card" aria-label="Your log">
         <div class="log-head">
