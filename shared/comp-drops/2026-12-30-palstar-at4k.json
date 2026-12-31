@@ -1,0 +1,25 @@
+{
+  "model": "Palstar AT4K",
+  "slug": "palstar-at4k",
+  "searched_at": "2026-12-30T19:05:00-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search (LH_Sold, LH_Complete, newest-sold order, 120/page), page 1 only, signed in as Leo, no challenge. Sweep extra QTH 1788132 (ask $675 OBO plus shipping, no box). Only 1 AT4K sale on page 1; Palstar AT2K/AT2KD/AT5K sales on the page are different models and left out. Ledger had AT4K (2026-11-26, count 3) but is more than 30 days old. RESULT: 1 kept, median 404.96, thin (1 kept).",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788132",
+    "site": "qth",
+    "ask": 675,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 404.96,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377643321585",
+      "source": "ebay",
+      "notes": "shipping +$47.95 shown; title: \"PALSTAR AT4K Antenna Tuner Early Version or Prototype...?\"",
+      "flags": []
+    }
+  ]
+}
