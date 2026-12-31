@@ -1068,7 +1068,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         <section class="card" id="wcCard" aria-label="World clocks">
         <a class="clock-back" href="companion.html">&larr; Back to the full Companion</a>
         <h2>World clock</h2>
-        <p class="sub">Local time where the DX is. The big clock stays UTC, because the log speaks UTC. Ivory faces are day, dark are night.</p>
+        <p class="sub">Local time where the DX is. The big clock stays UTC, because the log speaks UTC. Ivory faces are day, grey is twilight, dark are night, each by that city's own sunrise and sunset.</p>
         <p class="clock-popout-row"><a class="btn-ghost" href="companion.html?view=clock" target="_blank" rel="noopener">Open the world clock on its own screen</a></p>
         <div class="wcw-wall">
           <div class="wcw-crown"></div>
@@ -1513,7 +1513,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         setInterval(tickClock, 1000);
 
         /* ---------- World clock wall ---------- */
-        var WC = [['UTC','UTC'], ['Honolulu','Pacific/Honolulu'], ['Anchorage','America/Anchorage'], ['Los Angeles','America/Los_Angeles'], ['Denver','America/Denver'], ['Chicago','America/Chicago'], ['New York','America/New_York'], ['Toronto','America/Toronto'], ['Halifax','America/Halifax'], ['Buenos Aires','America/Argentina/Buenos_Aires'], ['Brasilia','America/Sao_Paulo'], ['Reykjavik','Atlantic/Reykjavik'], ['London','Europe/London'], ['Paris','Europe/Paris'], ['Berlin','Europe/Berlin'], ['Rome','Europe/Rome'], ['Stockholm','Europe/Stockholm'], ['Budapest','Europe/Budapest'], ['Istanbul','Europe/Istanbul'], ['Jerusalem','Asia/Jerusalem'], ['Moscow','Europe/Moscow'], ['Cairo','Africa/Cairo'], ['Nairobi','Africa/Nairobi'], ['Johannesburg','Africa/Johannesburg'], ['Dubai','Asia/Dubai'], ['Karachi','Asia/Karachi'], ['New Delhi','Asia/Kolkata'], ['Bangkok','Asia/Bangkok'], ['Singapore','Asia/Singapore'], ['Hong Kong','Asia/Hong_Kong'], ['Perth','Australia/Perth'], ['Beijing','Asia/Shanghai'], ['Seoul','Asia/Seoul'], ['Tokyo','Asia/Tokyo'], ['Sydney','Australia/Sydney'], ['Auckland','Pacific/Auckland']];
+        var WC = [['UTC','UTC',51.48,0], ['Honolulu','Pacific/Honolulu',21.31,-157.86], ['Anchorage','America/Anchorage',61.22,-149.90], ['Los Angeles','America/Los_Angeles',34.05,-118.24], ['Denver','America/Denver',39.74,-104.99], ['Chicago','America/Chicago',41.88,-87.63], ['New York','America/New_York',40.71,-74.01], ['Toronto','America/Toronto',43.65,-79.38], ['Halifax','America/Halifax',44.65,-63.57], ['Buenos Aires','America/Argentina/Buenos_Aires',-34.60,-58.38], ['Brasilia','America/Sao_Paulo',-15.79,-47.88], ['Reykjavik','Atlantic/Reykjavik',64.15,-21.94], ['London','Europe/London',51.51,-0.13], ['Paris','Europe/Paris',48.85,2.35], ['Berlin','Europe/Berlin',52.52,13.40], ['Rome','Europe/Rome',41.90,12.50], ['Stockholm','Europe/Stockholm',59.33,18.07], ['Budapest','Europe/Budapest',47.50,19.04], ['Istanbul','Europe/Istanbul',41.01,28.98], ['Jerusalem','Asia/Jerusalem',31.77,35.21], ['Moscow','Europe/Moscow',55.76,37.62], ['Cairo','Africa/Cairo',30.04,31.24], ['Nairobi','Africa/Nairobi',-1.29,36.82], ['Johannesburg','Africa/Johannesburg',-26.20,28.05], ['Dubai','Asia/Dubai',25.20,55.27], ['Karachi','Asia/Karachi',24.86,67.00], ['New Delhi','Asia/Kolkata',28.61,77.21], ['Bangkok','Asia/Bangkok',13.76,100.50], ['Singapore','Asia/Singapore',1.35,103.82], ['Hong Kong','Asia/Hong_Kong',22.32,114.17], ['Perth','Australia/Perth',-31.95,115.86], ['Beijing','Asia/Shanghai',39.90,116.40], ['Seoul','Asia/Seoul',37.57,126.98], ['Tokyo','Asia/Tokyo',35.68,139.69], ['Sydney','Australia/Sydney',-33.87,151.21], ['Auckland','Pacific/Auckland',-36.85,174.76]];
         var wcFmt = [];
         function wcParts(tz, d) {
           var f = wcFmt[tz];
@@ -1525,9 +1525,12 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         /* Leo's wall clocks: the dial units are generated from the WC
            array above (single source of truth) as DOM clocks — bezel, face,
            tick ring, hands, cap, glass — and ticked once a second with the
-           same wcParts timezone math. Faces flip at each city's own
-           06:00 / 18:00; the digital readout keeps the Companion's
-           12-hour AM/PM format. */
+           same wcParts timezone math. Faces follow each city's real
+           sun (Leo, 2026-12-30, after Moscow showed an ivory day face
+           at 6 AM in full winter darkness): ivory while the sun is up,
+           grey through civil twilight, dark at night, from the same
+           sunPosition math the map's grayline uses. The digital
+           readout keeps the Companion's 12-hour AM/PM format. */
         var wcEls = [];
         (function buildWallClocks() {
           var grid = $('wcGrid');
@@ -1538,7 +1541,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
             d.innerHTML = '<div class="wcw-bezel" role="img"><div class="wcw-face"><div class="wcw-ticks"></div><div class="wcw-cover"></div><div class="wcw-hand wcw-hh"></div><div class="wcw-hand wcw-mh"></div><div class="wcw-hand wcw-sh"></div><div class="wcw-cap"></div><div class="wcw-glass"></div></div></div><div class="wcw-plate"></div><div class="wcw-digital"></div>';
             d.querySelector('.wcw-plate').textContent = WC[i][0];
             grid.appendChild(d);
-            wcEls.push({ tz: WC[i][1], city: WC[i][0],
+            wcEls.push({ tz: WC[i][1], city: WC[i][0], lat: WC[i][2], lon: WC[i][3],
               face: d.querySelector('.wcw-face'), ticks: d.querySelector('.wcw-ticks'),
               cover: d.querySelector('.wcw-cover'), hh: d.querySelector('.wcw-hh'),
               mh: d.querySelector('.wcw-mh'), sh: d.querySelector('.wcw-sh'),
@@ -1547,11 +1550,18 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
         })();
         function tickWorld() {
           var d = new Date();
+          var sun = sunPosition(d), rad = Math.PI / 180;
+          var sinDec = Math.sin(sun.dec * rad), cosDec = Math.cos(sun.dec * rad);
           for (var i = 0; i < wcEls.length; i++) {
             var e = wcEls[i], o = wcParts(e.tz, d);
             var h = o.hour || 0, m = o.minute || 0, s = o.second || 0;
-            var night = h < 6 || h >= 18;
-            var faceBg = night ? '#16202b' : '#f3eee1', ink = night ? '#e9e2cf' : '#1d1a16';
+            var sinAlt = Math.sin(e.lat * rad) * sinDec +
+              Math.cos(e.lat * rad) * cosDec * Math.cos((e.lon - sun.lon) * rad);
+            var alt = Math.asin(Math.max(-1, Math.min(1, sinAlt))) / rad;
+            var faceBg, ink;
+            if (alt > -0.833) { faceBg = '#f3eee1'; ink = '#1d1a16'; }
+            else if (alt > -6) { faceBg = '#66788c'; ink = '#f3eee1'; }
+            else { faceBg = '#16202b'; ink = '#e9e2cf'; }
             e.face.style.background = faceBg; e.cover.style.background = faceBg;
             e.ticks.style.background = 'repeating-conic-gradient(from -1deg,' + ink + ' 0 2deg,transparent 2deg 30deg)';
             e.hh.style.background = ink; e.mh.style.background = ink;
