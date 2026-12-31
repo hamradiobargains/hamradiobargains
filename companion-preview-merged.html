@@ -450,6 +450,13 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       td.call{ font-weight:800; letter-spacing:1px; white-space:nowrap; }
       td .sub2{ display:block; color:var(--muted); font-size:12.5px; }
       .row-actions{ white-space:normal; min-width:150px; }
+      /* The button column stays pinned to the card's right edge
+         (Leo, 2026-12-30: his log table ended at Name/QTH and the
+         Delete / QSL buttons sat off-screen to the right). */
+      .log-card th:last-child, .log-card td.row-actions{
+        position:sticky; right:0; background:var(--card-bg);
+        box-shadow:-10px 0 10px -10px rgba(0,0,0,.6);
+      }
       .row-actions button{ margin-bottom:4px; }
       .row-actions button, .row-actions a{
         background:none; border:1px solid var(--border); color:var(--text);
