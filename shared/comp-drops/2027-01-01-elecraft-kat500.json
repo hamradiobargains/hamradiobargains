@@ -1,0 +1,65 @@
+{
+  "model": "Elecraft KAT500",
+  "slug": "elecraft-kat500",
+  "searched_at": "2027-01-01T15:00:11-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "5 comps kept. Dropped 2 best-offer-accepted (257878143795 shown $649.99 2026-12-15; 920139881444 shown $649.95 2026-11-16). Dropped 0 parts-only. Left out 2 accessories (FTDI CAT cable, owner's manual). No outliers. 147668499731 and 147661094052 are from the same seller (tubegurl) with identical title and price, sold 5 days apart - flagged possible_duplicate.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788332",
+    "site": "qth",
+    "ask": 1000.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 699.99,
+      "sold_date": "2026-11-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257865906272",
+      "source": "ebay",
+      "notes": "Fixed price. +$65.76 delivery.",
+      "flags": []
+    },
+    {
+      "price": 725.0,
+      "sold_date": "2026-11-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147668499731",
+      "source": "ebay",
+      "notes": "Fixed price. Same seller, title and price as 147661094052 (sold 2026-11-05). +$23.75 delivery.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 725.0,
+      "sold_date": "2026-11-05",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147661094052",
+      "source": "ebay",
+      "notes": "Fixed price. Same seller, title and price as 147668499731 (sold 2026-11-10). +$23.75 delivery.",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 799.0,
+      "sold_date": "2026-10-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/366772365352",
+      "source": "ebay",
+      "notes": "Fixed price. Title 'Elecraft KAT500 Automatic Antenna Tuner L3'. +$8.69 delivery.",
+      "flags": []
+    },
+    {
+      "price": 749.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920058677315",
+      "source": "ebay",
+      "notes": "Fixed price. +$29.75 delivery.",
+      "flags": []
+    }
+  ]
+}
