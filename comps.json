@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:53:37+00:00",
+ "updated": "2027-01-01T13:53:37+00:00",
  "source": "HamRadioBargains sold-comp ledger \u2014 genuine sold listings from eHam, QTH, eBay and site deals, plus the eHam comp archive. Prices are asking prices at sale; best offers may differ.",
  "models": {
   "4O3A ANTENNA GENIUS 8X2": {
@@ -430,6 +430,24 @@
      "low": 179.99,
      "high": 179.99,
      "count": 1
+    }
+   ]
+  },
+  "ALLIANCE HD73 CONTROLLER": {
+   "latest": {
+    "date": "2026-12-02",
+    "median": 40.0,
+    "low": 35.0,
+    "high": 44.99,
+    "count": 5
+   },
+   "history": [
+    {
+     "date": "2026-12-02",
+     "median": 40.0,
+     "low": 35.0,
+     "high": 44.99,
+     "count": 5
     }
    ]
   },
@@ -8063,11 +8081,11 @@
   },
   "KANTRONICS KPC-3 PLUS": {
    "latest": {
-    "date": "2026-11-01",
-    "median": 68.25,
-    "low": 51.0,
-    "high": 79.95,
-    "count": 6
+    "date": "2026-12-21",
+    "median": 79.95,
+    "low": 39.99,
+    "high": 129.99,
+    "count": 13
    },
    "history": [
     {
@@ -8076,6 +8094,13 @@
      "low": 51.0,
      "high": 79.95,
      "count": 6
+    },
+    {
+     "date": "2026-12-21",
+     "median": 79.95,
+     "low": 39.99,
+     "high": 129.99,
+     "count": 13
     }
    ]
   },
@@ -13601,10 +13626,10 @@
   "SCS PTC-IIE": {
    "latest": {
     "date": "2026-11-23",
-    "median": 399.99,
+    "median": 649.97,
     "low": 399.99,
-    "high": 399.99,
-    "count": 1
+    "high": 899.95,
+    "count": 2
    },
    "history": [
     {
@@ -13613,6 +13638,13 @@
      "low": 399.99,
      "high": 399.99,
      "count": 1
+    },
+    {
+     "date": "2026-11-23",
+     "median": 649.97,
+     "low": 399.99,
+     "high": 899.95,
+     "count": 2
     }
    ]
   },
@@ -16499,11 +16531,11 @@
   },
   "YAESU FT-707": {
    "latest": {
-    "date": "2026-09-06",
-    "median": 349.69,
-    "low": 220.0,
+    "date": "2026-12-18",
+    "median": 260.0,
+    "low": 195.0,
     "high": 479.39,
-    "count": 2
+    "count": 4
    },
    "history": [
     {
@@ -16512,6 +16544,13 @@
      "low": 220.0,
      "high": 479.39,
      "count": 2
+    },
+    {
+     "date": "2026-12-18",
+     "median": 260.0,
+     "low": 195.0,
+     "high": 479.39,
+     "count": 4
     }
    ]
   },
@@ -16542,11 +16581,11 @@
   },
   "YAESU FT-70DR": {
    "latest": {
-    "date": "2026-10-13",
-    "median": 172.9,
-    "low": 105.0,
+    "date": "2026-12-28",
+    "median": 160.0,
+    "low": 100.0,
     "high": 254.95,
-    "count": 13
+    "count": 28
    },
    "history": [
     {
@@ -16555,6 +16594,13 @@
      "low": 105.0,
      "high": 254.95,
      "count": 13
+    },
+    {
+     "date": "2026-12-28",
+     "median": 160.0,
+     "low": 100.0,
+     "high": 254.95,
+     "count": 28
     }
    ]
   },
@@ -17249,11 +17295,11 @@
   },
   "YAESU FT-8900R": {
    "latest": {
-    "date": "2026-11-24",
-    "median": 374.99,
+    "date": "2026-12-24",
+    "median": 375.0,
     "low": 200.0,
     "high": 699.99,
-    "count": 25
+    "count": 26
    },
    "history": [
     {
@@ -17276,6 +17322,13 @@
      "low": 200.0,
      "high": 699.99,
      "count": 25
+    },
+    {
+     "date": "2026-12-24",
+     "median": 375.0,
+     "low": 200.0,
+     "high": 699.99,
+     "count": 26
     }
    ]
   },
@@ -17299,11 +17352,11 @@
   },
   "YAESU FT-891": {
    "latest": {
-    "date": "2026-11-29",
+    "date": "2026-12-31",
     "median": 595.5,
     "low": 485.0,
     "high": 1124.0,
-    "count": 36
+    "count": 40
    },
    "history": [
     {
@@ -17333,6 +17386,13 @@
      "low": 485.0,
      "high": 1124.0,
      "count": 36
+    },
+    {
+     "date": "2026-12-31",
+     "median": 595.5,
+     "low": 485.0,
+     "high": 1124.0,
+     "count": 40
     }
    ]
   },
@@ -17556,11 +17616,11 @@
   },
   "YAESU FT-991": {
    "latest": {
-    "date": "2026-12-03",
-    "median": 776.66,
+    "date": "2026-12-31",
+    "median": 782.13,
     "low": 586.0,
-    "high": 990.0,
-    "count": 5
+    "high": 1173.97,
+    "count": 7
    },
    "history": [
     {
@@ -17590,6 +17650,13 @@
      "low": 586.0,
      "high": 990.0,
      "count": 5
+    },
+    {
+     "date": "2026-12-31",
+     "median": 782.13,
+     "low": 586.0,
+     "high": 1173.97,
+     "count": 7
     }
    ]
   },
