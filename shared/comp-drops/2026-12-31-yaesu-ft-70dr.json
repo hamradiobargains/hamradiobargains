@@ -1,0 +1,201 @@
+{
+  "model": "Yaesu FT-70DR",
+  "slug": "yaesu-ft-70dr",
+  "searched_at": "2026-12-31T18:58:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-31. eBay sold search 'yaesu ft-70dr', page 1 only, signed in, no challenge. 122 sold results, 22 are FT-70DR; 19 kept. Dropped: 2 best-offer-accepted (189013196099 $209.99 New, 188393543690 $225.00 New). Excluded: 178435568744 RT Systems software $25; FT-70D-titled sales (e.g. 128187655139 $135) left out as a separate title per model-identity rule. Three kept sales are titled MARS MOD (398146777638, 137798486237, 327381340501) and are flagged modified. Solid (19). Ledger YAESU FT-70DR (13 comps, 2026-10-13, median 172.9) was stale (>30 days) so a fresh search was run. Kept 19, median 149.99. Outliers (kept): 398146777638, 940061296835, 397249029125.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788249",
+    "site": "qth",
+    "ask": 175,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 180,
+      "sold_date": "2026-12-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198889386635",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band 144/430MHz 5W Handheld Transceiver C4FM FM LCD (truncated); or Best Offer, not marked accepted; shipping shown $8.65",
+      "flags": []
+    },
+    {
+      "price": 254.95,
+      "sold_date": "2026-12-25",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/398146777638",
+      "source": "ebay",
+      "notes": "OUTLIER: price 254.95 vs median 149.0 of the other kept comps. Yaesu FT-70DR ... Handheld Transceiver w/ MARS MOD",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-12-20",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/307308966401",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR C4FM FDMA / FM 144/430 MHz Dual Band 5W Handheld Radio New",
+      "flags": []
+    },
+    {
+      "price": 129,
+      "sold_date": "2026-12-15",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/407435581066",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band FM C4FM 144/440 MHz Transceiver w/Drop-In Charger; shipping shown $12.70",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 134.99,
+      "sold_date": "2026-12-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336873168173",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR C4FM Digital Dual Band Ham Radio w/ SSM-17A Speaker Mic; or Best Offer, not marked accepted; shipping shown $51.49",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 225,
+      "sold_date": "2026-12-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940061296835",
+      "source": "ebay",
+      "notes": "OUTLIER: price 225.0 vs median 149.0 of the other kept comps. YAESU FT-70DR C4FM/FM 144/430MHz Dual Band 5W Transceiver, + extra Batter(y) (truncated); shipping shown $11.15",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 140.5,
+      "sold_date": "2026-11-30",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128213074666",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band VHF/UHF Handheld Transceiver With SBH-28 Charger; auction, 9 bids; shipping shown $14.85",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 132.5,
+      "sold_date": "2026-11-22",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/117523138303",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band C4FM Digital Handheld Tr... (truncated); auction, 2 bids; shipping shown $10.42",
+      "flags": []
+    },
+    {
+      "price": 209.99,
+      "sold_date": "2026-11-19",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/307238567530",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR C4FM FDMA / FM 144/430 MHz Dual Ba... (truncated)",
+      "flags": []
+    },
+    {
+      "price": 254.95,
+      "sold_date": "2026-11-19",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/397249029125",
+      "source": "ebay",
+      "notes": "OUTLIER: price 254.95 vs median 149.0 of the other kept comps. Yaesu FT-70DR C4FM FDMA / FM 144/430 MHz Dual Ba... (truncated)",
+      "flags": []
+    },
+    {
+      "price": 199.99,
+      "sold_date": "2026-11-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117497003467",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band Transceiver Digital C4FM; auction, 1 bid; shipping shown $12.68",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-31",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/117485358215",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band Transceiver Used; auction, 1 bid; shipping shown $10.42",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128159542446",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band 5W C4FM Digital Ham Radio (truncated)",
+      "flags": []
+    },
+    {
+      "price": 219,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/137798486237",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR C4FM FDMA / FM 144/430 MHz MARS Mod 9.5 /10 condition; or Best Offer, not marked accepted; shipping shown $8.30",
+      "flags": [
+        "modified"
+      ]
+    },
+    {
+      "price": 100,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/820276851860",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR C4FM FDMA / FM 144/430 MHz Dual Ba... (truncated); auction, 1 bid; shipping shown $8.72",
+      "flags": []
+    },
+    {
+      "price": 125,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267818409351",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR C4FM FDMA / FM 144/430 MHz Dual Ba... (truncated); shipping shown $18.00",
+      "flags": []
+    },
+    {
+      "price": 148,
+      "sold_date": "2026-10-17",
+      "condition": "",
+      "url": "https://www.ebay.com/itm/820231867577",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR C4FM FDMA / FM 144/430 MHz Dual Ba... (truncated); auction, 19 bids; shipping shown $5.98",
+      "flags": []
+    },
+    {
+      "price": 105,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206624903146",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Dual Band Digital/Analog H... (truncated); or Best Offer, not marked accepted; shipping shown $12.00",
+      "flags": []
+    },
+    {
+      "price": 123.82,
+      "sold_date": "2026-10-10",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327381340501",
+      "source": "ebay",
+      "notes": "Yaesu FT-70DR Handheld FM-UHF Transceiver with MARS MOD. Good Condition; auction, 18 bids; shipping shown $47.15",
+      "flags": [
+        "modified"
+      ]
+    }
+  ]
+}
