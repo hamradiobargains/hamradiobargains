@@ -1,0 +1,47 @@
+{
+  "model": "Radioddity QT80",
+  "slug": "radioddity-qt80",
+  "searched_at": "2026-12-31T18:58:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-31. eBay sold search 'radioddity qt80', page 1 only, signed in, no challenge. 130 sold results; 18 mention QT80, most are fan kits/cables/data cables (excluded); 4 radio sales over $100. Excluded: 227514077389 ANYTONE 6666 PRO (NEW) 'same as QT80' $289.99 (different brand label, not counted). Two identical-price $138.98 sales listed as possible duplicates (likely a seller's repeat listings, condition not shown). Kept 3, median 138.98. Outliers (kept): 366813305990.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788194",
+    "site": "qth",
+    "ask": 250,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 250,
+      "sold_date": "2026-11-19",
+      "condition": "",
+      "url": "https://www.ebay.com/itm/366813305990",
+      "source": "ebay",
+      "notes": "OUTLIER: price 250.0 vs median 138.98 of the other kept comps. Radioddity QT80 10 Meter Mobile Ham Radio SSB/AM/FM/PA 80W (truncated title); condition not shown on results page; shipping shown $27.45",
+      "flags": []
+    },
+    {
+      "price": 138.98,
+      "sold_date": "2026-11-16",
+      "condition": "",
+      "url": "https://www.ebay.com/itm/117523743468",
+      "source": "ebay",
+      "notes": "Radioddity QT80 10 Meter Radio MAX 80W FM AM SSB CW PA (truncated); condition not shown; same price as 128195520395",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 138.98,
+      "sold_date": "2026-11-14",
+      "condition": "",
+      "url": "https://www.ebay.com/itm/128195520395",
+      "source": "ebay",
+      "notes": "Radioddity QT80 10 Meter Radio MAX 80W FM AM SSB CW PA (truncated); condition not shown; same price as 117523743468",
+      "flags": [
+        "possible_duplicate"
+      ]
+    }
+  ]
+}
