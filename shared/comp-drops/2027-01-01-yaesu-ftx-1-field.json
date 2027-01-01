@@ -1,0 +1,25 @@
+{
+  "model": "Yaesu FTX-1 Field",
+  "slug": "yaesu-ftx-1-field",
+  "searched_at": "2027-01-01T14:57:54-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Thin: 1 comp kept. Page 1 was mostly FTX-1 Field accessories (mAT-1F tuner, cages, stabilizer kits, covers, cables), left out. Left out 366290927780 (FTX-1 Optima-50 Field, $1,698, different model). Left out 407408832254 ($800.00, Brand New, sold 2026-12-03): title says 'FTX-1 Field ... 100W' but the Field is the low-power head-only version and 100W is the Optima - model identity in doubt. Dropped 0 best-offer-accepted, 0 parts-only. Note the listing includes the optional FGPS5 GPS unit; the kept comp does not mention it.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788352",
+    "site": "qth",
+    "ask": 1050.0,
+    "shipping": 0.0
+  },
+  "comps": [
+    {
+      "price": 1200.0,
+      "sold_date": "2026-11-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336909188897",
+      "source": "ebay",
+      "notes": "Auction, 1 bid. Title: 'Used Yaesu FTX-1 Field HF/50/144/430MHz SDR All Mode Base/Portable'. +$6.59 delivery.",
+      "flags": []
+    }
+  ]
+}
