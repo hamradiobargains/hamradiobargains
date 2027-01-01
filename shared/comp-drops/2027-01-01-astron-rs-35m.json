@@ -1,0 +1,225 @@
+{
+  "model": "Astron RS-35M",
+  "slug": "astron-rs-35m",
+  "searched_at": "2027-01-01T17:58:10-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "eBay sold search page 1 (39 results above 'fewer words'). Kept 23. dropped 5 best-offer-accepted (801069416714 [also a radio bundle], 127955945529, 920180780991, 840038999134, 237097144507). dropped 3 parts-only (227663611317, 327484032637, 366724540350). Left out 1 bundle where the supply is minor (117493428620, Kenwood TS-890S + RS-35M), 1 dust cover, and Astron SS-25 sales (different model). Outliers flagged: $239.95 (178418140073), $65.00 (298739438458).",
+  "trigger_listing": {
+    "url": "https://www.ebay.com/itm/327537485454",
+    "site": "ebay",
+    "ask": 239.0,
+    "shipping": 59.0
+  },
+  "comps": [
+    {
+      "price": 239.95,
+      "sold_date": "2026-12-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178418140073",
+      "source": "ebay",
+      "notes": "OUTLIER: $239.95 vs ~$145.00 median of the rest. Or Best Offer listing (not accepted). Shipping $61.01.",
+      "flags": []
+    },
+    {
+      "price": 110.0,
+      "sold_date": "2026-12-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/880195189358",
+      "source": "ebay",
+      "notes": "Title: 'powers on'. Shipping $19.45.",
+      "flags": []
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-12-02",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227643037568",
+      "source": "ebay",
+      "notes": "Or Best Offer listing (not accepted). Shipping $20.91.",
+      "flags": []
+    },
+    {
+      "price": 150.0,
+      "sold_date": "2026-11-22",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/168880262728",
+      "source": "ebay",
+      "notes": "Title: 'Powers up'. Shipping $25.12.",
+      "flags": []
+    },
+    {
+      "price": 199.0,
+      "sold_date": "2026-11-22",
+      "condition": "Open Box",
+      "url": "https://www.ebay.com/itm/327461952220",
+      "source": "ebay",
+      "notes": "Title: TESTED. Shipping $25.55.",
+      "flags": []
+    },
+    {
+      "price": 116.5,
+      "sold_date": "2026-11-18",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287722511565",
+      "source": "ebay",
+      "notes": "Auction, 11 bids. Title: w/ switch. Shipping $31.20.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-11-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147665629460",
+      "source": "ebay",
+      "notes": "Shipping $58.16.",
+      "flags": []
+    },
+    {
+      "price": 102.5,
+      "sold_date": "2026-11-08",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257828787987",
+      "source": "ebay",
+      "notes": "Auction, 2 bids. Shipping $27.08.",
+      "flags": []
+    },
+    {
+      "price": 145.0,
+      "sold_date": "2026-11-06",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327380255606",
+      "source": "ebay",
+      "notes": "Shipping $35.00.",
+      "flags": []
+    },
+    {
+      "price": 174.95,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/900032492703",
+      "source": "ebay",
+      "notes": "Title: w/ box. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 149.99,
+      "sold_date": "2026-10-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327421636113",
+      "source": "ebay",
+      "notes": "Title: WORKS. Shipping $29.99.",
+      "flags": []
+    },
+    {
+      "price": 144.46,
+      "sold_date": "2026-10-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336856020284",
+      "source": "ebay",
+      "notes": "Sold at $144.46 (was $169.95). Title: see video. Shipping $35.00.",
+      "flags": []
+    },
+    {
+      "price": 149.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336841833106",
+      "source": "ebay",
+      "notes": "Shipping $38.77.",
+      "flags": []
+    },
+    {
+      "price": 110.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257808612840",
+      "source": "ebay",
+      "notes": "Or Best Offer listing (not accepted). Shipping $60.00.",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/206639752152",
+      "source": "ebay",
+      "notes": "Title: 'older, but nice'. Shipping $63.49.",
+      "flags": []
+    },
+    {
+      "price": 144.99,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/198670165420",
+      "source": "ebay",
+      "notes": "Shipping $44.87.",
+      "flags": []
+    },
+    {
+      "price": 215.95,
+      "sold_date": "2026-10-18",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/237090584168",
+      "source": "ebay",
+      "notes": "Title: NEW. Or Best Offer listing (not accepted). Shipping $30.51.",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-10-12",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/920025047233",
+      "source": "ebay",
+      "notes": "Or Best Offer listing (not accepted). Shipping $8.72.",
+      "flags": []
+    },
+    {
+      "price": 177.5,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327385450656",
+      "source": "ebay",
+      "notes": "Auction, 22 bids. Free shipping.",
+      "flags": []
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/800766143254",
+      "source": "ebay",
+      "notes": "Title: w/ meters + Pure Outdoor hard case. Or Best Offer listing (not accepted).",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 65.0,
+      "sold_date": "2026-10-07",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/298739438458",
+      "source": "ebay",
+      "notes": "OUTLIER: $65.00 vs ~$147.00 median of the rest. Title: w/ on/off switch. Or Best Offer listing (not accepted). Shipping $22.92.",
+      "flags": []
+    },
+    {
+      "price": 129.99,
+      "sold_date": "2026-10-04",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227541945093",
+      "source": "ebay",
+      "notes": "Title: WORKS. Shipping $49.99.",
+      "flags": []
+    },
+    {
+      "price": 129.99,
+      "sold_date": "2026-10-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/227543085330",
+      "source": "ebay",
+      "notes": "Title: WORKS. Shipping $49.99.",
+      "flags": []
+    }
+  ]
+}
