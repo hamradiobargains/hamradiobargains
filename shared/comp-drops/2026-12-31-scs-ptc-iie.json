@@ -1,0 +1,34 @@
+{
+  "model": "SCS PTC-IIe",
+  "slug": "scs-ptc-iie",
+  "searched_at": "2026-12-31T18:58:03-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep 2026-12-31. eBay sold search 'scs ptc-iie', page 1 only, signed in, no challenge. 11 sold results on page 1; 2 are PTC-IIe, kept (thin). Excluded as different models: PTC-IIpro (820201766936 $775, 128205895451 $658.75, 820072010702 $625, 800725355780 $175 BOA), PTC-IIex (117494116375 $162.50), PTC-IIusb (366712916509 $202.50; 206638757489 $139.99 untested), FTDI cable 162922214099, TS-440S bundle 318870669479 (BOA). Ledger SCS PTC-IIE (1 comp, $399.99, 2026-11-23) is the same used sale. Kept 2, median 649.97; thin. Outliers (kept): 940053134331, 255629450569.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788229",
+    "site": "qth",
+    "ask": 500,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 399.99,
+      "sold_date": "2026-11-23",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/940053134331",
+      "source": "ebay",
+      "notes": "OUTLIER: price 399.99 vs median 899.95 of the other kept comps. Boaters' Resale Shop of TX 2212 0751.02 SCS PTC-IIe PACTOR II MODEM CONTROLLER; or Best Offer, not marked accepted; shipping shown $21.55",
+      "flags": []
+    },
+    {
+      "price": 899.95,
+      "sold_date": "2026-11-22",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/255629450569",
+      "source": "ebay",
+      "notes": "OUTLIER: SCS PTC-IIe PACTOR II VHF 12V 3W DSP Multimode Radio Controller Modem with Cable; listed Brand New, 2.25x the other kept comp",
+      "flags": []
+    }
+  ]
+}
