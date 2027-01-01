@@ -1,0 +1,38 @@
+{
+  "model": "Elecraft K3/100",
+  "slug": "elecraft-k3-100",
+  "searched_at": "2027-01-01T05:55:17-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Ledger miss (ELECRAFT K3/100 latest date 2026-11-09, older than 30 days). eBay page 1 had 5 matching results. Dropped 2 best-offer-accepted (117581894745 $950 Dec 25, 327448594086 $1,199 Nov 16), dropped 1 parts-only (198772848023 $800, 'has problems, sold for repair'). Kept 2 — thin. OUTLIER: $1,650 (loaded unit) is more than 1.5x the other kept comp ($950). The $950 comp is the same serial #01421 as the dropped best-offer-accepted sale the same day. Also applies to listing 630222 (same model, same seller, $1379 delivered).",
+  "trigger_listing": {
+    "url": "https://www.eham.net/classifieds/630224",
+    "site": "eham",
+    "ask": 1389.0,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 950.0,
+      "sold_date": "2026-12-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/117580966639",
+      "source": "ebay",
+      "notes": "Fixed price 'or Best Offer' (not marked accepted). +$57.00 delivery. Serial #01421; same unit also appears as best-offer-accepted sale 117581894745 the same day (dropped).",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 1650.0,
+      "sold_date": "2026-10-13",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/960050274640",
+      "source": "ebay",
+      "notes": "OUTLIER: $1,650 vs $950 for the other kept comp; title says 'LOADED' (options). Fixed price 'or Best Offer' (not marked accepted). +$80.00 delivery. Serial #3924.",
+      "flags": [
+        "option_installed"
+      ]
+    }
+  ]
+}
