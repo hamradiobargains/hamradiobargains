@@ -1,0 +1,240 @@
+{
+  "run": "extras",
+  "run_date": "2026-12-31",
+  "ran_at": "2026-12-31T18:58:55-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2026-12-31 (evening), run from the stored task prompt. Source drops covered (ran_at after the previous extras drop 2026-12-30-extras.json, ran_at 2026-12-30T18:46:26-05:00): 2026-12-31-eham.json (05:52, zero candidates, no extras list; eHam never opened), 2026-12-31-qth.json (14:52, 20 extras listed), 2026-12-31-ebay.json (17:56, no extras list). 2026-12-31-missed-search.json is not a deal drop and was not covered. Previous extras drop CARRIED OVER (10 QTH IDs) placed first; BACKLOG CARRY: none. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991 and filed under 'Yaesu FT-991' only; ad gone; one original-FT-991 sold search run (5 kept, median 990). Queue 29 after dedupe: 10 carry-overs 1788164, 1788207, 1788209, 1788184, 1788194, 1788208, 1788167, 1788206, 1788213, 1788182; named 1783910; then 18 fresh QTH extras in drop order 1788272, 1788237, 1788221, 1788246, 1788256, 1788229, 1788254, 1788249, 1788235, 1788259, 1788269, 1788275, 1788233, 1788257, 1788236, 1788279, 1788277, 1788260 (1788164 and 1788206 were also in the fresh list and counted once as carry-overs). Worked/triaged: 21 (all QTH). Live 18, gone 3 (1788184, 1783910, 1788221), skipped 0. Ledger hits (no search): 4 - Icom IC-705 (1788272, package ad, radio-only ledger), Icom IC-7000 (1788237, package ad, radio-only ledger), Yaesu FT-2500M (1788235), Heil iCM (1788279). Ledger Yaesu FT-991 (2026-12-03) was not used because identity vs FT-991A could not be certified; a fresh search was run. eBay sold searches used: 15 of 15 (FTDX5000 Limited: 2 kept thin; Mercury ATS: 0, query too noisy; Timewave Navigator: 0; Radioddity QT80: 3 kept; Pryme PR-52: 1 kept thin, identity uncertain; Amp Supply AT-1200: 0; Yaesu FPS-9000H: 0; Heathkit HL-2200: 0 amplifiers; Alliance HD73 controller: 5 kept, 6 best-offer-accepted dropped; Yaesu FT-991: 5 kept, 1 BOA dropped; Henry 3K Classic: 0 amplifiers; Collins RE 30L-1: 0; SCS PTC-IIe: 2 kept thin; Kantronics KPC-3 Plus: 12 kept, 1 BOA dropped; Yaesu FT-70DR: 19 kept, 2 BOA dropped). Signed in as Leo on every search; no challenge or CAPTCHA seen. 19 comp-drop files: 4 ledger, 15 eBay (icom-ic-705 is 2026-12-31-1858-icom-ic-705.json because a deal-run file 2026-12-31-icom-ic-705.json already exists today). Cap reached: the eight fresh QTH extras not worked are carried over (their liveness was not checked this run). QTH ads were read once each in Leo's Chrome (own tab) at about 5 s gaps via same-site page requests; eHam not touched. Cross-posts: none seen (no serials compared). Same-seller sets: K1FIE (1788164). Outliers (kept, flagged in comp notes): QT80 366813305990 $250 (vs $138.98); PTC-IIe 255629450569 $899.95 (Brand New); several KPC-3 Plus sales (see comp file). Best-offer-accepted dropped: HD73 6, FT-991 1, KPC-3 Plus 1, FT-70DR 2. Parts-only dropped: 0 (non-unit parts and accessories excluded and listed in comp notes). UNCERTAIN / caveats for Archie: 1788164 exact variant (ad FTDX5000 Limited; comps are MP Limited titles); 1788208 PR-52 comp identity; 1788237 ad text partly cut off in my read; 1788209 and 1788213 price/wording carried from the 12-30 read (ads confirmed live today); 1788256 RE 30L-1 has no exact comps; 1788254 USB variant not represented in comps; 1788206 is listed NOT WORKING; 1788235 sold as-is, no returns. Transmit-modification wording found in ads: none (the PTC-IIe ad mentions the seller's SHARES / NAVY MARS membership history only; FT-70DR comps include three MARS MOD titles). Method: eBay sold searches loaded one at a time, page 1 only, at least 15 s apart; no seller contacted. found_at = date of the source drop (1783910 = 2026-12-14). Timestamps -05:00 (EST). CARRIED OVER: 1788259, 1788269, 1788275, 1788233, 1788257, 1788236, 1788277, 1788260. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788164",
+      "site": "qth",
+      "title": "Yaesu FTDX5000 Limited 200W transceiver (serial 7G880006, mid-2017), box and crate",
+      "price": 2250,
+      "shipping": 87,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller K1FIE. \"Clean case and front panel, see photos. Tested into a dummy load at full power. Smoke-free / pet-free home. Original box and shipping crate included.\" $2250 + $87 shipped CONUS. Renewed (last edited 12/31/26). comps: yaesu-ftdx5000-limited, 2 kept, median 2499.99 (thin; both titled FTDX5000MP Limited and look like repeat listings of one unit; exact variant of this ad, FTDX5000 Limited vs MP Limited, UNCERTAIN).",
+      "work_flag": "Tested into a dummy load at full power",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788207",
+      "site": "qth",
+      "title": "Mercury ATS auto tuner (KM3KM)",
+      "price": 1000,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller NA5AR. \"This tuner is like new, looks and works perfect. I just do not need a tuner so selling it. This is rated at 1.5k on SSB but less on other modes. Will be shipped double boxed. I will ship for $1000.\" Last edited 12/30. not comped: eBay sold search 'mercury ats tuner' returned no Mercury ATS tuner sales (comps: mercury-ats-auto-tuner, 0 kept).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788209",
+      "site": "qth",
+      "title": "Timewave Navigator sound card modem with interface cable",
+      "price": 150,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller wording: \"Timewave Navigator Sound Card Modem digital interface between PC and radio in very good condition. Includes manual and interface cable...\" Price $150 shipped lower 48 as recorded by the 2026-12-30 sweep; today's liveness fetch confirmed the ad is still up but the price line was not re-read. not comped: comps: timewave-navigator, 0 kept (no Navigator sales found).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788184",
+      "site": "qth",
+      "title": "SteppIR SDA-100 controller, no power supply",
+      "price": 325,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "no longer live. QTH page says the ad number specified is no longer in our system. Last recorded wording (2026-12-30 sweep): SteppIR SDA-100 controller, no power supply, $325 shipped. not comped: gone.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788194",
+      "site": "qth",
+      "title": "Radioddity QT80 10 meter AM/FM/SSB mobile/base transceiver, as new in box",
+      "price": 250,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller KU3A (Bill). \"RADIODDITY QT 80 10 METER AM/FM.SSB MOBILE/BASE TCVR AS NEW IN BOX ONLY USED COUPLE TIMES THEN PUT BACK IN BOX INCLUDES ALL THAT CAME WITH IT\" $250.00 SHIPPED, postal money order for payment. comps: radioddity-qt80, 3 kept, median 138.98 (one OUTLIER at 250.00; two identical-price sales may be repeat listings).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788208",
+      "site": "qth",
+      "title": "Pryme PR-52 six-meter HT, two radios with accessories",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller K9FOH. Two radios, two batteries, two hand mics. \"Battery with good clips: PR-RBP-22 with unit in the box. PCNB-414 with broken clips. Both batteries hold a charge. Both radios work.\" Asking $100 shipped in the lower 48 for the package. comps: pryme-pr-52, 1 kept, thin (identity UNCERTAIN: sold title says VHF FM, $8.50).",
+      "work_flag": "PCNB-414 with broken clips. Both batteries hold a charge. Both radios work.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788167",
+      "site": "qth",
+      "title": "Amp Supply Co. AT-1200 antenna tuner",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller K7HRR. \"Asking $200 plus shipping.\" Rated up to 700 watts average and 1,200 watts PEP, 160m-10m. Shipping not stated (0 recorded as unknown). not comped: comps: amp-supply-at-1200, 0 kept (no sales found).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788206",
+      "site": "qth",
+      "title": "Yaesu FPS9000H power supply/speaker for FTDX9000MP",
+      "price": 1200,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller W3FW. \"NOT WORKING. THE SPEAKERS ARE FINE. Case is in mint condition. Original factory boxes.\" $1200 SHIPPED. Renewed. not comped: comps: yaesu-fps-9000h, 0 kept (no FPS-9000H sales found).",
+      "work_flag": "NOT WORKING. THE SPEAKERS ARE FINE.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788213",
+      "site": "qth",
+      "title": "Heathkit HL-2200 amplifier, excellent",
+      "price": 875,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Excellent condition and $875 pickup only, as recorded by the 2026-12-30 sweep; today's fetch confirmed the ad is up but the text was not re-read. not comped: comps: heathkit-hl-2200, 0 kept (only accessories sold).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788182",
+      "site": "qth",
+      "title": "Two Alliance HD73 rotator controllers, no rotator",
+      "price": 25,
+      "shipping": 0,
+      "found_at": "2026-12-30",
+      "condition_notes": "live. Seller AA1K. \"Both light up and produce about 30vac at the rear terminals when the Left or Right control switch is depressed either way. I don't have a rotator to test any further. The one shown on the left has a stiff left/right switch but it functions. The one on the right is missing the silver rim around the front panel.\" $25 each, or $45 for both, shipping additional. comps: alliance-hd73-controller, 5 kept, median 40.",
+      "work_flag": "I don't have a rotator to test any further. The one shown on the left has a stiff left/right switch but it functions. The one on the right is missing the silver rim around the front panel.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (ruled the ORIGINAL FT-991 per task), $600 firm",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live. QTH says ad 1783910 is no longer in our system. Treated as the original FT-991 per the task ruling; filed under Yaesu FT-991, never FT-991A. Ask $600 firm as last recorded. comps: yaesu-ft-991, 5 kept, median 990 (original FT-991 titles only; FT-991A excluded). The 2026-12-30 sweep had used a ledger hit; this run ran a fresh sold search instead because it could not be certain the ledger entry was original-only. URL was already in dropped-urls.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788272",
+      "site": "qth",
+      "title": "Icom IC-705 with AH-705 and Comet CF-530, SP-35, PAE power supply, stands etc.",
+      "price": 1350,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"Selling my last ICOM IC-705 and AH-705. Everything in this package ... All manuals and original boxes less the power supply. This will ship UPS insured.\" $1350.00 out the door (shipping included). Package ad, like new per the 12-31 drop. ledger hit (Icom IC-705, median 1000, count 26, 2026-12-13); ledger is radio-only and does not price the extras.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788237",
+      "site": "qth",
+      "title": "Icom IC-7000 package with AH-4, SM-20, separation kit and accessories",
+      "price": 1100,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"FS: ICOM IC-7000 Package. Listing my IC-7000 and all accessories as a package... everything you need ... pecs by ICOM in October. There is no better go-rig. $1100 for everything including shipping to US48.\" (middle of ad text cut off in my read: the October wording appears to refer to a check against specs, UNCERTAIN.) ledger hit (Icom IC-7000, median 733.66, count 26, 2026-12-26); ledger is radio-only and does not price the accessories.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788221",
+      "site": "qth",
+      "title": "Kenwood TS-950SDX with SM-230 and SP-950, PENDING SALE",
+      "price": 1350,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "no longer live. QTH page says the ad number specified is no longer in our system. Last recorded wording (12-31 drop): PENDING SALE, $1350 OBO shipped. not comped: gone (ledger Kenwood TS-950SDX has only 2 comps).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788246",
+      "site": "qth",
+      "title": "Henry 3K Classic (8877) linear amplifier",
+      "price": 1990,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"Extra clean Henry 3K Classic 80-10 meters - full output Eimac 8877-everything works as it should- just serviced ( replaced bleeder and lubricated ) includes manual-great legal limit plus amp - $1990\". Shipping not stated (0 recorded as unknown). not comped: comps: henry-3k-classic, 0 kept (only parts and manuals sold).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788256",
+      "site": "qth",
+      "title": "Collins RE 30L-1 by Heil (K6HM HV power supply, soft-key boards, new 811A finals)",
+      "price": 850,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"Excellent condition RE 30L-1 with K6HM HV power supply and soft-key boards. Recent update with CCA recommended resistor replacements, protection diode. New 811A finals, manual. Purchased in 2021 from Bob Heil K9EID (sk).\" $850.00 plus shipping (amount not stated). not comped: comps: collins-re-30l-1, 0 kept; original round-emblem Collins 30L-1 sold $659-$960 but is a different model and was not used as comps.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788229",
+      "site": "qth",
+      "title": "SCS PTC-IIe Pactor-3 modem with cables for Kenwood radios",
+      "price": 500,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"SCS PTC-IIe Pactor three modem. Comes with cables for Kenwood radios ... Has never been aboard a boat. Used when I was a member of SHARES and NAVY MARS. No longer a member so would like to sell it to someone who might be able to use it.\" $500 shipped. (MARS wording is the seller's membership history, not a transmit modification of this unit.) comps: scs-ptc-iie, 2 kept, thin, median 649.97 (one OUTLIER: Brand New $899.95).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788254",
+      "site": "qth",
+      "title": "Kantronics KPC-3 Plus USB TNC, like new, with box",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"KPC 3 plus usb port with cable instructions and original box like new didnt use very much reason selling no packet in this area will sell all for $120.00 shipped conus payment Zelle\". comps: kantronics-kpc-3-plus, 12 kept, median 84.47 (wide spread, several OUTLIERs; no sold title says USB).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788249",
+      "site": "qth",
+      "title": "Yaesu FT-70DR with drop-in charger, new/never used",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"Yaesu FT 70 DR c4fm uhf vhf never used after purching HRO, box manual all new as purchased plus a yaesu drop in charger.. works as it should\" 175.00 CONUS shipped; payment Zelle, PayPal ok add 5.00 more to cover fees. comps: yaesu-ft-70dr, 19 kept, median 149.99 (three kept sales are MARS MOD titles, flagged modified).",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788235",
+      "site": "qth",
+      "title": "Yaesu FT-2500M 2-meter FM transceiver",
+      "price": 175,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"For sale is my Yaesu FT-2500M 2-meter Transceiver. Operates as it sh[ould] ...\" $175 shipped to continental USA. ledger hit (Yaesu FT-2500M, median 76.05, count 12, 2026-12-27).",
+      "work_flag": "Selling as-is, no returns due to vintage equipment and of course, part swappers.",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788279",
+      "site": "qth",
+      "title": "Heil iCM desk mic wired for Icom radios",
+      "price": 130,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live. \"heil icm desk mike in nice working condition wired for icom radios\" asking $130 shipped CONUS, no PayPal, postal M.O. ok. ledger hit (Heil iCM, median 91.97, count 8, 2026-12-07).",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
