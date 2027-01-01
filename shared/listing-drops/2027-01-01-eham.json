@@ -1,0 +1,64 @@
+{
+  "run": "eham",
+  "run_date": "2027-01-01",
+  "ran_at": "2027-01-01T05:52:48-05:00",
+  "ran_by": "claude",
+  "notes": "Covered since 2026-12-31T05:52:47-05:00 (prior eham run). eHam loaded normally, browsing as Guest (signed out). Read page 1 of newest listings only (630216-630227); none previously dropped. 630216-630221 carry a 2026-12-30 post date but were not on page 1 at the prior run, so they became public after it. Not candidates: 630225 TX/RX Systems 440 duplexer (repeater part), 630223 BridgeCom Maverick + SharkRF openSPOT4 Pro (sold together only, mixed bundle), 630220 Radio Shack sound level meter, 630219 WANTED ad, 630216 vintage cabinets. Ad numbers 630217 and 630226 do not appear on the public page (not opened). raw.githubusercontent.com returned 429 for comps.json; ledger read from hamradiobargains.com/comps.json in Chrome instead. Ledger hit for FLEX-6400; eBay sold searches for Elecraft K3/100, FlexRadio FLEX-6600, FlexRadio FLEX-6400M.",
+  "listings": [
+    {
+      "url": "https://www.eham.net/classifieds/630227",
+      "site": "eham",
+      "title": "Flex 6400 with ATU - MINT",
+      "price": 1499.0,
+      "shipping": 36.0,
+      "found_at": "2027-01-01",
+      "condition_notes": "Posted 2026-12-31. FlexRadio FLEX-6400 with factory-installed ATU; seller says well cared for, non-smoking shack, works 100% with no issues. Includes DC power cable, Ethernet cable, original box. $1499 + $36 shipped CONUS.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630224",
+      "site": "eham",
+      "title": "Elecraft K3/100 TRANSCEIVER # 1451",
+      "price": 1389.0,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "Posted 2026-12-31. $1389 delivered. K3/100 with KPA3, tuner, 2.7 SSB and 400 Hz CW filters, TCXO, KIO3, KXV3A, firmware 5.67. Seller: works as it should, good condition, used today on CW and SSB. Title says #1451, body says serial #4151. Same seller (K6RO) also listed 630222.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630222",
+      "site": "eham",
+      "title": "Elecraft K3/100 TRANSCEIVER # 4713",
+      "price": 1379.0,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "Posted 2026-12-31. $1379 delivered. K3/100 with KPA3, tuner, upgraded 2.8 SSB filter, KIO3, KXV3, firmware 5.67. Seller: works as it should, great condition, used today on CW and SSB. Same seller (K6RO) as 630224.",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630221",
+      "site": "eham",
+      "title": "Mint Flex 6600/ Flex Knob/ Transverter 2 meters",
+      "price": 2475.0,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "Posted 2026-12-30 (not yet public at the 2026-12-31 run). $2475 shipped US. Bundle: FLEX-6600 (2023 manufacture, no scratches, latest firmware, original box) plus FMH-3 mic, power cord, FlexControl knob, 2m/440 transverter (4 W) and 75 W 2m amplifier, transverter cables, manual. All sales final, no returns.",
+      "work_flag": "All sales final, no returns",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://www.eham.net/classifieds/630218",
+      "site": "eham",
+      "title": "Flex 6400M with ATU",
+      "price": 1900.0,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "Posted 2026-12-30 (not yet public at the 2026-12-31 run). $1900 including shipping. FLEX-6400M with ATU, described as mint, about 4 years of daily use, original boxes and mobile mic, non-smoker. Seller will only sell to someone he can speak with directly.",
+      "work_flag": "",
+      "seller_feedback": ""
+    }
+  ]
+}
