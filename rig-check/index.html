@@ -56,7 +56,7 @@ a{color:var(--gold)}
 <label class="flabel" for="modelSel">Your model</label>
 <select id="modelSel"></select>
 <div id="formBox"></div>
-<p style="margin-top:20px"><button class="go" id="genBtn" type="button">Generate my report</button></p>
+<p style="margin-top:20px"><button class="go" id="genBtn" type="button">Generate my report</button> <button class="copy" id="copyQBtn" type="button">Copy the questions</button> <span class="small" id="copyQMsg"></span></p>
 <div id="reportBox" style="display:none">
 <pre id="reportText"></pre>
 <p><button class="copy" id="copyBtn" type="button">Copy the report</button> <span class="small" id="copyMsg"></span></p>
@@ -904,6 +904,18 @@ document.getElementById('copyBtn').addEventListener('click', async () => {
   const txt = document.getElementById('reportText').textContent;
   try { await navigator.clipboard.writeText(txt); document.getElementById('copyMsg').textContent = 'Copied — paste it into your listing.'; }
   catch (e) { document.getElementById('copyMsg').textContent = 'Select the text and copy it manually.'; }
+});
+document.getElementById('copyQBtn').addEventListener('click', async () => {
+  const b = BANKS[+sel.value];
+  let lines = ['Rig Check questions for the ' + b.name + ':', 'The money question: ' + b.money, ''];
+  b.questions.forEach((q, qi) => {
+    let label = q.label.trim();
+    if (!/[?.]$/.test(label)) label += '?';
+    lines.push((qi + 1) + '. ' + label);
+  });
+  lines.push('', 'Full checklist: https://hamradiobargains.com/rig-check/#' + b.slug);
+  try { await navigator.clipboard.writeText(lines.join('\n')); document.getElementById('copyQMsg').textContent = 'Copied — paste the questions anywhere.'; }
+  catch (e) { document.getElementById('copyQMsg').textContent = 'Copy failed — your browser blocked it.'; }
 });
 renderForm();
 pickFromHash();
