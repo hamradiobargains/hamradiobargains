@@ -1,0 +1,34 @@
+{
+  "model": "Palstar AT4K",
+  "slug": "palstar-at4k",
+  "searched_at": "2027-01-01T18:58:16-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep comp for QTH 1788317 (Palstar AT4K, no box, ask $700 shipped US; ad also offers pickup in Tampa / meet halfway up to 50 miles). 2 kept - thin. Median of kept 612.48. With only two comps each sits outside the 0.5x-1.5x band of the other: OUTLIER: 336874675607 ($820.00, mint condition) is above 1.5x the other; OUTLIER: 377643321585 ($404.96, 'Early Version or Prototype') is below 0.5x the other. Dropped: 0 best-offer-accepted; 0 parts-only; 0 read-description. Ledger PALSTAR AT4K (2026-11-26, count 3) is older than 30 days so no ledger hit. searched_at is the time this file was built; the eBay sold search ran between 18:47 and 18:58 ET (run started 18:46:35). Signed in as Leo; no challenge seen.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788317",
+    "site": "qth",
+    "ask": 700,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 820.0,
+      "sold_date": "2026-12-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336874675607",
+      "source": "ebay",
+      "notes": "OUTLIER: above 1.5x the only other kept comp; title says \"mint condition\"; Buy It Now; shipping 44.91",
+      "flags": []
+    },
+    {
+      "price": 404.96,
+      "sold_date": "2026-11-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/377643321585",
+      "source": "ebay",
+      "notes": "OUTLIER: below 0.5x the only other kept comp; title says \"Early Version or Prototype\"; Buy It Now, strikethrough price 449.95 shown, 404.96 recorded as the sold price; shipping 47.95",
+      "flags": []
+    }
+  ]
+}
