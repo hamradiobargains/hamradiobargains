@@ -1,0 +1,240 @@
+{
+  "run": "extras",
+  "run_date": "2027-01-01",
+  "ran_at": "2027-01-01T18:46:35-05:00",
+  "ran_by": "claude",
+  "notes": "Extras sweep 2027-01-01 (evening), run from the stored task prompt. Source drops covered (ran_at after the previous extras drop 2026-12-31-extras.json, ran_at 2026-12-31T18:58:55-05:00): 2027-01-01-eham.json (05:52, zero candidates, no extras list; eHam never opened), 2027-01-01-qth.json (14:52, 21 extras listed), 2027-01-01-ebay.json (17:58, no extras list). Previous extras drop CARRIED OVER (8 QTH IDs: 1788259, 1788269, 1788275, 1788233, 1788257, 1788236, 1788277, 1788260) placed first; BACKLOG CARRY: none. Named extra added by the task prompt: QTH 1783910 (Yaesu '991', $600 firm), treated as the ORIGINAL FT-991 per Leo's ruling and filed under 'Yaesu FT-991' only; ad gone again; it was already in dropped-urls.json from the 12-31 run so it is not appended a second time; one original-FT-991 sold search run (5 kept, median 990.00); judged against FT-991 comps only. Queue 30 after dedupe: 8 carry-overs, named 1783910, then 21 fresh QTH extras in drop order 1788303, 1788313, 1788317, 1788346, 1788343, 1788347, 1788290, 1788354, 1788327, 1788334, 1788307, 1788328, 1788326, 1788339, 1788341, 1788340, 1788338, 1788342, 1788292, 1788315, 1788304. Worked/triaged: 21 (all QTH). Live 20, gone 1 (1783910), skipped 0. Ledger hits (no search): 5 - Icom IC-705 (1788313, package ad, radio-only ledger), Icom ID-5100A (1788290), Ameritron AL-80B (1788326), Ameritron AL-811H (1788340 and 1788338), Icom IC-746 (1788339, ledger date 2026-12-02 = exactly 30 days). eBay sold searches used: 15 of 15 (Palstar AT1500CV: 2 kept thin; Kenwood AT-130: 2 kept thin; Alpha Delta LB 40-160: 0 exact results; Tennadyne T12HD: 0 exact results; QRP Labs QMX: 3 kept; Wilderness NorCal 40A: 0 kept; Kenwood PS-430: 5 kept; Collins KWM-2: 0 kept; Yaesu FT-991: 5 kept; Kenwood TS-480SAT: 3 kept; Palstar AT4K: 2 kept thin; LDG AT-200Pro: 5 kept; Icom IC-737A: 0 kept; Apache Labs ANAN-G2: 1 kept thin; Mirage B-34-G: 6 kept). Signed in as Leo on every search; no challenge or CAPTCHA seen. 20 comp-drop files: 5 ledger, 15 eBay (icom-ic-705 is 2027-01-01-1858-icom-ic-705.json and kenwood-ts-480sat is 2027-01-01-1858-kenwood-ts-480sat.json because same-day files with those names already exist). Cap reached: 9 QTH extras not worked (liveness was read once for all of them this run and all were live, but no comp was run); see CARRIED OVER. QTH ads were read once each in Leo's Chrome (own tab) at about 5 s gaps via same-site page requests; eHam not touched. Cross-posts: none seen (no serials compared); 1788340 and 1788338 are two different AL-811H ads (fair $350 vs very good $650) from what looks like the same GA seller, kept separate. QDX in ad 1788257 ($120) was not searched separately (cap). Best-offer-accepted dropped: AT1500CV 1, PS-430 1, KWM-2 1, FT-991 1, TS-480SAT 3 (control heads), IC-737A 1, NorCal 40A 1, ANAN-G2 1. Parts-only dropped: AT-130 1, PS-430 3, KWM-2 3, TS-480SAT (counted with BOA), IC-737A 1, B-34-G 1. Outliers (kept, flagged in comp notes): QMX 128257080593 $119.99; PS-430 307214142385 $49.99; B-34-G 117466595790 $50.00; AT4K 336874675607 $820.00 and 377643321585 $404.96 (only two comps, each outside the band of the other). UNCERTAIN / caveats for Archie: 1788260 KWM-2 seller says 'selling for parts due to age of radio' while also saying receiver and transmitter verified working; 1788347 ANAN-G2 only comp is $699.99 (far below ask, completeness unverified); 1788233 antenna is disassembled on the ground, no shipping; 1788326, 1788340, 1788338 pickup-only; 1788307 (carried) won't ship. Transmit-modification wording found in ads: 1788343 'w/Mars Upg. for the 60M band'; 1788326 'The 10 meter mod has be made in it.' Method: eBay sold searches loaded one at a time, page 1 only, 15+ s apart; no seller contacted. found_at = date of the source drop (1783910 = 2026-12-14). Timestamps -05:00 (EST). CARRIED OVER: 1788327, 1788334, 1788307, 1788328, 1788341, 1788342, 1788292, 1788315, 1788304. BACKLOG CARRY: none.",
+  "listings": [
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788259",
+      "site": "qth",
+      "title": "Palstar AT1500 CV manual 1500 watt tuner",
+      "price": 220,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"Excellent condition and works exactly as it should. No dents, dings or scratches includes wall wart pwer supply for the meter light. $220 shipped in lower 48 only. Payment by postal money order only.\"; comps: palstar-at1500cv, 2 kept (thin), median 334.99",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788269",
+      "site": "qth",
+      "title": "Kenwood HF AT-130 Antenna Tuner",
+      "price": 250,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"Good physical and working condition antenna tuner\"; \"Asking $250 shipped\"; \"Payment for shipping by bank/postal money order or check\"; comes with manual and DC cable; comps: kenwood-at-130, 2 kept (thin), median 174.995",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788275",
+      "site": "qth",
+      "title": "Alpha Delta LB 40-160 antenna",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"selling a like new Alpha Delta LB 40 to 160 antenna was up about 3 months 125.00 shipped\"; comps: alpha-delta-lb-40-160, 0 kept (0 exact sold results)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788233",
+      "site": "qth",
+      "title": "Tennadyne T12HD Log Periodic 10MHz-30MHz",
+      "price": 1000,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"No shipping at this time, it's a huge stack of aluminum!\" \"$1000 (one kilobuck) for the antenna, all hardware, balun, slipp-nott clamps, phillystran truss lines. About 1/3 of a new one.\" \"had this up in the air for 2 years\"; comps: tennadyne-t12hd, 0 kept (0 exact sold results)",
+      "work_flag": "\"This is on the ground and completely disassembled.\" \"No shipping at this time\"",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788257",
+      "site": "qth",
+      "title": "QRP-Labs QMX (upper bands) and QDX",
+      "price": 200,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"QRP-Labs, tested and working as it should. I have left one QMX that covers the upper bands. Also the QDX for digitals. Asking $200 for QMX upper bands $120 for QDX Add shipping.\"; price is the QMX; QDX $120 not comped (cap); comps: qrp-labs-qmx, 3 kept, median 307.00 (1 OUTLIER)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788236",
+      "site": "qth",
+      "title": "Wilderness NorCal 40A QRP",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"Nice classic NorCal 40A 40 meter cw 7022-7050 khz Works great $125 shipped\"; comps: wilderness-norcal-40a, 0 kept (1 best-offer-accepted dropped, 1 defective two-radio bundle excluded)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788277",
+      "site": "qth",
+      "title": "Kenwood PS-430 power supply",
+      "price": 120,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"in good working condition. asking $120 shipped conus. no paypal postal m.o ok\"; comps: kenwood-ps-430, 5 kept, median 130.00 (1 OUTLIER)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788260",
+      "site": "qth",
+      "title": "Collins KWM-2, serial 12319",
+      "price": 575,
+      "shipping": 0,
+      "found_at": "2026-12-31",
+      "condition_notes": "live; seller: \"Verified that rcvr and tnx work on all bands. All Tubes are USA made and check good including finals. Replaced can electrolytics and C102 and C264.\" \"The radio operates 100[%] but I am selling for parts due to age of radio.\" (percent sign was stripped by my text reader) \"The price is $575 picked up or I pack free and ship pirate ship or any way you want it. You pay actual shipping from 79903.\" Seller invites inspection in El Paso TX; checks, UPS money orders or PayPal; \"I will only sell to a ham\"; comps: collins-kwm-2, 0 kept (KWM-2 sales were parts-only or best-offer-accepted)",
+      "work_flag": "\"I am selling for parts due to age of radio\" (seller also says the receiver and transmitter were verified working) - UNCERTAIN whether this means needs-work",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+      "site": "qth",
+      "title": "Yaesu \"991\" (named extra; treated as the original FT-991 per Leo's ruling)",
+      "price": 600,
+      "shipping": 0,
+      "found_at": "2026-12-14",
+      "condition_notes": "no longer live (\"The ad number you specified, 1783910, is no longer in our system\"); ask $600 firm as given in the task; comps: yaesu-ft-991, 5 kept, median 990.00 (original FT-991 only, FT-991A excluded)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788303",
+      "site": "qth",
+      "title": "Kenwood TS-480SAT with additional narrow CW filter",
+      "price": 550,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"Nice TS-480sat with additional narrow CW filter, mic, pwr cable, head stand. Asking $550\"; shipping not stated; comps: kenwood-ts-480sat, 3 kept, median 650.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788313",
+      "site": "qth",
+      "title": "Icom IC-705 package with Peovi cage and Icom backpack",
+      "price": 875,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"Icom IC-705 transceiver. In good cosmetic and operating condition. Includes all stock items (minus English manual). Peovi cage and Icom backpack included as shown in photo. $875 plus actual shipping (PayPal preferred) or trade for other HF/VHF gear.\"; comps: icom-ic-705, ledger hit (median 1000.0, count 26, 2026-12-13)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788317",
+      "site": "qth",
+      "title": "Palstar AT4K tuner, no box",
+      "price": 700,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"AD WILL DELETE WHEN SOLD QSO VIA QTH ONLY\"; \"NO BOX $700 SHIPPED US\"; also \"PICK UP IN TAMPA I'M WILLING TO MEET 1/2 WAY, UP TO 50 MILES\"; comps: palstar-at4k, 2 kept (thin), median 612.48 (both OUTLIERS vs each other)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788346",
+      "site": "qth",
+      "title": "LDG AT-200Pro antenna tuner",
+      "price": 165,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"Nice condition LDG AT-200Pro tuner. Comes with DC cable and manual copy. $165 shipped USA. PayPal, check, or USPS Money Order\"; comps: ldg-at-200pro, 5 kept, median 175.00",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788343",
+      "site": "qth",
+      "title": "Icom IC-737A with MARS upgrade for 60M",
+      "price": 470,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"Icom 737A w/Mars Upg. for the 60M band Tested and works as it should. $470. U.S. Postal service money orders only. The price includes shipping to cont. U.S. only via U.S.P.S. ground shipping in its original box and packaging from N.E. Oregon. Includes original mic, and power cord. No manual. Non pet, or smoked up radio. Cosmetics of this radio (like new)\"; comps: icom-ic-737a, 0 kept (1 best-offer-accepted and 1 parts-only dropped)",
+      "work_flag": "\"w/Mars Upg. for the 60M band\" (transmit-modification wording, verbatim from the ad)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788347",
+      "site": "qth",
+      "title": "Apache Labs ANAN-G2 HF/6m SDR transceiver",
+      "price": 2800,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"NICE FS: Apache Labs ANAN-G2 (HF/6m SDR Transceiver) - $2,800 Shipped Insured. Selling my Apache Labs ANAN-G2 DUC/DDC SDR transceiver. It is in great working order and tested to full output. Important - Experienced SDR Operators Only\"; comps: apache-labs-anan-g2, 1 kept (thin, price far below ask, completeness not verifiable)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788290",
+      "site": "qth",
+      "title": "Icom ID-5100A D-STAR dual-band with extras",
+      "price": 365,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"Complete package, ready for your shack\" \"Condition: Fully functional. Everything works as it should. PRICE: $365 Shipped. Shipping included within the continental USA.\" Payment Zelle (preferred) or PayPal (buyer pays fees); comps: icom-id-5100a, ledger hit (median 425.0, count 17, 2026-12-06)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788354",
+      "site": "qth",
+      "title": "Mirage B-34-G 2m amplifier NIB",
+      "price": 125,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"Mirage B-34-G 2 Meter VHF Amplifier. 1-8 watts in gets you a solid 35 out on FM, CW, SSB. New in the box. $125 shipped.\"; comps: mirage-b-34-g, 6 kept, median 110.58 (1 OUTLIER)",
+      "work_flag": "",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788326",
+      "site": "qth",
+      "title": "Ameritron AL-80B amplifier",
+      "price": 995,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"$995.00 This amp is in excellent cosmetic and operating condition. It has an Amperex graphite 3-500Z tube in it. Non smoking environment. The amp is wired for 240 volts. It comes with an extra 3-500Z tube. The 10 meter mod has be made in it. Pick up in Mount Airy, Maryland. I will meet within one hour from my QTH once a deposit has been received. NO SHIPPING!\"; comps: ameritron-al-80b, ledger hit (median 1125.0, count 8, 2026-12-10)",
+      "work_flag": "\"The 10 meter mod has be made in it.\" (transmit-modification wording, verbatim); pickup only, NO SHIPPING",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788339",
+      "site": "qth",
+      "title": "Icom IC-746 project radio",
+      "price": 100,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"I got this radio from my dad. Cosmetically it looks fine for its age. Receive works as it should, but something is wrong witht the transmit and I don't have time to figure it out. Would prefer someone local in the Portland, Oregon vicinity. $100 as is. No warranty. Comes with manual, power cable, hand mic desk mic and original...\" (text cut off in my read); comps: icom-ic-746, ledger hit (median 449.99, count 9, 2026-12-02; ledger is for working units)",
+      "work_flag": "\"something is wrong witht the transmit\" \"$100 as is. No warranty.\" (non-working transmit, seller's words)",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788340",
+      "site": "qth",
+      "title": "Ameritron 811H amplifier (fair)",
+      "price": 350,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"ameritron 811 H amp is in fair condition new 811 tubes working full output selling for silent key 350.00 PICK UP ONLY GA\"; comps: ameritron-al-811h, ledger hit (median 899.0, count 16, 2026-12-24)",
+      "work_flag": "\"fair condition\"; pickup only (GA), no shipping",
+      "seller_feedback": ""
+    },
+    {
+      "url": "https://swap.qth.com/view_ad.php?counter=1788338",
+      "site": "qth",
+      "title": "Ameritron 811H amplifier (very good)",
+      "price": 650,
+      "shipping": 0,
+      "found_at": "2027-01-01",
+      "condition_notes": "live; seller: \"ameritron 811 H amp is in very good condition 811 tubes tested working full output plate needle sticks 650.00 PICK UP ONLY GA\"; same-model ad as 1788340 (different condition and price, no serials shown - not treated as a cross-post); comps: ameritron-al-811h, ledger hit (shared file)",
+      "work_flag": "\"plate needle sticks\"; pickup only (GA), no shipping",
+      "seller_feedback": ""
+    }
+  ]
+}
