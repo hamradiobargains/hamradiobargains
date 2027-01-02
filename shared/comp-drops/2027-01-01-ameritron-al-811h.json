@@ -1,0 +1,22 @@
+{
+  "model": "Ameritron AL-811H",
+  "slug": "ameritron-al-811h",
+  "searched_at": "2027-01-01T18:58:16-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 899.0, count 16, ledger date 2026-12-24 — ledger hit — individual sales behind the median are not auditable from this file. Extras sweep for QTH 1788340 (Ameritron 811H, fair condition, new 811 tubes working full output, selling for a silent key, ask $350, PICK UP ONLY GA). A second AL-811H ad, 1788338 (very good condition, tubes tested working full output, plate needle sticks, $650, PICK UP ONLY GA), uses the same ledger figure. No serials shown, so not treated as cross-posts; the two are different condition and price.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788340",
+    "site": "qth",
+    "ask": 350,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 899.0,
+    "low": 720.85,
+    "high": 1200.0,
+    "count": 16,
+    "date": "2026-12-24"
+  }
+}
