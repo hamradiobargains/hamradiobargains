@@ -1,0 +1,67 @@
+{
+  "model": "LDG AT-200Pro",
+  "slug": "ldg-at-200pro",
+  "searched_at": "2027-01-01T18:58:16-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep comp for QTH 1788346 (LDG AT-200Pro, nice condition, DC cable and manual copy, ask $165 shipped USA). 5 kept, median 175.00. Two AC-DC power adapter listings (353366573723, 198381031593) excluded. Dropped: 0 best-offer-accepted; 0 parts-only; 0 read-description. Note two kept titles say NOT ProII, one kept sale included Icom and Yaesu interface cables. Ledger LDG AT-200PRO / AT-200 PRO entries (2026-10-20 to 2026-10-25) are older than 30 days so no ledger hit. searched_at is the time this file was built; the eBay sold search ran between 18:47 and 18:58 ET (run started 18:46:35). Signed in as Leo; no challenge seen.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788346",
+    "site": "qth",
+    "ask": 165,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 180.0,
+      "sold_date": "2026-12-29",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/287820820488",
+      "source": "ebay",
+      "notes": "Or Best Offer (not marked accepted); shipping 10.98",
+      "flags": []
+    },
+    {
+      "price": 200.0,
+      "sold_date": "2026-12-19",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/336947043565",
+      "source": "ebay",
+      "notes": "Or Best Offer (not marked accepted); shipping 14.36; with original box, Icom IC-PAC and Yaesu Y-ACC cables",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 155.0,
+      "sold_date": "2026-10-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267812940507",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 15.00; title says NOT ProII, with Icom interface cable",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 175.0,
+      "sold_date": "2026-10-24",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/327391785343",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 8.72; title says NOT ProII, with Icom interface cable",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 172.16,
+      "sold_date": "2026-10-20",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/178505315449",
+      "source": "ebay",
+      "notes": "Buy It Now, strikethrough price 209.95 shown, 172.16 recorded as the sold price; free delivery; title \"No Adapter\"",
+      "flags": []
+    }
+  ]
+}
