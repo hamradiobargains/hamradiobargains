@@ -1,0 +1,22 @@
+{
+  "model": "Icom IC-746",
+  "slug": "icom-ic-746",
+  "searched_at": "2027-01-01T18:58:16-05:00",
+  "searched_by": "claude",
+  "source": "ledger",
+  "notes": "ledger comps used, eBay sold search skipped — median 449.99, count 9, ledger date 2026-12-02 — ledger hit — individual sales behind the median are not auditable from this file. Extras sweep for QTH 1788339 (Icom 746 project radio, receive works, seller says something is wrong with transmit, $100 as is, no warranty, would prefer local Portland OR). The ledger figure is for working units and says nothing about a non-transmitting radio. Ledger date 2026-12-02 is exactly 30 days before today.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788339",
+    "site": "qth",
+    "ask": 100,
+    "shipping": 0
+  },
+  "comps": [],
+  "ledger": {
+    "median": 449.99,
+    "low": 337.0,
+    "high": 595.0,
+    "count": 9,
+    "date": "2026-12-02"
+  }
+}
