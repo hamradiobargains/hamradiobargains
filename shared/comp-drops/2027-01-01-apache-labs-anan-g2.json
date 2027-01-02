@@ -1,0 +1,25 @@
+{
+  "model": "Apache Labs ANAN-G2",
+  "slug": "apache-labs-anan-g2",
+  "searched_at": "2027-01-01T18:58:16-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep comp for QTH 1788347 (Apache Labs ANAN-G2, great working order, ask $2,800 shipped and insured). 1 kept - thin. The kept sale ($699.99, Brand New, Buy It Now, free delivery) is far below the ad's ask; the search line does not show whether it was a complete transceiver, so Archie should check that listing before leaning on it. Dropped: 1 best-offer-accepted (900071183267, $699.99, 2026-11-06, free delivery); 0 parts-only; 0 read-description. Ledger APACHE LABS ANAN G2 (2026-11-12, count 1) is the same sale, not enough for a ledger hit. searched_at is the time this file was built; the eBay sold search ran between 18:47 and 18:58 ET (run started 18:46:35). Signed in as Leo; no challenge seen.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788347",
+    "site": "qth",
+    "ask": 2800,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 699.99,
+      "sold_date": "2026-11-12",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/900086674156",
+      "source": "ebay",
+      "notes": "Buy It Now; free delivery; title \"ANAN-G2HF/6M SDR Transciever\"; price far below the current ad ask, completeness of the unit not verifiable from the search line",
+      "flags": []
+    }
+  ]
+}
