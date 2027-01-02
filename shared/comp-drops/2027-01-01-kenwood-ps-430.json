@@ -1,0 +1,63 @@
+{
+  "model": "Kenwood PS-430",
+  "slug": "kenwood-ps-430",
+  "searched_at": "2027-01-01T18:58:16-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep comp for QTH 1788277 (Kenwood PS-430 power supply, good working condition, ask $120 shipped CONUS). 5 kept, median 130.00. Page had 35 results (fuzzy TS-430S noise); only standalone PS-430 units were considered. Dropped: 1 best-offer-accepted (366574417942, $95.00, 2026-10-06, +$28.15); 3 parts-only (128019914267 $105.99 or BO 2026-12-19 +$28.75; 336845934109 $49.88 2026-12-14 +$17.88; 287731582164 $13.99 2 bids 2026-11-22 +$12.00); 0 read-description. Excluded as not the unit: TS-430S/TS-790A/TS-2000 radios sold with a PS-430 (267782821119, 117555832576, 257833686971, 257773213691 BOA), and an instruction manual (188884505289). OUTLIER: 307214142385 $49.99 is below 0.5x the median of the other kept comps. Ledger KENWOOD PS-430 (2026-11-28, count 8) is older than 30 days so no ledger hit. searched_at is the time this file was built; the eBay sold search ran between 18:47 and 18:58 ET (run started 18:46:35). Signed in as Leo; no challenge seen.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1788277",
+    "site": "qth",
+    "ask": 120,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 99.0,
+      "sold_date": "2026-11-28",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147684743245",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 14.85; title says Tested",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-10-26",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267820563355",
+      "source": "ebay",
+      "notes": "Or Best Offer (not marked accepted); shipping 24.65; \"Tested Works Great\"",
+      "flags": []
+    },
+    {
+      "price": 130.0,
+      "sold_date": "2026-10-21",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/267819983331",
+      "source": "ebay",
+      "notes": "Or Best Offer (not marked accepted); shipping 24.65; same seller and identical title/price as 267820563355 five days later - two separate sales, flagged as possible duplicate listing",
+      "flags": [
+        "possible_duplicate"
+      ]
+    },
+    {
+      "price": 140.0,
+      "sold_date": "2026-10-16",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/257708884364",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 40.00; \"tested working\"",
+      "flags": []
+    },
+    {
+      "price": 49.99,
+      "sold_date": "2026-10-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/307214142385",
+      "source": "ebay",
+      "notes": "OUTLIER: well below the other PS-430 sales; auction, 1 bid; shipping 11.54; title has no tested wording",
+      "flags": []
+    }
+  ]
+}
