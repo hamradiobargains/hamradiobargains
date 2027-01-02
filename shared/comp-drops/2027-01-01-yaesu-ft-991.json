@@ -1,0 +1,65 @@
+{
+  "model": "Yaesu FT-991",
+  "slug": "yaesu-ft-991",
+  "searched_at": "2027-01-01T18:58:16-05:00",
+  "searched_by": "claude",
+  "source": "ebay",
+  "notes": "Extras sweep comp for QTH 1783910 (named extra, ad 'Yaesu 991', $600 firm; Leo's ruling today: treat as the ORIGINAL FT-991, not the FT-991A). The ad is no longer in the QTH system (gone), so this file uses 1783910 as the trigger listing only for reference; ask $600 is as given in the task. Comps below are the ORIGINAL FT-991 only; FT-991A titles, manuals, linker cables, side rails and EQ accessories excluded. 5 kept, median 990.00. Dropped: 1 best-offer-accepted (327517692396, $217.20, 2026-12-20, 1 bid, LCD screen, +$25.12); 0 parts-only; 0 read-description. The ledger's 'YAESU FT-991' entry (2026-12-31, count 7, median 782.13) was not used because its identity versus the FT-991A could not be certified, so a fresh sold search was run. Two of the five kept sales are sellers with thin feedback (147745902913 shows 0% positive on 12 ratings; 128169070600 has 14 ratings). searched_at is the time this file was built; the eBay sold search ran between 18:47 and 18:58 ET (run started 18:46:35). Signed in as Leo; no challenge seen.",
+  "trigger_listing": {
+    "url": "https://swap.qth.com/view_ad.php?counter=1783910",
+    "site": "qth",
+    "ask": 600,
+    "shipping": 0
+  },
+  "comps": [
+    {
+      "price": 1000.0,
+      "sold_date": "2026-12-31",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/147745902913",
+      "source": "ebay",
+      "notes": "Or Best Offer (not marked accepted); shipping 25.12; title \"w/ Mic LCD\"; seller shows 0% positive (12 ratings)",
+      "flags": []
+    },
+    {
+      "price": 1173.97,
+      "sold_date": "2026-12-25",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/315343523130",
+      "source": "ebay",
+      "notes": "Or Best Offer (not marked accepted); free delivery, import fees included; seller located in Japan; title \"Confirmed Operation Free Ship\"",
+      "flags": []
+    },
+    {
+      "price": 990.0,
+      "sold_date": "2026-12-03",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128049506826",
+      "source": "ebay",
+      "notes": "Buy It Now; shipping 39.99; title \"Whith Manuals\"",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 776.66,
+      "sold_date": "2026-10-09",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128111155293",
+      "source": "ebay",
+      "notes": "Auction, 25 bids; shipping 139.86; title \"Whith Manuals\"",
+      "flags": [
+        "extras_included"
+      ]
+    },
+    {
+      "price": 586.0,
+      "sold_date": "2026-11-11",
+      "condition": "Pre-Owned",
+      "url": "https://www.ebay.com/itm/128169070600",
+      "source": "ebay",
+      "notes": "Auction, 4 bids; shipping 45.00; seller has 14 ratings",
+      "flags": []
+    }
+  ]
+}
