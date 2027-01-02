@@ -94,7 +94,7 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
       <li><strong>Needs-work flag:</strong> every listing is flagged with what the seller disclosed — "bulb out," "untested," "no power," etc. We report what the listing says; we don't diagnose.</li>
       <li><strong>40% rule:</strong> the total cost (asking price + shipping) must sit at least 40% below the working-unit fair market value.</li>
       <li><strong>Sold as described:</strong> these are project units. Know what you're getting into — that's the whole point of the discount.</li>
-      <li><strong>Same lifecycle:</strong> sold listings drop off after 7 days; unsold listings are removed after 30 days.</li>
+      <li><strong>Same lifecycle:</strong> sold listings drop off as soon as they're marked sold; unsold listings are removed after 30 days.</li>
     </ul>
     <p class="fine">Fair values come from genuine sold listings (eHam classifieds + our sold-comp ledger). Tech specials never appear on the homepage clean-deal feed or in reels — this page is their only home.</p>
   </div>
@@ -154,10 +154,22 @@ gtag('config', 'G-6E1GZSMZJ4', { 'allow_google_signals': false, 'allow_ad_person
   }
 
   if (demo) { render(sample); return; }
-  fetch('/tech-specials.json', { cache: 'no-store' })
-    .then(function (r) { return r.ok ? r.json() : []; })
-    .then(function (j) { render(Array.isArray(j) ? j : (j.listings || [])); })
-    .catch(function () { render([]); });
+  // Hide any Tech Special already stamped sold in sold.json (same record
+  // the daily sold check writes). If sold.json can't be loaded, fail open
+  // and show the feed as before so the page never blanks on that fetch.
+  var soldP = fetch('/sold.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : {}; })
+    .catch(function () { return {}; });
+  Promise.all([
+    fetch('/tech-specials.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (j) { return Array.isArray(j) ? j : (j.listings || []); })
+      .catch(function () { return []; }),
+    soldP
+  ]).then(function (res) {
+    var sold = res[1] || {};
+    render(res[0].filter(function (d) { return !sold[d.url || d.link]; }));
+  });
 })();
 </script>
 <script data-goatcounter="https://hrb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
